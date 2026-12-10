@@ -50,22 +50,50 @@ export async function generateArticle({ apiKey, category, sources, now }) {
 ${sourceBlock}`;
 
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
-  const response = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      generationConfig: {
-        responseMimeType: 'application/json',
-        temperature: 0.35,
-        maxOutputTokens: 6500,
-      },
-    }),
-    signal: AbortSignal.timeout(90_000),
+  const requestBody = JSON.stringify({
+    contents: [{ role: 'user', parts: [{ text: prompt }] }],
+    generationConfig: {
+      responseMimeType: 'application/json',
+      temperature: 0.35,
+      maxOutputTokens: 6500,
+    },
   });
-  const payload = await response.json().catch(() => ({}));
-  if (!response.ok) {
+  const retryDelaysMs = [8_000, 20_000]; // केवल अस्थायी सर्वर/नेटवर्क त्रुटियों पर दो retry
+  let response;
+  let payload = {};
+
+  for (let attempt = 0; attempt <= retryDelaysMs.length; attempt += 1) {
+    try {
+      response = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
+        body: requestBody,
+        signal: AbortSignal.timeout(90_000),
+      });
+      payload = await response.json().catch(() => ({}));
+    } catch (error) {
+      if (attempt >= retryDelaysMs.length) {
+        throw new Error(`Gemini API network/timeout error: ${error.message}`);
+      }
+      console.warn(`[gemini-retry] नेटवर्क/टाइमआउट त्रुटि; ${retryDelaysMs[attempt] / 1000}s बाद पुनः प्रयास (${attempt + 1}/2)।`);
+      await new Promise((resolve) => setTimeout(resolve, retryDelaysMs[attempt]));
+      continue;
+    }
+
+    if (response.ok) break;
+
     const message = payload?.error?.message || `Gemini API HTTP ${response.status}`;
+    const retryableStatuses = [500, 502, 503, 504];
+    if (!retryableStatuses.includes(response.status) || attempt >= retryDelaysMs.length) {
+      throw new Error(`Gemini API HTTP ${response.status}: ${message}`);
+    }
+
+    console.warn(`[gemini-retry] Gemini API HTTP ${response.status}: अस्थायी सर्वर समस्या; ${retryDelaysMs[attempt] / 1000}s बाद पुनः प्रयास (${attempt + 1}/2)।`);
+    await new Promise((resolve) => setTimeout(resolve, retryDelaysMs[attempt]));
+  }
+
+  if (!response?.ok) {
+    const message = payload?.error?.message || 'Gemini API अनुरोध सफल नहीं हुआ।';
     throw new Error(message);
   }
   const text = payload?.candidates?.[0]?.content?.parts?.map((part) => part.text || '').join('').trim();
