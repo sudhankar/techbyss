@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+<BaseLayout title="लेख खोजें" description="TechByss पर मोबाइल, कंप्यूटर, AI और टेक्नोलॉजी से जुड़े लेख खोजें।">
+  <section class="page-hero"><div class="container"><Breadcrumbs items={[{ label: 'खोजें' }]} /><span class="eyebrow">TechByss Search</span><h1>क्या जानना चाहते हैं?</h1><p>अपने विषय से जुड़े लेख खोजने के लिए नीचे शब्द लिखें।</p></div></section>
+  <section class="page-content"><div class="container">
+    <form class="search-box" id="search-form"><input id="search-input" name="q" type="search" placeholder="जैसे: Android, AI, साइबर सुरक्षा..." autocomplete="off" aria-label="लेख खोजें" /><button type="submit">खोजें</button></form>
+    <p class="search-status" id="search-status" aria-live="polite">खोजने के लिए कोई शब्द लिखें।</p>
+    <div class="search-results" id="search-results"></div>
+  </div></section>
+  <script>
+    const form = document.querySelector<HTMLFormElement>('#search-form');
+    const input = document.querySelector<HTMLInputElement>('#search-input');
+    const status = document.querySelector<HTMLElement>('#search-status');
+    const results = document.querySelector<HTMLElement>('#search-results');
+    let index: Array<{ title: string; description: string; category: string; slug: string; tags: string[] }> = [];
+
+    function renderSearch() {
+      const query = (input?.value || '').trim().toLocaleLowerCase('hi-IN');
+      if (!results || !status) return;
+      results.replaceChildren();
+      if (!query) { status.textContent = 'खोजने के लिए कोई शब्द लिखें।'; return; }
+      const matches = index.filter((item) => `${item.title} ${item.description} ${item.category} ${(item.tags || []).join(' ')}`.toLocaleLowerCase('hi-IN').includes(query));
+      status.textContent = `${matches.length} लेख मिले।`;
+      if (!matches.length) { status.textContent = 'कोई लेख नहीं मिला। दूसरे शब्द से खोजें।'; return; }
+      for (const item of matches) {
+        const card = document.createElement('article');
+        card.className = 'search-result';
+        const link = document.createElement('a');
+        link.href = `/${item.category}/${item.slug}/`;
+        link.textContent = item.title;
+        const description = document.createElement('p');
+        description.textContent = item.description;
+        card.append(link, description);
+        results.append(card);
+      }
+    }
+
+    fetch('/search-index.json')
+      .then((response) => { if (!response.ok) throw new Error('Search index unavailable'); return response.json(); })
+      .then((data) => { index = data; renderSearch(); })
+      .catch(() => { if (status) status.textContent = 'खोज सूची अभी उपलब्ध नहीं है।'; });
+    input?.addEventListener('input', renderSearch);
+    form?.addEventListener('submit', (event) => { event.preventDefault(); renderSearch(); });
+  </script>
+</BaseLayout>

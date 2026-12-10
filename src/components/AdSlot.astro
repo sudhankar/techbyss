@@ -1,0 +1,13 @@
+---
+import { ADS } from '../config/ads';
+interface Props { slot: keyof typeof ADS.slots }
+const { slot } = Astro.props;
+const slotId = ADS.slots[slot];
+---
+{ADS.enabled && ADS.clientId && slotId && (
+  <div class="ad-slot" aria-label="विज्ञापन">
+    <span>विज्ञापन</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client={ADS.clientId} data-ad-slot={slotId} data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+)}

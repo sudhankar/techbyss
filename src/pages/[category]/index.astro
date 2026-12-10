@@ -1,0 +1,30 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Pagination from '../../components/Pagination.astro';
+import { CATEGORIES } from '../../config/categories';
+
+const PAGE_SIZE = 9;
+export async function getStaticPaths() {
+  return CATEGORIES.map((category) => ({ params: { category: category.slug }, props: { category } }));
+}
+const { category } = Astro.props;
+const articles = (await getCollection('articles'))
+  .filter((entry) => entry.data.category === category.slug)
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+const featured = articles[0];
+const pageArticles = articles.slice(0, PAGE_SIZE);
+const totalPages = Math.max(1, Math.ceil(articles.length / PAGE_SIZE));
+const relatedCategories = CATEGORIES.filter((item) => item.slug !== category.slug).slice(0, 4);
+---
+<BaseLayout title={category.title} description={category.description}>
+  <section class="page-hero"><div class="container"><Breadcrumbs items={[{ label: category.title }]} /><span class="eyebrow">टेकबायस कैटेगरी</span><h1>{category.title}</h1><p>{category.description}</p></div></section>
+  <section class="section"><div class="container">
+    {featured && <div class="section-head"><div><span class="eyebrow">इस श्रेणी से</span><h2>नया लेख</h2></div></div>}
+    {pageArticles.length ? <div class="article-grid">{pageArticles.map((article, index) => <ArticleCard article={article} featured={index === 0} />)}</div> : <div class="empty-state">इस श्रेणी में अभी कोई प्रकाशित लेख नहीं है। नए उपयोगी लेख उपलब्ध होने पर वे यहाँ अपने-आप दिखाई देंगे।</div>}
+    <Pagination currentPage={1} totalPages={totalPages} basePath={`/${category.slug}/`} />
+  </div></section>
+  <section class="section related-categories"><div class="container"><div class="section-head"><div><span class="eyebrow">और विषय</span><h2>संबंधित श्रेणियाँ</h2></div></div><div class="category-grid">{relatedCategories.map((item) => <a class="category-card" href={`/${item.slug}/`}><span class="category-icon">✦</span><h3>{item.title}</h3><p>{item.description}</p></a>)}</div></div></section>
+</BaseLayout>

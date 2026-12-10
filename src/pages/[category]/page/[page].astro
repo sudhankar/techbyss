@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Pagination from '../../../components/Pagination.astro';
+import { CATEGORIES } from '../../../config/categories';
+
+const PAGE_SIZE = 9;
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  const paths = [];
+  for (const category of CATEGORIES) {
+    const count = articles.filter((article) => article.data.category === category.slug).length;
+    const totalPages = Math.ceil(count / PAGE_SIZE);
+    for (let page = 2; page <= totalPages; page += 1) {
+      paths.push({ params: { category: category.slug, page: String(page) }, props: { category, page, articles, totalPages } });
+    }
+  }
+  return paths;
+}
+const { category, page, articles, totalPages } = Astro.props;
+const currentPage = Number(page);
+const categoryArticles = articles
+  .filter((entry) => entry.data.category === category.slug)
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+const pageArticles = categoryArticles.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+---
+<BaseLayout title={`${category.title} — पेज ${currentPage}`} description={`${category.description} पेज ${currentPage}`}>
+  <section class="page-hero"><div class="container"><Breadcrumbs items={[{ label: category.title, href: `/${category.slug}/` }, { label: `पेज ${currentPage}` }]} /><span class="eyebrow">टेकबायस कैटेगरी</span><h1>{category.title}</h1><p>इस श्रेणी के और लेख — पेज {currentPage}।</p></div></section>
+  <section class="section"><div class="container">
+    <div class="article-grid">{pageArticles.map((article) => <ArticleCard article={article} />)}</div>
+    <Pagination currentPage={currentPage} totalPages={totalPages} basePath={`/${category.slug}/`} />
+  </div></section>
+</BaseLayout>

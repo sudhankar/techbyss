@@ -1,0 +1,12 @@
+---
+interface Props { theme?: string; title?: string; compact?: boolean }
+const { theme = 'network', title = 'TechByss', compact = false } = Astro.props;
+const safeTheme = ['apps','mobile','desktop','network','security','gadgets','digital','ai'].includes(theme) ? theme : 'network';
+---
+<div class:list={['topic-visual', `visual-${safeTheme}`, { compact }]} role="img" aria-label={`${title} विषय का CSS से बना सजावटी चित्र`}>
+  <div class="visual-orbit orbit-one"></div>
+  <div class="visual-orbit orbit-two"></div>
+  <div class="visual-core"><span class="core-symbol">{safeTheme === 'security' ? '◆' : safeTheme === 'mobile' || safeTheme === 'apps' ? '▯' : safeTheme === 'desktop' || safeTheme === 'gadgets' ? '▱' : safeTheme === 'ai' ? '✳' : '⌘'}</span></div>
+  <div class="visual-node node-one"></div><div class="visual-node node-two"></div><div class="visual-node node-three"></div>
+  <span class="visual-label">{title}</span>
+</div>

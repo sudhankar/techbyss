@@ -1,0 +1,19 @@
+---
+import TopicVisual from './TopicVisual.astro';
+import { getCategory } from '../config/categories';
+interface Props { article: any; featured?: boolean }
+const { article, featured = false } = Astro.props;
+const cat = getCategory(article.data.category);
+const href = `/${article.data.category}/${article.data.slug}/`;
+---
+<article class:list={['article-card', { featured }]}>
+  <a class="card-visual-link" href={href} tabindex="-1" aria-hidden="true">
+    <TopicVisual theme={article.data.visual || cat?.visual} title={cat?.shortTitle || 'TechByss'} compact={!featured} />
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><a class="category-chip" href={`/${article.data.category}/`}>{cat?.title || 'टेक्नोलॉजी'}</a><span>{new Date(article.data.pubDate).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</span></div>
+    <h3><a href={href}>{article.data.title}</a></h3>
+    <p>{article.data.description}</p>
+    <div class="card-bottom"><span>{article.data.readingTime || 5} मिनट पढ़ने का समय</span><a class="read-link" href={href}>पूरा पढ़ें <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>

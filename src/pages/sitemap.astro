@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { CATEGORIES } from '../config/categories';
+---
+<BaseLayout title="साइटमैप">
+  <section class="page-hero"><div class="container"><Breadcrumbs items={[{ label: 'साइटमैप' }]} /><h1>साइटमैप</h1><p>TechByss की प्रमुख श्रेणियाँ और पेज।</p></div></section>
+  <section class="page-content"><div class="container prose"><h2>श्रेणियाँ</h2><ul>{CATEGORIES.map((cat) => <li><a href={`/${cat.slug}/`}>{cat.title}</a></li>)}</ul><h2>मुख्य पेज</h2><ul><li><a href="/about/">हमारे बारे में</a></li><li><a href="/contact/">संपर्क</a></li><li><a href="/search/">खोज</a></li><li><a href="/privacy-policy/">गोपनीयता नीति</a></li><li><a href="/editorial-policy/">संपादकीय नीति</a></li></ul><p>मशीन-पठनीय साइटमैप: <a href="/sitemap.xml">sitemap.xml</a></p></div></section>
+</BaseLayout>

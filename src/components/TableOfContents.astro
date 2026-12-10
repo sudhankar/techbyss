@@ -1,0 +1,9 @@
+---
+const { sections = [] } = Astro.props;
+---
+{sections.length > 2 && (
+  <details class="toc" open>
+    <summary>इस लेख में क्या है?</summary>
+    <ol>{sections.map((section: any, index: number) => <li><a href={`#section-${index + 1}`}>{section.heading}</a></li>)}</ol>
+  </details>
+)}

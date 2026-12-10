@@ -1,0 +1,71 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TopicVisual from '../../components/TopicVisual.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import TableOfContents from '../../components/TableOfContents.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { getCategory } from '../../config/categories';
+import { SITE } from '../../config/site';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  return articles.map((article) => ({
+    params: { category: article.data.category, slug: article.data.slug },
+    props: { article },
+  }));
+}
+const { article } = Astro.props;
+const data = article.data;
+const category = getCategory(data.category);
+const allArticles = await getCollection('articles');
+const sameCategory = allArticles.filter((item) => item.data.category === data.category).sort((a, b) => a.data.pubDate.getTime() - b.data.pubDate.getTime());
+const currentIndex = sameCategory.findIndex((item) => item.id === article.id);
+const previousArticle = currentIndex > 0 ? sameCategory[currentIndex - 1] : null;
+const nextArticle = currentIndex >= 0 && currentIndex < sameCategory.length - 1 ? sameCategory[currentIndex + 1] : null;
+const related = sameCategory.filter((item) => item.id !== article.id).sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()).slice(0, 2);
+const canonical = `${SITE.url}/${data.category}/${data.slug}/`;
+const structured = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: data.title,
+  description: data.description,
+  datePublished: data.pubDate.toISOString(),
+  dateModified: (data.updatedDate || data.pubDate).toISOString(),
+  author: { '@type': 'Organization', name: data.author },
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  mainEntityOfPage: canonical,
+  keywords: data.tags,
+};
+---
+<BaseLayout title={data.title} description={data.description} canonical={canonical} type="article" publishedAt={data.pubDate} structuredData={structured}>
+  <article>
+    <header class="article-head"><div class="container">
+      <Breadcrumbs items={[{ label: category?.title || 'लेख', href: `/${data.category}/` }, { label: data.title }]} />
+      <a class="category-chip" href={`/${data.category}/`}>{category?.title}</a>
+      <h1>{data.title}</h1>
+      <p class="lead">{data.description}</p>
+      <div class="article-meta"><span>✦ {data.author}</span><span>प्रकाशित: {new Date(data.pubDate).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</span><span>{data.readingTime} मिनट पढ़ने का समय</span></div>
+    </div></header>
+    <div class="container article-visual"><TopicVisual theme={data.visual || category?.visual} title={category?.shortTitle || 'TechByss'} /></div>
+    <div class="container article-layout">
+      <div class="article-content">
+        <AdSlot slot="articleTop" />
+        <p class="intro">{data.intro}</p>
+        {data.keyPoints?.length > 0 && <div class="key-points"><h2>इस लेख की मुख्य बातें</h2><ul>{data.keyPoints.map((point) => <li>{point}</li>)}</ul></div>}
+        {data.sections.slice(0, 2).map((section, index) => <section class="article-section" id={`section-${index + 1}`}><h2>{section.heading}</h2>{section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}{section.bullets && <ul>{section.bullets.map((bullet) => <li>{bullet}</li>)}</ul>}{section.note && <aside class="article-note">{section.note}</aside>}</section>)}
+        <AdSlot slot="articleMiddle" />
+        {data.sections.slice(2).map((section, offset) => <section class="article-section" id={`section-${offset + 3}`}><h2>{section.heading}</h2>{section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}{section.bullets && <ul>{section.bullets.map((bullet) => <li>{bullet}</li>)}</ul>}{section.note && <aside class="article-note">{section.note}</aside>}</section>)}
+        <section class="article-section"><h2>अक्सर पूछे जाने वाले सवाल</h2><div class="faq-list">{data.faq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div></section>
+        <section class="article-section"><h2>निष्कर्ष</h2><p>{data.conclusion}</p></section>
+        {data.sources?.length > 0 && <section class="article-section"><h2>स्रोत और आगे पढ़ें</h2><p>इस लेख की जानकारी के लिए निम्न मूल प्रकाशकों के सार्वजनिक पेज देखे गए हैं। लेख का पूरा पाठ TechByss पर उपलब्ध है।</p><ol class="source-list">{data.sources.map((source) => <li><strong>{source.publisher}</strong> — <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>{source.publishedAt ? ` (${source.publishedAt})` : ''}</li>)}</ol></section>}
+        <AdSlot slot="articleBottom" />
+        <p class="notice">संपादकीय सूचना: यह लेख AI की सहायता से तैयार किया गया है। महत्वपूर्ण निर्णय लेने से पहले मूल स्रोत और संबंधित आधिकारिक दस्तावेज़ अवश्य देखें।</p>
+        {(previousArticle || nextArticle) && <nav class="article-prev-next" aria-label="इसी श्रेणी के अन्य लेख">{previousArticle ? <a href={`/${previousArticle.data.category}/${previousArticle.data.slug}/`}><small>पिछला लेख</small><strong>{previousArticle.data.title}</strong></a> : <span></span>}{nextArticle ? <a href={`/${nextArticle.data.category}/${nextArticle.data.slug}/`}><small>अगला लेख</small><strong>{nextArticle.data.title}</strong></a> : <span></span>}</nav>}
+      </div>
+      <aside><TableOfContents sections={data.sections} /><AdSlot slot="sidebar" /></aside>
+    </div>
+  </article>
+  {related.length > 0 && <section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">और पढ़ें</span><h2>इसी श्रेणी के लेख</h2></div></div><div class="related-grid">{related.map((item) => <ArticleCard article={item} />)}</div></div></section>}
+</BaseLayout>

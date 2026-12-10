@@ -1,0 +1,6 @@
+---
+import { ADS } from '../config/ads';
+---
+{ADS.enabled && ADS.clientId && (
+  <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.clientId}`} crossorigin="anonymous"></script>
+)}

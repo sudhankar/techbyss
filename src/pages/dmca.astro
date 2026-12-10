@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+<BaseLayout title="DMCA नीति">
+  <section class="page-hero"><div class="container"><Breadcrumbs items={[{ label: 'DMCA नीति' }]} /><h1>कॉपीराइट और DMCA नीति</h1><p>हम दूसरों के बौद्धिक संपदा अधिकारों का सम्मान करने का प्रयास करते हैं।</p></div></section>
+  <section class="page-content"><div class="container prose">
+    <p>यदि आपको लगता है कि TechByss पर कोई सामग्री आपके कॉपीराइट का उल्लंघन करती है, तो संबंधित URL, अधिकार का प्रमाण, संपर्क विवरण और विवादित सामग्री का स्पष्ट विवरण वेबसाइट संचालक को भेजें।</p>
+    <p>संपर्क ईमेल कॉन्फ़िगर होने पर वह <code>src/config/site.ts</code> में दिखेगा। शिकायत मिलने पर संचालक उसकी समीक्षा कर आवश्यक कार्रवाई कर सकता है। यह पेज कानूनी सलाह नहीं है।</p>
+  </div></section>
+</BaseLayout>

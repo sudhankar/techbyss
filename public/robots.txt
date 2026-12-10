@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /search-index.json
+Sitemap: https://techbyss.pages.dev/sitemap.xml

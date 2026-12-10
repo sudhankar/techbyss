@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import AdsManager from '../components/AdsManager.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { SITE } from '../config/site';
+interface Props { title?: string; description?: string; canonical?: string; type?: string; publishedAt?: string | Date; structuredData?: Record<string, unknown> }
+const { title = SITE.name, description = SITE.description, canonical = SITE.url + Astro.url.pathname, type = 'website', publishedAt, structuredData } = Astro.props;
+const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
+const dateString = publishedAt ? new Date(publishedAt).toISOString() : undefined;
+---
+<!doctype html>
+<html lang="hi-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0b13" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <AdsManager />
+    <link rel="alternate" type="application/rss+xml" title="TechByss RSS" href="/rss.xml" />
+    <title>{fullTitle}</title>
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={type} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    {dateString && <meta property="article:published_time" content={dateString} />}
+    <script type="application/ld+json" set:html={JSON.stringify([{
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: SITE.name,
+      url: SITE.url,
+      description: SITE.description,
+    }, {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: SITE.name,
+      url: SITE.url,
+      inLanguage: 'hi-IN',
+    }])} />
+    {structuredData && <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />}
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">मुख्य सामग्री पर जाएँ</a>
+    <Header />
+    <main id="main-content"><slot /></main>
+    <div class="container"><AdSlot slot="footer" /></div>
+    <Footer />
+  </body>
+</html>

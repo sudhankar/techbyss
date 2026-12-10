@@ -1,0 +1,30 @@
+---
+import { SITE } from '../config/site';
+const currentPath = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="TechByss होम">
+      <span class="brand-mark">TB</span>
+      <span class="brand-copy"><strong>TechByss</strong><small>टेक्नोलॉजी आसान हिंदी में</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="मुख्य नेविगेशन">
+      {SITE.nav.map((item) => (
+        <a href={item.href} class:list={{ active: currentPath === item.href || (item.href !== '/' && currentPath.startsWith(item.href)) }}>{item.label}</a>
+      ))}
+      <a class="nav-search" href="/search/" aria-label="खोजें">⌕ <span>खोजें</span></a>
+    </nav>
+  </div>
+</header>
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
+  const nav = document.querySelector<HTMLElement>('.primary-nav');
+  toggle?.addEventListener('click', () => {
+    const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!isOpen));
+    nav?.classList.toggle('open', !isOpen);
+  });
+</script>

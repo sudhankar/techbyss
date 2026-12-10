@@ -1,0 +1,27 @@
+---
+import { SITE } from '../config/site';
+import { CATEGORIES } from '../config/categories';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="/"><span class="brand-mark">TB</span><span class="brand-copy"><strong>TechByss</strong><small>टेक्नोलॉजी आसान हिंदी में</small></span></a>
+      <p>{SITE.description}</p>
+      <p class="footer-disclosure">इस वेबसाइट पर कुछ लेख AI की सहायता से तैयार किए जाते हैं और प्रकाशित करने से पहले स्वचालित गुणवत्ता जाँच से गुजरते हैं।</p>
+    </div>
+    <div>
+      <h2>श्रेणियाँ</h2>
+      <ul>{CATEGORIES.map((cat) => <li><a href={`/${cat.slug}/`}>{cat.title}</a></li>)}</ul>
+    </div>
+    <div>
+      <h2>जानकारी</h2>
+      <ul>{SITE.footerLinks.map((link) => <li><a href={link.href}>{link.label}</a></li>)}</ul>
+      <a class="feed-link" href="/rss.xml">TechByss का अपना RSS फ़ीड</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {year} TechByss. सर्वाधिकार सुरक्षित।</span>
+    <span>सरल हिंदी • उपयोगी तकनीक • जिम्मेदार जानकारी</span>
+  </div>
+</footer>

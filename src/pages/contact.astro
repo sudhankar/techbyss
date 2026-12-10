@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE } from '../config/site';
+---
+<BaseLayout title="संपर्क करें">
+  <section class="page-hero"><div class="container"><Breadcrumbs items={[{ label: 'संपर्क' }]} /><span class="eyebrow">Contact</span><h1>TechByss से संपर्क</h1><p>सुधार, सुझाव या किसी लेख के बारे में प्रतिक्रिया भेजें।</p></div></section>
+  <section class="page-content"><div class="container prose">
+    {SITE.contactEmail ? <p>ईमेल: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p> : <p>संपर्क ईमेल अभी कॉन्फ़िगर नहीं किया गया है। वेबसाइट संचालक अपने वास्तविक संपर्क ईमेल को <code>src/config/site.ts</code> में जोड़ सकते हैं।</p>}
+    <p>किसी तथ्य में गलती दिखे तो संबंधित लेख का URL और सही स्रोत साथ भेजें, ताकि उसकी जाँच की जा सके।</p>
+  </div></section>
+</BaseLayout>

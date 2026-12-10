@@ -1,0 +1,62 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import TopicVisual from '../components/TopicVisual.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { CATEGORIES } from '../config/categories';
+const articles = (await getCollection('articles')).sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+const latest = articles.slice(0, 6);
+const featured = articles[0];
+const categoryIcons: Record<string, string> = {
+  'mobile-apps': '▯', 'mobile-tips': '◉', 'pc-tips': '▱', technology: '⌘',
+  'cyber-security': '◇', gadgets: '◈', 'internet-digital-services': '◎', 'ai-technology': '✳',
+};
+---
+<BaseLayout title="TechByss – टेक्नोलॉजी को आसान हिंदी में समझें">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">हिंदी टेक्नोलॉजी मैगज़ीन</span>
+        <h1>नई तकनीक को समझें <span class="gradient-text">बिना उलझन के।</span></h1>
+        <p class="hero-copy">मोबाइल, कंप्यूटर, AI, साइबर सुरक्षा और डिजिटल दुनिया की उपयोगी जानकारी—साफ़, सरल और काम की हिंदी में।</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="#latest">ताज़ा लेख पढ़ें <span>↗</span></a>
+          <a class="button-secondary" href="/search/">अपना विषय खोजें</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <TopicVisual theme="ai" title="IDEAS • TECH • FUTURE" />
+        <div class="hero-panel-caption"><strong>टेक्नोलॉजी, आपके अंदाज़ में</strong><span>TECHBYSS / 01</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><AdSlot slot="homeTop" /></div>
+  <section class="section" id="latest">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">नया क्या है</span><h2>लेटेस्ट आर्टिकल्स</h2><p>हाल में प्रकाशित उपयोगी टेक्नोलॉजी लेख।</p></div><a class="text-link" href="/search/">सभी लेख खोजें ↗</a></div>
+      {latest.length ? <div class="article-grid">{latest.map((article, i) => <ArticleCard article={article} featured={i === 0} />)}</div> : <div class="empty-state">पहले लेख प्रकाशित होने पर वे यहाँ दिखाई देंगे।</div>}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">अपनी पसंद चुनें</span><h2>टेक्नोलॉजी की श्रेणियाँ</h2><p>हर विषय के लिए अलग जगह और आसान गाइड।</p></div></div>
+      <div class="category-grid">
+        {CATEGORIES.map((cat) => <a class="category-card" href={`/${cat.slug}/`}><span class="category-icon">{categoryIcons[cat.slug]}</span><h3>{cat.title}</h3><p>{cat.description}</p></a>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">हमारी प्राथमिकता</span><h2>कंटेंट जो सच में काम आए</h2></div></div>
+      <div class="feature-strip">
+        <div class="feature-item"><span class="feature-no">01 / सरल भाषा</span><h3>जटिल बात, आसान हिंदी</h3><p>तकनीकी शब्दों को उदाहरण और व्यावहारिक तरीके से समझाया जाता है।</p></div>
+        <div class="feature-item"><span class="feature-no">02 / स्रोत आधारित</span><h3>जानकारी के साथ स्रोत</h3><p>समाचार और अपडेट वाले लेखों में मूल प्रकाशक के स्रोत दिए जाते हैं।</p></div>
+        <div class="feature-item"><span class="feature-no">03 / हल्का अनुभव</span><h3>बिना भारी इमेज फाइलों के</h3><p>लेखों के सजावटी विजुअल CSS से बनते हैं, इसलिए अलग इमेज अपलोड नहीं होती।</p></div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

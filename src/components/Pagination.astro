@@ -1,0 +1,19 @@
+---
+interface Props { currentPage: number; totalPages: number; basePath: string }
+const { currentPage, totalPages, basePath } = Astro.props as Props;
+const pageHref = (page: number) => page === 1 ? basePath : `${basePath}page/${page}/`;
+const items = Array.from({ length: totalPages }, (_, index) => index + 1)
+  .filter((page) => page === 1 || page === totalPages || Math.abs(page - currentPage) <= 1);
+---
+{totalPages > 1 && (
+  <nav class="pagination" aria-label="श्रेणी पेज">
+    {currentPage > 1 ? <a class="page-link" href={pageHref(currentPage - 1)}>← पिछला</a> : <span class="page-link disabled">← पिछला</span>}
+    {items.map((page, index) => (
+      <>
+        {index > 0 && page - items[index - 1] > 1 && <span class="page-ellipsis">…</span>}
+        <a class:list={['page-number', { current: page === currentPage }]} href={pageHref(page)} aria-current={page === currentPage ? 'page' : undefined}>{page}</a>
+      </>
+    ))}
+    {currentPage < totalPages ? <a class="page-link" href={pageHref(currentPage + 1)}>अगला →</a> : <span class="page-link disabled">अगला →</span>}
+  </nav>
+)}
