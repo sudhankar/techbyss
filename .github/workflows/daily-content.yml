@@ -1,0 +1,53 @@
+
+name: TechByss Daily Publisher
+
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: techbyss-daily-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Repository checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Node.js setup
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install packages
+        run: npm install
+
+      - name: Generate up to two articles
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+        run: npm run publish:daily
+
+      - name: Validate website build
+        run: npm run build
+
+      - name: Commit new articles and publishing state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/articles src/data/publishing-state.json
+          if git diff --cached --quiet; then
+            echo "No article changes to commit today."
+          else
+            git commit -m "content: daily automated articles"
+            git push
+          fi
