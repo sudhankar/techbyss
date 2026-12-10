@@ -8,11 +8,14 @@ import { CATEGORIES } from '../../../config/categories';
 
 const PAGE_SIZE = 9;
 export async function getStaticPaths() {
+  // Keep this value inside getStaticPaths so Astro's prerendered route
+  // generator does not depend on a frontmatter variable outside its scope.
+  const pageSize = 9;
   const articles = await getCollection('articles');
   const paths = [];
   for (const category of CATEGORIES) {
     const count = articles.filter((article) => article.data.category === category.slug).length;
-    const totalPages = Math.ceil(count / PAGE_SIZE);
+    const totalPages = Math.ceil(count / pageSize);
     for (let page = 2; page <= totalPages; page += 1) {
       paths.push({ params: { category: category.slug, page: String(page) }, props: { category, page, articles, totalPages } });
     }
