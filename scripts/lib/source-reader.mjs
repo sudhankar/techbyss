@@ -1,8 +1,9 @@
 const USER_AGENT = 'TechByssBot (+https://techbyss.pages.dev/editorial-policy/)';
+const BOT_NAME = 'TechByssBot';
 const FETCH_TIMEOUT_MS = 12_000;
 const MAX_INDEX_HTML = 1_500_000;
 const MAX_ARTICLE_HTML = 1_800_000;
-const MAX_CANDIDATES_PER_INDEX = 5;
+const MAX_CANDIDATES_PER_INDEX = 10;
 
 export function decodeHtml(input = '') {
   return input
@@ -25,9 +26,10 @@ export function stripHtml(input = '') {
 
 function getMeta(html, names) {
   for (const name of names) {
+    const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const patterns = [
-      new RegExp(`<meta[^>]+(?:name|property)=["']${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["'][^>]+content=["']([^"']+)["'][^>]*>`, 'i'),
-      new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+(?:name|property)=["']${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["'][^>]*>`, 'i'),
+      new RegExp(`<meta[^>]+(?:name|property)=["']${escaped}["'][^>]+content=["']([^"']+)["'][^>]*>`, 'i'),
+      new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+(?:name|property)=["']${escaped}["'][^>]*>`, 'i'),
     ];
     for (const pattern of patterns) {
       const match = html.match(pattern);
@@ -37,33 +39,72 @@ function getMeta(html, names) {
   return '';
 }
 
-export function extractPublishedDate(html = '') {
-  const jsonLdBlocks = [...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
-  for (const [, raw] of jsonLdBlocks) {
+function validDate(value) {
+  if (!value) return null;
+  const date = new Date(String(value).trim());
+  return Number.isNaN(date.getTime()) ? null : date;
+}
+
+function findJsonLdPublishedDate(html) {
+  const blocks = [...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+  for (const [, raw] of blocks) {
     try {
       const parsed = JSON.parse(raw.trim());
       const queue = Array.isArray(parsed) ? [...parsed] : [parsed];
+      const visited = new Set();
       while (queue.length) {
         const item = queue.shift();
-        if (!item || typeof item !== 'object') continue;
+        if (!item || typeof item !== 'object' || visited.has(item)) continue;
+        visited.add(item);
         if (item.datePublished) {
-          const date = new Date(item.datePublished);
-          if (!Number.isNaN(date.getTime())) return date;
+          const date = validDate(item.datePublished);
+          if (date) return date;
         }
-        if (Array.isArray(item['@graph'])) queue.push(...item['@graph']);
-        if (item.mainEntity && typeof item.mainEntity === 'object') queue.push(item.mainEntity);
+        for (const [key, value] of Object.entries(item)) {
+          if (key === '@context') continue;
+          if (Array.isArray(value)) queue.push(...value.filter((entry) => entry && typeof entry === 'object'));
+          else if (value && typeof value === 'object') queue.push(value);
+        }
       }
     } catch { /* खराब JSON-LD को छोड़ें */ }
   }
-  const metaDate = getMeta(html, ['article:published_time', 'datepublished', 'date', 'pubdate', 'parsely-pub-date']);
-  if (metaDate) {
-    const date = new Date(metaDate);
-    if (!Number.isNaN(date.getTime())) return date;
+  return null;
+}
+
+export function extractPublishedDate(html = '') {
+  const jsonLdDate = findJsonLdPublishedDate(html);
+  if (jsonLdDate) return jsonLdDate;
+
+  const metaDate = getMeta(html, [
+    'article:published_time', 'datepublished', 'date', 'pubdate',
+    'parsely-pub-date', 'publishdate', 'dc.date', 'dcterms.date',
+  ]);
+  const parsedMetaDate = validDate(metaDate);
+  if (parsedMetaDate) return parsedMetaDate;
+
+  const contentBlock = html.match(/<article\b[^>]*>[\s\S]*?<\/article>/i)?.[0]
+    || html.match(/<main\b[^>]*>[\s\S]*?<\/main>/i)?.[0]
+    || html.slice(0, 24_000);
+
+  const timeElement = contentBlock.match(/<time\b([^>]*)>([\s\S]*?)<\/time>/i);
+  if (timeElement) {
+    const datetime = timeElement[1].match(/datetime=["']([^"']+)["']/i)?.[1];
+    const parsedTime = validDate(datetime) || validDate(stripHtml(timeElement[2]));
+    if (parsedTime) return parsedTime;
   }
-  const time = html.match(/<time[^>]+datetime=["']([^"']+)["']/i)?.[1];
-  if (time) {
-    const date = new Date(time);
-    if (!Number.isNaN(date.getTime())) return date;
+
+  // Some official editorial pages print a human-readable date without a datetime attribute.
+  // Search only near the article body start to avoid unrelated dates in the footer/archive.
+  const visibleText = stripHtml(contentBlock).slice(0, 6_000);
+  const datePatterns = [
+    /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+\d{4}\b/i,
+    /\b\d{1,2}\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{4}\b/i,
+    /\b\d{4}-\d{2}-\d{2}\b/,
+  ];
+  for (const pattern of datePatterns) {
+    const match = visibleText.match(pattern);
+    const date = validDate(match?.[0]);
+    if (date) return date;
   }
   return null;
 }
@@ -81,7 +122,7 @@ function extractArticleText(html) {
   return stripHtml(content).slice(0, 18_000);
 }
 
-function allowedByRobots(robotsText, pathname, userAgent = '*') {
+function allowedByRobots(robotsText, pathname, userAgent = BOT_NAME) {
   const lines = robotsText.split(/\r?\n/).map((line) => line.split('#')[0].trim()).filter(Boolean);
   let active = false;
   const rules = [];
@@ -108,7 +149,10 @@ async function fetchText(url, maxBytes) {
     redirect: 'follow',
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
-  if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
+  if (!response.ok) {
+    const retryAfter = response.headers.get('retry-after');
+    throw new Error(`HTTP ${response.status}${retryAfter ? ` (Retry-After: ${retryAfter})` : ''} for ${url}`);
+  }
   const contentType = response.headers.get('content-type') || '';
   if (!contentType.includes('text/html') && !contentType.includes('application/xhtml+xml')) {
     throw new Error(`HTML पेज नहीं मिला: ${url}`);
@@ -137,12 +181,14 @@ async function isAllowed(url) {
   }
   const text = robotsCache.get(robotsUrl);
   if (text === '__BLOCK__') return false;
-  return allowedByRobots(text, parsed.pathname);
+  return allowedByRobots(text, parsed.pathname, BOT_NAME);
 }
 
 function collectLinks(html, baseUrl, allowedHosts) {
   const links = [];
   const seen = new Set();
+  const base = new URL(baseUrl);
+  const genericLabels = /^(?:home|about|contact|blog|news|latest|read more|learn more|view all|view all posts|search|menu|privacy|terms|help|support|sign in|subscribe|feed|rss)$/i;
   for (const match of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
     const rawHref = decodeHtml(match[1]).trim();
     const anchorText = stripHtml(match[2]);
@@ -155,29 +201,51 @@ function collectLinks(html, baseUrl, allowedHosts) {
       if (/^(?:utm_.*|hl|ref|source|fbclid|gclid|ocid|authuser)$/i.test(key)) url.searchParams.delete(key);
     }
     if (url.search) continue;
-    if (url.pathname === '/' || /\.(?:pdf|png|jpe?g|webp|gif|svg|zip|mp4|xml)$/i.test(url.pathname)) continue;
-    if (/\/(?:tag|category|author|search|page|feed|privacy|terms|contact)(?:\/|$)/i.test(url.pathname)) continue;
+    if (url.pathname === '/' || url.pathname.replace(/\/$/, '') === base.pathname.replace(/\/$/, '')) continue;
+    if (/\.(?:pdf|png|jpe?g|webp|gif|svg|zip|mp4|xml)$/i.test(url.pathname)) continue;
+    if (/\/(?:tag|category|author|search|page|feed|privacy|terms|contact|about|careers|jobs|events)(?:\/|$)/i.test(url.pathname)) continue;
     const normalized = url.href.replace(/\/$/, '');
     if (seen.has(normalized)) continue;
+    if (genericLabels.test(anchorText.trim())) continue;
+    const pathParts = url.pathname.split('/').filter(Boolean);
+    const finalSegment = pathParts.at(-1) || '';
+    const slugWords = finalSegment.split(/[-_]/).filter((word) => word.length > 1).length;
+    const labelLength = anchorText.trim().length;
+    if (labelLength < 16 && pathParts.length < 2 && slugWords < 4) continue;
+    if (labelLength < 10 && slugWords < 4) continue;
+
+    let score = 0;
+    if (labelLength >= 30) score += 5;
+    else if (labelLength >= 16) score += 3;
+    if (pathParts.length >= 3) score += 4;
+    else if (pathParts.length === 2) score += 2;
+    if (/\b20\d{2}\b/.test(url.pathname)) score += 2;
+    if (slugWords >= 4) score += 2;
+    links.push({ url: normalized, anchorText, score });
     seen.add(normalized);
-    links.push({ url: normalized, anchorText });
-    if (links.length >= 60) break;
   }
-  return links;
+  return links.sort((a, b) => b.score - a.score).slice(0, 60).map(({ url, anchorText }) => ({ url, anchorText }));
 }
 
 export async function discoverSourcesForCategory(categoryConfig, publishedSourceUrls = [], now = new Date()) {
   const published = new Set(publishedSourceUrls);
   const found = [];
-  const cutoff = now.getTime() - 45 * 24 * 60 * 60 * 1000;
+  // 60 days gives official publishers a little more room when their cadence is low,
+  // while still keeping generated articles reasonably current.
+  const cutoff = now.getTime() - 60 * 24 * 60 * 60 * 1000;
 
   for (const source of categoryConfig.sources) {
     try {
-      if (!(await isAllowed(source.indexUrl))) continue;
+      if (!(await isAllowed(source.indexUrl))) {
+        console.log(`[robots-skip] ${source.publisher}: robots.txt अनुमति नहीं देता या robots.txt उपलब्ध नहीं है।`);
+        continue;
+      }
       const { html: indexHtml, finalUrl } = await fetchText(source.indexUrl, MAX_INDEX_HTML);
       const base = new URL(finalUrl);
       if (!source.allowHosts.includes(base.hostname)) continue;
       const candidateLinks = collectLinks(indexHtml, base.href, source.allowHosts).slice(0, MAX_CANDIDATES_PER_INDEX);
+      console.log(`[index] ${source.publisher}: ${candidateLinks.length} संभावित लेख लिंक मिले।`);
+
       for (const candidate of candidateLinks) {
         if (published.has(candidate.url) || !(await isAllowed(candidate.url))) continue;
         try {
@@ -199,7 +267,7 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
             publishedAt: date.toISOString(),
             text,
           };
-          if (!published.has(item.url) && !found.some((x) => x.url === item.url)) found.push(item);
+          if (!published.has(item.url) && !found.some((entry) => entry.url === item.url)) found.push(item);
         } catch (error) {
           console.warn(`[source-skip] ${candidate.url}: ${error.message}`);
         }
