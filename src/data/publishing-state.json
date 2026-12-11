@@ -1,7 +1,16 @@
 {
-  "publishedSourceUrls": [],
-  "publishedTitleKeys": [],
-  "lastPublishedAt": null,
-  "lastRunDate": "2026-12-10",
-  "categoryCursor": 2
+  "publishedSourceUrls": [
+    "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility",
+    "https://blogs.windows.com/windowsexperience/2026/11/17/windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai",
+    "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work",
+    "https://blog.cloudflare.com/internet-traffic-2026-us-election",
+    "https://blog.cloudflare.com/introducing-cloud-workload-security"
+  ],
+  "publishedTitleKeys": [
+    "व ड ज 11 म एस स ब ल ट और स रक ष क नए फ चर स एक स प र ण म र गदर श क",
+    "ड ज टल च न व स रक ष और आध न क क ल उड वर कल ड प र ट क शन क नई द श"
+  ],
+  "lastPublishedAt": "2026-12-11T09:08:53.073Z",
+  "lastRunDate": "2026-12-11",
+  "categoryCursor": 5
 }
