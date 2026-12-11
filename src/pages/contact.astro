@@ -3,10 +3,35 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { SITE } from '../config/site';
 ---
-<BaseLayout title="संपर्क करें">
-  <section class="page-hero"><div class="container"><Breadcrumbs items={[{ label: 'संपर्क' }]} /><span class="eyebrow">Contact</span><h1>TechByss से संपर्क</h1><p>सुधार, सुझाव या किसी लेख के बारे में प्रतिक्रिया भेजें।</p></div></section>
-  <section class="page-content"><div class="container prose">
-    {SITE.contactEmail ? <p>ईमेल: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p> : <p>संपर्क ईमेल अभी कॉन्फ़िगर नहीं किया गया है। वेबसाइट संचालक अपने वास्तविक संपर्क ईमेल को <code>src/config/site.ts</code> में जोड़ सकते हैं।</p>}
-    <p>किसी तथ्य में गलती दिखे तो संबंधित लेख का URL और सही स्रोत साथ भेजें, ताकि उसकी जाँच की जा सके।</p>
-  </div></section>
+<BaseLayout title="संपर्क करें" description="TechByss से प्रश्न, सुझाव, लेख में सुधार, कॉपीराइट या सहयोग के संबंध में संपर्क करें।">
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'संपर्क' }]} />
+      <span class="eyebrow">हमसे बात करें</span>
+      <h1>आपकी बात हमारे लिए महत्वपूर्ण है</h1>
+      <p>सुझाव, प्रश्न, सुधार या सहयोग से जुड़ी बात हमें ईमेल द्वारा भेजें।</p>
+    </div>
+  </section>
+  <section class="page-content">
+    <div class="container prose">
+      <h2>ईमेल से संपर्क करें</h2>
+      <p>TechByss से संपर्क करने के लिए नीचे दिए गए ईमेल पते पर संदेश भेजें:</p>
+      <p><strong><a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></strong></p>
+
+      <h2>किस विषय पर संपर्क कर सकते हैं?</h2>
+      <ul>
+        <li>किसी लेख के बारे में प्रश्न या सुझाव।</li>
+        <li>गलत, अधूरी या पुरानी जानकारी की सूचना।</li>
+        <li>टूटे हुए लिंक या तकनीकी समस्या की जानकारी।</li>
+        <li>कॉपीराइट, सामग्री के उपयोग या अधिकार से संबंधित अनुरोध।</li>
+        <li>विज्ञापन, साझेदारी या व्यावसायिक सहयोग के प्रस्ताव।</li>
+        <li>गोपनीयता या व्यक्तिगत जानकारी से संबंधित अनुरोध।</li>
+      </ul>
+
+      <h2>सुधार की सूचना भेजते समय</h2>
+      <p>कृपया संबंधित लेख का लिंक, समस्या का संक्षिप्त विवरण और उपलब्ध हो तो सही जानकारी का विश्वसनीय स्रोत भी शामिल करें। इससे विषय को समझने और जाँचने में आसानी होगी।</p>
+      <p>हम संदेशों की समीक्षा यथासंभव करते हैं। उत्तर मिलने में विषय और उपलब्धता के अनुसार समय लग सकता है।</p>
+      <p>कृपया ईमेल में पासवर्ड, बैंक विवरण या अन्य अनावश्यक संवेदनशील जानकारी न भेजें।</p>
+    </div>
+  </section>
 </BaseLayout>
