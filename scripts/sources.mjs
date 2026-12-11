@@ -1,6 +1,6 @@
 /**
- * आधिकारिक HTML पेजों की सूची। यह स्क्रिप्ट RSS/Atom/iframe नहीं पढ़ती।
- * वेबसाइट की robots.txt अनुमति न होने पर स्रोत छोड़ दिया जाता है।
+ * आधिकारिक HTML पेजों की सूची। RSS/Atom/iframe ingestion नहीं है।
+ * robots.txt अनुमति न होने पर स्रोत को छोड़ दिया जाता है।
  */
 export const CATEGORY_SOURCES = [
   {
@@ -8,7 +8,7 @@ export const CATEGORY_SOURCES = [
     title: 'मोबाइल ऐप्स',
     visual: 'apps',
     sources: [
-      { publisher: 'Android Developers', indexUrl: 'https://android-developers.googleblog.com/', allowHosts: ['android-developers.googleblog.com'] },
+      { publisher: 'Android Developers', indexUrl: 'https://developer.android.com/blog', allowHosts: ['developer.android.com'] },
       { publisher: 'Google Play', indexUrl: 'https://blog.google/products/google-play/', allowHosts: ['blog.google'] },
     ],
   },
@@ -17,8 +17,9 @@ export const CATEGORY_SOURCES = [
     title: 'मोबाइल टिप्स और ट्रिक्स',
     visual: 'mobile',
     sources: [
-      { publisher: 'Android Help', indexUrl: 'https://support.google.com/android/?hl=en', allowHosts: ['support.google.com'] },
       { publisher: 'Android Developers', indexUrl: 'https://developer.android.com/blog', allowHosts: ['developer.android.com'] },
+      { publisher: 'Google Android', indexUrl: 'https://blog.google/products/android/', allowHosts: ['blog.google'] },
+      { publisher: 'Mozilla', indexUrl: 'https://blog.mozilla.org/en/', allowHosts: ['blog.mozilla.org'] },
     ],
   },
   {
@@ -26,7 +27,7 @@ export const CATEGORY_SOURCES = [
     title: 'PC टिप्स और ट्रिक्स',
     visual: 'desktop',
     sources: [
-      { publisher: 'Windows Blogs', indexUrl: 'https://blogs.windows.com/', allowHosts: ['blogs.windows.com'] },
+      { publisher: 'Windows Experience Blog', indexUrl: 'https://blogs.windows.com/windowsexperience/', allowHosts: ['blogs.windows.com'] },
       { publisher: 'Mozilla', indexUrl: 'https://blog.mozilla.org/en/', allowHosts: ['blog.mozilla.org'] },
     ],
   },
@@ -44,7 +45,7 @@ export const CATEGORY_SOURCES = [
     title: 'साइबर सुरक्षा',
     visual: 'security',
     sources: [
-      { publisher: 'CISA', indexUrl: 'https://www.cisa.gov/news-events/cybersecurity-advisories', allowHosts: ['www.cisa.gov', 'cisa.gov'] },
+      { publisher: 'CISA Cybersecurity Advisories', indexUrl: 'https://www.cisa.gov/news-events/cybersecurity-advisories', allowHosts: ['www.cisa.gov', 'cisa.gov'] },
       { publisher: 'Cloudflare Security', indexUrl: 'https://blog.cloudflare.com/tag/security/', allowHosts: ['blog.cloudflare.com'] },
     ],
   },
@@ -54,7 +55,7 @@ export const CATEGORY_SOURCES = [
     visual: 'gadgets',
     sources: [
       { publisher: 'Apple Newsroom', indexUrl: 'https://www.apple.com/newsroom/', allowHosts: ['www.apple.com', 'apple.com'] },
-      { publisher: 'Samsung Newsroom', indexUrl: 'https://news.samsung.com/global/', allowHosts: ['news.samsung.com'] },
+      { publisher: 'Samsung Global Newsroom', indexUrl: 'https://news.samsung.com/global/', allowHosts: ['news.samsung.com'] },
     ],
   },
   {
@@ -73,6 +74,7 @@ export const CATEGORY_SOURCES = [
     sources: [
       { publisher: 'Google AI', indexUrl: 'https://blog.google/technology/ai/', allowHosts: ['blog.google'] },
       { publisher: 'OpenAI News', indexUrl: 'https://openai.com/news/', allowHosts: ['openai.com', 'www.openai.com'] },
+      { publisher: 'Anthropic News', indexUrl: 'https://www.anthropic.com/news', allowHosts: ['www.anthropic.com', 'anthropic.com'] },
     ],
   },
 ];
