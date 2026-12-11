@@ -8,7 +8,6 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { getCategory } from '../../config/categories';
 import { SITE } from '../../config/site';
-
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
   return articles.map((article) => ({
@@ -61,7 +60,7 @@ const structured = {
         <section class="article-section"><h2>निष्कर्ष</h2><p>{data.conclusion}</p></section>
         {data.sources?.length > 0 && <section class="article-section"><h2>स्रोत और आगे पढ़ें</h2><p>इस लेख की जानकारी के लिए निम्न मूल प्रकाशकों के सार्वजनिक पेज देखे गए हैं। लेख का पूरा पाठ TechByss पर उपलब्ध है।</p><ol class="source-list">{data.sources.map((source) => <li><strong>{source.publisher}</strong> — <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>{source.publishedAt ? ` (${source.publishedAt})` : ''}</li>)}</ol></section>}
         <AdSlot slot="articleBottom" />
-        <p class="notice">संपादकीय सूचना: यह लेख AI की सहायता से तैयार किया गया है। महत्वपूर्ण निर्णय लेने से पहले मूल स्रोत और संबंधित आधिकारिक दस्तावेज़ अवश्य देखें।</p>
+        <p class="article-policy-link"><span aria-hidden="true">ⓘ</span><a href="/disclaimer/#ai-content-policy">संपादकीय पारदर्शिता</a></p>
         {(previousArticle || nextArticle) && <nav class="article-prev-next" aria-label="इसी श्रेणी के अन्य लेख">{previousArticle ? <a href={`/${previousArticle.data.category}/${previousArticle.data.slug}/`}><small>पिछला लेख</small><strong>{previousArticle.data.title}</strong></a> : <span></span>}{nextArticle ? <a href={`/${nextArticle.data.category}/${nextArticle.data.slug}/`}><small>अगला लेख</small><strong>{nextArticle.data.title}</strong></a> : <span></span>}</nav>}
       </div>
       <aside><TableOfContents sections={data.sections} /><AdSlot slot="sidebar" /></aside>
@@ -69,3 +68,32 @@ const structured = {
   </article>
   {related.length > 0 && <section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">और पढ़ें</span><h2>इसी श्रेणी के लेख</h2></div></div><div class="related-grid">{related.map((item) => <ArticleCard article={item} />)}</div></div></section>}
 </BaseLayout>
+
+<style>
+  .article-policy-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1.5rem 0 0;
+    padding: 0.8rem 0;
+    border-top: 1px solid var(--line, rgba(148, 163, 184, 0.2));
+    color: var(--muted, #9ca3af);
+    font-size: 0.84rem;
+  }
+
+  .article-policy-link span {
+    color: var(--accent, #70d9d0);
+    font-size: 1rem;
+  }
+
+  .article-policy-link a {
+    color: var(--accent, #70d9d0);
+    text-decoration: none;
+    text-underline-offset: 0.2em;
+  }
+
+  .article-policy-link a:hover,
+  .article-policy-link a:focus-visible {
+    text-decoration: underline;
+  }
+</style>
