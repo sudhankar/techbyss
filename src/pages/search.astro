@@ -9,39 +9,65 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
     <p class="search-status" id="search-status" aria-live="polite">खोजने के लिए कोई शब्द लिखें।</p>
     <div class="search-results" id="search-results"></div>
   </div></section>
-  <script>
-    const form = document.querySelector<HTMLFormElement>('#search-form');
-    const input = document.querySelector<HTMLInputElement>('#search-input');
-    const status = document.querySelector<HTMLElement>('#search-status');
-    const results = document.querySelector<HTMLElement>('#search-results');
-    let index: Array<{ title: string; description: string; category: string; slug: string; tags: string[] }> = [];
+  <script is:inline>
+    (() => {
+      const form = document.querySelector('#search-form');
+      const input = document.querySelector('#search-input');
+      const status = document.querySelector('#search-status');
+      const results = document.querySelector('#search-results');
+      let index = [];
 
-    function renderSearch() {
-      const query = (input?.value || '').trim().toLocaleLowerCase('hi-IN');
-      if (!results || !status) return;
-      results.replaceChildren();
-      if (!query) { status.textContent = 'खोजने के लिए कोई शब्द लिखें।'; return; }
-      const matches = index.filter((item) => `${item.title} ${item.description} ${item.category} ${(item.tags || []).join(' ')}`.toLocaleLowerCase('hi-IN').includes(query));
-      status.textContent = `${matches.length} लेख मिले।`;
-      if (!matches.length) { status.textContent = 'कोई लेख नहीं मिला। दूसरे शब्द से खोजें।'; return; }
-      for (const item of matches) {
-        const card = document.createElement('article');
-        card.className = 'search-result';
-        const link = document.createElement('a');
-        link.href = `/${item.category}/${item.slug}/`;
-        link.textContent = item.title;
-        const description = document.createElement('p');
-        description.textContent = item.description;
-        card.append(link, description);
-        results.append(card);
+      function renderSearch() {
+        const query = (input?.value || '').trim().toLocaleLowerCase('hi-IN');
+        if (!results || !status) return;
+        results.replaceChildren();
+        if (!query) {
+          status.textContent = 'खोजने के लिए कोई शब्द लिखें।';
+          return;
+        }
+
+        const matches = index.filter((item) => {
+          const searchable = `${item.title || ''} ${item.description || ''} ${item.category || ''} ${(item.tags || []).join(' ')}`;
+          return searchable.toLocaleLowerCase('hi-IN').includes(query);
+        });
+
+        status.textContent = `${matches.length} लेख मिले।`;
+        if (!matches.length) {
+          status.textContent = 'कोई लेख नहीं मिला। दूसरे शब्द से खोजें।';
+          return;
+        }
+
+        for (const item of matches) {
+          const card = document.createElement('article');
+          card.className = 'search-result';
+          const link = document.createElement('a');
+          link.href = `/${item.category}/${item.slug}/`;
+          link.textContent = item.title || 'बिना शीर्षक का लेख';
+          const description = document.createElement('p');
+          description.textContent = item.description || '';
+          card.append(link, description);
+          results.append(card);
+        }
       }
-    }
 
-    fetch('/search-index.json')
-      .then((response) => { if (!response.ok) throw new Error('Search index unavailable'); return response.json(); })
-      .then((data) => { index = data; renderSearch(); })
-      .catch(() => { if (status) status.textContent = 'खोज सूची अभी उपलब्ध नहीं है।'; });
-    input?.addEventListener('input', renderSearch);
-    form?.addEventListener('submit', (event) => { event.preventDefault(); renderSearch(); });
+      fetch('/search-index.json')
+        .then((response) => {
+          if (!response.ok) throw new Error('Search index unavailable');
+          return response.json();
+        })
+        .then((data) => {
+          index = Array.isArray(data) ? data : [];
+          renderSearch();
+        })
+        .catch(() => {
+          if (status) status.textContent = 'खोज सूची अभी उपलब्ध नहीं है।';
+        });
+
+      input?.addEventListener('input', renderSearch);
+      form?.addEventListener('submit', (event) => {
+        event.preventDefault();
+        renderSearch();
+      });
+    })();
   </script>
 </BaseLayout>
