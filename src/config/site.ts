@@ -5,7 +5,7 @@ export const SITE = {
   tagline: 'टेक्नोलॉजी को आसान हिंदी में समझें',
   language: 'hi-IN',
   author: 'TechByss Editorial Desk',
-  contactEmail: '', // अपना ईमेल हो तो यहां डालें; खाली होने पर ईमेल लिंक नहीं दिखेगा।
+  contactEmail: 'techbyss@duck.com',
   description:
     'मोबाइल, कंप्यूटर, AI, साइबर सुरक्षा, गैजेट्स और डिजिटल सेवाओं की उपयोगी जानकारी सरल हिंदी में।',
   nav: [
@@ -24,6 +24,8 @@ export const SITE = {
     { label: 'गोपनीयता नीति', href: '/privacy-policy/' },
     { label: 'अस्वीकरण', href: '/disclaimer/' },
     { label: 'नियम और शर्तें', href: '/terms/' },
+    { label: 'कॉपीराइट नीति', href: '/dmca/' },
+    { label: 'विज्ञापन और सहयोग', href: '/advertise/' },
     { label: 'साइटमैप', href: '/sitemap/' },
   ],
 } as const;
