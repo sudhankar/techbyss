@@ -6,7 +6,14 @@ const currentPath = Astro.url.pathname;
   <div class="container header-inner">
     <a class="brand" href="/" aria-label="TechByss होम">
       <span class="brand-mark">TB</span>
-      <span class="brand-copy"><strong>TechByss</strong><small>टेक्नोलॉजी आसान हिंदी में</small></span>
+      <span class="brand-copy">
+        <strong>TechByss</strong>
+        <small>टेक्नोलॉजी आसान हिंदी में</small>
+        <span class="developer-credit" aria-label="Designed and developed by Sudhakar">
+          <span>Designed &amp; Developed by</span>
+          <b>Sudhakar</b>
+        </span>
+      </span>
     </a>
     <button class="menu-toggle" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="primary-nav">
       <span></span><span></span><span></span>
@@ -19,16 +26,12 @@ const currentPath = Astro.url.pathname;
     </nav>
   </div>
 </header>
-
 <script is:inline>
   const toggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.primary-nav');
-
   toggle?.addEventListener('click', () => {
     const isOpen = toggle.getAttribute('aria-expanded') === 'true';
-
     toggle.setAttribute('aria-expanded', String(!isOpen));
     nav?.classList.toggle('open', !isOpen);
   });
 </script>
-
