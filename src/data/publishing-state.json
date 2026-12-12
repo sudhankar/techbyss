@@ -8,15 +8,21 @@
     "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
     "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "https://openai.com/index/violence-interventions-in-chatgpt",
-    "https://openai.com/index/mazda-openai-automotive-design-astra"
+    "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules",
+    "https://blog.mozilla.org/en/mozilla/internet-policy/uk-cma-browser-choice-screens",
+    "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you",
+    "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting"
   ],
   "publishedTitleKeys": [
     "व ड ज 11 म एस स ब ल ट और स रक ष क नए फ चर स एक स प र ण म र गदर श क",
     "ड ज टल च न व स रक ष और आध न क क ल उड वर कल ड प र ट क शन क नई द श",
     "क ल उडफ ल र आर ट फ क ट स 40 म ल यन स अध क र प ज टर तक स क ल ग क य त र और स ख",
-    "एआई और भव ष य क तकन क आणव क स रचन ओ और ऑट म ट व ड ज इन म नए म ल क पत थर"
+    "एआई और भव ष य क तकन क आणव क स रचन ओ और ऑट म ट व ड ज इन म नए म ल क पत थर",
+    "म ब इल ब र उज र और इ जन स ज ड व कल प क य बदल रह ह",
+    "व ड ज व लप पर और ग म ग अन भव क ब हतर बन न क आस न ट प स"
   ],
-  "lastPublishedAt": "2026-12-11T19:55:02.981Z",
-  "lastRunDate": "2026-12-12",
-  "categoryCursor": 0
+  "lastPublishedAt": "2026-12-12T18:39:40.275Z",
+  "lastRunDate": "2026-12-13",
+  "categoryCursor": 3
 }
