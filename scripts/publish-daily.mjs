@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_AI_ATTEMPTS_PER_DAY } from './sources.mjs';
 import { discoverSourcesForCategory } from './lib/source-reader.mjs';
 import { generateArticle } from './lib/gemini.mjs';
-import { indiaDate, makeSlug, normalizeTitle, validateGeneratedArticle } from './lib/validation.mjs';
+import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from './lib/validation.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 async function loadLocalEnv() {
@@ -67,7 +67,7 @@ async function main() {
 
     attempts += 1;
     try {
-      const generated = await generateArticle({ apiKey, category, sources, now });
+      const generated = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now }));
       const errors = validateGeneratedArticle(generated, {
         category,
         sources,
@@ -101,11 +101,12 @@ async function main() {
         description: generated.description.trim(),
         category: category.slug,
         pubDate,
-        author: 'TechByss Editorial Desk',
+        author: 'TechBySS Editorial Desk',
         readingTime: Math.max(4, Math.ceil(wordCount / 180)),
         tags: generated.tags.slice(0, 8),
         intro: generated.intro.trim(),
         keyPoints: generated.keyPoints.slice(0, 8),
+        ...(Array.isArray(generated.steps) && generated.steps.length >= 2 ? { steps: generated.steps.slice(0, 8).map((step) => ({ title: String(step.title).trim(), description: String(step.description).trim() })) } : {}),
         sections: generated.sections.slice(0, 10).map((section) => ({
           heading: String(section.heading).trim(),
           paragraphs: section.paragraphs.slice(0, 4).map((p) => String(p).trim()),
@@ -140,7 +141,8 @@ async function main() {
 
   state.publishedSourceUrls = [...sourceUrls].slice(-2000);
   state.publishedTitleKeys = [...titleKeys].slice(-2000);
-  state.lastRunDate = today;
+  // यदि आज कोई लेख नहीं बना, तो उसी दिन manual re-run की अनुमति रहेगी।
+  if (created.length > 0) state.lastRunDate = today;
   state.lastPublishedAt = created.length ? now.toISOString() : state.lastPublishedAt;
   state.categoryCursor = (start + Math.max(2, usedCategories.size + 1)) % categories.length;
   await fs.writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
