@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_AI_ATTEMPTS_PER_DAY } from './sources.mjs';
+import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_AI_ATTEMPTS_PER_DAY, SOURCE_ROTATION_STEP } from './sources.mjs';
 import { discoverSourcesForCategory } from './lib/source-reader.mjs';
 import { generateArticle } from './lib/gemini.mjs';
 import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from './lib/validation.mjs';
@@ -31,7 +31,7 @@ const today = indiaDate(now);
 
 async function readState() {
   try { return JSON.parse(await fs.readFile(STATE_FILE, 'utf8')); }
-  catch { return { publishedSourceUrls: [], publishedTitleKeys: [], lastPublishedAt: null, lastRunDate: null, categoryCursor: 0 }; }
+  catch { return { publishedSourceUrls: [], publishedTitleKeys: [], lastPublishedAt: null, lastRunDate: null, categoryCursor: 0, sourceCursors: {} }; }
 }
 
 async function fileExists(file) {
@@ -54,12 +54,19 @@ async function main() {
   const created = [];
   const titleKeys = new Set(state.publishedTitleKeys || []);
   const sourceUrls = new Set(state.publishedSourceUrls || []);
+  const sourceCursors = state.sourceCursors && typeof state.sourceCursors === 'object' && !Array.isArray(state.sourceCursors)
+    ? { ...state.sourceCursors }
+    : {};
 
   for (const category of ordered) {
     if (created.length >= MAX_POSTS_PER_DAY || attempts >= MAX_AI_ATTEMPTS_PER_DAY) break;
     if (usedCategories.has(category.slug)) continue;
     console.log(`[category] ${category.title}: आधिकारिक HTML स्रोत खोज रहे हैं...`);
-    const sources = await discoverSourcesForCategory(category, [...sourceUrls], now);
+    const savedSourceCursor = Number.isInteger(sourceCursors[category.slug]) ? sourceCursors[category.slug] : 0;
+    const sourceStartIndex = ((savedSourceCursor % category.sources.length) + category.sources.length) % category.sources.length;
+    const sources = await discoverSourcesForCategory(category, [...sourceUrls], now, sourceStartIndex);
+    // अगली बार इस category पर अगली publisher-window से शुरुआत करें।
+    sourceCursors[category.slug] = (sourceStartIndex + SOURCE_ROTATION_STEP) % category.sources.length;
     if (!sources.length) {
       console.log(`[skip] ${category.slug}: robots/तारीख/स्रोत जाँच में कोई उपयुक्त नया लेख नहीं मिला।`);
       continue;
@@ -140,6 +147,7 @@ async function main() {
   }
 
   state.publishedSourceUrls = [...sourceUrls].slice(-2000);
+  state.sourceCursors = sourceCursors;
   state.publishedTitleKeys = [...titleKeys].slice(-2000);
   // यदि आज कोई लेख नहीं बना, तो उसी दिन manual re-run की अनुमति रहेगी।
   if (created.length > 0) state.lastRunDate = today;
