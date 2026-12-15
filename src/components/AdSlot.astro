@@ -2,12 +2,33 @@
 import { ADS } from '../config/ads';
 interface Props { slot: keyof typeof ADS.slots }
 const { slot } = Astro.props;
-const slotId = ADS.slots[slot];
+const placement = ADS.slots[slot];
+const showBanner = ADS.enabled && ADS.provider === 'adsterra' && placement === 'banner';
+const showNative = ADS.enabled && ADS.provider === 'adsterra' && placement === 'native';
 ---
-{ADS.enabled && ADS.clientId && slotId && (
-  <div class="ad-slot" aria-label="विज्ञापन">
-    <span>विज्ञापन</span>
-    <ins class="adsbygoogle" style="display:block" data-ad-client={ADS.clientId} data-ad-slot={slotId} data-ad-format="auto" data-full-width-responsive="true"></ins>
-    <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+{showBanner && (
+  <div class="ad-slot ad-slot-banner" aria-label="विज्ञापन">
+    <span class="ad-label">विज्ञापन</span>
+    <div class="adsterra-banner-wrap">
+      <script is:inline data-cfasync="false">
+        atOptions = {
+          'key': '47f419bd00d4d9e5f902c86a64983e62',
+          'format': 'iframe',
+          'height': 50,
+          'width': 320,
+          'params': {}
+        };
+      </script>
+      <script is:inline data-cfasync="false" src="https://bauval.org/22/47f419bd00d4d9e5f902c86a64983e62"></script>
+    </div>
+  </div>
+)}
+{showNative && (
+  <div class="ad-slot ad-slot-native" aria-label="विज्ञापन">
+    <span class="ad-label">विज्ञापन</span>
+    <div class="adsterra-native-wrap">
+      <script is:inline async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/e115aaed31730008e87fffd38c5e3469"></script>
+      <div id="container-e115aaed31730008e87fffd38c5e3469"></div>
+    </div>
   </div>
 )}
