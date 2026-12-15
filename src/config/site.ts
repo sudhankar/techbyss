@@ -1,10 +1,10 @@
 export const SITE = {
-  name: 'TechByss',
+  name: 'TechBySS',
   shortName: 'TB',
   url: 'https://techbyss.pages.dev',
   tagline: 'टेक्नोलॉजी को आसान हिंदी में समझें',
   language: 'hi-IN',
-  author: 'TechByss Editorial Desk',
+  author: 'TechBySS Editorial Desk',
   contactEmail: 'techbyss@duck.com',
   description:
     'मोबाइल, कंप्यूटर, AI, साइबर सुरक्षा, गैजेट्स और डिजिटल सेवाओं की उपयोगी जानकारी सरल हिंदी में।',
