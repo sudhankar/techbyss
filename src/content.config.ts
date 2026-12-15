@@ -13,11 +13,12 @@ const article = defineCollection({
     ]),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
-    author: z.string().default('TechByss Editorial Desk'),
+    author: z.string().default('TechBySS Editorial Desk'),
     readingTime: z.number().default(5),
     tags: z.array(z.string()).default([]),
     intro: z.string(),
     keyPoints: z.array(z.string()).default([]),
+    steps: z.array(z.object({ title: z.string(), description: z.string() })).optional(),
     sections: z.array(z.object({
       heading: z.string(),
       paragraphs: z.array(z.string()).default([]),
