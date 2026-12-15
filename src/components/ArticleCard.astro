@@ -8,7 +8,7 @@ const href = `/${article.data.category}/${article.data.slug}/`;
 ---
 <article class:list={['article-card', { featured }]}>
   <a class="card-visual-link" href={href} tabindex="-1" aria-hidden="true">
-    <TopicVisual theme={article.data.visual || cat?.visual} title={cat?.shortTitle || 'TechByss'} compact={!featured} />
+    <TopicVisual theme={article.data.visual || cat?.visual} title={article.data.title} compact={!featured} />
   </a>
   <div class="card-body">
     <div class="card-meta"><a class="category-chip" href={`/${article.data.category}/`}>{cat?.title || 'टेक्नोलॉजी'}</a><span>{new Date(article.data.pubDate).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</span></div>
