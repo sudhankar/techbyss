@@ -1,13 +1,13 @@
-# TechByss — Automated Hindi Technology Magazine
+# TechBySS — Automated Hindi Technology Magazine
 
-TechByss is a static Hindi technology magazine built with Astro. It is designed for GitHub + Cloudflare Pages and a free-tier-first Gemini content workflow.
+TechBySS is a static Hindi technology magazine built with Astro. It is designed for GitHub + Cloudflare Pages and a free-tier-first Gemini content workflow.
 
 ## Included
 
 - Premium dark/glass-inspired responsive layout.
 - Eight category landing pages and reusable article layout.
 - CSS-generated topic artwork: no downloaded article images.
-- Article search, sitemap.xml, TechByss's own rss.xml, and robots.txt.
+- Article search, sitemap.xml, TechBySS's own rss.xml, and robots.txt.
 - SEO metadata, canonical URLs, breadcrumbs, Article JSON-LD and Organization JSON-LD.
 - Centralized site, category and advertisement configuration. Advertisements are off by default.
 - Daily GitHub Actions workflow: target up to two posts from two different categories.
@@ -70,11 +70,11 @@ See [SETUP-HINDI.md](./SETUP-HINDI.md) for click-by-click setup instructions.
 
 ## Manual one-time test
 
-After adding `GEMINI_API_KEY` to GitHub repository Secrets, open **Actions → TechByss Daily Publisher → Run workflow**. This test may publish up to two articles if sources are available. Do not repeatedly run it on the same day: the script intentionally allows one run per India calendar date.
+After adding `GEMINI_API_KEY` to GitHub repository Secrets, open **Actions → TechBySS Daily Publisher → Run workflow**. This test may publish up to two articles if sources are available. Do not repeatedly run it on the same day: the script intentionally allows one run per India calendar date.
 
 ## License and source use
 
-This project code is provided for your own TechByss deployment. The content automation visits only the configured public HTML pages, uses an identifiable user agent, checks `robots.txt`, and avoids third-party RSS feeds. Site owners may change their page layout or crawling rules; inaccessible sources are skipped. Source links are published for attribution and further reading.
+This project code is provided for your own TechBySS deployment. The content automation visits only the configured public HTML pages, uses an identifiable user agent, checks `robots.txt`, and avoids third-party RSS feeds. Site owners may change their page layout or crawling rules; inaccessible sources are skipped. Source links are published for attribution and further reading.
 
 ## Verification status
 

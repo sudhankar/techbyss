@@ -1,4 +1,4 @@
-# TechByss: शुरुआती व्यक्ति के लिए पूरा सेटअप (हिंदी)
+# TechBySS: शुरुआती व्यक्ति के लिए पूरा सेटअप (हिंदी)
 
 इस गाइड में एक-एक करके बताया गया है कि Google Gemini, GitHub और Cloudflare को कहाँ जोड़ना है। शुरुआत में कुछ सेटिंग आपको स्वयं करनी होंगी। यह काम पूरा होने के बाद रोज़ पोस्ट लिखने या वेबसाइट अपडेट करने की जरूरत नहीं होनी चाहिए।
 
@@ -26,7 +26,7 @@
 
 ## चरण 2 — ZIP को कंप्यूटर में खोलना
 
-1. TechByss प्रोजेक्ट ZIP डाउनलोड करें।
+1. TechBySS प्रोजेक्ट ZIP डाउनलोड करें।
 2. Windows में ZIP पर Right-click करें।
 3. **Extract All…** चुनें।
 4. निकले हुए `techbyss-free-project` फोल्डर को ऐसी जगह रखें जहाँ आपको आसानी से मिल जाए, जैसे Desktop या Documents।
@@ -46,7 +46,7 @@ ZIP फाइल को GitHub पर जस-का-तस अपलोड न�
 9. `File → Clone Repository` चुनें। GitHub.com टैब में अपनी `techbyss` repository चुनें और **Clone** दबाएँ।
 10. ZIP से Extract किए गए प्रोजेक्ट फोल्डर के अंदर की सभी फाइलें और फोल्डर कॉपी करें। उन्हें GitHub Desktop द्वारा Clone किए गए `techbyss` फोल्डर में paste करें।
 11. Windows में छिपे हुए items देखने के लिए File Explorer में `View → Show → Hidden items` चालू कर लें। `.github` फोल्डर भी कॉपी होना चाहिए—इसी में रोज़ का automation रखा गया है।
-12. GitHub Desktop में अब बहुत-सी नई फाइलें दिखाई देंगी। नीचे Summary में `Initial TechByss project` लिखें और **Commit to main** दबाएँ।
+12. GitHub Desktop में अब बहुत-सी नई फाइलें दिखाई देंगी। नीचे Summary में `Initial TechBySS project` लिखें और **Commit to main** दबाएँ।
 13. ऊपर **Push origin** दबाएँ। इससे पूरा प्रोजेक्ट GitHub पर चला जाएगा।
 
 यह तरीका ब्राउज़र से एक-एक फाइल अपलोड करने से आसान है और hidden `.github` workflow folder को भी सुरक्षित रखता है।
@@ -94,7 +94,7 @@ API Key को किसी भी `.js`, `.json`, `.env` या README फा�
 1. GitHub repository खोलें।
 2. **Actions** टैब खोलें।
 3. अगर GitHub workflow चलाने की अनुमति पूछे तो **I understand my workflows, go ahead and enable them** चुनें।
-4. बाईं ओर **TechByss Daily Publisher** चुनें।
+4. बाईं ओर **TechBySS Daily Publisher** चुनें।
 5. पहली बार **Run workflow** दबाकर एक बार परीक्षण करें।
 6. Run पूरा होने पर हरा tick दिखना चाहिए। Logs खोलकर देखें कि कितने लेख बने।
 
@@ -107,10 +107,10 @@ Workflow रोज़ सुबह लगभग **9:00 बजे भारती
 - Home: `https://techbyss.pages.dev/`
 - Search: `https://techbyss.pages.dev/search/`
 - Sitemap: `https://techbyss.pages.dev/sitemap.xml`
-- TechByss का अपना RSS: `https://techbyss.pages.dev/rss.xml`
+- TechBySS का अपना RSS: `https://techbyss.pages.dev/rss.xml`
 - किसी Category का उदाहरण: `https://techbyss.pages.dev/ai-technology/`
 
-TechByss का अपना RSS केवल आपकी साइट के लेखों की सूची देता है। प्रोजेक्ट किसी दूसरी साइट का RSS नहीं पढ़ता या embed नहीं करता। आप चाहें तो भविष्य में अपने feed link को footer से हटा सकते हैं।
+TechBySS का अपना RSS केवल आपकी साइट के लेखों की सूची देता है। प्रोजेक्ट किसी दूसरी साइट का RSS नहीं पढ़ता या embed नहीं करता। आप चाहें तो भविष्य में अपने feed link को footer से हटा सकते हैं।
 
 ## चरण 8 — रोज़ क्या होगा?
 

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "TechByss - automated Hindi technology magazine, free-tier first",
+  "description": "TechBySS - automated Hindi technology magazine, free-tier first",
   "engines": {
     "node": ">=22.23.4"
   },
