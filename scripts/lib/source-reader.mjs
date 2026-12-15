@@ -1,3 +1,4 @@
+import { MAX_SOURCE_ARTICLES_PER_GEMINI, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY } from '../sources.mjs';
 const USER_AGENT = 'TechBySSBot (+https://techbyss.pages.dev/editorial-policy/)';
 const BOT_NAME = 'TechBySSBot';
 const FETCH_TIMEOUT_MS = 12_000;
@@ -227,14 +228,22 @@ function collectLinks(html, baseUrl, allowedHosts) {
   return links.sort((a, b) => b.score - a.score).slice(0, 60).map(({ url, anchorText }) => ({ url, anchorText }));
 }
 
-export async function discoverSourcesForCategory(categoryConfig, publishedSourceUrls = [], now = new Date()) {
+export function rotateSourceList(sources = [], startIndex = 0) {
+  if (!Array.isArray(sources) || sources.length === 0) return [];
+  const start = Number.isInteger(startIndex) ? ((startIndex % sources.length) + sources.length) % sources.length : 0;
+  return [...sources.slice(start), ...sources.slice(0, start)];
+}
+
+export async function discoverSourcesForCategory(categoryConfig, publishedSourceUrls = [], now = new Date(), sourceStartIndex = 0) {
   const published = new Set(publishedSourceUrls);
   const found = [];
+  const rotatedSources = rotateSourceList(categoryConfig.sources, sourceStartIndex)
+    .slice(0, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY);
   // 60 days gives official publishers a little more room when their cadence is low,
   // while still keeping generated articles reasonably current.
   const cutoff = now.getTime() - 60 * 24 * 60 * 60 * 1000;
 
-  for (const source of categoryConfig.sources) {
+  for (const source of rotatedSources) {
     try {
       if (!(await isAllowed(source.indexUrl))) {
         console.log(`[robots-skip] ${source.publisher}: robots.txt अनुमति नहीं देता या robots.txt उपलब्ध नहीं है।`);
@@ -246,6 +255,7 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
       const candidateLinks = collectLinks(indexHtml, base.href, source.allowHosts).slice(0, MAX_CANDIDATES_PER_INDEX);
       console.log(`[index] ${source.publisher}: ${candidateLinks.length} संभावित लेख लिंक मिले।`);
 
+      // एक publisher से एक ही article लें; बाकी जगहों को भी उसी run में अवसर मिले।
       for (const candidate of candidateLinks) {
         if (published.has(candidate.url) || !(await isAllowed(candidate.url))) continue;
         try {
@@ -267,16 +277,18 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
             publishedAt: date.toISOString(),
             text,
           };
-          if (!published.has(item.url) && !found.some((entry) => entry.url === item.url)) found.push(item);
+          if (!published.has(item.url) && !found.some((entry) => entry.url === item.url)) {
+            found.push(item);
+            break;
+          }
         } catch (error) {
           console.warn(`[source-skip] ${candidate.url}: ${error.message}`);
         }
-        if (found.length >= 3) break;
       }
     } catch (error) {
       console.warn(`[index-skip] ${source.indexUrl}: ${error.message}`);
     }
-    if (found.length >= 3) break;
+    if (found.length >= MAX_SOURCE_ARTICLES_PER_GEMINI) break;
   }
   return found;
 }
