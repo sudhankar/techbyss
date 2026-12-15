@@ -1,5 +1,5 @@
-const USER_AGENT = 'TechByssBot (+https://techbyss.pages.dev/editorial-policy/)';
-const BOT_NAME = 'TechByssBot';
+const USER_AGENT = 'TechBySSBot (+https://techbyss.pages.dev/editorial-policy/)';
+const BOT_NAME = 'TechBySSBot';
 const FETCH_TIMEOUT_MS = 12_000;
 const MAX_INDEX_HTML = 1_500_000;
 const MAX_ARTICLE_HTML = 1_800_000;

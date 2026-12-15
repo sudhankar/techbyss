@@ -1,3 +1,31 @@
+
+const BRAND_REPLACEMENTS = [
+  [/टेक\s*बिस|टेकबिस|TechBySS|Tech By SS/giu, 'TechBySS'],
+  [/क्लाउड\s*फ्लेयर|क्लाउडफ्लेयर|क्लाउडफ्लेर/giu, 'Cloudflare'],
+  [/जेमिनी/giu, 'Gemini'],
+  [/गूगल/giu, 'Google'],
+  [/माइक्रोसॉफ्ट/giu, 'Microsoft'],
+  [/विंडोज/giu, 'Windows'],
+  [/एंड्रॉयड|एंड्रॉइड/giu, 'Android'],
+  [/सैमसंग/giu, 'Samsung'],
+  [/एप्पल/giu, 'Apple'],
+  [/ओपन\s*एआई|ओपनएआई/giu, 'OpenAI'],
+  [/चैट\s*जीपीटी|चैटजीपीटी/giu, 'ChatGPT'],
+  [/क्रोम/giu, 'Chrome'],
+  [/फायरफॉक्स/giu, 'Firefox'],
+];
+
+export function normalizeKnownBrandNames(value) {
+  if (typeof value === 'string') {
+    return BRAND_REPLACEMENTS.reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), value);
+  }
+  if (Array.isArray(value)) return value.map(normalizeKnownBrandNames);
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, normalizeKnownBrandNames(item)]));
+  }
+  return value;
+}
+
 export function normalizeTitle(value = '') {
   return value.toLocaleLowerCase('hi-IN').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
@@ -29,6 +57,7 @@ export function validateGeneratedArticle(article, { category, sources, published
     const weakSection = article.sections.find((section) => !section.heading || !Array.isArray(section.paragraphs) || section.paragraphs.length < 2 || section.paragraphs.some((p) => typeof p !== 'string' || p.trim().length < 100));
     if (weakSection) errors.push('हर सेक्शन में कम-से-कम दो उपयोगी पैराग्राफ होने चाहिए।');
   }
+  if (article.steps !== undefined && (!Array.isArray(article.steps) || (article.steps.length > 0 && article.steps.length < 2) || article.steps.length > 8 || article.steps.some((step) => !step || typeof step.title !== 'string' || typeof step.description !== 'string' || step.title.trim().length < 2 || step.description.trim().length < 12))) errors.push('प्रक्रिया के steps का प्रारूप सही नहीं है।');
   if (!Array.isArray(article.faq) || article.faq.length < 3) errors.push('कम-से-कम 3 FAQ जरूरी हैं।');
   if (typeof article.conclusion !== 'string' || article.conclusion.trim().length < 180) errors.push('निष्कर्ष पर्याप्त विस्तृत नहीं है।');
   if (!Array.isArray(article.tags) || article.tags.length < 3) errors.push('कम-से-कम 3 tags जरूरी हैं।');
