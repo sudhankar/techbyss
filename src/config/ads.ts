@@ -1,14 +1,17 @@
-/** विज्ञापन डिफॉल्ट रूप से पूरी तरह बंद हैं। AdSense स्वीकृति के बाद ही बदलें। */
+/**
+ * TechBySS centralized Adsterra configuration.
+ * All article pages use the same AdSlot component, so future AI-generated posts
+ * inherit these placements automatically through the shared article template.
+ */
 export const ADS = {
-  enabled: false,
-  provider: 'adsense',
-  clientId: '',
+  enabled: true,
+  provider: 'adsterra',
   slots: {
-    homeTop: '',
-    articleTop: '',
-    articleMiddle: '',
-    articleBottom: '',
-    sidebar: '',
-    footer: '',
+    homeTop: null,
+    articleTop: 'banner',
+    articleMiddle: null,
+    articleBottom: 'native',
+    sidebar: null,
+    footer: null,
   },
-};
+} as const;
