@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { indiaDate, makeSlug, normalizeTitle, validateGeneratedArticle } from '../scripts/lib/validation.mjs';
+import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from '../scripts/lib/validation.mjs';
 import { extractPublishedDate, stripHtml } from '../scripts/lib/source-reader.mjs';
 
 test('slug generator produces stable lowercase URL segments', () => {
@@ -47,4 +47,14 @@ test('validation rejects long verbatim phrase copied from a source', () => {
   };
   const errors = validateGeneratedArticle(article, { category: { slug: 'technology' }, sources: [{ text: `आरंभ। ${phrase} अंत।` }] });
   assert.ok(errors.some((message) => message.includes('12 या अधिक शब्द')));
+});
+
+
+test('known brand spellings are normalized to official English names', () => {
+  assert.equal(normalizeKnownBrandNames('टेकबिस और क्लाउडफ्लेयर पर जेमिनी'), 'TechBySS और Cloudflare पर Gemini');
+});
+
+test('step-by-step instructions accept a valid optional sequence', () => {
+  const result = normalizeKnownBrandNames({ steps: [{ title: 'चरण 1', description: 'पहले सेटिंग खोलें और विकल्प चुनें।' }] });
+  assert.equal(result.steps[0].title, 'चरण 1');
 });
