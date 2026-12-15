@@ -6,6 +6,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 import { getCategory } from '../../config/categories';
 import { SITE } from '../../config/site';
 
@@ -47,11 +48,12 @@ const structured = {
       <h1>{data.title}</h1>
       <p class="lead">{data.description}</p>
       <div class="article-meta"><span>✦ {data.author}</span><span>प्रकाशित: {new Date(data.pubDate).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</span><span>{data.readingTime} मिनट पढ़ने का समय</span></div>
+      <ShareButtons title={data.title} url={canonical} position="top" />
     </div></header>
+    <div class="container"><AdSlot slot="articleTop" /></div>
     <div class="container article-visual"><TopicVisual theme={data.visual || category?.visual} title={data.title} /></div>
     <div class="container article-layout">
       <div class="article-content">
-        <AdSlot slot="articleTop" />
         <p class="intro">{data.intro}</p>
         {data.keyPoints?.length > 0 && <div class="key-points"><h2>इस लेख की मुख्य बातें</h2><ul>{data.keyPoints.map((point) => <li>{point}</li>)}</ul></div>}
         {data.steps?.length >= 2 && <section class="article-steps" aria-label="कदम-दर-कदम प्रक्रिया"><h2>इसे ऐसे करें: कदम-दर-कदम</h2><ol>{data.steps.map((step, index) => <li><span class="step-number">{index + 1}</span><div><h3>{step.title}</h3><p>{step.description}</p></div>{index < data.steps.length - 1 && <span class="step-arrow" aria-hidden="true">↓</span>}</li>)}</ol></section>}
@@ -61,6 +63,7 @@ const structured = {
         <section class="article-section"><h2>अक्सर पूछे जाने वाले सवाल</h2><div class="faq-list">{data.faq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div></section>
         <section class="article-section"><h2>निष्कर्ष</h2><p>{data.conclusion}</p></section>
         {data.sources?.length > 0 && <section class="article-section"><h2>स्रोत और आगे पढ़ें</h2><p>इस लेख की तैयारी में उपयोग किए गए मूल स्रोत:</p><ol class="source-list">{data.sources.map((source) => <li><strong>{source.publisher}</strong> — <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>{source.publishedAt ? ` (${source.publishedAt})` : ''}</li>)}</ol></section>}
+        <ShareButtons title={data.title} url={canonical} position="bottom" />
         <AdSlot slot="articleBottom" />
 
         {(previousArticle || nextArticle) && <nav class="article-prev-next" aria-label="इसी श्रेणी के अन्य लेख">{previousArticle ? <a href={`/${previousArticle.data.category}/${previousArticle.data.slug}/`}><small>पिछला लेख</small><strong>{previousArticle.data.title}</strong></a> : <span></span>}{nextArticle ? <a href={`/${nextArticle.data.category}/${nextArticle.data.slug}/`}><small>अगला लेख</small><strong>{nextArticle.data.title}</strong></a> : <span></span>}</nav>}
