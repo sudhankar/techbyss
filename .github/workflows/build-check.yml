@@ -1,5 +1,5 @@
 
-name: TechByss Build Check
+name: TechBySS Build Check
 
 on:
   push:
