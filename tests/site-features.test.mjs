@@ -15,14 +15,23 @@ test('Adsterra is centrally enabled only for the requested article placements', 
   assert.match(config, /footer:\s*null/);
 });
 
-test('Adsterra component contains the exact banner and native unit identifiers', async () => {
+test('responsive Adsterra banner and native IDs are configured centrally', async () => {
+  const config = await read('../src/config/ads.ts');
   const component = await read('../src/components/AdSlot.astro');
-  assert.match(component, /47f419bd00d4d9e5f902c86a64983e62/);
-  assert.match(component, /bauval\.org\/22\//);
-  assert.match(component, /height': 50/);
-  assert.match(component, /width': 320/);
-  assert.match(component, /e115aaed31730008e87fffd38c5e3469/);
-  assert.match(component, /bauval\.org\/21\//);
+
+  // Banner IDs and dimensions live in ads.ts; AdSlot reads them through ADS.
+  assert.match(config, /47f419bd00d4d9e5f902c86a64983e62/);
+  assert.match(config, /fda17c0dc1f66136a79b88eb517ecb84/);
+  assert.match(config, /width:\s*320/);
+  assert.match(config, /height:\s*50/);
+  assert.match(config, /width:\s*728/);
+  assert.match(config, /height:\s*90/);
+  assert.match(config, /e115aaed31730008e87fffd38c5e3469/);
+
+  // The component must use both configured formats and the configured Native unit.
+  assert.match(component, /data-desktop-key=\{ADS\.banner\.desktop\.key\}/);
+  assert.match(component, /data-mobile-key=\{ADS\.banner\.mobile\.key\}/);
+  assert.match(component, /ADS\.native\.src/);
   assert.match(component, /data-cfasync="false"/);
 });
 
