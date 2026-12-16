@@ -15,24 +15,23 @@ test('Adsterra is centrally enabled only for the requested article placements', 
   assert.match(config, /footer:\s*null/);
 });
 
-test('responsive Adsterra banner and native IDs are configured centrally', async () => {
+test('responsive Adsterra sizes and IDs are centralized in the ads config', async () => {
   const config = await read('../src/config/ads.ts');
   const component = await read('../src/components/AdSlot.astro');
-
-  // Banner IDs and dimensions live in ads.ts; AdSlot reads them through ADS.
   assert.match(config, /47f419bd00d4d9e5f902c86a64983e62/);
   assert.match(config, /fda17c0dc1f66136a79b88eb517ecb84/);
   assert.match(config, /width:\s*320/);
   assert.match(config, /height:\s*50/);
   assert.match(config, /width:\s*728/);
   assert.match(config, /height:\s*90/);
+  assert.match(config, /desktopMinWidth:\s*820/);
   assert.match(config, /e115aaed31730008e87fffd38c5e3469/);
-
-  // The component must use both configured formats and the configured Native unit.
   assert.match(component, /data-desktop-key=\{ADS\.banner\.desktop\.key\}/);
   assert.match(component, /data-mobile-key=\{ADS\.banner\.mobile\.key\}/);
   assert.match(component, /ADS\.native\.src/);
   assert.match(component, /data-cfasync="false"/);
+  assert.ok(component.includes('<\\/script>'), 'Adsterra parser injection must emit a real closing script tag');
+  assert.ok(!component.includes('<\\\\/script>'), 'Avoid a literal backslash in the injected HTML closing tag');
 });
 
 test('the shared article template automatically includes both ad placements and two share areas', async () => {
@@ -54,4 +53,31 @@ test('social sharing supports WhatsApp, Facebook, Telegram, X and copy-link fall
     'navigator.clipboard?.writeText',
     "document.execCommand('copy')",
   ]) assert.ok(share.includes(fragment), `Missing share feature: ${fragment}`);
+});
+
+
+test('article pages build relevance-ranked internal links and topic navigation from the content collection', async () => {
+  const article = await read('../src/pages/[category]/[slug].astro');
+  assert.match(article, /currentTags/);
+  assert.match(article, /sharedTags/);
+  assert.match(article, /class="internal-links"/);
+  assert.match(article, /class="sidebar-topics"/);
+});
+
+test('steps text has a high-contrast light-theme override', async () => {
+  const css = await read('../src/styles/global.css');
+  assert.match(css, /\.article-steps p\s*\{[^}]*color:\s*#40596e/s);
+  assert.match(css, /filter:\s*none/);
+  assert.match(css, /opacity:\s*1/);
+});
+
+
+test('all pages expose a large Open Graph and Twitter preview image', async () => {
+  const layout = await read('../src/layouts/BaseLayout.astro');
+  assert.match(layout, /og:image" content=\{absoluteSocialImage\}/);
+  assert.match(layout, /og:image:width" content="1200"/);
+  assert.match(layout, /og:image:height" content="630"/);
+  assert.match(layout, /twitter:card" content="summary_large_image"/);
+  assert.match(layout, /twitter:image" content=\{absoluteSocialImage\}/);
+  assert.match(layout, /socialImage = `\$\{SITE\.url\}\/og-cover\.jpg`/);
 });
