@@ -1,6 +1,14 @@
 ---
 import { SITE } from '../config/site';
 const currentPath = Astro.url.pathname;
+const navIcons: Record<string, string> = {
+  'होम': '⌂',
+  'मोबाइल ऐप्स': '▣',
+  'मोबाइल टिप्स': '▯',
+  'PC टिप्स': '⌘',
+  'AI': '✦',
+  'साइबर सुरक्षा': '◇',
+};
 ---
 <header class="site-header">
   <div class="container header-inner">
@@ -20,7 +28,10 @@ const currentPath = Astro.url.pathname;
     </button>
     <nav class="primary-nav" id="primary-nav" aria-label="मुख्य नेविगेशन">
       {SITE.nav.map((item) => (
-        <a href={item.href} class:list={{ active: currentPath === item.href || (item.href !== '/' && currentPath.startsWith(item.href)) }}>{item.label}</a>
+        <a href={item.href} class:list={{ active: currentPath === item.href || (item.href !== '/' && currentPath.startsWith(item.href)) }}>
+          <span class="nav-icon" aria-hidden="true">{navIcons[item.label] || '•'}</span>
+          <span>{item.label}</span>
+        </a>
       ))}
       <a class="nav-search" href="/search/" aria-label="खोजें">⌕ <span>खोजें</span></a>
     </nav>
