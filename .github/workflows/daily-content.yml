@@ -3,11 +3,9 @@ name: TechBySS Daily Publisher
 
 on:
   schedule:
-    # GitHub cron uses UTC: 09:00, 12:00 and 15:00 Asia/Kolkata.
-    # Later runs are safe retries; the publisher shares one daily limit across all runs.
-    - cron: '30 3 * * *'
-    - cron: '30 6 * * *'
-    - cron: '30 9 * * *'
+  - cron: '47 3 * * *'
+  - cron: '47 6 * * *'
+  - cron: '47 9 * * *'
   workflow_dispatch:
 
 permissions:
