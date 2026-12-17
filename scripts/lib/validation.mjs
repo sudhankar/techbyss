@@ -44,6 +44,52 @@ export function indiaDate(value = new Date()) {
   return `${get('year')}-${get('month')}-${get('day')}`;
 }
 
+function articleTextForOriginalityCheck(article) {
+  const values = [
+    article.title,
+    article.description,
+    article.intro,
+    ...(Array.isArray(article.keyPoints) ? article.keyPoints : []),
+    ...(Array.isArray(article.steps) ? article.steps.flatMap((step) => [step?.title, step?.description]) : []),
+    ...(Array.isArray(article.sections) ? article.sections.flatMap((section) => [
+      section?.heading,
+      ...(Array.isArray(section?.paragraphs) ? section.paragraphs : []),
+      ...(Array.isArray(section?.bullets) ? section.bullets : []),
+      section?.note,
+    ]) : []),
+    ...(Array.isArray(article.faq) ? article.faq.flatMap((item) => [item?.question, item?.answer]) : []),
+    article.conclusion,
+    ...(Array.isArray(article.tags) ? article.tags : []),
+  ];
+  return values.filter((value) => typeof value === 'string' && value.trim());
+}
+
+function tokenizeForCopyCheck(value) {
+  return String(value || '')
+    .normalize('NFKC')
+    .toLocaleLowerCase('hi-IN')
+    .match(/[\p{L}\p{N}]+/gu) || [];
+}
+
+function containsLongVerbatimOverlap(articleTexts, sources, minWords = 12) {
+  // Keep article fields and source articles separate to avoid boundary-based false matches.
+  const articleWordLists = (articleTexts || []).map(tokenizeForCopyCheck);
+  for (const source of sources || []) {
+    const sourceWords = tokenizeForCopyCheck(source?.text);
+    if (sourceWords.length < minWords) continue;
+    const sourcePhrases = new Set();
+    for (let i = 0; i <= sourceWords.length - minWords; i += 1) {
+      sourcePhrases.add(sourceWords.slice(i, i + minWords).join(' '));
+    }
+    for (const articleWords of articleWordLists) {
+      for (let i = 0; i <= articleWords.length - minWords; i += 1) {
+        if (sourcePhrases.has(articleWords.slice(i, i + minWords).join(' '))) return true;
+      }
+    }
+  }
+  return false;
+}
+
 export function validateGeneratedArticle(article, { category, sources, publishedTitleKeys = [] }) {
   const errors = [];
   if (!article || typeof article !== 'object') return ['AI उत्तर खाली या गलत प्रारूप में है।'];
@@ -62,20 +108,18 @@ export function validateGeneratedArticle(article, { category, sources, published
   if (typeof article.conclusion !== 'string' || article.conclusion.trim().length < 180) errors.push('निष्कर्ष पर्याप्त विस्तृत नहीं है।');
   if (!Array.isArray(article.tags) || article.tags.length < 3) errors.push('कम-से-कम 3 tags जरूरी हैं।');
   if (!Array.isArray(article.sourceIndexes) || article.sourceIndexes.length < 1) errors.push('स्रोत संदर्भ नहीं मिले।');
-  else if (article.sourceIndexes.some((index) => !Number.isInteger(index) || index < 1 || index > sources.length)) errors.push('AI ने गलत source index दिया।');
-  if (Array.isArray(sources) && Array.isArray(article.sections)) {
-    const sourcePhrases = new Set();
-    const sourceWords = sources.map((source) => String(source.text || '').toLocaleLowerCase('hi-IN').match(/[\p{L}\p{N}]+/gu) || []).flat();
-    for (let i = 0; i <= sourceWords.length - 12; i += 1) sourcePhrases.add(sourceWords.slice(i, i + 12).join(' '));
-    const copiedPhrase = article.sections.some((section) => (section.paragraphs || []).some((paragraph) => {
-      const words = String(paragraph).toLocaleLowerCase('hi-IN').match(/[\p{L}\p{N}]+/gu) || [];
-      for (let i = 0; i <= words.length - 12; i += 1) {
-        if (sourcePhrases.has(words.slice(i, i + 12).join(' '))) return true;
-      }
-      return false;
-    }));
-    if (copiedPhrase) errors.push('लेख के किसी पैराग्राफ में स्रोत से लगातार 12 या अधिक शब्द मिलते हैं; दोबारा लिखना जरूरी है।');
+  else {
+    if (article.sourceIndexes.some((index) => !Number.isInteger(index) || index < 1 || index > sources.length)) errors.push('AI ने गलत source index दिया।');
+    const uniqueSourceIndexes = new Set(article.sourceIndexes);
+    if (Array.isArray(sources) && sources.length >= 2 && uniqueSourceIndexes.size < 2) {
+      errors.push('कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।');
+    }
   }
+
+  if (Array.isArray(sources) && containsLongVerbatimOverlap(articleTextForOriginalityCheck(article), sources, 12)) {
+    errors.push('लेख के किसी भी हिस्से में स्रोत से 12 या अधिक शब्द लगातार समान मिले; कॉपी/सीधा अनुवाद-जैसा अंश हटाकर नया लेख बनाना जरूरी है।');
+  }
+
   const slug = makeSlug(article.slug);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || slug.length < 4) errors.push('URL slug सही नहीं है।');
   if (normalizeTitle(article.title) && publishedTitleKeys.includes(normalizeTitle(article.title))) errors.push('इसी शीर्षक का लेख पहले प्रकाशित हो चुका है।');
