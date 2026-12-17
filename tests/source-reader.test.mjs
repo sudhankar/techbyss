@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { extractPublishedDate, stripHtml, rotateSourceList } from '../scripts/lib/source-reader.mjs';
+import { extractPublishedDate, stripHtml, rotateSourceList, parseFeedItems, discoverSourcesForCategory } from '../scripts/lib/source-reader.mjs';
 import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_AI_ATTEMPTS_PER_DAY, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, MAX_SOURCE_ARTICLES_PER_GEMINI, SOURCE_ROTATION_STEP } from '../scripts/sources.mjs';
 
 // These tests avoid network access; the real publisher only fetches configured official HTML pages.
@@ -26,6 +26,9 @@ test('source rotation starts at the saved cursor and wraps around', () => {
 
 test('every category has enough publishers for rotation windows', () => {
   assert.ok(CATEGORY_SOURCES.every((category) => category.sources.length >= MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY));
+  const apps = CATEGORY_SOURCES.find((category) => category.slug === 'mobile-apps');
+  assert.ok(apps.sources.some((source) => source.type === 'feed'), 'मोबाइल ऐप्स में RSS/Atom स्रोत होने चाहिए');
+  assert.ok(apps.sources.length >= 6, 'मोबाइल ऐप्स के लिए पर्याप्त अलग प्रकाशक होने चाहिए');
   assert.equal(MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, 4);
   assert.equal(MAX_SOURCE_ARTICLES_PER_GEMINI, 3);
   assert.equal(SOURCE_ROTATION_STEP, 3);
@@ -72,6 +75,58 @@ test('source discovery rotates publishers and takes at most one article from eac
     assert.deepEqual(discovered.map((item) => item.publisher), ['Bravo', 'Charlie', 'Delta']);
     assert.equal(new Set(discovered.map((item) => item.publisher)).size, discovered.length);
     assert.equal(discovered.length, 3);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+
+test('RSS parser extracts dated article candidates and rejects external hosts', () => {
+  const xml = `<?xml version="1.0"?><rss><channel>
+    <item><title>Official app update brings new privacy controls</title><link>https://apps.example.test/news/privacy-controls</link><pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate></item>
+    <item><title>External article should be ignored completely</title><link>https://outside.example.test/story</link><pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate></item>
+  </channel></rss>`;
+  const items = parseFeedItems(xml, 'https://apps.example.test/feed.xml', ['apps.example.test']);
+  assert.equal(items.length, 1);
+  assert.equal(items[0].anchorText, 'Official app update brings new privacy controls');
+  assert.equal(items[0].url, 'https://apps.example.test/news/privacy-controls');
+  assert.equal(new Date(items[0].publishedAt).toISOString(), '2026-12-17T06:00:00.000Z');
+});
+
+test('Atom parser reads alternate links and CDATA titles', () => {
+  const xml = `<feed xmlns="http://www.w3.org/2005/Atom"><entry>
+    <title type="html"><![CDATA[New messaging app features arrive this month]]></title>
+    <link rel="alternate" type="text/html" href="https://apps.example.test/blog/new-features" />
+    <updated>2026-12-16T12:00:00Z</updated>
+  </entry></feed>`;
+  const items = parseFeedItems(xml, 'https://apps.example.test/atom.xml', ['apps.example.test']);
+  assert.equal(items.length, 1);
+  assert.equal(items[0].anchorText, 'New messaging app features arrive this month');
+  assert.equal(items[0].url, 'https://apps.example.test/blog/new-features');
+  assert.equal(items[0].publishedAt, '2026-12-16T12:00:00Z');
+});
+
+test('RSS discovery uses the feed publication date when the article page has no date', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (input) => {
+    const url = new URL(input);
+    if (url.pathname === '/robots.txt') return new Response('', { status: 404 });
+    if (url.pathname === '/feed.xml') {
+      const xml = `<rss><channel><item><title>Official messaging app update adds useful privacy features</title><link>https://apps-feed.example.test/article/privacy-features</link><pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate></item></channel></rss>`;
+      return new Response(xml, { status: 200, headers: { 'content-type': 'application/rss+xml' } });
+    }
+    const body = 'This official article explains the new app privacy controls, how people can review permissions, and what the update changes in everyday use. '.repeat(9);
+    const article = `<html><head><title>Official messaging app update adds useful privacy features</title></head><body><article><h1>Official messaging app update adds useful privacy features</h1><p>${body}</p></article></body></html>`;
+    return new Response(article, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } });
+  };
+
+  try {
+    const discovered = await discoverSourcesForCategory({
+      sources: [{ publisher: 'Example App News', type: 'feed', indexUrl: 'https://apps-feed.example.test/feed.xml', allowHosts: ['apps-feed.example.test'] }],
+    }, [], new Date('2026-12-17T10:00:00Z'), 0);
+    assert.equal(discovered.length, 1);
+    assert.equal(discovered[0].publisher, 'Example App News');
+    assert.equal(discovered[0].publishedAt, '2026-12-16T08:00:00.000Z');
   } finally {
     globalThis.fetch = originalFetch;
   }
