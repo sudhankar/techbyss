@@ -58,3 +58,47 @@ test('step-by-step instructions accept a valid optional sequence', () => {
   const result = normalizeKnownBrandNames({ steps: [{ title: 'चरण 1', description: 'पहले सेटिंग खोलें और विकल्प चुनें।' }] });
   assert.equal(result.steps[0].title, 'चरण 1');
 });
+
+
+test('originality check scans the introduction, not only section paragraphs', () => {
+  const copiedPhrase = 'यह आधिकारिक स्रोत का लगातार बारह शब्दों वाला परीक्षण वाक्य है जो नकल की जाँच करेगा';
+  const article = {
+    publishable: true,
+    title: 'एक पर्याप्त लंबा टेक्नोलॉजी लेख शीर्षक',
+    description: 'यह एक पर्याप्त लंबा विवरण है जो स्वचालित लेख के बारे में बताता है और उचित सीमा के भीतर है।',
+    intro: `${copiedPhrase} ${'यह स्वतंत्र परिचय है। '.repeat(20)}`,
+    keyPoints: ['एक','दो','तीन','चार'],
+    sections: Array.from({ length: 5 }, (_, index) => ({ heading: `सेक्शन ${index}`, paragraphs: ['यह अलग और उपयोगी पैराग्राफ है। '.repeat(8), 'यह दूसरा स्वतंत्र पैराग्राफ है। '.repeat(8)] })),
+    faq: [{ question: 'प्रश्न एक?', answer: 'उत्तर।' }, { question: 'प्रश्न दो?', answer: 'उत्तर।' }, { question: 'प्रश्न तीन?', answer: 'उत्तर।' }],
+    conclusion: 'यह एक पर्याप्त विस्तृत स्वतंत्र निष्कर्ष है। '.repeat(8),
+    tags: ['एक','दो','तीन'],
+    sourceIndexes: [1],
+    slug: 'sample-article',
+  };
+  const errors = validateGeneratedArticle(article, {
+    category: { slug: 'technology' },
+    sources: [{ text: `आरंभ। ${copiedPhrase} अंत।` }],
+  });
+  assert.ok(errors.some((message) => message.includes('12 या अधिक शब्द')));
+});
+
+test('originality check requires references to two publishers when two sources are supplied', () => {
+  const article = {
+    publishable: true,
+    title: 'एक पर्याप्त लंबा टेक्नोलॉजी लेख शीर्षक',
+    description: 'यह एक पर्याप्त लंबा विवरण है जो स्वचालित लेख के बारे में बताता है और उचित सीमा के भीतर है।',
+    intro: 'यह स्वतंत्र और पर्याप्त विस्तृत परिचय है। '.repeat(10),
+    keyPoints: ['एक','दो','तीन','चार'],
+    sections: Array.from({ length: 5 }, (_, index) => ({ heading: `सेक्शन ${index}`, paragraphs: ['यह अलग और उपयोगी पैराग्राफ है। '.repeat(8), 'यह दूसरा स्वतंत्र पैराग्राफ है। '.repeat(8)] })),
+    faq: [{ question: 'प्रश्न एक?', answer: 'उत्तर।' }, { question: 'प्रश्न दो?', answer: 'उत्तर।' }, { question: 'प्रश्न तीन?', answer: 'उत्तर।' }],
+    conclusion: 'यह एक पर्याप्त विस्तृत स्वतंत्र निष्कर्ष है। '.repeat(8),
+    tags: ['एक','दो','तीन'],
+    sourceIndexes: [1],
+    slug: 'sample-article',
+  };
+  const errors = validateGeneratedArticle(article, {
+    category: { slug: 'technology' },
+    sources: [{ text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' }, { text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' }],
+  });
+  assert.ok(errors.some((message) => message.includes('दो अलग प्रकाशकों')));
+});
