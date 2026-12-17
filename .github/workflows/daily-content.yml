@@ -3,7 +3,11 @@ name: TechBySS Daily Publisher
 
 on:
   schedule:
+    # GitHub cron uses UTC: 09:00, 12:00 and 15:00 Asia/Kolkata.
+    # Later runs are safe retries; the publisher shares one daily limit across all runs.
     - cron: '30 3 * * *'
+    - cron: '30 6 * * *'
+    - cron: '30 9 * * *'
   workflow_dispatch:
 
 permissions:
@@ -31,7 +35,7 @@ jobs:
       - name: Install packages
         run: npm install
 
-      - name: Generate up to two articles
+      - name: Generate articles within the shared daily budget
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
