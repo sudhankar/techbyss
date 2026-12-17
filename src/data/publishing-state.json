@@ -19,7 +19,9 @@
     "https://blog.cloudflare.com/programmable-flow-protection-ga",
     "https://blog.cloudflare.com/consent-aware-rum-zaraz",
     "https://openai.com/index/enterprise-ai-in-2027",
-    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://blog.cloudflare.com/radar-2026-year-in-review",
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026"
   ],
   "publishedTitleKeys": [
     "व ड ज 11 म एस स ब ल ट और स रक ष क नए फ चर स एक स प र ण म र गदर श क",
@@ -31,13 +33,18 @@
     "क ल उडफ ल ईर क क न न समझ त और ग पन यत न त म बड बदल व",
     "प र ग र म बल फ ल प र ट क शन और ड ज टल स व ओ क नई द श",
     "cloudflare zaraz म क स ट अव यर र यल य जर म न टर ग क श र आत",
-    "ए टरप र इज एआई और भव ष य क तकन क वर ष 2027 क ओर बढ त कदम"
+    "ए टरप र इज एआई और भव ष य क तकन क वर ष 2027 क ओर बढ त कदम",
+    "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक"
   ],
-  "lastPublishedAt": "2026-12-15T23:33:18.660Z",
-  "lastRunDate": "2026-12-16",
-  "categoryCursor": 1,
+  "lastPublishedAt": "2026-12-17T04:57:59.782Z",
+  "lastRunDate": "2026-12-17",
+  "categoryCursor": 3,
   "sourceCursors": {
     "internet-digital-services": 3,
-    "ai-technology": 3
+    "ai-technology": 3,
+    "mobile-tips": 3,
+    "pc-tips": 3,
+    "technology": 3,
+    "cyber-security": 3
   }
 }
