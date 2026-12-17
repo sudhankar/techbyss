@@ -3,6 +3,9 @@ const DEFAULT_MODEL = 'gemini-3.5-flash-lite';
 export async function generateArticle({ apiKey, category, sources, now }) {
   if (!apiKey) throw new Error('GitHub Secret GEMINI_API_KEY उपलब्ध नहीं है।');
   const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
+  const categoryGuidance = category.slug === 'mobile-apps'
+    ? `इस कैटेगरी के लिए प्राथमिक विषय: आम उपयोगकर्ताओं के काम आने वाले Android/iOS ऐप अपडेट, नए फीचर, उपयोगी ऐप्स, ऐप की गोपनीयता/अनुमतियाँ/सुरक्षा, App Store/Google Play नीतियाँ और मैसेजिंग/प्रोडक्टिविटी ऐप्स। केवल developer tooling, SDK या coding frameworks पर लेख तभी लिखें जब उसका उपयोगकर्ताओं पर सीधा और स्पष्ट असर स्रोत में बताया गया हो।`
+    : '';
   const sourceBlock = sources.map((source, index) =>
     `स्रोत ${index + 1}\nप्रकाशक: ${source.publisher}\nशीर्षक: ${source.title}\nURL: ${source.url}\nप्रकाशित तिथि: ${source.publishedAt}\nपेज से निकला टेक्स्ट:\n${source.text}`,
   ).join('\n\n----------------\n\n');
@@ -10,6 +13,7 @@ export async function generateArticle({ apiKey, category, sources, now }) {
   const prompt = `आप TechBySS नामक हिंदी टेक्नोलॉजी मैगज़ीन के अनुभवी संपादकीय लेखक हैं।
 आज की तारीख: ${now.toISOString().slice(0, 10)}
 चुनी गई श्रेणी: ${category.title} (${category.slug})
+${categoryGuidance}
 
 आपको केवल नीचे दिए गए आधिकारिक स्रोतों में मौजूद जानकारी के आधार पर एक मौलिक हिंदी लेख लिखना है।
 कड़े नियम:

@@ -144,9 +144,9 @@ function allowedByRobots(robotsText, pathname, userAgent = BOT_NAME) {
   return !matched || matched.allow;
 }
 
-async function fetchText(url, maxBytes) {
+async function fetchText(url, maxBytes, { allowXml = false } = {}) {
   const response = await fetch(url, {
-    headers: { 'User-Agent': USER_AGENT, Accept: 'text/html,application/xhtml+xml;q=0.9' },
+    headers: { 'User-Agent': USER_AGENT, Accept: 'application/atom+xml,application/rss+xml,application/xml,text/xml,text/html,application/xhtml+xml;q=0.9' },
     redirect: 'follow',
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
@@ -154,9 +154,11 @@ async function fetchText(url, maxBytes) {
     const retryAfter = response.headers.get('retry-after');
     throw new Error(`HTTP ${response.status}${retryAfter ? ` (Retry-After: ${retryAfter})` : ''} for ${url}`);
   }
-  const contentType = response.headers.get('content-type') || '';
-  if (!contentType.includes('text/html') && !contentType.includes('application/xhtml+xml')) {
-    throw new Error(`HTML पेज नहीं मिला: ${url}`);
+  const contentType = (response.headers.get('content-type') || '').toLowerCase();
+  const isHtml = contentType.includes('text/html') || contentType.includes('application/xhtml+xml');
+  const isXml = /(?:application\/(?:rss|atom)\+xml|application\/xml|text\/xml)/i.test(contentType);
+  if (!isHtml && !(allowXml && isXml)) {
+    throw new Error(`${allowXml ? 'HTML/RSS/Atom स्रोत' : 'HTML पेज'} नहीं मिला: ${url} (${contentType || 'unknown content-type'})`);
   }
   const length = Number(response.headers.get('content-length') || 0);
   if (length > maxBytes) throw new Error(`स्रोत पेज बहुत बड़ा है: ${url}`);
@@ -228,6 +230,60 @@ function collectLinks(html, baseUrl, allowedHosts) {
   return links.sort((a, b) => b.score - a.score).slice(0, 60).map(({ url, anchorText }) => ({ url, anchorText }));
 }
 
+function readXmlTag(block, tagName) {
+  const escaped = tagName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const match = block.match(new RegExp(`<(?:[\\w.-]+:)?${escaped}\\b[^>]*>([\\s\\S]*?)<\\/(?:[\\w.-]+:)?${escaped}\\s*>`, 'i'));
+  if (!match?.[1]) return '';
+  const raw = match[1].trim().replace(/^<!\[CDATA\[([\s\S]*?)\]\]>$/, '$1');
+  return decodeHtml(raw).trim();
+}
+
+function readFeedLink(block) {
+  const linkTags = [...block.matchAll(/<link\b([^>]*?)(?:\/>|>([\s\S]*?)<\/link\s*>)/gi)];
+  for (const match of linkTags) {
+    const attributes = match[1] || '';
+    const href = attributes.match(/\bhref=["']([^"']+)["']/i)?.[1];
+    const rel = attributes.match(/\brel=["']([^"']+)["']/i)?.[1]?.toLowerCase();
+    const text = (match[2] || '').trim();
+    if (href && (!rel || rel === 'alternate')) return decodeHtml(href).trim();
+    if (text && /^https:\/\//i.test(decodeHtml(text))) return decodeHtml(text).trim();
+  }
+  return '';
+}
+
+/** Parse RSS 2.0 and Atom entries into safe, allow-listed article candidates. */
+export function parseFeedItems(xml = '', baseUrl, allowedHosts = []) {
+  const blocks = [
+    ...[...xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item\s*>/gi)].map((match) => match[1]),
+    ...[...xml.matchAll(/<entry\b[^>]*>([\s\S]*?)<\/entry\s*>/gi)].map((match) => match[1]),
+  ];
+  const candidates = [];
+  const seen = new Set();
+
+  for (const block of blocks) {
+    const rawUrl = readFeedLink(block);
+    if (!rawUrl) continue;
+    let url;
+    try { url = new URL(rawUrl, baseUrl); } catch { continue; }
+    if (url.protocol !== 'https:' || !allowedHosts.includes(url.hostname)) continue;
+    url.hash = '';
+    for (const key of [...url.searchParams.keys()]) {
+      if (/^(?:utm_.*|hl|ref|source|fbclid|gclid|ocid|authuser)$/i.test(key)) url.searchParams.delete(key);
+    }
+    const normalized = url.href.replace(/\/$/, '');
+    if (seen.has(normalized)) continue;
+
+    const title = stripHtml(readXmlTag(block, 'title'));
+    const publishedAt = readXmlTag(block, 'pubDate') || readXmlTag(block, 'published') ||
+      readXmlTag(block, 'updated') || readXmlTag(block, 'date');
+    if (!title || title.length < 12 || title.length > 220) continue;
+    candidates.push({ url: normalized, anchorText: title, publishedAt });
+    seen.add(normalized);
+    if (candidates.length >= MAX_CANDIDATES_PER_INDEX) break;
+  }
+  return candidates;
+}
+
 export function rotateSourceList(sources = [], startIndex = 0) {
   if (!Array.isArray(sources) || sources.length === 0) return [];
   const start = Number.isInteger(startIndex) ? ((startIndex % sources.length) + sources.length) % sources.length : 0;
@@ -249,11 +305,14 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
         console.log(`[robots-skip] ${source.publisher}: robots.txt अनुमति नहीं देता या robots.txt उपलब्ध नहीं है।`);
         continue;
       }
-      const { html: indexHtml, finalUrl } = await fetchText(source.indexUrl, MAX_INDEX_HTML);
+      const { html: indexHtml, finalUrl } = await fetchText(source.indexUrl, MAX_INDEX_HTML, { allowXml: source.type === 'feed' });
       const base = new URL(finalUrl);
       if (!source.allowHosts.includes(base.hostname)) continue;
-      const candidateLinks = collectLinks(indexHtml, base.href, source.allowHosts).slice(0, MAX_CANDIDATES_PER_INDEX);
-      console.log(`[index] ${source.publisher}: ${candidateLinks.length} संभावित लेख लिंक मिले।`);
+      const feedCandidates = source.type === 'feed' ? parseFeedItems(indexHtml, base.href, source.allowHosts) : [];
+      const candidateLinks = feedCandidates.length
+        ? feedCandidates
+        : collectLinks(indexHtml, base.href, source.allowHosts).slice(0, MAX_CANDIDATES_PER_INDEX);
+      console.log(`[index] ${source.publisher}: ${candidateLinks.length} संभावित लेख लिंक मिले${source.type === 'feed' ? ' (RSS/Atom)' : ''}।`);
 
       // एक publisher से एक ही article लें; बाकी जगहों को भी उसी run में अवसर मिले।
       for (const candidate of candidateLinks) {
@@ -262,7 +321,9 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
           const { html, finalUrl: articleUrl } = await fetchText(candidate.url, MAX_ARTICLE_HTML);
           const articleHost = new URL(articleUrl).hostname;
           if (!source.allowHosts.includes(articleHost) || !(await isAllowed(articleUrl))) continue;
-          const date = extractPublishedDate(html);
+          // Prefer the article page's own publication date; use its feed entry date only
+          // when the article page omits structured or visible date metadata.
+          const date = extractPublishedDate(html) || validDate(candidate.publishedAt);
           if (!date || date.getTime() > now.getTime() + 24 * 60 * 60 * 1000 || date.getTime() < cutoff) continue;
           const text = extractArticleText(html);
           if (text.length < 700) continue;
