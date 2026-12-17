@@ -1,5 +1,5 @@
 /**
- * आधिकारिक/विश्वसनीय HTML index pages की सूची। RSS/Atom/iframe ingestion नहीं है।
+ * आधिकारिक/विश्वसनीय HTML और RSS/Atom index sources।
  * robots.txt अनुमति न होने पर स्रोत को छोड़ दिया जाता है। हर category में स्रोतों का क्रम
  * अलग-अलग runs में rotate होता है ताकि एक ही publisher पर निर्भरता न रहे।
  */
@@ -8,11 +8,14 @@ export const CATEGORY_SOURCES = [
     slug: 'mobile-apps',
     title: 'मोबाइल ऐप्स',
     visual: 'apps',
+    priority: -1, // इस खाली कैटेगरी को बराबर स्थिति में पहले मौका दें।
     sources: [
-      { publisher: 'Android Developers', indexUrl: 'https://developer.android.com/blog', allowHosts: ['developer.android.com'] },
-      { publisher: 'Google Play', indexUrl: 'https://blog.google/products/google-play/', allowHosts: ['blog.google'] },
+      { publisher: 'Android Developers', indexUrl: 'https://developer.android.com/static/blog/atom.xml', type: 'feed', allowHosts: ['developer.android.com'] },
+      { publisher: 'Apple Developer News', indexUrl: 'https://developer.apple.com/news/rss/', type: 'feed', allowHosts: ['developer.apple.com'] },
+      { publisher: 'Google Play News', indexUrl: 'https://blog.google/products-and-platforms/platforms/google-play/rss/', type: 'feed', allowHosts: ['blog.google'] },
       { publisher: 'WhatsApp Blog', indexUrl: 'https://blog.whatsapp.com/', allowHosts: ['blog.whatsapp.com'] },
-      { publisher: 'Apple Developer News', indexUrl: 'https://developer.apple.com/news/', allowHosts: ['developer.apple.com'] },
+      { publisher: 'Telegram Blog', indexUrl: 'https://telegram.org/blog/', allowHosts: ['telegram.org'] },
+      { publisher: 'Signal Blog', indexUrl: 'https://signal.org/blog/', allowHosts: ['signal.org'] },
     ],
   },
   {

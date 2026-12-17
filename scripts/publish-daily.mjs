@@ -5,6 +5,7 @@ import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_AI_ATTEMPTS_PER_DAY, SOURCE_RO
 import { discoverSourcesForCategory } from './lib/source-reader.mjs';
 import { generateArticle } from './lib/gemini.mjs';
 import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from './lib/validation.mjs';
+import { getDailyPublishingBudget, prioritizeCategoriesByPublicationAge } from './lib/publishing-rotation.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 async function loadLocalEnv() {
@@ -17,7 +18,7 @@ async function loadLocalEnv() {
       if (split < 1) continue;
       const key = trimmed.slice(0, split).trim();
       let value = trimmed.slice(split + 1).trim();
-      if ((value.startsWith('\"') && value.endsWith('\"')) || (value.startsWith("'") && value.endsWith("'"))) value = value.slice(1, -1);
+      if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) value = value.slice(1, -1);
       if (!process.env[key]) process.env[key] = value;
     }
   } catch { /* GitHub Actions Secret is used when no local .env exists. */ }
@@ -31,48 +32,146 @@ const today = indiaDate(now);
 
 async function readState() {
   try { return JSON.parse(await fs.readFile(STATE_FILE, 'utf8')); }
-  catch { return { publishedSourceUrls: [], publishedTitleKeys: [], lastPublishedAt: null, lastRunDate: null, categoryCursor: 0, sourceCursors: {} }; }
+  catch {
+    return {
+      publishedSourceUrls: [], publishedTitleKeys: [], lastPublishedAt: null,
+      lastRunDate: null, categoryCursor: 0, sourceCursors: {}, dailyStats: null,
+    };
+  }
 }
 
 async function fileExists(file) {
   try { await fs.access(file); return true; } catch { return false; }
 }
 
+async function readArticleHistory() {
+  const lastPublishedByCategory = {};
+  const publishedToday = [];
+
+  for (const category of CATEGORY_SOURCES) {
+    const directory = path.join(CONTENT_DIR, category.slug);
+    let files = [];
+    try { files = await fs.readdir(directory); } catch { continue; }
+
+    for (const name of files.filter((item) => item.endsWith('.json'))) {
+      try {
+        const article = JSON.parse(await fs.readFile(path.join(directory, name), 'utf8'));
+        const timestamp = Date.parse(article.pubDate || article.publishedAt || '');
+        if (!Number.isFinite(timestamp)) continue;
+        const date = new Date(timestamp);
+        const currentLatest = Date.parse(lastPublishedByCategory[category.slug] || '') || 0;
+        if (timestamp > currentLatest) lastPublishedByCategory[category.slug] = date.toISOString();
+        if (indiaDate(date) === today) publishedToday.push({ category: article.category || category.slug, pubDate: date.toISOString() });
+      } catch (error) {
+        console.warn(`[history-skip] ${category.slug}/${name}: ${error.message}`);
+      }
+    }
+  }
+  return { lastPublishedByCategory, publishedToday };
+}
+
+function printDailyReport(results, categories, publishedCount, attempts) {
+  console.log('\n========== TechBySS दैनिक प्रकाशन रिपोर्ट ==========');
+  for (const category of categories) {
+    const result = results[category.slug];
+    if (!result) {
+      console.log(`[daily-report] ${category.title}: इस तारीख को अभी जाँची नहीं गई।`);
+      continue;
+    }
+    const extra = result.title ? ` | ${result.title}` : result.reason ? ` | ${result.reason}` : '';
+    console.log(`[daily-report] ${category.title}: ${result.status} | स्रोत ${result.sourcesFound ?? 0}${extra}`);
+  }
+  console.log(`[daily-report] कुल प्रकाशित: ${publishedCount}/${MAX_POSTS_PER_DAY}; Gemini प्रयास: ${attempts}/${MAX_AI_ATTEMPTS_PER_DAY}`);
+  console.log('=====================================================\n');
+}
+
 async function main() {
   const state = await readState();
-  if (state.lastRunDate === today) {
-    console.log(`[skip] ${today} के लिए आज का ऑटोमेशन पहले ही चल चुका है।`);
-    return;
-  }
   if (!apiKey || apiKey.length < 10) throw new Error('GEMINI_API_KEY नहीं मिली। README में दिए GitHub Secret सेटअप की जाँच करें।');
 
-  const categories = CATEGORY_SOURCES;
-  const start = Number.isInteger(state.categoryCursor) ? state.categoryCursor % categories.length : 0;
-  const ordered = [...categories.slice(start), ...categories.slice(0, start)];
-  let attempts = 0;
-  const usedCategories = new Set();
-  const created = [];
-  const titleKeys = new Set(state.publishedTitleKeys || []);
-  const sourceUrls = new Set(state.publishedSourceUrls || []);
+  const history = await readArticleHistory();
+  const budget = getDailyPublishingBudget({
+    today,
+    dailyStats: state.dailyStats,
+    publishedToday: history.publishedToday,
+    maxPosts: MAX_POSTS_PER_DAY,
+    maxAttempts: MAX_AI_ATTEMPTS_PER_DAY,
+  });
+
+  if (budget.remainingPosts === 0) {
+    console.log(`[skip] ${today}: आज की ${MAX_POSTS_PER_DAY} पोस्ट की सीमा पूरी हो चुकी है।`);
+    printDailyReport(budget.results, CATEGORY_SOURCES, budget.publishedCount, budget.aiAttempts);
+    return;
+  }
+  if (budget.remainingAttempts === 0) {
+    console.log(`[skip] ${today}: आज के ${MAX_AI_ATTEMPTS_PER_DAY} Gemini प्रयास पूरे हो चुके हैं।`);
+    printDailyReport(budget.results, CATEGORY_SOURCES, budget.publishedCount, budget.aiAttempts);
+    return;
+  }
+
+  // A category already checked earlier today moves behind categories not yet checked.
+  // This prevents an empty category (including Mobile Apps) from consuming every retry.
+  const categoryActivityHistory = { ...history.lastPublishedByCategory };
+  for (const [slug, result] of Object.entries(budget.results)) {
+    const checkedAt = Date.parse(result?.checkedAt || '');
+    const priorAt = Date.parse(categoryActivityHistory[slug] || '') || 0;
+    if (Number.isFinite(checkedAt) && checkedAt > priorAt) categoryActivityHistory[slug] = new Date(checkedAt).toISOString();
+  }
+  const categories = prioritizeCategoriesByPublicationAge(
+    CATEGORY_SOURCES,
+    categoryActivityHistory,
+    Number.isInteger(state.categoryCursor) ? state.categoryCursor : 0,
+  );
   const sourceCursors = state.sourceCursors && typeof state.sourceCursors === 'object' && !Array.isArray(state.sourceCursors)
     ? { ...state.sourceCursors }
     : {};
+  const sourceUrls = new Set(Array.isArray(state.publishedSourceUrls) ? state.publishedSourceUrls : []);
+  const dailyAttemptedSourceUrls = new Set(budget.attemptedSourceUrls);
+  const titleKeys = new Set(Array.isArray(state.publishedTitleKeys) ? state.publishedTitleKeys : []);
+  const publishedCategories = new Set(budget.publishedCategories);
+  const results = { ...budget.results };
+  const created = [];
+  let attemptsToday = budget.aiAttempts;
 
-  for (const category of ordered) {
-    if (created.length >= MAX_POSTS_PER_DAY || attempts >= MAX_AI_ATTEMPTS_PER_DAY) break;
-    if (usedCategories.has(category.slug)) continue;
-    console.log(`[category] ${category.title}: आधिकारिक HTML स्रोत खोज रहे हैं...`);
-    const savedSourceCursor = Number.isInteger(sourceCursors[category.slug]) ? sourceCursors[category.slug] : 0;
-    const sourceStartIndex = ((savedSourceCursor % category.sources.length) + category.sources.length) % category.sources.length;
-    const sources = await discoverSourcesForCategory(category, [...sourceUrls], now, sourceStartIndex);
-    // अगली बार इस category पर अगली publisher-window से शुरुआत करें।
-    sourceCursors[category.slug] = (sourceStartIndex + SOURCE_ROTATION_STEP) % category.sources.length;
-    if (!sources.length) {
-      console.log(`[skip] ${category.slug}: robots/तारीख/स्रोत जाँच में कोई उपयुक्त नया लेख नहीं मिला।`);
+  console.log(`[start] ${today}: आज पहले से ${budget.publishedCount} पोस्ट; ${budget.remainingPosts} पोस्ट और ${budget.remainingAttempts} Gemini प्रयास उपलब्ध।`);
+  console.log(`[rotation] सबसे पुरानी/खाली कैटेगरी पहले: ${categories.map((item) => item.slug).join(' → ')}`);
+
+  for (const category of categories) {
+    if (created.length >= budget.remainingPosts || attemptsToday >= MAX_AI_ATTEMPTS_PER_DAY) break;
+    if (publishedCategories.has(category.slug)) {
+      results[category.slug] = {
+        ...(results[category.slug] || {}), status: 'आज इस कैटेगरी की पोस्ट पहले से प्रकाशित',
+        sourcesFound: results[category.slug]?.sourcesFound || 0,
+      };
       continue;
     }
 
-    attempts += 1;
+    console.log(`[category] ${category.title} (${category.slug}): नए आधिकारिक स्रोत खोज रहे हैं...`);
+    const savedSourceCursor = Number.isInteger(sourceCursors[category.slug]) ? sourceCursors[category.slug] : 0;
+    const sourceStartIndex = category.sources.length
+      ? ((savedSourceCursor % category.sources.length) + category.sources.length) % category.sources.length
+      : 0;
+    const sourcesToSkip = new Set([...sourceUrls, ...dailyAttemptedSourceUrls]);
+    const sources = await discoverSourcesForCategory(category, [...sourcesToSkip], now, sourceStartIndex);
+    if (category.sources.length) {
+      sourceCursors[category.slug] = (sourceStartIndex + SOURCE_ROTATION_STEP) % category.sources.length;
+    }
+
+    if (!sources.length) {
+      results[category.slug] = {
+        status: 'कोई योग्य नया स्रोत नहीं मिला', sourcesFound: 0, checkedAt: now.toISOString(),
+      };
+      console.log(`[skip] ${category.slug}: robots/tारीख/सामग्री/डुप्लीकेट जाँच में कोई उपयुक्त लेख नहीं मिला।`);
+      continue;
+    }
+
+    attemptsToday += 1;
+    for (const source of sources) dailyAttemptedSourceUrls.add(source.url);
+    results[category.slug] = {
+      status: 'Gemini लेख तैयार कर रहा है', sourcesFound: sources.length,
+      checkedAt: now.toISOString(), attempt: attemptsToday,
+    };
+
     try {
       const generated = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now }));
       const errors = validateGeneratedArticle(generated, {
@@ -81,14 +180,24 @@ async function main() {
         publishedTitleKeys: [...titleKeys],
       });
       if (errors.length) {
+        results[category.slug] = {
+          status: 'गुणवत्ता जाँच में अस्वीकृत', sourcesFound: sources.length,
+          reason: errors.join(' | ').slice(0, 500), checkedAt: now.toISOString(),
+        };
         console.warn(`[reject] ${category.slug}: ${errors.join(' | ')}`);
         continue;
       }
-      const selectedSources = [...new Set(generated.sourceIndexes)].map((index) => sources[index - 1]);
+
+      const selectedSources = [...new Set(generated.sourceIndexes)].map((index) => sources[index - 1]).filter(Boolean);
       if (!selectedSources.length) {
+        results[category.slug] = {
+          status: 'स्रोत संदर्भ अमान्य', sourcesFound: sources.length,
+          reason: 'Gemini ने कोई वैध स्रोत नहीं चुना।', checkedAt: now.toISOString(),
+        };
         console.warn(`[reject] ${category.slug}: कोई वैध source नहीं चुना गया।`);
         continue;
       }
+
       const slug = makeSlug(generated.slug);
       const directory = path.join(CONTENT_DIR, category.slug);
       await fs.mkdir(directory, { recursive: true });
@@ -99,6 +208,7 @@ async function main() {
         finalSlug = `${slug}-${suffix++}`;
         destination = path.join(directory, `${finalSlug}.json`);
       }
+
       const pubDate = now.toISOString();
       const paragraphs = [generated.intro, ...generated.sections.flatMap((section) => section.paragraphs || []), generated.conclusion];
       const wordCount = paragraphs.join(' ').split(/\s+/).filter(Boolean).length;
@@ -116,48 +226,67 @@ async function main() {
         ...(Array.isArray(generated.steps) && generated.steps.length >= 2 ? { steps: generated.steps.slice(0, 8).map((step) => ({ title: String(step.title).trim(), description: String(step.description).trim() })) } : {}),
         sections: generated.sections.slice(0, 10).map((section) => ({
           heading: String(section.heading).trim(),
-          paragraphs: section.paragraphs.slice(0, 4).map((p) => String(p).trim()),
+          paragraphs: section.paragraphs.slice(0, 4).map((paragraph) => String(paragraph).trim()),
           ...(Array.isArray(section.bullets) && section.bullets.length ? { bullets: section.bullets.slice(0, 8) } : {}),
           ...(section.note ? { note: String(section.note).trim() } : {}),
         })),
         faq: generated.faq.slice(0, 8),
         conclusion: generated.conclusion.trim(),
         sources: selectedSources.map((source) => ({
-          title: source.title,
-          publisher: source.publisher,
-          url: source.url,
-          publishedAt: source.publishedAt,
+          title: source.title, publisher: source.publisher, url: source.url, publishedAt: source.publishedAt,
         })),
         visual: category.visual,
         editorialNote: 'यह लेख AI की सहायता से तैयार किया गया है। स्रोतों और स्वचालित गुणवत्ता जाँच के आधार पर प्रकाशित हुआ है; स्वतंत्र मानवीय तथ्य-जाँच का दावा नहीं किया जाता।',
       };
+
       await fs.writeFile(destination, `${JSON.stringify(record, null, 2)}\n`, 'utf8');
       created.push({ category: category.slug, title: record.title, file: path.relative(ROOT, destination) });
-      usedCategories.add(category.slug);
+      publishedCategories.add(category.slug);
       titleKeys.add(normalizeTitle(record.title));
       for (const source of selectedSources) sourceUrls.add(source.url);
+      results[category.slug] = {
+        status: 'प्रकाशित', sourcesFound: sources.length, title: record.title,
+        file: path.relative(ROOT, destination), checkedAt: now.toISOString(),
+      };
       console.log(`[published-file] ${record.title} (${category.slug})`);
     } catch (error) {
+      results[category.slug] = {
+        status: 'Gemini/प्रकाशन त्रुटि', sourcesFound: sources.length,
+        reason: error.message.slice(0, 500), checkedAt: now.toISOString(),
+      };
       console.warn(`[generation-skip] ${category.slug}: ${error.message}`);
       if (/quota|rate.?limit|resource.?exhausted|billing|payment/i.test(error.message)) {
-        console.warn('[stop] API quota/paid-plan संकेत मिला; भुगतान सक्रिय किए बिना ऑटोमेशन रोक दिया गया।');
+        console.warn('[stop] API quota/paid-plan संकेत मिला; भुगतान सक्रिय किए बिना आज के लिए Gemini प्रयास रोक दिए गए।');
+        attemptsToday = MAX_AI_ATTEMPTS_PER_DAY;
         break;
       }
     }
   }
 
+  const finalPublishedCount = budget.publishedCount + created.length;
   state.publishedSourceUrls = [...sourceUrls].slice(-2000);
   state.sourceCursors = sourceCursors;
   state.publishedTitleKeys = [...titleKeys].slice(-2000);
-  // यदि आज कोई लेख नहीं बना, तो उसी दिन manual re-run की अनुमति रहेगी।
-  if (created.length > 0) state.lastRunDate = today;
-  state.lastPublishedAt = created.length ? now.toISOString() : state.lastPublishedAt;
-  state.categoryCursor = (start + Math.max(2, usedCategories.size + 1)) % categories.length;
+  state.lastRunDate = today; // kept for compatibility; same-day retries are now allowed within the shared daily budget.
+  if (created.length) state.lastPublishedAt = now.toISOString();
+  state.categoryCursor = ((Number.isInteger(state.categoryCursor) ? state.categoryCursor : 0) + 1) % CATEGORY_SOURCES.length;
+  state.dailyStats = {
+    date: today,
+    publishedCount: finalPublishedCount,
+    publishedCategories: [...publishedCategories],
+    aiAttempts: attemptsToday,
+    attemptedSourceUrls: [...dailyAttemptedSourceUrls].slice(-100),
+    results,
+    updatedAt: now.toISOString(),
+  };
   await fs.writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
 
-  console.log(`\nआज प्रकाशित किए गए लेख: ${created.length}/${MAX_POSTS_PER_DAY}`);
-  for (const item of created) console.log(`- ${item.title} [${item.category}] -> ${item.file}`);
-  if (created.length < MAX_POSTS_PER_DAY) console.log('गुणवत्ता/स्रोत उपलब्धता/Free quota के कारण लक्ष्य से कम लेख बने। यह जानबूझकर सुरक्षित व्यवहार है।');
+  for (const item of created) console.log(`[today-published] ${item.title} [${item.category}] -> ${item.file}`);
+  console.log(`आज इस रन में प्रकाशित किए गए लेख: ${created.length}; पूरे दिन का कुल: ${finalPublishedCount}/${MAX_POSTS_PER_DAY}`);
+  if (finalPublishedCount < MAX_POSTS_PER_DAY) {
+    console.log(`आज के बाकी scheduled retry में ${MAX_POSTS_PER_DAY - finalPublishedCount} पोस्ट का अवसर बचा है।`);
+  }
+  printDailyReport(results, CATEGORY_SOURCES, finalPublishedCount, attemptsToday);
 }
 
 main().catch((error) => {
