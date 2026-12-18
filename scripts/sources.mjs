@@ -8,7 +8,6 @@ export const CATEGORY_SOURCES = [
     slug: 'mobile-apps',
     title: 'मोबाइल ऐप्स',
     visual: 'apps',
-    priority: -1, // इस खाली कैटेगरी को बराबर स्थिति में पहले मौका दें।
     sources: [
       { publisher: 'Android Developers', indexUrl: 'https://developer.android.com/static/blog/atom.xml', type: 'feed', allowHosts: ['developer.android.com'] },
       { publisher: 'Apple Developer News', indexUrl: 'https://developer.apple.com/news/rss/', type: 'feed', allowHosts: ['developer.apple.com'] },
@@ -105,11 +104,12 @@ export const CATEGORY_SOURCES = [
   },
 ];
 
-// Free-tier सुरक्षा: एक category की जाँच में सीमित HTML publishers, और Gemini को अधिकतम 3 source articles।
+// Free-tier सुरक्षा: हर category में सीमित HTML/RSS publishers scan होते हैं और Gemini को अधिकतम 3 source articles मिलते हैं।
 export const MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY = 4;
 export const MAX_SOURCE_ARTICLES_PER_GEMINI = 3;
-export const SOURCE_ROTATION_STEP = 3;
+export const SOURCE_ROTATION_STEP = 2;
 
 export const MAX_POSTS_PER_DAY = 2;
-export const MAX_AI_ATTEMPTS_PER_DAY = 4;
+// हर article generation एक वास्तविक Gemini API request है; Free Tier budget दो requests/day पर hard-cap है.
+export const MAX_AI_ATTEMPTS_PER_DAY = MAX_POSTS_PER_DAY;
 export const MAX_CATEGORY_CHECKS_PER_DAY = CATEGORY_SOURCES.length;

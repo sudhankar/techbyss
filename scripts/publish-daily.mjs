@@ -5,7 +5,7 @@ import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_AI_ATTEMPTS_PER_DAY, SOURCE_RO
 import { discoverSourcesForCategory } from './lib/source-reader.mjs';
 import { generateArticle } from './lib/gemini.mjs';
 import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from './lib/validation.mjs';
-import { getDailyPublishingBudget, prioritizeCategoriesByPublicationAge } from './lib/publishing-rotation.mjs';
+import { getDailyPublishingBudget, getNextCategoryCursor, rotateCategories } from './lib/publishing-rotation.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 async function loadLocalEnv() {
@@ -27,6 +27,7 @@ await loadLocalEnv();
 const CONTENT_DIR = path.join(ROOT, 'src/content/articles');
 const STATE_FILE = path.join(ROOT, 'src/data/publishing-state.json');
 const apiKey = process.env.GEMINI_API_KEY;
+const MAX_SOURCE_SCAN_BUDGET_MS = 12 * 60 * 1000;
 const now = new Date();
 const today = indiaDate(now);
 
@@ -109,19 +110,10 @@ async function main() {
     return;
   }
 
-  // A category already checked earlier today moves behind categories not yet checked.
-  // This prevents an empty category (including Mobile Apps) from consuming every retry.
-  const categoryActivityHistory = { ...history.lastPublishedByCategory };
-  for (const [slug, result] of Object.entries(budget.results)) {
-    const checkedAt = Date.parse(result?.checkedAt || '');
-    const priorAt = Date.parse(categoryActivityHistory[slug] || '') || 0;
-    if (Number.isFinite(checkedAt) && checkedAt > priorAt) categoryActivityHistory[slug] = new Date(checkedAt).toISOString();
-  }
-  const categories = prioritizeCategoriesByPublicationAge(
-    CATEGORY_SOURCES,
-    categoryActivityHistory,
-    Number.isInteger(state.categoryCursor) ? state.categoryCursor : 0,
-  );
+  // Strict round-robin: the saved cursor always points to the next category to scan.
+  // It advances after the last category actually checked, not merely once per workflow run.
+  const startingCategoryCursor = Number.isInteger(state.categoryCursor) ? state.categoryCursor : 0;
+  const categories = rotateCategories(CATEGORY_SOURCES, startingCategoryCursor);
   const sourceCursors = state.sourceCursors && typeof state.sourceCursors === 'object' && !Array.isArray(state.sourceCursors)
     ? { ...state.sourceCursors }
     : {};
@@ -132,17 +124,44 @@ async function main() {
   const results = { ...budget.results };
   const created = [];
   let attemptsToday = budget.aiAttempts;
+  let lastCheckedCategory = null;
 
+  const persistProgress = async () => {
+    state.publishedSourceUrls = [...sourceUrls].slice(-2000);
+    state.sourceCursors = sourceCursors;
+    state.publishedTitleKeys = [...titleKeys].slice(-2000);
+    state.lastRunDate = today;
+    if (created.length) state.lastPublishedAt = now.toISOString();
+    state.categoryCursor = getNextCategoryCursor(CATEGORY_SOURCES, startingCategoryCursor, lastCheckedCategory);
+    state.dailyStats = {
+      date: today,
+      publishedCount: budget.publishedCount + created.length,
+      publishedCategories: [...publishedCategories],
+      aiAttempts: attemptsToday,
+      attemptedSourceUrls: [...dailyAttemptedSourceUrls].slice(-100),
+      results,
+      updatedAt: now.toISOString(),
+    };
+    await fs.writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
+  };
+
+  const scanStartedAt = Date.now();
   console.log(`[start] ${today}: आज पहले से ${budget.publishedCount} पोस्ट; ${budget.remainingPosts} पोस्ट और ${budget.remainingAttempts} Gemini प्रयास उपलब्ध।`);
-  console.log(`[rotation] सबसे पुरानी/खाली कैटेगरी पहले: ${categories.map((item) => item.slug).join(' → ')}`);
+  console.log(`[round-robin] इस रन का category क्रम: ${categories.map((item) => item.slug).join(' → ')}`);
 
   for (const category of categories) {
     if (created.length >= budget.remainingPosts || attemptsToday >= MAX_AI_ATTEMPTS_PER_DAY) break;
+    if (Date.now() - scanStartedAt >= MAX_SOURCE_SCAN_BUDGET_MS) {
+      console.log('[scan-limit] स्रोत जाँच का 12 मिनट का रन-बजट पूरा हुआ; अगली run saved category cursor से आगे बढ़ेगी।');
+      break;
+    }
+    lastCheckedCategory = category.slug;
     if (publishedCategories.has(category.slug)) {
       results[category.slug] = {
         ...(results[category.slug] || {}), status: 'आज इस कैटेगरी की पोस्ट पहले से प्रकाशित',
         sourcesFound: results[category.slug]?.sourcesFound || 0,
       };
+      await persistProgress();
       continue;
     }
 
@@ -162,6 +181,7 @@ async function main() {
         status: 'कोई योग्य नया स्रोत नहीं मिला', sourcesFound: 0, checkedAt: now.toISOString(),
       };
       console.log(`[skip] ${category.slug}: robots/tारीख/सामग्री/डुप्लीकेट जाँच में कोई उपयुक्त लेख नहीं मिला।`);
+      await persistProgress(); // persist category/source cursors after each completed scan, even when nothing is found.
       continue;
     }
 
@@ -171,6 +191,10 @@ async function main() {
       status: 'Gemini लेख तैयार कर रहा है', sourcesFound: sources.length,
       checkedAt: now.toISOString(), attempt: attemptsToday,
     };
+
+    // Write-ahead reservation: persist the request slot before contacting Gemini.
+    // The workflow's always-run commit step saves this state even if later build fails.
+    await persistProgress();
 
     try {
       const generated = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now }));
@@ -185,6 +209,7 @@ async function main() {
           reason: errors.join(' | ').slice(0, 500), checkedAt: now.toISOString(),
         };
         console.warn(`[reject] ${category.slug}: ${errors.join(' | ')}`);
+        await persistProgress();
         continue;
       }
 
@@ -195,6 +220,7 @@ async function main() {
           reason: 'Gemini ने कोई वैध स्रोत नहीं चुना।', checkedAt: now.toISOString(),
         };
         console.warn(`[reject] ${category.slug}: कोई वैध source नहीं चुना गया।`);
+        await persistProgress();
         continue;
       }
 
@@ -249,12 +275,14 @@ async function main() {
         file: path.relative(ROOT, destination), checkedAt: now.toISOString(),
       };
       console.log(`[published-file] ${record.title} (${category.slug})`);
+      await persistProgress();
     } catch (error) {
       results[category.slug] = {
         status: 'Gemini/प्रकाशन त्रुटि', sourcesFound: sources.length,
         reason: error.message.slice(0, 500), checkedAt: now.toISOString(),
       };
       console.warn(`[generation-skip] ${category.slug}: ${error.message}`);
+      await persistProgress();
       if (/quota|rate.?limit|resource.?exhausted|billing|payment/i.test(error.message)) {
         console.warn('[stop] API quota/paid-plan संकेत मिला; भुगतान सक्रिय किए बिना आज के लिए Gemini प्रयास रोक दिए गए।');
         attemptsToday = MAX_AI_ATTEMPTS_PER_DAY;
@@ -264,22 +292,9 @@ async function main() {
   }
 
   const finalPublishedCount = budget.publishedCount + created.length;
-  state.publishedSourceUrls = [...sourceUrls].slice(-2000);
-  state.sourceCursors = sourceCursors;
-  state.publishedTitleKeys = [...titleKeys].slice(-2000);
-  state.lastRunDate = today; // kept for compatibility; same-day retries are now allowed within the shared daily budget.
-  if (created.length) state.lastPublishedAt = now.toISOString();
-  state.categoryCursor = ((Number.isInteger(state.categoryCursor) ? state.categoryCursor : 0) + 1) % CATEGORY_SOURCES.length;
-  state.dailyStats = {
-    date: today,
-    publishedCount: finalPublishedCount,
-    publishedCategories: [...publishedCategories],
-    aiAttempts: attemptsToday,
-    attemptedSourceUrls: [...dailyAttemptedSourceUrls].slice(-100),
-    results,
-    updatedAt: now.toISOString(),
-  };
-  await fs.writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
+  // The cursor and daily budget are durable after every category check and API attempt.
+  // This final write also keeps lastRunDate/lastPublishedAt compatible with older state.
+  await persistProgress();
 
   for (const item of created) console.log(`[today-published] ${item.title} [${item.category}] -> ${item.file}`);
   console.log(`आज इस रन में प्रकाशित किए गए लेख: ${created.length}; पूरे दिन का कुल: ${finalPublishedCount}/${MAX_POSTS_PER_DAY}`);
