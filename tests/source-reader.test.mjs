@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { extractPublishedDate, stripHtml, rotateSourceList, parseFeedItems, discoverSourcesForCategory } from '../scripts/lib/source-reader.mjs';
-import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_AI_ATTEMPTS_PER_DAY, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, MAX_SOURCE_ARTICLES_PER_GEMINI, SOURCE_ROTATION_STEP } from '../scripts/sources.mjs';
+import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, MAX_SOURCE_ARTICLES_PER_GEMINI, SOURCE_ROTATION_STEP } from '../scripts/sources.mjs';
 
 // These tests avoid network access; the real publisher only fetches configured official HTML pages.
 test('HTML extraction strips scripts and style blocks', () => {
@@ -34,9 +34,11 @@ test('every category has enough publishers for rotation windows', () => {
   assert.equal(SOURCE_ROTATION_STEP, 3);
 });
 
-test('daily publishing and AI-attempt limits remain unchanged', () => {
+test('per-run and daily publishing budgets preserve the two-post free-tier target', () => {
   assert.equal(MAX_POSTS_PER_DAY, 2);
-  assert.equal(MAX_AI_ATTEMPTS_PER_DAY, 4);
+  assert.equal(MAX_POSTS_PER_RUN, 1);
+  assert.equal(MAX_AI_ATTEMPTS_PER_RUN, 3);
+  assert.equal(MAX_AI_ATTEMPTS_PER_DAY, 9);
 });
 
 test('source discovery rotates publishers and takes at most one article from each publisher', async () => {
