@@ -3,6 +3,32 @@ function normalizedCursor(length, cursor) {
   return Number.isInteger(cursor) ? ((cursor % length) + length) % length : 0;
 }
 
+/**
+ * Keep compatibility with the project's existing publisher-age ordering.
+ * Categories with no publication history come first; ties follow the saved cursor.
+ */
+export function prioritizeCategoriesByPublicationAge(categories = [], lastPublishedByCategory = {}, cursor = 0) {
+  if (!Array.isArray(categories) || categories.length === 0) return [];
+  const safeCursor = Number.isInteger(cursor)
+    ? ((cursor % categories.length) + categories.length) % categories.length
+    : 0;
+  const tieOrder = new Map(
+    categories.map((category, index) => [
+      category.slug,
+      (index - safeCursor + categories.length) % categories.length,
+    ]),
+  );
+
+  return [...categories].sort((a, b) => {
+    const dateA = Date.parse(lastPublishedByCategory[a.slug] || '') || 0;
+    const dateB = Date.parse(lastPublishedByCategory[b.slug] || '') || 0;
+    if (dateA !== dateB) return dateA - dateB;
+    const priorityDifference = (Number(a.priority) || 0) - (Number(b.priority) || 0);
+    if (priorityDifference) return priorityDifference;
+    return (tieOrder.get(a.slug) ?? 0) - (tieOrder.get(b.slug) ?? 0);
+  });
+}
+
 export function rotateCategories(categories = [], cursor = 0) {
   if (!Array.isArray(categories) || categories.length === 0) return [];
   const start = normalizedCursor(categories.length, cursor);
@@ -33,7 +59,7 @@ export function getDailyPublishingBudget({
   dailyStats,
   publishedToday = [],
   maxPosts = 2,
-  maxAttempts = 2,
+  maxAttempts = 4,
 }) {
   const sameDayStats = dailyStats?.date === today ? dailyStats : {};
   const publishedCount = Math.max(

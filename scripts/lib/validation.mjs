@@ -98,7 +98,7 @@ export function validateGeneratedArticle(article, { category, sources, published
   if (typeof article.description !== 'string' || article.description.trim().length < 60 || article.description.length > 220) errors.push('विवरण की लंबाई सही नहीं है।');
   if (typeof article.intro !== 'string' || article.intro.trim().length < 300) errors.push('परिचय पर्याप्त विस्तृत नहीं है।');
   if (!Array.isArray(article.keyPoints) || article.keyPoints.length < 4) errors.push('कम-से-कम 4 मुख्य बिंदु जरूरी हैं।');
-  if (!Array.isArray(article.sections) || article.sections.length < 4) errors.push('कम-से-कम 4 मुख्य सेक्शन जरूरी हैं।');
+  if (!Array.isArray(article.sections) || article.sections.length < 5) errors.push('कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।');
   else {
     const weakSection = article.sections.find((section) => !section.heading || !Array.isArray(section.paragraphs) || section.paragraphs.length < 2 || section.paragraphs.some((p) => typeof p !== 'string' || p.trim().length < 100));
     if (weakSection) errors.push('हर सेक्शन में कम-से-कम दो उपयोगी पैराग्राफ होने चाहिए।');
