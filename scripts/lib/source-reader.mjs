@@ -1,10 +1,10 @@
 import { MAX_SOURCE_ARTICLES_PER_GEMINI, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY } from '../sources.mjs';
 const USER_AGENT = 'TechBySSBot (+https://techbyss.pages.dev/editorial-policy/)';
 const BOT_NAME = 'TechBySSBot';
-const FETCH_TIMEOUT_MS = 12_000;
+const FETCH_TIMEOUT_MS = 8_000;
 const MAX_INDEX_HTML = 1_500_000;
 const MAX_ARTICLE_HTML = 1_800_000;
-const MAX_CANDIDATES_PER_INDEX = 10;
+const MAX_CANDIDATES_PER_INDEX = 6;
 
 export function decodeHtml(input = '') {
   return input
