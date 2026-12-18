@@ -1,12 +1,13 @@
-
 name: TechBySS Daily Publisher
 
 on:
   schedule:
-    # India Standard Time: 09:07 and 19:07. Both runs share one daily budget.
+    # India Standard Time: three independent opportunities; each run can publish at most one post.
     - cron: '7 9 * * *'
       timezone: 'Asia/Kolkata'
-    - cron: '7 19 * * *'
+    - cron: '7 15 * * *'
+      timezone: 'Asia/Kolkata'
+    - cron: '7 21 * * *'
       timezone: 'Asia/Kolkata'
   workflow_dispatch:
 
@@ -36,18 +37,17 @@ jobs:
       - name: Install packages
         run: npm install
 
-      - name: Generate articles within the shared daily budget
+      - name: Generate one article within the shared daily budget
         id: publisher
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
         run: npm run publish:daily
 
       - name: Validate website build
         run: npm run build
 
-      # The publisher reserves a Gemini attempt in publishing-state.json before
-      # calling the API. Persist that reservation even if generation or the build fails.
+      # Save publisher state even if generation or the site build fails.
       - name: Commit new articles and publishing state
         if: ${{ always() && steps.checkout.outcome == 'success' }}
         run: |
