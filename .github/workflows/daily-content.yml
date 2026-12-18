@@ -3,9 +3,11 @@ name: TechBySS Daily Publisher
 
 on:
   schedule:
-  - cron: '47 3 * * *'
-  - cron: '47 6 * * *'
-  - cron: '47 9 * * *'
+    # India Standard Time: 09:07 and 19:07. Both runs share one daily budget.
+    - cron: '7 9 * * *'
+      timezone: 'Asia/Kolkata'
+    - cron: '7 19 * * *'
+      timezone: 'Asia/Kolkata'
   workflow_dispatch:
 
 permissions:
@@ -21,6 +23,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Repository checkout
+        id: checkout
         uses: actions/checkout@v4
         with:
           persist-credentials: true
@@ -34,15 +37,19 @@ jobs:
         run: npm install
 
       - name: Generate articles within the shared daily budget
+        id: publisher
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.5-flash-lite
+          GEMINI_MODEL: gemini-3.8-flash
         run: npm run publish:daily
 
       - name: Validate website build
         run: npm run build
 
+      # The publisher reserves a Gemini attempt in publishing-state.json before
+      # calling the API. Persist that reservation even if generation or the build fails.
       - name: Commit new articles and publishing state
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
