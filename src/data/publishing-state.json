@@ -38,7 +38,7 @@
   ],
   "lastPublishedAt": "2026-12-17T04:57:59.782Z",
   "lastRunDate": "2026-12-18",
-  "categoryCursor": 5,
+  "categoryCursor": 6,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -46,22 +46,16 @@
     "pc-tips": 2,
     "technology": 1,
     "cyber-security": 0,
-    "mobile-apps": 3
+    "mobile-apps": 3,
+    "gadgets": 3
   },
   "dailyStats": {
     "date": "2026-12-18",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 4,
-    "attemptedSourceUrls": [
-      "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
-      "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped",
-      "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda",
-      "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
-      "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
-      "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups"
-    ],
+    "aiAttempts": 7,
+    "attemptedSourceUrls": [],
+    "quotaBlocked": false,
     "results": {
       "mobile-apps": {
         "status": "Gemini/प्रकाशन त्रुटि",
@@ -91,8 +85,15 @@
         "sourcesFound": 3,
         "reason": "Gemini API network/timeout error: The operation was aborted due to timeout",
         "checkedAt": "2026-12-18T05:44:29.577Z"
+      },
+      "gadgets": {
+        "status": "Gemini/प्रकाशन त्रुटि",
+        "sourcesFound": 1,
+        "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+        "checkedAt": "2026-12-18T15:55:57.041Z",
+        "attempt": 7
       }
     },
-    "updatedAt": "2026-12-18T05:44:29.577Z"
+    "updatedAt": "2026-12-18T15:57:24.881Z"
   }
 }
