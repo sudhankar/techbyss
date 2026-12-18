@@ -37,8 +37,8 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक"
   ],
   "lastPublishedAt": "2026-12-17T04:57:59.782Z",
-  "lastRunDate": "2026-12-18",
-  "categoryCursor": 6,
+  "lastRunDate": "2026-12-19",
+  "categoryCursor": 7,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -46,54 +46,33 @@
     "pc-tips": 2,
     "technology": 1,
     "cyber-security": 0,
-    "mobile-apps": 3,
-    "gadgets": 3
+    "mobile-apps": 0,
+    "gadgets": 1
   },
   "dailyStats": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 7,
-    "attemptedSourceUrls": [],
+    "aiAttempts": 3,
+    "attemptedSourceUrls": [
+      "https://signal.org/blog/protecting-your-privacy"
+    ],
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
-        "status": "Gemini/प्रकाशन त्रुटि",
-        "sourcesFound": 2,
-        "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-18T05:44:29.577Z"
-      },
-      "mobile-tips": {
-        "status": "कोई योग्य नया स्रोत नहीं मिला",
-        "sourcesFound": 0,
-        "checkedAt": "2026-12-18T05:44:29.577Z"
-      },
-      "pc-tips": {
-        "status": "Gemini/प्रकाशन त्रुटि",
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
         "sourcesFound": 1,
-        "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-18T05:44:29.577Z"
-      },
-      "technology": {
-        "status": "Gemini/प्रकाशन त्रुटि",
-        "sourcesFound": 1,
-        "reason": "Gemini API network/timeout error: The operation was aborted due to timeout",
-        "checkedAt": "2026-12-18T05:44:29.577Z"
-      },
-      "cyber-security": {
-        "status": "Gemini/प्रकाशन त्रुटि",
-        "sourcesFound": 3,
-        "reason": "Gemini API network/timeout error: The operation was aborted due to timeout",
-        "checkedAt": "2026-12-18T05:44:29.577Z"
+        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
+        "checkedAt": "2026-12-18T20:00:07.758Z"
       },
       "gadgets": {
         "status": "Gemini/प्रकाशन त्रुटि",
         "sourcesFound": 1,
         "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-18T15:55:57.041Z",
-        "attempt": 7
+        "checkedAt": "2026-12-18T20:00:07.758Z",
+        "attempt": 3
       }
     },
-    "updatedAt": "2026-12-18T15:57:24.881Z"
+    "updatedAt": "2026-12-18T20:01:13.051Z"
   }
 }
