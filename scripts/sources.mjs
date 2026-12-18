@@ -110,6 +110,8 @@ export const MAX_SOURCE_ARTICLES_PER_GEMINI = 3;
 export const SOURCE_ROTATION_STEP = 3;
 
 export const MAX_POSTS_PER_DAY = 2;
-// एक दिन में अधिकतम 4 Gemini प्रयास; प्रकाशित लेखों की अलग hard limit 2 है.
-export const MAX_AI_ATTEMPTS_PER_DAY = 4;
+// हर scheduled run में अधिकतम 1 लेख और 3 API प्रयास; तीन daily slots मिलकर 9 प्रयास तक दे सकते हैं।
+export const MAX_POSTS_PER_RUN = 1;
+export const MAX_AI_ATTEMPTS_PER_RUN = 3;
+export const MAX_AI_ATTEMPTS_PER_DAY = 9;
 export const MAX_CATEGORY_CHECKS_PER_DAY = CATEGORY_SOURCES.length;

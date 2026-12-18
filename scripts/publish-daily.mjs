@@ -1,11 +1,11 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_AI_ATTEMPTS_PER_DAY, SOURCE_ROTATION_STEP } from './sources.mjs';
+import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_AI_ATTEMPTS_PER_RUN, SOURCE_ROTATION_STEP } from './sources.mjs';
 import { discoverSourcesForCategory } from './lib/source-reader.mjs';
 import { generateArticle } from './lib/gemini.mjs';
 import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from './lib/validation.mjs';
-import { getDailyPublishingBudget, getNextCategoryCursor, rotateCategories } from './lib/publishing-rotation.mjs';
+import { getDailyPublishingBudget, getNextCategoryCursor, getNextPacificMidnight, prioritizeCategoriesByPublicationAge } from './lib/publishing-rotation.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 async function loadLocalEnv() {
@@ -86,6 +86,8 @@ function printDailyReport(results, categories, publishedCount, attempts) {
   console.log('=====================================================\n');
 }
 
+const sleep = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
+
 async function main() {
   const state = await readState();
   if (!apiKey || apiKey.length < 10) throw new Error('GEMINI_API_KEY नहीं मिली। README में दिए GitHub Secret सेटअप की जाँच करें।');
@@ -97,10 +99,16 @@ async function main() {
     publishedToday: history.publishedToday,
     maxPosts: MAX_POSTS_PER_DAY,
     maxAttempts: MAX_AI_ATTEMPTS_PER_DAY,
+    now,
   });
 
   if (budget.remainingPosts === 0) {
     console.log(`[skip] ${today}: आज की ${MAX_POSTS_PER_DAY} पोस्ट की सीमा पूरी हो चुकी है।`);
+    printDailyReport(budget.results, CATEGORY_SOURCES, budget.publishedCount, budget.aiAttempts);
+    return;
+  }
+  if (budget.quotaBlocked) {
+    console.log(`[skip] ${today}: Gemini API quota/access रोक अभी लागू है; अगली Pacific-midnight quota reset तक paid billing सक्रिय नहीं की जाएगी।`);
     printDailyReport(budget.results, CATEGORY_SOURCES, budget.publishedCount, budget.aiAttempts);
     return;
   }
@@ -110,10 +118,15 @@ async function main() {
     return;
   }
 
-  // Strict round-robin: the saved cursor always points to the next category to scan.
-  // It advances after the last category actually checked, not merely once per workflow run.
+  const maxPostsThisRun = Math.min(MAX_POSTS_PER_RUN, budget.remainingPosts);
+  const maxAttemptsThisRun = Math.min(MAX_AI_ATTEMPTS_PER_RUN, budget.remainingAttempts);
   const startingCategoryCursor = Number.isInteger(state.categoryCursor) ? state.categoryCursor : 0;
-  const categories = rotateCategories(CATEGORY_SOURCES, startingCategoryCursor);
+  // पहले कभी पोस्ट न हुई और सबसे पुरानी category पहले आएगी; बराबरी पर saved cursor क्रम तय करेगा।
+  const categories = prioritizeCategoriesByPublicationAge(
+    CATEGORY_SOURCES,
+    history.lastPublishedByCategory,
+    startingCategoryCursor,
+  );
   const sourceCursors = state.sourceCursors && typeof state.sourceCursors === 'object' && !Array.isArray(state.sourceCursors)
     ? { ...state.sourceCursors }
     : {};
@@ -124,7 +137,11 @@ async function main() {
   const results = { ...budget.results };
   const created = [];
   let attemptsToday = budget.aiAttempts;
+  let attemptsThisRun = 0;
   let lastCheckedCategory = null;
+  let quotaBlocked = false;
+  let quotaBlockReason = '';
+  let quotaBlockResetAt = null;
 
   const persistProgress = async () => {
     state.publishedSourceUrls = [...sourceUrls].slice(-2000);
@@ -139,26 +156,32 @@ async function main() {
       publishedCategories: [...publishedCategories],
       aiAttempts: attemptsToday,
       attemptedSourceUrls: [...dailyAttemptedSourceUrls].slice(-100),
+      quotaBlocked,
+      ...(quotaBlockReason ? { quotaBlockReason: quotaBlockReason.slice(0, 300) } : {}),
+      ...(quotaBlockResetAt ? { quotaBlockResetAt } : {}),
       results,
-      updatedAt: now.toISOString(),
+      updatedAt: new Date().toISOString(),
     };
     await fs.writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
   };
 
   const scanStartedAt = Date.now();
-  console.log(`[start] ${today}: आज पहले से ${budget.publishedCount} पोस्ट; ${budget.remainingPosts} पोस्ट और ${budget.remainingAttempts} Gemini प्रयास उपलब्ध।`);
-  console.log(`[round-robin] इस रन का category क्रम: ${categories.map((item) => item.slug).join(' → ')}`);
+  console.log(`[start] ${today}: पहले से ${budget.publishedCount} पोस्ट; आज ${budget.remainingPosts} पोस्ट और ${budget.remainingAttempts} Gemini प्रयास शेष।`);
+  console.log(`[run-budget] इस run में अधिकतम ${maxPostsThisRun} पोस्ट और ${maxAttemptsThisRun} Gemini प्रयास; कुल दैनिक सीमा ${MAX_POSTS_PER_DAY} पोस्ट/${MAX_AI_ATTEMPTS_PER_DAY} प्रयास।`);
+  console.log(`[category-priority] क्रम: ${categories.map((item) => item.slug).join(' → ')}`);
 
   for (const category of categories) {
-    if (created.length >= budget.remainingPosts || attemptsToday >= MAX_AI_ATTEMPTS_PER_DAY) break;
+    if (created.length >= maxPostsThisRun || attemptsThisRun >= maxAttemptsThisRun || attemptsToday >= MAX_AI_ATTEMPTS_PER_DAY) break;
     if (Date.now() - scanStartedAt >= MAX_SOURCE_SCAN_BUDGET_MS) {
-      console.log('[scan-limit] स्रोत जाँच का 12 मिनट का रन-बजट पूरा हुआ; अगली run saved category cursor से आगे बढ़ेगी।');
+      console.log('[scan-limit] स्रोत जाँच का 12 मिनट का run-budget पूरा हुआ; अगली scheduled run saved cursor से आगे बढ़ेगी।');
       break;
     }
+
     lastCheckedCategory = category.slug;
     if (publishedCategories.has(category.slug)) {
       results[category.slug] = {
-        ...(results[category.slug] || {}), status: 'आज इस कैटेगरी की पोस्ट पहले से प्रकाशित',
+        ...(results[category.slug] || {}),
+        status: 'आज इस कैटेगरी की पोस्ट पहले से प्रकाशित',
         sourcesFound: results[category.slug]?.sourcesFound || 0,
       };
       await persistProgress();
@@ -178,52 +201,123 @@ async function main() {
 
     if (!sources.length) {
       results[category.slug] = {
-        status: 'कोई योग्य नया स्रोत नहीं मिला', sourcesFound: 0, checkedAt: now.toISOString(),
+        status: 'कोई योग्य नया स्रोत नहीं मिला',
+        sourcesFound: 0,
+        checkedAt: now.toISOString(),
       };
-      console.log(`[skip] ${category.slug}: robots/tारीख/सामग्री/डुप्लीकेट जाँच में कोई उपयुक्त लेख नहीं मिला।`);
-      await persistProgress(); // persist category/source cursors after each completed scan, even when nothing is found.
+      console.log(`[skip] ${category.slug}: robots.txt/तारीख/सामग्री/डुप्लीकेट जाँच में कोई उपयुक्त लेख नहीं मिला।`);
+      await persistProgress();
       continue;
     }
 
-    attemptsToday += 1;
-    for (const source of sources) dailyAttemptedSourceUrls.add(source.url);
-    results[category.slug] = {
-      status: 'Gemini लेख तैयार कर रहा है', sourcesFound: sources.length,
-      checkedAt: now.toISOString(), attempt: attemptsToday,
-    };
+    let generated = null;
+    let generationFailed = false;
+    while (!generated && attemptsThisRun < maxAttemptsThisRun && attemptsToday < MAX_AI_ATTEMPTS_PER_DAY) {
+      attemptsToday += 1;
+      attemptsThisRun += 1;
+      results[category.slug] = {
+        status: 'Gemini लेख तैयार कर रहा है',
+        sourcesFound: sources.length,
+        checkedAt: now.toISOString(),
+        attempt: attemptsToday,
+        runAttempt: attemptsThisRun,
+      };
 
-    // Write-ahead reservation: persist the request slot before contacting Gemini.
-    // The workflow's always-run commit step saves this state even if later build fails.
-    await persistProgress();
+      // API request भेजने से पहले reservation persist करें; हर HTTP attempt daily budget में गिना जाएगा।
+      await persistProgress();
+      try {
+        generated = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now }));
+        // 200 response मिलने पर स्रोत इस दिन दोबारा किसी दूसरी category में reuse नहीं होंगे।
+        for (const source of sources) dailyAttemptedSourceUrls.add(source.url);
+      } catch (error) {
+        if (error.sourceConsumed) {
+          for (const source of sources) dailyAttemptedSourceUrls.add(source.url);
+        }
+
+        if (error.quotaBlocked) {
+          quotaBlocked = true;
+          quotaBlockReason = error.message;
+          quotaBlockResetAt = getNextPacificMidnight(new Date()).toISOString();
+          results[category.slug] = {
+            status: 'Gemini Free Tier quota/access रोक',
+            sourcesFound: sources.length,
+            reason: error.message.slice(0, 500),
+            checkedAt: now.toISOString(),
+          };
+          console.warn(`[quota-stop] ${category.slug}: ${error.message}; अगला quota reset ${quotaBlockResetAt} (Pacific midnight) पर है।`);
+          await persistProgress();
+          generationFailed = true;
+          break;
+        }
+
+        if (error.retryable && attemptsThisRun < maxAttemptsThisRun && attemptsToday < MAX_AI_ATTEMPTS_PER_DAY) {
+          const delay = attemptsThisRun === 1 ? 15_000 : 45_000;
+          results[category.slug] = {
+            status: 'Gemini की अस्थायी समस्या; इसी स्रोत पर retry होगा',
+            sourcesFound: sources.length,
+            reason: error.message.slice(0, 400),
+            checkedAt: now.toISOString(),
+            attempt: attemptsToday,
+            retryInSeconds: delay / 1000,
+          };
+          console.warn(`[retry] ${category.slug}: ${error.message}; ${delay / 1000}s बाद फिर प्रयास होगा।`);
+          await persistProgress();
+          await sleep(delay);
+          continue;
+        }
+
+        results[category.slug] = {
+          status: 'Gemini/प्रकाशन त्रुटि',
+          sourcesFound: sources.length,
+          reason: error.message.slice(0, 500),
+          checkedAt: now.toISOString(),
+          attempt: attemptsToday,
+        };
+        console.warn(`[generation-skip] ${category.slug}: ${error.message}`);
+        await persistProgress();
+        generationFailed = true;
+        break;
+      }
+    }
+
+    if (quotaBlocked) break;
+    if (!generated) {
+      // इस category के सभी नियंत्रित प्रयास विफल हुए; अगली scheduled run फिर मौका पाएगी।
+      if (generationFailed && attemptsThisRun >= maxAttemptsThisRun) break;
+      continue;
+    }
+
+    const errors = validateGeneratedArticle(generated, {
+      category,
+      sources,
+      publishedTitleKeys: [...titleKeys],
+    });
+    if (errors.length) {
+      results[category.slug] = {
+        status: 'गुणवत्ता जाँच में अस्वीकृत',
+        sourcesFound: sources.length,
+        reason: errors.join(' | ').slice(0, 500),
+        checkedAt: now.toISOString(),
+      };
+      console.warn(`[reject] ${category.slug}: ${errors.join(' | ')}`);
+      await persistProgress();
+      continue;
+    }
+
+    const selectedSources = [...new Set(generated.sourceIndexes)].map((index) => sources[index - 1]).filter(Boolean);
+    if (!selectedSources.length) {
+      results[category.slug] = {
+        status: 'स्रोत संदर्भ अमान्य',
+        sourcesFound: sources.length,
+        reason: 'Gemini ने कोई वैध स्रोत नहीं चुना।',
+        checkedAt: now.toISOString(),
+      };
+      console.warn(`[reject] ${category.slug}: कोई वैध source नहीं चुना गया।`);
+      await persistProgress();
+      continue;
+    }
 
     try {
-      const generated = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now }));
-      const errors = validateGeneratedArticle(generated, {
-        category,
-        sources,
-        publishedTitleKeys: [...titleKeys],
-      });
-      if (errors.length) {
-        results[category.slug] = {
-          status: 'गुणवत्ता जाँच में अस्वीकृत', sourcesFound: sources.length,
-          reason: errors.join(' | ').slice(0, 500), checkedAt: now.toISOString(),
-        };
-        console.warn(`[reject] ${category.slug}: ${errors.join(' | ')}`);
-        await persistProgress();
-        continue;
-      }
-
-      const selectedSources = [...new Set(generated.sourceIndexes)].map((index) => sources[index - 1]).filter(Boolean);
-      if (!selectedSources.length) {
-        results[category.slug] = {
-          status: 'स्रोत संदर्भ अमान्य', sourcesFound: sources.length,
-          reason: 'Gemini ने कोई वैध स्रोत नहीं चुना।', checkedAt: now.toISOString(),
-        };
-        console.warn(`[reject] ${category.slug}: कोई वैध source नहीं चुना गया।`);
-        await persistProgress();
-        continue;
-      }
-
       const slug = makeSlug(generated.slug);
       const directory = path.join(CONTENT_DIR, category.slug);
       await fs.mkdir(directory, { recursive: true });
@@ -271,35 +365,33 @@ async function main() {
       titleKeys.add(normalizeTitle(record.title));
       for (const source of selectedSources) sourceUrls.add(source.url);
       results[category.slug] = {
-        status: 'प्रकाशित', sourcesFound: sources.length, title: record.title,
-        file: path.relative(ROOT, destination), checkedAt: now.toISOString(),
+        status: 'प्रकाशित',
+        sourcesFound: sources.length,
+        title: record.title,
+        file: path.relative(ROOT, destination),
+        checkedAt: now.toISOString(),
       };
       console.log(`[published-file] ${record.title} (${category.slug})`);
       await persistProgress();
     } catch (error) {
       results[category.slug] = {
-        status: 'Gemini/प्रकाशन त्रुटि', sourcesFound: sources.length,
-        reason: error.message.slice(0, 500), checkedAt: now.toISOString(),
+        status: 'लेख फ़ाइल/प्रकाशन त्रुटि',
+        sourcesFound: sources.length,
+        reason: error.message.slice(0, 500),
+        checkedAt: now.toISOString(),
       };
-      console.warn(`[generation-skip] ${category.slug}: ${error.message}`);
+      console.warn(`[publish-error] ${category.slug}: ${error.message}`);
       await persistProgress();
-      if (/quota|rate.?limit|resource.?exhausted|billing|payment/i.test(error.message)) {
-        console.warn('[stop] API quota/paid-plan संकेत मिला; भुगतान सक्रिय किए बिना आज के लिए Gemini प्रयास रोक दिए गए।');
-        attemptsToday = MAX_AI_ATTEMPTS_PER_DAY;
-        break;
-      }
     }
   }
 
   const finalPublishedCount = budget.publishedCount + created.length;
-  // The cursor and daily budget are durable after every category check and API attempt.
-  // This final write also keeps lastRunDate/lastPublishedAt compatible with older state.
   await persistProgress();
 
   for (const item of created) console.log(`[today-published] ${item.title} [${item.category}] -> ${item.file}`);
-  console.log(`आज इस रन में प्रकाशित किए गए लेख: ${created.length}; पूरे दिन का कुल: ${finalPublishedCount}/${MAX_POSTS_PER_DAY}`);
-  if (finalPublishedCount < MAX_POSTS_PER_DAY) {
-    console.log(`आज के बाकी scheduled retry में ${MAX_POSTS_PER_DAY - finalPublishedCount} पोस्ट का अवसर बचा है।`);
+  console.log(`आज इस run में प्रकाशित लेख: ${created.length}/${maxPostsThisRun}; पूरे दिन का कुल: ${finalPublishedCount}/${MAX_POSTS_PER_DAY}`);
+  if (finalPublishedCount < MAX_POSTS_PER_DAY && !quotaBlocked) {
+    console.log(`अगली scheduled run में ${MAX_POSTS_PER_DAY - finalPublishedCount} पोस्ट तक का अवसर बचा है।`);
   }
   printDailyReport(results, CATEGORY_SOURCES, finalPublishedCount, attemptsToday);
 }
