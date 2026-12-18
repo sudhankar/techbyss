@@ -107,9 +107,9 @@ export const CATEGORY_SOURCES = [
 // Free-tier सुरक्षा: हर category में सीमित HTML/RSS publishers scan होते हैं और Gemini को अधिकतम 3 source articles मिलते हैं।
 export const MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY = 4;
 export const MAX_SOURCE_ARTICLES_PER_GEMINI = 3;
-export const SOURCE_ROTATION_STEP = 2;
+export const SOURCE_ROTATION_STEP = 3;
 
 export const MAX_POSTS_PER_DAY = 2;
-// हर article generation एक वास्तविक Gemini API request है; Free Tier budget दो requests/day पर hard-cap है.
-export const MAX_AI_ATTEMPTS_PER_DAY = MAX_POSTS_PER_DAY;
+// एक दिन में अधिकतम 4 Gemini प्रयास; प्रकाशित लेखों की अलग hard limit 2 है.
+export const MAX_AI_ATTEMPTS_PER_DAY = 4;
 export const MAX_CATEGORY_CHECKS_PER_DAY = CATEGORY_SOURCES.length;
