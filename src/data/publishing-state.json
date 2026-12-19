@@ -38,43 +38,63 @@
   ],
   "lastPublishedAt": "2026-12-17T04:57:59.782Z",
   "lastRunDate": "2026-12-19",
-  "categoryCursor": 6,
+  "categoryCursor": 5,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
-    "mobile-tips": 1,
-    "pc-tips": 2,
+    "mobile-tips": 4,
+    "pc-tips": 1,
     "technology": 1,
-    "cyber-security": 0,
-    "mobile-apps": 3,
-    "gadgets": 4
+    "cyber-security": 3,
+    "mobile-apps": 0,
+    "gadgets": 2
   },
   "dailyStats": {
     "date": "2026-12-19",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 6,
+    "aiAttempts": 9,
     "attemptedSourceUrls": [
       "https://signal.org/blog/protecting-your-privacy",
       "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
       "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped",
-      "https://www.notebookcheck.net/8BitDo-teases-new-controller-with-a-changeable-ABXY-layout-ahead-of-CES-2027.1483034.0.html"
+      "https://www.notebookcheck.net/8BitDo-teases-new-controller-with-a-changeable-ABXY-layout-ahead-of-CES-2027.1483034.0.html",
+      "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda",
+      "https://blog.mozilla.org/en/mozilla/leadership/anil-dash-maelle-gavet-thunderbird",
+      "https://blog.cloudflare.com/quad9-withdrawal-from-france",
+      "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation"
     ],
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
-        "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 2,
-        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
-        "checkedAt": "2026-12-19T09:35:58.009Z"
+        "status": "कोई योग्य नया स्रोत नहीं मिला",
+        "sourcesFound": 0,
+        "checkedAt": "2026-12-19T14:23:51.975Z"
       },
       "gadgets": {
+        "status": "कोई योग्य नया स्रोत नहीं मिला",
+        "sourcesFound": 0,
+        "checkedAt": "2026-12-19T14:23:51.975Z"
+      },
+      "mobile-tips": {
         "status": "गुणवत्ता जाँच में अस्वीकृत",
         "sourcesFound": 1,
         "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
-        "checkedAt": "2026-12-19T09:35:58.009Z"
+        "checkedAt": "2026-12-19T14:23:51.975Z"
+      },
+      "pc-tips": {
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
+        "sourcesFound": 1,
+        "reason": "दिए गए स्रोत Mozilla Thunderbird के बोर्ड में Anil Dash और Maëlle Gavet के शामिल होने की कॉर्पोरेट घोषणा से संबंधित हैं। यह टेक बाय एसएस की श्रेणी 'PC टिप्स और ट्रिक्स' (troubleshooting, settings, accessibility, security, productivity) के दायरे में फिट नहीं बैठता है, इसलिए इसे इस श्रेणी के तहत प्रकाशित नहीं किया जा सकता। | शीर्षक की लंबाई सही नहीं है। | विवरण की लंबाई सही नहीं है। | परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य बिंदु जरूरी हैं। | कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-क",
+        "checkedAt": "2026-12-19T14:23:51.975Z"
+      },
+      "cyber-security": {
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
+        "sourcesFound": 2,
+        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।",
+        "checkedAt": "2026-12-19T14:23:51.975Z"
       }
     },
-    "updatedAt": "2026-12-19T09:38:42.180Z"
+    "updatedAt": "2026-12-19T14:24:21.046Z"
   }
 }
