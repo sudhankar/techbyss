@@ -54,7 +54,7 @@ export async function generateArticle({ apiKey, category, sources, now }) {
 - पूरा लेख TechBySS पर पढ़ने योग्य हो। पाठक को मूल स्रोत पढ़ने के लिए मजबूर न करें; URLs केवल references के लिए हैं।
 
 ## संरचना
-- विषय के अनुसार 4 से 6 अलग sections रखें। हर section में कम-से-कम 2 ठोस paragraphs हों; सिर्फ शब्द बढ़ाने के लिए section न जोड़ें।
+- विषय के अनुसार 5 से 6 अलग sections रखें। हर section में कम-से-कम 2 ठोस paragraphs हों; सिर्फ शब्द बढ़ाने के लिए section न जोड़ें।
 - intro लगभग 80–120 शब्दों का हो और सीधे बताए कि पाठक को यह विषय क्यों जानना चाहिए।
 - 4–6 key points दें, जो लेख के वास्तविक निष्कर्ष हों—सामान्य slogans नहीं।
 - किसी प्रक्रिया, setting, installation या troubleshooting की बात हो तभी 3–7 छोटे और सही steps दें; अन्यथा steps खाली array रखें।
