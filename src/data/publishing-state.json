@@ -21,7 +21,8 @@
     "https://openai.com/index/enterprise-ai-in-2027",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
     "https://blog.cloudflare.com/radar-2026-year-in-review",
-    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026"
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+    "https://www.notebookcheck.net/Lenovo-Legion-Pro-5i-2026-with-RTX-5070-12-GB-24-GB-DDR5-RAM-gets-510-discount-for-limited-time.1483509.0.html"
   ],
   "publishedTitleKeys": [
     "व ड ज 11 म एस स ब ल ट और स रक ष क नए फ चर स एक स प र ण म र गदर श क",
@@ -34,11 +35,12 @@
     "प र ग र म बल फ ल प र ट क शन और ड ज टल स व ओ क नई द श",
     "cloudflare zaraz म क स ट अव यर र यल य जर म न टर ग क श र आत",
     "ए टरप र इज एआई और भव ष य क तकन क वर ष 2027 क ओर बढ त कदम",
-    "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक"
+    "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
+    "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-17T04:57:59.782Z",
-  "lastRunDate": "2026-12-19",
-  "categoryCursor": 5,
+  "lastPublishedAt": "2026-12-19T19:16:53.231Z",
+  "lastRunDate": "2026-12-20",
+  "categoryCursor": 6,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -47,54 +49,28 @@
     "technology": 1,
     "cyber-security": 3,
     "mobile-apps": 0,
-    "gadgets": 2
+    "gadgets": 0
   },
   "dailyStats": {
-    "date": "2026-12-19",
-    "publishedCount": 0,
-    "publishedCategories": [],
-    "aiAttempts": 9,
+    "date": "2026-12-20",
+    "publishedCount": 1,
+    "publishedCategories": [
+      "gadgets"
+    ],
+    "aiAttempts": 2,
     "attemptedSourceUrls": [
-      "https://signal.org/blog/protecting-your-privacy",
-      "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
-      "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped",
-      "https://www.notebookcheck.net/8BitDo-teases-new-controller-with-a-changeable-ABXY-layout-ahead-of-CES-2027.1483034.0.html",
-      "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda",
-      "https://blog.mozilla.org/en/mozilla/leadership/anil-dash-maelle-gavet-thunderbird",
-      "https://blog.cloudflare.com/quad9-withdrawal-from-france",
-      "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation"
+      "https://www.notebookcheck.net/Lenovo-Legion-Pro-5i-2026-with-RTX-5070-12-GB-24-GB-DDR5-RAM-gets-510-discount-for-limited-time.1483509.0.html"
     ],
     "quotaBlocked": false,
     "results": {
-      "mobile-apps": {
-        "status": "कोई योग्य नया स्रोत नहीं मिला",
-        "sourcesFound": 0,
-        "checkedAt": "2026-12-19T14:23:51.975Z"
-      },
       "gadgets": {
-        "status": "कोई योग्य नया स्रोत नहीं मिला",
-        "sourcesFound": 0,
-        "checkedAt": "2026-12-19T14:23:51.975Z"
-      },
-      "mobile-tips": {
-        "status": "गुणवत्ता जाँच में अस्वीकृत",
+        "status": "प्रकाशित",
         "sourcesFound": 1,
-        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
-        "checkedAt": "2026-12-19T14:23:51.975Z"
-      },
-      "pc-tips": {
-        "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 1,
-        "reason": "दिए गए स्रोत Mozilla Thunderbird के बोर्ड में Anil Dash और Maëlle Gavet के शामिल होने की कॉर्पोरेट घोषणा से संबंधित हैं। यह टेक बाय एसएस की श्रेणी 'PC टिप्स और ट्रिक्स' (troubleshooting, settings, accessibility, security, productivity) के दायरे में फिट नहीं बैठता है, इसलिए इसे इस श्रेणी के तहत प्रकाशित नहीं किया जा सकता। | शीर्षक की लंबाई सही नहीं है। | विवरण की लंबाई सही नहीं है। | परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य बिंदु जरूरी हैं। | कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-क",
-        "checkedAt": "2026-12-19T14:23:51.975Z"
-      },
-      "cyber-security": {
-        "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 2,
-        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।",
-        "checkedAt": "2026-12-19T14:23:51.975Z"
+        "title": "Lenovo Legion Pro 5i (2026) गेमिंग लैपटॉप पर मिल रही है भारी छूट, जानिए इसके खास स्पेसिफिकेशन्स",
+        "file": "src/content/articles/gadgets/lenovo-legion-pro-5i-2026-discount-specs.json",
+        "checkedAt": "2026-12-19T19:16:53.231Z"
       }
     },
-    "updatedAt": "2026-12-19T14:24:21.046Z"
+    "updatedAt": "2026-12-19T19:17:01.635Z"
   }
 }
