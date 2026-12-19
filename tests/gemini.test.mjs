@@ -42,3 +42,21 @@ test('a daily free-tier quota response blocks further attempts for that India da
     globalThis.fetch = originalFetch;
   }
 });
+
+
+test('quality feedback and strict category relevance are included in the retry prompt', async () => {
+  const originalFetch = globalThis.fetch;
+  let sentBody;
+  globalThis.fetch = async (_url, options) => {
+    sentBody = JSON.parse(options.body);
+    return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ publishable: false, reason: 'स्रोत उपयुक्त नहीं' }) }] } }] }), { status: 200 });
+  };
+  try {
+    await generateArticle({ ...request, qualityFeedback: ['कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।'] });
+    const prompt = sentBody.contents[0].parts[0].text;
+    assert.match(prompt, /श्रेणी-संगति की अनिवार्य जाँच/);
+    assert.match(prompt, /कम-से-कम 5 मुख्य सेक्शन जरूरी हैं/);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
