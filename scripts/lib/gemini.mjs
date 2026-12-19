@@ -11,7 +11,7 @@ const CATEGORY_GUIDANCE = {
   'ai-technology': 'AI और भविष्य की तकनीक: AI product updates, वास्तविक capabilities, सीमाएँ, उपयोग और जोखिम को स्पष्ट अंतर के साथ समझाएँ।',
 };
 
-export async function generateArticle({ apiKey, category, sources, now }) {
+export async function generateArticle({ apiKey, category, sources, now, qualityFeedback = [] }) {
   if (!apiKey) throw new Error('GitHub Secret GEMINI_API_KEY उपलब्ध नहीं है।');
   const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
   const categoryGuidance = CATEGORY_GUIDANCE[category.slug] || '';
@@ -24,6 +24,12 @@ export async function generateArticle({ apiKey, category, sources, now }) {
 आज की तारीख: ${now.toISOString().slice(0, 10)}
 श्रेणी: ${category.title} (${category.slug})
 इस श्रेणी का संपादकीय फोकस: ${categoryGuidance}
+
+## श्रेणी-संगति की अनिवार्य जाँच
+- हर स्रोत का मुख्य विषय चुनी गई श्रेणी के सीधे दायरे में होना चाहिए। केवल publisher का नाम या तकनीकी शब्द देखकर स्रोत न चुनें।
+- PC टिप्स में Windows/PC की settings, troubleshooting, accessibility, security या productivity से जुड़ी उपयोगकर्ता-केंद्रित जानकारी ही लें। कंपनी की नियुक्ति, बोर्ड बदलाव, निवेश या सामान्य कॉर्पोरेट घोषणा को PC टिप्स न बनाएं।
+- मोबाइल ऐप्स में आम उपयोगकर्ता के ऐप, फीचर, privacy या उपयोग पर स्पष्ट असर होना चाहिए।
+- यदि दिए गए स्रोतों का मुख्य विषय श्रेणी से मेल नहीं खाता, तो publishable=false लौटाएँ; जबरन angle न बनाएँ।
 
 ## भाषा और लेखन शैली — सबसे महत्वपूर्ण निर्देश
 - ऐसी साफ, सहज और जीवित हिंदी लिखें जैसी कोई अच्छा भारतीय टेक पत्रकार पाठक को समझाते समय लिखे। भाषा न सरकारी नोटिस जैसी हो, न शब्दकोश वाला अनुवाद और न ही मशीन से बनी हुई।
@@ -82,6 +88,8 @@ export async function generateArticle({ apiKey, category, sources, now }) {
   "sourceIndexes": [1],
   "visual": "${category.visual}"
 }
+
+${qualityFeedback.length ? `\n\n## पिछले मसौदे की गुणवत्ता जाँच में मिली कमियाँ — इन्हें ठीक करके नया स्वतंत्र मसौदा दें\n${qualityFeedback.map((item, index) => `${index + 1}. ${item}`).join('\n')}\nपिछले मसौदे की त्रुटियाँ दोहराएँ नहीं। यदि स्रोतों से इन कमियों को तथ्य गढ़े बिना ठीक करना संभव न हो, तो publishable=false लौटाएँ।` : ''}
 
 उपलब्ध स्रोत:
 ${sourceBlock}`;
