@@ -38,7 +38,7 @@
   ],
   "lastPublishedAt": "2026-12-17T04:57:59.782Z",
   "lastRunDate": "2026-12-19",
-  "categoryCursor": 7,
+  "categoryCursor": 6,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -46,33 +46,35 @@
     "pc-tips": 2,
     "technology": 1,
     "cyber-security": 0,
-    "mobile-apps": 0,
-    "gadgets": 1
+    "mobile-apps": 3,
+    "gadgets": 4
   },
   "dailyStats": {
     "date": "2026-12-19",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 3,
+    "aiAttempts": 6,
     "attemptedSourceUrls": [
-      "https://signal.org/blog/protecting-your-privacy"
+      "https://signal.org/blog/protecting-your-privacy",
+      "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+      "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped",
+      "https://www.notebookcheck.net/8BitDo-teases-new-controller-with-a-changeable-ABXY-layout-ahead-of-CES-2027.1483034.0.html"
     ],
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
         "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 1,
+        "sourcesFound": 2,
         "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
-        "checkedAt": "2026-12-18T20:00:07.758Z"
+        "checkedAt": "2026-12-19T09:35:58.009Z"
       },
       "gadgets": {
-        "status": "Gemini/प्रकाशन त्रुटि",
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
         "sourcesFound": 1,
-        "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-18T20:00:07.758Z",
-        "attempt": 3
+        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
+        "checkedAt": "2026-12-19T09:35:58.009Z"
       }
     },
-    "updatedAt": "2026-12-18T20:01:13.051Z"
+    "updatedAt": "2026-12-19T09:38:42.180Z"
   }
 }
