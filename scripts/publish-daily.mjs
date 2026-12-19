@@ -212,6 +212,8 @@ async function main() {
 
     let generated = null;
     let generationFailed = false;
+    let qualityErrors = [];
+    let qualityRetryCount = 0;
     while (!generated && attemptsThisRun < maxAttemptsThisRun && attemptsToday < MAX_AI_ATTEMPTS_PER_DAY) {
       attemptsToday += 1;
       attemptsThisRun += 1;
@@ -226,9 +228,19 @@ async function main() {
       // API request भेजने से पहले reservation persist करें; हर HTTP attempt daily budget में गिना जाएगा।
       await persistProgress();
       try {
-        generated = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now }));
+        generated = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now, qualityFeedback: qualityErrors }));
         // 200 response मिलने पर स्रोत इस दिन दोबारा किसी दूसरी category में reuse नहीं होंगे।
         for (const source of sources) dailyAttemptedSourceUrls.add(source.url);
+        const currentErrors = validateGeneratedArticle(generated, { category, sources, publishedTitleKeys: [...titleKeys] });
+        if (currentErrors.length) {
+          qualityErrors = currentErrors;
+          generated = null;
+          qualityRetryCount += 1;
+          console.warn(`[quality-retry] ${category.slug}: ${currentErrors.join(' | ')}; गुणवत्ता सुधार के लिए नया प्रयास होगा।`);
+          results[category.slug] = { status: 'गुणवत्ता सुधार का प्रयास', sourcesFound: sources.length, reason: currentErrors.join(' | ').slice(0, 500), checkedAt: now.toISOString(), qualityRetryCount };
+          await persistProgress();
+          continue;
+        }
       } catch (error) {
         if (error.sourceConsumed) {
           for (const source of sources) dailyAttemptedSourceUrls.add(source.url);
@@ -282,25 +294,13 @@ async function main() {
 
     if (quotaBlocked) break;
     if (!generated) {
-      // इस category के सभी नियंत्रित प्रयास विफल हुए; अगली scheduled run फिर मौका पाएगी।
+      // गुणवत्ता सुधार सहित सभी नियंत्रित प्रयास समाप्त हुए; अगली scheduled run फिर मौका पाएगी।
+      if (qualityErrors.length) {
+        results[category.slug] = { status: 'गुणवत्ता जाँच में अस्वीकृत', sourcesFound: sources.length, reason: qualityErrors.join(' | ').slice(0, 500), checkedAt: now.toISOString(), qualityRetryCount };
+        console.warn(`[reject] ${category.slug}: ${qualityErrors.join(' | ')}`);
+        await persistProgress();
+      }
       if (generationFailed && attemptsThisRun >= maxAttemptsThisRun) break;
-      continue;
-    }
-
-    const errors = validateGeneratedArticle(generated, {
-      category,
-      sources,
-      publishedTitleKeys: [...titleKeys],
-    });
-    if (errors.length) {
-      results[category.slug] = {
-        status: 'गुणवत्ता जाँच में अस्वीकृत',
-        sourcesFound: sources.length,
-        reason: errors.join(' | ').slice(0, 500),
-        checkedAt: now.toISOString(),
-      };
-      console.warn(`[reject] ${category.slug}: ${errors.join(' | ')}`);
-      await persistProgress();
       continue;
     }
 
