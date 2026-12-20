@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { extractPublishedDate, stripHtml, rotateSourceList, parseFeedItems, discoverSourcesForCategory } from '../scripts/lib/source-reader.mjs';
-import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, MAX_SOURCE_ARTICLES_PER_GEMINI, SOURCE_ROTATION_STEP } from '../scripts/sources.mjs';
+import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_AI_ATTEMPTS_PER_CATEGORY, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, MAX_SOURCE_ARTICLES_PER_GEMINI, SOURCE_ROTATION_STEP } from '../scripts/sources.mjs';
 
 // These tests avoid network access; the real publisher only fetches configured official HTML pages.
 test('HTML extraction strips scripts and style blocks', () => {
@@ -38,6 +38,8 @@ test('per-run and daily publishing budgets preserve the two-post free-tier targe
   assert.equal(MAX_POSTS_PER_DAY, 2);
   assert.equal(MAX_POSTS_PER_RUN, 1);
   assert.equal(MAX_AI_ATTEMPTS_PER_RUN, 3);
+  assert.equal(MAX_AI_ATTEMPTS_PER_CATEGORY, 2);
+  assert.ok(MAX_AI_ATTEMPTS_PER_CATEGORY < MAX_AI_ATTEMPTS_PER_RUN, 'एक category को पूरा run-budget नहीं लेना चाहिए');
   assert.equal(MAX_AI_ATTEMPTS_PER_DAY, 9);
 });
 
@@ -131,5 +133,31 @@ test('RSS discovery uses the feed publication date when the article page has no 
     assert.equal(discovered[0].publishedAt, '2026-12-16T08:00:00.000Z');
   } finally {
     globalThis.fetch = originalFetch;
+  }
+});
+
+
+test('robots.txt HTTP errors are reported distinctly and blocked sources are not fetched', async () => {
+  const originalFetch = globalThis.fetch;
+  const originalLog = console.log;
+  const messages = [];
+  let indexRequested = false;
+  globalThis.fetch = async (input) => {
+    const url = new URL(input);
+    if (url.pathname === '/robots.txt') return new Response('Forbidden', { status: 403 });
+    indexRequested = true;
+    return new Response('<html></html>', { status: 200, headers: { 'content-type': 'text/html' } });
+  };
+  console.log = (message) => messages.push(String(message));
+  try {
+    const found = await discoverSourcesForCategory({ sources: [{
+      publisher: 'Robots Blocked Test', indexUrl: 'https://robots-blocked-unique.example.test/news', allowHosts: ['robots-blocked-unique.example.test'],
+    }] }, [], new Date('2026-12-20T10:00:00Z'), 0);
+    assert.deepEqual(found, []);
+    assert.equal(indexRequested, false);
+    assert.ok(messages.some((message) => message.includes('robots.txt उपलब्ध नहीं हुआ')));
+  } finally {
+    globalThis.fetch = originalFetch;
+    console.log = originalLog;
   }
 });
