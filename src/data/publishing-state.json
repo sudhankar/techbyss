@@ -40,7 +40,7 @@
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
   "lastRunDate": "2026-12-20",
-  "categoryCursor": 6,
+  "categoryCursor": 1,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -48,7 +48,7 @@
     "pc-tips": 1,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 0,
+    "mobile-apps": 3,
     "gadgets": 0
   },
   "dailyStats": {
@@ -57,9 +57,11 @@
     "publishedCategories": [
       "gadgets"
     ],
-    "aiAttempts": 2,
+    "aiAttempts": 5,
     "attemptedSourceUrls": [
-      "https://www.notebookcheck.net/Lenovo-Legion-Pro-5i-2026-with-RTX-5070-12-GB-24-GB-DDR5-RAM-gets-510-discount-for-limited-time.1483509.0.html"
+      "https://www.notebookcheck.net/Lenovo-Legion-Pro-5i-2026-with-RTX-5070-12-GB-24-GB-DDR5-RAM-gets-510-discount-for-limited-time.1483509.0.html",
+      "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+      "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped"
     ],
     "quotaBlocked": false,
     "results": {
@@ -69,8 +71,15 @@
         "title": "Lenovo Legion Pro 5i (2026) गेमिंग लैपटॉप पर मिल रही है भारी छूट, जानिए इसके खास स्पेसिफिकेशन्स",
         "file": "src/content/articles/gadgets/lenovo-legion-pro-5i-2026-discount-specs.json",
         "checkedAt": "2026-12-19T19:16:53.231Z"
+      },
+      "mobile-apps": {
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
+        "sourcesFound": 2,
+        "reason": "दिए गए स्रोत मुख्य रूप से डेवलपर्स और ऐप स्टोर के अपडेट (Apple Group Purchases API और Google Play 2026 Developer Recap) से संबंधित हैं, जिनका आम मोबाइल ऐप उपयोगकर्ता के दैनिक उपयोग, privacy या settings पर सीधा और स्पष्ट असर इस रूप में नहीं दिखता कि एक स्वतंत्र मोबाइल-ऐप उपयोगकर्ता केंद्रित लेख लिखा जा सके। | शीर्षक की लंबाई सही नहीं है। | विवरण की लंबाई सही नहीं है। | परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य बिंदु जरूरी हैं। | कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-कम 3 FAQ जरूरी ह",
+        "checkedAt": "2026-12-20T09:41:48.359Z",
+        "qualityRetryCount": 1
       }
     },
-    "updatedAt": "2026-12-19T19:17:01.635Z"
+    "updatedAt": "2026-12-20T09:42:59.702Z"
   }
 }
