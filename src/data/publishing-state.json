@@ -40,15 +40,15 @@
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
   "lastRunDate": "2026-12-20",
-  "categoryCursor": 1,
+  "categoryCursor": 2,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
-    "mobile-tips": 4,
+    "mobile-tips": 2,
     "pc-tips": 1,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 3,
+    "mobile-apps": 0,
     "gadgets": 0
   },
   "dailyStats": {
@@ -57,11 +57,13 @@
     "publishedCategories": [
       "gadgets"
     ],
-    "aiAttempts": 5,
+    "aiAttempts": 8,
     "attemptedSourceUrls": [
       "https://www.notebookcheck.net/Lenovo-Legion-Pro-5i-2026-with-RTX-5070-12-GB-24-GB-DDR5-RAM-gets-510-discount-for-limited-time.1483509.0.html",
       "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
-      "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped"
+      "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped",
+      "https://signal.org/blog/protecting-your-privacy",
+      "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda"
     ],
     "quotaBlocked": false,
     "results": {
@@ -74,12 +76,19 @@
       },
       "mobile-apps": {
         "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 2,
-        "reason": "दिए गए स्रोत मुख्य रूप से डेवलपर्स और ऐप स्टोर के अपडेट (Apple Group Purchases API और Google Play 2026 Developer Recap) से संबंधित हैं, जिनका आम मोबाइल ऐप उपयोगकर्ता के दैनिक उपयोग, privacy या settings पर सीधा और स्पष्ट असर इस रूप में नहीं दिखता कि एक स्वतंत्र मोबाइल-ऐप उपयोगकर्ता केंद्रित लेख लिखा जा सके। | शीर्षक की लंबाई सही नहीं है। | विवरण की लंबाई सही नहीं है। | परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य बिंदु जरूरी हैं। | कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-कम 3 FAQ जरूरी ह",
-        "checkedAt": "2026-12-20T09:41:48.359Z",
+        "sourcesFound": 1,
+        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
+        "checkedAt": "2026-12-20T15:25:55.426Z",
+        "qualityRetryCount": 2
+      },
+      "mobile-tips": {
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
+        "sourcesFound": 1,
+        "reason": "दिए गए स्रोत का विषय Mozilla की इंटरनेट पॉलिसी और क्वांटम-युग के संक्रमण से जुड़ी नीतियां (Post-quantum transition policy agenda) है, जो मोबाइल टिप्स, सेटिंग्स, बैटरी या रोजमर्रा की मोबाइल समस्याओं के दायरे से मेल नहीं खाता है। श्रेणी-संगति की अनिवार्य जाँच के अनुसार इसे प्रकाशित नहीं किया जा सकता। | परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य बिंदु जरूरी हैं। | कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-कम 3 FAQ जरूरी हैं। | निष्कर्ष पर्याप्त विस्तृत नहीं है। | कम-से-कम 3 tags जरूरी हैं।",
+        "checkedAt": "2026-12-20T15:25:55.426Z",
         "qualityRetryCount": 1
       }
     },
-    "updatedAt": "2026-12-20T09:42:59.702Z"
+    "updatedAt": "2026-12-20T15:26:22.319Z"
   }
 }
