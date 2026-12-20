@@ -39,56 +39,45 @@
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
-  "lastRunDate": "2026-12-20",
-  "categoryCursor": 2,
+  "lastRunDate": "2026-12-21",
+  "categoryCursor": 3,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
     "mobile-tips": 2,
-    "pc-tips": 1,
+    "pc-tips": 0,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 0,
+    "mobile-apps": 3,
     "gadgets": 0
   },
   "dailyStats": {
-    "date": "2026-12-20",
-    "publishedCount": 1,
-    "publishedCategories": [
-      "gadgets"
-    ],
-    "aiAttempts": 8,
+    "date": "2026-12-21",
+    "publishedCount": 0,
+    "publishedCategories": [],
+    "aiAttempts": 3,
     "attemptedSourceUrls": [
-      "https://www.notebookcheck.net/Lenovo-Legion-Pro-5i-2026-with-RTX-5070-12-GB-24-GB-DDR5-RAM-gets-510-discount-for-limited-time.1483509.0.html",
       "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
       "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped",
-      "https://signal.org/blog/protecting-your-privacy",
       "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda"
     ],
     "quotaBlocked": false,
     "results": {
-      "gadgets": {
-        "status": "प्रकाशित",
-        "sourcesFound": 1,
-        "title": "Lenovo Legion Pro 5i (2026) गेमिंग लैपटॉप पर मिल रही है भारी छूट, जानिए इसके खास स्पेसिफिकेशन्स",
-        "file": "src/content/articles/gadgets/lenovo-legion-pro-5i-2026-discount-specs.json",
-        "checkedAt": "2026-12-19T19:16:53.231Z"
-      },
       "mobile-apps": {
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
+        "sourcesFound": 2,
+        "reason": "दिए गए स्रोत मुख्य रूप से डेवलपर्स और ऐप स्टोर की आंतरिक घोषणाओं (जैसे Apple Group Purchases और Google Play developer tools) से संबंधित हैं। इनमें आम मोबाइल ऐप उपयोगकर्ताओं के लिए कोई सीधी, उपयोग-केंद्रित या व्यावहारिक जानकारी नहीं है जो मोबाइल ऐप्स श्रेणी के संपादकीय फोकस से मेल खाती हो। | शीर्षक की लंबाई सही नहीं है। | विवरण की लंबाई सही नहीं है। | परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य बिंदु जरूरी हैं। | कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-कम 3 FAQ जरूरी हैं। | निष्कर्ष पर्",
+        "checkedAt": "2026-12-20T19:33:52.690Z",
+        "qualityRetryCount": 2
+      },
+      "pc-tips": {
         "status": "गुणवत्ता जाँच में अस्वीकृत",
         "sourcesFound": 1,
         "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
-        "checkedAt": "2026-12-20T15:25:55.426Z",
-        "qualityRetryCount": 2
-      },
-      "mobile-tips": {
-        "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 1,
-        "reason": "दिए गए स्रोत का विषय Mozilla की इंटरनेट पॉलिसी और क्वांटम-युग के संक्रमण से जुड़ी नीतियां (Post-quantum transition policy agenda) है, जो मोबाइल टिप्स, सेटिंग्स, बैटरी या रोजमर्रा की मोबाइल समस्याओं के दायरे से मेल नहीं खाता है। श्रेणी-संगति की अनिवार्य जाँच के अनुसार इसे प्रकाशित नहीं किया जा सकता। | परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य बिंदु जरूरी हैं। | कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-कम 3 FAQ जरूरी हैं। | निष्कर्ष पर्याप्त विस्तृत नहीं है। | कम-से-कम 3 tags जरूरी हैं।",
-        "checkedAt": "2026-12-20T15:25:55.426Z",
+        "checkedAt": "2026-12-20T19:33:52.690Z",
         "qualityRetryCount": 1
       }
     },
-    "updatedAt": "2026-12-20T15:26:22.319Z"
+    "updatedAt": "2026-12-20T19:34:11.253Z"
   }
 }
