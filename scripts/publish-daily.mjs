@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_AI_ATTEMPTS_PER_RUN, SOURCE_ROTATION_STEP } from './sources.mjs';
+import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_AI_ATTEMPTS_PER_RUN, MAX_AI_ATTEMPTS_PER_CATEGORY, SOURCE_ROTATION_STEP } from './sources.mjs';
 import { discoverSourcesForCategory } from './lib/source-reader.mjs';
 import { generateArticle } from './lib/gemini.mjs';
 import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from './lib/validation.mjs';
@@ -214,9 +214,11 @@ async function main() {
     let generationFailed = false;
     let qualityErrors = [];
     let qualityRetryCount = 0;
-    while (!generated && attemptsThisRun < maxAttemptsThisRun && attemptsToday < MAX_AI_ATTEMPTS_PER_DAY) {
+    let categoryAttempts = 0;
+    while (!generated && categoryAttempts < MAX_AI_ATTEMPTS_PER_CATEGORY && attemptsThisRun < maxAttemptsThisRun && attemptsToday < MAX_AI_ATTEMPTS_PER_DAY) {
       attemptsToday += 1;
       attemptsThisRun += 1;
+      categoryAttempts += 1;
       results[category.slug] = {
         status: 'Gemini लेख तैयार कर रहा है',
         sourcesFound: sources.length,
@@ -262,7 +264,7 @@ async function main() {
           break;
         }
 
-        if (error.retryable && attemptsThisRun < maxAttemptsThisRun && attemptsToday < MAX_AI_ATTEMPTS_PER_DAY) {
+        if (error.retryable && categoryAttempts < MAX_AI_ATTEMPTS_PER_CATEGORY && attemptsThisRun < maxAttemptsThisRun && attemptsToday < MAX_AI_ATTEMPTS_PER_DAY) {
           const delay = attemptsThisRun === 1 ? 15_000 : 45_000;
           results[category.slug] = {
             status: 'Gemini की अस्थायी समस्या; इसी स्रोत पर retry होगा',
@@ -301,6 +303,9 @@ async function main() {
         await persistProgress();
       }
       if (generationFailed && attemptsThisRun >= maxAttemptsThisRun) break;
+      if (categoryAttempts >= MAX_AI_ATTEMPTS_PER_CATEGORY && attemptsThisRun < maxAttemptsThisRun) {
+        console.log(`[category-fallback] ${category.slug}: इस श्रेणी के ${categoryAttempts} प्रयास पूरे; बचे हुए run-budget के साथ अगली श्रेणी जाँची जाएगी।`);
+      }
       continue;
     }
 

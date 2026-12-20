@@ -113,5 +113,7 @@ export const MAX_POSTS_PER_DAY = 2;
 // हर scheduled run में अधिकतम 1 लेख और 3 API प्रयास; तीन daily slots मिलकर 9 प्रयास तक दे सकते हैं।
 export const MAX_POSTS_PER_RUN = 1;
 export const MAX_AI_ATTEMPTS_PER_RUN = 3;
+// किसी एक category को run के सभी attempts खर्च करने से रोकें।
+export const MAX_AI_ATTEMPTS_PER_CATEGORY = 2;
 export const MAX_AI_ATTEMPTS_PER_DAY = 9;
 export const MAX_CATEGORY_CHECKS_PER_DAY = CATEGORY_SOURCES.length;
