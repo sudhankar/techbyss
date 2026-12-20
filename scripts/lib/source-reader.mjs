@@ -168,7 +168,7 @@ async function fetchText(url, maxBytes, { allowXml = false } = {}) {
 }
 
 const robotsCache = new Map();
-async function isAllowed(url) {
+async function robotsPermission(url) {
   const parsed = new URL(url);
   const robotsUrl = `${parsed.origin}/robots.txt`;
   if (!robotsCache.has(robotsUrl)) {
@@ -178,13 +178,13 @@ async function isAllowed(url) {
         signal: AbortSignal.timeout(8_000),
       });
       if (response.status === 404 || response.status === 410) robotsCache.set(robotsUrl, '');
-      else if (!response.ok) robotsCache.set(robotsUrl, '__BLOCK__');
+      else if (!response.ok) robotsCache.set(robotsUrl, '__UNAVAILABLE__');
       else robotsCache.set(robotsUrl, await response.text());
-    } catch { robotsCache.set(robotsUrl, '__BLOCK__'); }
+    } catch { robotsCache.set(robotsUrl, '__UNAVAILABLE__'); }
   }
   const text = robotsCache.get(robotsUrl);
-  if (text === '__BLOCK__') return false;
-  return allowedByRobots(text, parsed.pathname, BOT_NAME);
+  if (text === '__UNAVAILABLE__') return 'unavailable';
+  return allowedByRobots(text, parsed.pathname, BOT_NAME) ? 'allowed' : 'disallowed';
 }
 
 function collectLinks(html, baseUrl, allowedHosts) {
@@ -301,8 +301,10 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
 
   for (const source of rotatedSources) {
     try {
-      if (!(await isAllowed(source.indexUrl))) {
-        console.log(`[robots-skip] ${source.publisher}: robots.txt अनुमति नहीं देता या robots.txt उपलब्ध नहीं है।`);
+      const indexPermission = await robotsPermission(source.indexUrl);
+      if (indexPermission !== 'allowed') {
+        const reason = indexPermission === 'disallowed' ? 'robots.txt में TechBySSBot के लिए Disallow नियम है' : 'robots.txt उपलब्ध नहीं हुआ; सुरक्षा के लिए स्रोत छोड़ा गया';
+        console.log(`[robots-skip] ${source.publisher}: ${reason}।`);
         continue;
       }
       const { html: indexHtml, finalUrl } = await fetchText(source.indexUrl, MAX_INDEX_HTML, { allowXml: source.type === 'feed' });
@@ -316,11 +318,11 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
 
       // एक publisher से एक ही article लें; बाकी जगहों को भी उसी run में अवसर मिले।
       for (const candidate of candidateLinks) {
-        if (published.has(candidate.url) || !(await isAllowed(candidate.url))) continue;
+        if (published.has(candidate.url) || (await robotsPermission(candidate.url)) !== 'allowed') continue;
         try {
           const { html, finalUrl: articleUrl } = await fetchText(candidate.url, MAX_ARTICLE_HTML);
           const articleHost = new URL(articleUrl).hostname;
-          if (!source.allowHosts.includes(articleHost) || !(await isAllowed(articleUrl))) continue;
+          if (!source.allowHosts.includes(articleHost) || (await robotsPermission(articleUrl)) !== 'allowed') continue;
           // Prefer the article page's own publication date; use its feed entry date only
           // when the article page omits structured or visible date metadata.
           const date = extractPublishedDate(html) || validDate(candidate.publishedAt);
