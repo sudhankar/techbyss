@@ -93,7 +93,10 @@ function containsLongVerbatimOverlap(articleTexts, sources, minWords = 12) {
 export function validateGeneratedArticle(article, { category, sources, publishedTitleKeys = [] }) {
   const errors = [];
   if (!article || typeof article !== 'object') return ['AI उत्तर खाली या गलत प्रारूप में है।'];
-  if (article.publishable !== true) errors.push(article.reason || 'AI ने लेख प्रकाशित करने योग्य नहीं बताया।');
+  // publishable:false is an editorial stop signal, not a malformed draft. Do not spend
+  // another Gemini attempt asking it to repair structure when the sources/topic are unsuitable.
+  if (article.publishable === false) return [String(article.reason || 'AI ने उपलब्ध स्रोतों को इस श्रेणी के लिए अनुपयुक्त बताया।').slice(0, 500)];
+  if (article.publishable !== true) errors.push('AI ने publishable=true नहीं लौटाया।');
   if (typeof article.title !== 'string' || article.title.trim().length < 18 || article.title.length > 150) errors.push('शीर्षक की लंबाई सही नहीं है।');
   if (typeof article.description !== 'string' || article.description.trim().length < 60 || article.description.length > 220) errors.push('विवरण की लंबाई सही नहीं है।');
   if (typeof article.intro !== 'string' || article.intro.trim().length < 300) errors.push('परिचय पर्याप्त विस्तृत नहीं है।');

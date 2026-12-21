@@ -123,25 +123,95 @@ function extractArticleText(html) {
   return stripHtml(content).slice(0, 18_000);
 }
 
-function allowedByRobots(robotsText, pathname, userAgent = BOT_NAME) {
-  const lines = robotsText.split(/\r?\n/).map((line) => line.split('#')[0].trim()).filter(Boolean);
-  let active = false;
-  const rules = [];
+export function allowedByRobots(robotsText, pathname, userAgent = BOT_NAME) {
+  const lines = String(robotsText || '').split(/\r?\n/).map((line) => line.split('#')[0].trim()).filter(Boolean);
+  const groups = [];
+  let currentGroup = null;
+
   for (const line of lines) {
     const split = line.indexOf(':');
     if (split < 0) continue;
     const key = line.slice(0, split).trim().toLowerCase();
     const value = line.slice(split + 1).trim();
+
     if (key === 'user-agent') {
-      active = value === '*' || userAgent.toLowerCase().includes(value.toLowerCase());
-    } else if (active && (key === 'allow' || key === 'disallow') && value) {
-      rules.push({ allow: key === 'allow', path: value });
+      // Consecutive User-agent lines belong to the same group until a rule appears.
+      if (!currentGroup || currentGroup.rules.length) {
+        currentGroup = { agents: [], rules: [] };
+        groups.push(currentGroup);
+      }
+      currentGroup.agents.push(value.toLowerCase());
+    } else if (currentGroup && (key === 'allow' || key === 'disallow')) {
+      // An empty Disallow means no restriction under the Robots Exclusion Protocol.
+      if (value) currentGroup.rules.push({ allow: key === 'allow', path: value });
     }
   }
-  const matched = rules
-    .filter((rule) => pathname.startsWith(rule.path.replace(/\*.*$/, '')))
-    .sort((a, b) => b.path.length - a.path.length)[0];
+
+  const agentToken = String(userAgent).toLowerCase();
+  const matchingAgents = groups.flatMap((group) => group.agents
+    .filter((agent) => agent !== '*' && agentToken.includes(agent)));
+  const mostSpecificAgentLength = matchingAgents.reduce((longest, agent) => Math.max(longest, agent.length), 0);
+  const selectedGroups = mostSpecificAgentLength
+    ? groups.filter((group) => group.agents.some((agent) => agent !== '*' && agentToken.includes(agent) && agent.length === mostSpecificAgentLength))
+    : groups.filter((group) => group.agents.includes('*'));
+  const rules = selectedGroups.flatMap((group) => group.rules);
+  const matchingRules = rules.filter((rule) => {
+    const endAnchored = rule.path.endsWith('$');
+    const rawPattern = endAnchored ? rule.path.slice(0, -1) : rule.path;
+    const escaped = rawPattern.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*');
+    try { return new RegExp(`^${escaped}${endAnchored ? '$' : ''}`).test(pathname); }
+    catch { return pathname.startsWith(rawPattern.replace(/\*.*$/, '')); }
+  });
+
+  // Longest matching path wins; Allow wins when specificity is equal.
+  const matched = matchingRules.sort((a, b) => {
+    const aLength = a.path.replace(/[\*$]/g, '').length;
+    const bLength = b.path.replace(/[\*$]/g, '').length;
+    return bLength - aLength || Number(b.allow) - Number(a.allow);
+  })[0];
   return !matched || matched.allow;
+}
+
+const CATEGORY_RELEVANCE = {
+  'mobile-apps': {
+    include: /\b(?:whatsapp|telegram|signal|messenger|instagram|facebook|threads|snapchat|gmail|google messages|google photos|google maps|android|ios|iphone|chrome|firefox|browser|app|apps|application|messaging|chat|play store|app store|privacy|permission|backup|calling|video call)\b/i,
+    publisherAllow: /^(?:telegram blog|signal blog)$/i,
+    excludeTitle: /\b(?:developer|developers|developer tools|sdk|api|app store connect|play console|for developers|group purchases api)\b/i,
+  },
+  'mobile-tips': {
+    include: /\b(?:android|iphone|ios|smartphone|mobile|phone|battery|storage|permission|privacy|settings?|notification|browser|chrome|firefox|backup|screen time|accessibility|wi-?fi|bluetooth|camera|keyboard|data usage|app cache)\b/i,
+    excludeTitle: /\b(?:board of directors|appointed to the board|joins? the board|funding round|quarterly earnings|investor relations)\b/i,
+  },
+  'pc-tips': {
+    include: /\b(?:windows|pc|computer|laptop|thunderbird|firefox|browser|file explorer|microsoft 365|outlook|settings?|troubleshoot(?:ing)?|how to|keyboard shortcut|taskbar|start menu|accessibility|backup|driver|printer|disk|storage|wifi|wi-?fi|productivity)\b/i,
+    excludeTitle: /\b(?:board|director|appointed|appointment|leadership|chief executive|ceo|executive|funding|quarterly earnings|investor relations)\b/i,
+  },
+  'technology': {
+    include: /\b(?:technology|cloud|internet|network|networking|data center|datacenter|semiconductor|chip|processor|gpu|computing|infrastructure|robotics|telecom|5g|quantum|open source|software platform|google|microsoft|amazon|nvidia|apple|cloudflare|github)\b/i,
+  },
+  'cyber-security': {
+    include: /\b(?:security|cyber|phishing|scam|malware|ransomware|vulnerability|zero.day|exploit|patch|breach|password|account protection|privacy|threat intelligence|attack|fraud|authentication|two.factor|2fa)\b/i,
+  },
+  gadgets: {
+    include: /\b(?:laptop|notebook|smartphone|phone|tablet|monitor|headphone|earbuds?|smartwatch|watch|gpu|cpu|processor|chipset|ssd|memory|camera|speaker|display|battery|device|console|router|graphics card|gaming|lenovo|thinkpad|legion|galaxy|pixel|iphone|ipad|snapdragon|mediatek)\b/i,
+    excludeTitle: /\b(?:how to|tutorial|step by step|settings guide|troubleshooting)\b/i,
+  },
+  'internet-digital-services': {
+    include: /\b(?:internet|website|web service|online service|cloud|hosting|domain|dns|cdn|github|cloudflare|google|microsoft|aws|digital service|platform|account|subscription|streaming|broadband|email service|storage service)\b/i,
+  },
+  'ai-technology': {
+    include: /\b(?:artificial intelligence|\bai\b|machine learning|llm|large language model|generative|genai|gemini|chatgpt|openai|anthropic|deepmind|hugging face|neural network|model training|ai model|ai assistant)\b/i,
+  },
+};
+
+/** Rejects obvious cross-category and corporate-announcement candidates before spending a Gemini call. */
+export function isSourceRelevantToCategory(categorySlug, { publisher = '', title = '', text = '' } = {}) {
+  const rules = CATEGORY_RELEVANCE[categorySlug];
+  if (!rules) return true;
+  if (rules.excludeTitle?.test(title)) return false;
+  if (rules.publisherAllow?.test(publisher)) return true;
+  const searchable = `${title}\n${String(text).slice(0, 3_000)}`;
+  return rules.include.test(searchable);
 }
 
 async function fetchText(url, maxBytes, { allowXml = false } = {}) {
@@ -331,6 +401,10 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
           if (text.length < 700) continue;
           const title = extractTitle(html, candidate.anchorText);
           if (!title || title.length < 12 || title.length > 220) continue;
+          if (!isSourceRelevantToCategory(categoryConfig.slug, { publisher: source.publisher, title, text })) {
+            console.log(`[topic-skip] ${categoryConfig.slug}: ${source.publisher} का लेख इस श्रेणी से मेल नहीं खाता — ${title.slice(0, 120)}।`);
+            continue;
+          }
           const canonical = new URL(articleUrl);
           canonical.hash = '';
           const item = {
