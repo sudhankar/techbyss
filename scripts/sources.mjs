@@ -1,7 +1,7 @@
 /**
- * आधिकारिक/विश्वसनीय HTML और RSS/Atom index sources।
- * robots.txt अनुमति न होने पर स्रोत को छोड़ दिया जाता है। हर category में स्रोतों का क्रम
- * अलग-अलग runs में rotate होता है ताकि एक ही publisher पर निर्भरता न रहे।
+ * भरोसेमंद publisher pages और public RSS/Atom feeds.
+ * हर index और article URL पर live robots.txt जाँच होती है; disallowed या unavailable
+ * नियमों को bypass नहीं किया जाता। स्रोतों का क्रम हर run में rotate होता है।
  */
 export const CATEGORY_SOURCES = [
   {
@@ -9,12 +9,12 @@ export const CATEGORY_SOURCES = [
     title: 'मोबाइल ऐप्स',
     visual: 'apps',
     sources: [
-      { publisher: 'Android Developers', indexUrl: 'https://developer.android.com/static/blog/atom.xml', type: 'feed', allowHosts: ['developer.android.com'] },
-      { publisher: 'Apple Developer News', indexUrl: 'https://developer.apple.com/news/rss/', type: 'feed', allowHosts: ['developer.apple.com'] },
-      { publisher: 'Google Play News', indexUrl: 'https://blog.google/products-and-platforms/platforms/google-play/rss/', type: 'feed', allowHosts: ['blog.google'] },
-      { publisher: 'WhatsApp Blog', indexUrl: 'https://blog.whatsapp.com/', allowHosts: ['blog.whatsapp.com'] },
       { publisher: 'Telegram Blog', indexUrl: 'https://telegram.org/blog/', allowHosts: ['telegram.org'] },
       { publisher: 'Signal Blog', indexUrl: 'https://signal.org/blog/', allowHosts: ['signal.org'] },
+      { publisher: 'Google Android', indexUrl: 'https://blog.google/products/android/rss/', type: 'feed', allowHosts: ['blog.google'] },
+      { publisher: '9to5Google Android', indexUrl: 'https://9to5google.com/guides/android/feed/', type: 'feed', allowHosts: ['9to5google.com'] },
+      { publisher: 'Meta Newsroom', indexUrl: 'https://about.fb.com/news/', allowHosts: ['about.fb.com'] },
+      { publisher: 'Mozilla', indexUrl: 'https://blog.mozilla.org/en/', allowHosts: ['blog.mozilla.org'] },
     ],
   },
   {
@@ -22,11 +22,12 @@ export const CATEGORY_SOURCES = [
     title: 'मोबाइल टिप्स और ट्रिक्स',
     visual: 'mobile',
     sources: [
-      { publisher: 'Android Developers', indexUrl: 'https://developer.android.com/blog', allowHosts: ['developer.android.com'] },
-      { publisher: 'Google Android', indexUrl: 'https://blog.google/products/android/', allowHosts: ['blog.google'] },
+      { publisher: 'Google Android', indexUrl: 'https://blog.google/products/android/rss/', type: 'feed', allowHosts: ['blog.google'] },
+      { publisher: 'Google Chrome', indexUrl: 'https://blog.google/products-and-platforms/products/chrome/rss/', type: 'feed', allowHosts: ['blog.google'] },
       { publisher: 'Mozilla', indexUrl: 'https://blog.mozilla.org/en/', allowHosts: ['blog.mozilla.org'] },
-      { publisher: 'Android Authority', indexUrl: 'https://www.androidauthority.com/', allowHosts: ['www.androidauthority.com', 'androidauthority.com'] },
-      { publisher: 'TechRadar Phones', indexUrl: 'https://www.techradar.com/phones', allowHosts: ['www.techradar.com', 'techradar.com'] },
+      { publisher: '9to5Google Android', indexUrl: 'https://9to5google.com/guides/android/feed/', type: 'feed', allowHosts: ['9to5google.com'] },
+      { publisher: 'How-To Geek', indexUrl: 'https://www.howtogeek.com/feed/', type: 'feed', allowHosts: ['www.howtogeek.com', 'howtogeek.com'] },
+      { publisher: 'MakeUseOf', indexUrl: 'https://www.makeuseof.com/feed/', type: 'feed', allowHosts: ['www.makeuseof.com', 'makeuseof.com'] },
     ],
   },
   {
@@ -35,9 +36,11 @@ export const CATEGORY_SOURCES = [
     visual: 'desktop',
     sources: [
       { publisher: 'Windows Experience Blog', indexUrl: 'https://blogs.windows.com/windowsexperience/', allowHosts: ['blogs.windows.com'] },
+      { publisher: 'How-To Geek Windows', indexUrl: 'https://www.howtogeek.com/feed/category/windows/', type: 'feed', allowHosts: ['www.howtogeek.com', 'howtogeek.com'] },
+      { publisher: 'MakeUseOf', indexUrl: 'https://www.makeuseof.com/feed/', type: 'feed', allowHosts: ['www.makeuseof.com', 'makeuseof.com'] },
       { publisher: 'Mozilla', indexUrl: 'https://blog.mozilla.org/en/', allowHosts: ['blog.mozilla.org'] },
-      { publisher: 'Windows Central', indexUrl: 'https://www.windowscentral.com/', allowHosts: ['www.windowscentral.com', 'windowscentral.com'] },
-      { publisher: 'PCWorld How-To', indexUrl: 'https://www.pcworld.com/howto', allowHosts: ['www.pcworld.com', 'pcworld.com'] },
+      { publisher: 'Windows Latest', indexUrl: 'https://www.windowslatest.com/feed/', type: 'feed', allowHosts: ['www.windowslatest.com', 'windowslatest.com'] },
+      { publisher: 'BleepingComputer', indexUrl: 'https://www.bleepingcomputer.com/feed/', type: 'feed', allowHosts: ['www.bleepingcomputer.com', 'bleepingcomputer.com'] },
     ],
   },
   {
@@ -48,8 +51,9 @@ export const CATEGORY_SOURCES = [
       { publisher: 'Google Technology', indexUrl: 'https://blog.google/technology/', allowHosts: ['blog.google'] },
       { publisher: 'Cloudflare Blog', indexUrl: 'https://blog.cloudflare.com/', allowHosts: ['blog.cloudflare.com'] },
       { publisher: 'AWS News Blog', indexUrl: 'https://aws.amazon.com/blogs/aws/', allowHosts: ['aws.amazon.com'] },
-      { publisher: 'GitHub Blog', indexUrl: 'https://blog.github.com/', allowHosts: ['blog.github.com', 'github.blog'] },
-      { publisher: 'NVIDIA Blog', indexUrl: 'https://blogs.nvidia.com/', allowHosts: ['blogs.nvidia.com'] },
+      { publisher: 'GitHub Blog', indexUrl: 'https://github.blog/', allowHosts: ['github.blog'] },
+      { publisher: 'TechCrunch', indexUrl: 'https://techcrunch.com/feed/', type: 'feed', allowHosts: ['techcrunch.com'] },
+      { publisher: 'The Register', indexUrl: 'https://www.theregister.com/headlines.atom', type: 'feed', allowHosts: ['www.theregister.com', 'theregister.com'] },
     ],
   },
   {
@@ -57,12 +61,12 @@ export const CATEGORY_SOURCES = [
     title: 'साइबर सुरक्षा',
     visual: 'security',
     sources: [
-      { publisher: 'CISA Cybersecurity Advisories', indexUrl: 'https://www.cisa.gov/news-events/cybersecurity-advisories', allowHosts: ['www.cisa.gov', 'cisa.gov'] },
       { publisher: 'Cloudflare Security', indexUrl: 'https://blog.cloudflare.com/tag/security/', allowHosts: ['blog.cloudflare.com'] },
-      { publisher: 'Microsoft Security Blog', indexUrl: 'https://www.microsoft.com/en-us/security/blog/', allowHosts: ['www.microsoft.com', 'microsoft.com'] },
-      { publisher: 'Cisco Talos', indexUrl: 'https://blog.talosintelligence.com/', allowHosts: ['blog.talosintelligence.com'] },
-      { publisher: 'Google Cloud Threat Intelligence', indexUrl: 'https://cloud.google.com/blog/topics/threat-intelligence', allowHosts: ['cloud.google.com'] },
-      { publisher: 'BleepingComputer Security', indexUrl: 'https://www.bleepingcomputer.com/news/security/', allowHosts: ['www.bleepingcomputer.com', 'bleepingcomputer.com'] },
+      { publisher: 'Cisco Talos', indexUrl: 'https://blog.talosintelligence.com/rss/', type: 'feed', allowHosts: ['blog.talosintelligence.com'] },
+      { publisher: 'Google Cloud Threat Intelligence', indexUrl: 'https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/', type: 'feed', allowHosts: ['cloudblog.withgoogle.com'] },
+      { publisher: 'Unit 42', indexUrl: 'https://unit42.paloaltonetworks.com/feed/', type: 'feed', allowHosts: ['unit42.paloaltonetworks.com'] },
+      { publisher: 'SANS Internet Storm Center', indexUrl: 'https://isc.sans.edu/rssfeed_full.xml', type: 'feed', allowHosts: ['isc.sans.edu'] },
+      { publisher: 'AWS Security Blog', indexUrl: 'https://aws.amazon.com/blogs/security/feed/', type: 'feed', allowHosts: ['aws.amazon.com'] },
     ],
   },
   {
@@ -70,11 +74,12 @@ export const CATEGORY_SOURCES = [
     title: 'गैजेट्स और रिव्यू',
     visual: 'gadgets',
     sources: [
-      { publisher: 'Apple Newsroom', indexUrl: 'https://www.apple.com/newsroom/', allowHosts: ['www.apple.com', 'apple.com'] },
-      { publisher: 'Samsung Global Newsroom', indexUrl: 'https://news.samsung.com/global/', allowHosts: ['news.samsung.com'] },
-      { publisher: "Tom's Hardware", indexUrl: 'https://www.tomshardware.com/news', allowHosts: ['www.tomshardware.com', 'tomshardware.com'] },
       { publisher: 'Notebookcheck', indexUrl: 'https://www.notebookcheck.net/News.152.0.html', allowHosts: ['www.notebookcheck.net', 'notebookcheck.net'] },
-      { publisher: 'TechRadar', indexUrl: 'https://www.techradar.com/phones', allowHosts: ['www.techradar.com', 'techradar.com'] },
+      { publisher: 'GSMArena', indexUrl: 'https://www.gsmarena.com/rss-news-reviews.php3', type: 'feed', allowHosts: ['www.gsmarena.com', 'gsmarena.com'] },
+      { publisher: 'PhoneArena', indexUrl: 'https://www.phonearena.com/feed/news', type: 'feed', allowHosts: ['www.phonearena.com', 'phonearena.com'] },
+      { publisher: '9to5Google', indexUrl: 'https://9to5google.com/feed/', type: 'feed', allowHosts: ['9to5google.com'] },
+      { publisher: 'The Verge', indexUrl: 'https://www.theverge.com/rss/index.xml', type: 'feed', allowHosts: ['www.theverge.com', 'theverge.com'] },
+      { publisher: 'TechSpot', indexUrl: 'https://www.techspot.com/backend.xml', type: 'feed', allowHosts: ['www.techspot.com', 'techspot.com'] },
     ],
   },
   {
@@ -85,8 +90,9 @@ export const CATEGORY_SOURCES = [
       { publisher: 'Cloudflare Blog', indexUrl: 'https://blog.cloudflare.com/', allowHosts: ['blog.cloudflare.com'] },
       { publisher: 'Google Products', indexUrl: 'https://blog.google/products/', allowHosts: ['blog.google'] },
       { publisher: 'AWS News Blog', indexUrl: 'https://aws.amazon.com/blogs/aws/', allowHosts: ['aws.amazon.com'] },
-      { publisher: 'GitHub Blog', indexUrl: 'https://blog.github.com/', allowHosts: ['blog.github.com', 'github.blog'] },
+      { publisher: 'GitHub Blog', indexUrl: 'https://github.blog/', allowHosts: ['github.blog'] },
       { publisher: 'Google Cloud Blog', indexUrl: 'https://cloud.google.com/blog', allowHosts: ['cloud.google.com'] },
+      { publisher: 'The Register', indexUrl: 'https://www.theregister.com/headlines.atom', type: 'feed', allowHosts: ['www.theregister.com', 'theregister.com'] },
     ],
   },
   {
@@ -104,16 +110,16 @@ export const CATEGORY_SOURCES = [
   },
 ];
 
-// Free-tier सुरक्षा: हर category में सीमित HTML/RSS publishers scan होते हैं और Gemini को अधिकतम 3 source articles मिलते हैं।
-export const MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY = 4;
+// हर श्रेणी के अधिकतम छह publishers scan होंगे; blocked स्रोत की जगह rotation में अगला स्रोत भी आएगा।
+export const MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY = 6;
 export const MAX_SOURCE_ARTICLES_PER_GEMINI = 3;
 export const SOURCE_ROTATION_STEP = 3;
 
 export const MAX_POSTS_PER_DAY = 2;
-// हर scheduled run में अधिकतम 1 लेख और 3 API प्रयास; तीन daily slots मिलकर 9 प्रयास तक दे सकते हैं।
+// तीन scheduled runs में साझा budget: प्रति run अधिकतम एक पोस्ट और तीन Gemini HTTP attempts.
 export const MAX_POSTS_PER_RUN = 1;
 export const MAX_AI_ATTEMPTS_PER_RUN = 3;
-// किसी एक category को run के सभी attempts खर्च करने से रोकें।
+// किसी एक category को run के सभी attempts खर्च नहीं करने देना.
 export const MAX_AI_ATTEMPTS_PER_CATEGORY = 2;
 export const MAX_AI_ATTEMPTS_PER_DAY = 9;
 export const MAX_CATEGORY_CHECKS_PER_DAY = CATEGORY_SOURCES.length;

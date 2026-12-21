@@ -215,6 +215,7 @@ async function main() {
     let qualityErrors = [];
     let qualityRetryCount = 0;
     let categoryAttempts = 0;
+    let categoryRejected = false;
     while (!generated && categoryAttempts < MAX_AI_ATTEMPTS_PER_CATEGORY && attemptsThisRun < maxAttemptsThisRun && attemptsToday < MAX_AI_ATTEMPTS_PER_DAY) {
       attemptsToday += 1;
       attemptsThisRun += 1;
@@ -230,9 +231,27 @@ async function main() {
       // API request भेजने से पहले reservation persist करें; हर HTTP attempt daily budget में गिना जाएगा।
       await persistProgress();
       try {
-        generated = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now, qualityFeedback: qualityErrors }));
+        const draft = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now, qualityFeedback: qualityErrors }));
         // 200 response मिलने पर स्रोत इस दिन दोबारा किसी दूसरी category में reuse नहीं होंगे।
         for (const source of sources) dailyAttemptedSourceUrls.add(source.url);
+
+        // Gemini's explicit publishable:false is an editorial rejection, not a structure
+        // repair request. Skip this category immediately and preserve the remaining run budget.
+        if (draft?.publishable === false) {
+          categoryRejected = true;
+          const reason = String(draft.reason || 'उपलब्ध स्रोत इस श्रेणी के लिए उपयुक्त नहीं हैं।').slice(0, 500);
+          results[category.slug] = {
+            status: 'स्रोत/विषय इस श्रेणी के लिए अनुपयुक्त',
+            sourcesFound: sources.length,
+            reason,
+            checkedAt: now.toISOString(),
+          };
+          console.warn(`[category-reject] ${category.slug}: ${reason}; अगली श्रेणी जाँची जाएगी।`);
+          await persistProgress();
+          break;
+        }
+
+        generated = draft;
         const currentErrors = validateGeneratedArticle(generated, { category, sources, publishedTitleKeys: [...titleKeys] });
         if (currentErrors.length) {
           qualityErrors = currentErrors;
@@ -303,8 +322,8 @@ async function main() {
         await persistProgress();
       }
       if (generationFailed && attemptsThisRun >= maxAttemptsThisRun) break;
-      if (categoryAttempts >= MAX_AI_ATTEMPTS_PER_CATEGORY && attemptsThisRun < maxAttemptsThisRun) {
-        console.log(`[category-fallback] ${category.slug}: इस श्रेणी के ${categoryAttempts} प्रयास पूरे; बचे हुए run-budget के साथ अगली श्रेणी जाँची जाएगी।`);
+      if ((categoryRejected || categoryAttempts >= MAX_AI_ATTEMPTS_PER_CATEGORY) && attemptsThisRun < maxAttemptsThisRun) {
+        console.log(`[category-fallback] ${category.slug}: ${categoryRejected ? 'स्रोत/विषय अनुपयुक्त' : `${categoryAttempts} प्रयास पूरे`}; बचे हुए run-budget के साथ अगली श्रेणी जाँची जाएगी।`);
       }
       continue;
     }
