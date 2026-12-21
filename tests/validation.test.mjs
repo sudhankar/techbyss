@@ -30,6 +30,16 @@ test('validation rejects an AI draft with too few references and sections', () =
   assert.ok(errors.some((message) => message.includes('5 मुख्य सेक्शन')));
 });
 
+
+test('validation treats publishable:false as a single editorial rejection, not a list of draft defects', () => {
+  const reason = 'स्रोत इस श्रेणी के विषय से मेल नहीं खाते।';
+  const errors = validateGeneratedArticle({ publishable: false, reason }, {
+    category: { slug: 'mobile-apps' },
+    sources: [],
+  });
+  assert.deepEqual(errors, [reason]);
+});
+
 test('validation rejects long verbatim phrase copied from a source', () => {
   const phrase = 'यह आधिकारिक स्रोत का लगातार बारह शब्दों वाला परीक्षण वाक्य है जो नकल की जाँच करेगा';
   const article = {

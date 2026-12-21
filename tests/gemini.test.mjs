@@ -56,6 +56,8 @@ test('quality feedback and strict category relevance are included in the retry p
     const prompt = sentBody.contents[0].parts[0].text;
     assert.match(prompt, /श्रेणी-संगति की अनिवार्य जाँच/);
     assert.match(prompt, /कम-से-कम 5 मुख्य सेक्शन जरूरी हैं/);
+    assert.match(prompt, /हर paragraph कम-से-कम 100 अक्षरों का हो/);
+    assert.match(prompt, /publishable=false केवल इसलिए न लौटाएँ कि draft छोटा बन रहा है/);
   } finally {
     globalThis.fetch = originalFetch;
   }

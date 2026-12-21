@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { extractPublishedDate, stripHtml, rotateSourceList, parseFeedItems, discoverSourcesForCategory } from '../scripts/lib/source-reader.mjs';
+import { extractPublishedDate, stripHtml, rotateSourceList, parseFeedItems, discoverSourcesForCategory, allowedByRobots, isSourceRelevantToCategory } from '../scripts/lib/source-reader.mjs';
 import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_AI_ATTEMPTS_PER_CATEGORY, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, MAX_SOURCE_ARTICLES_PER_GEMINI, SOURCE_ROTATION_STEP } from '../scripts/sources.mjs';
 
 // These tests avoid network access; the real publisher only fetches configured official HTML pages.
@@ -29,7 +29,7 @@ test('every category has enough publishers for rotation windows', () => {
   const apps = CATEGORY_SOURCES.find((category) => category.slug === 'mobile-apps');
   assert.ok(apps.sources.some((source) => source.type === 'feed'), 'मोबाइल ऐप्स में RSS/Atom स्रोत होने चाहिए');
   assert.ok(apps.sources.length >= 6, 'मोबाइल ऐप्स के लिए पर्याप्त अलग प्रकाशक होने चाहिए');
-  assert.equal(MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, 4);
+  assert.equal(MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, 6);
   assert.equal(MAX_SOURCE_ARTICLES_PER_GEMINI, 3);
   assert.equal(SOURCE_ROTATION_STEP, 3);
 });
@@ -136,6 +136,107 @@ test('RSS discovery uses the feed publication date when the article page has no 
   }
 });
 
+
+
+test('source list removes repeatedly blocked publishers and gives each category a six-publisher scan window', () => {
+  const blockedPublishers = new Set([
+    'Android Developers', 'Android Authority', 'TechRadar', 'TechRadar Phones',
+    'Windows Central', 'PCWorld How-To', "Tom's Hardware", 'Apple Newsroom',
+    'Samsung Global Newsroom', 'CISA Cybersecurity Advisories', 'Microsoft Security Blog',
+  ]);
+  for (const category of CATEGORY_SOURCES) {
+    assert.equal(category.sources.length, 6, `${category.slug} should have six active candidates`);
+    for (const source of category.sources) assert.equal(blockedPublishers.has(source.publisher), false, source.publisher);
+  }
+});
+
+test('robots rules prefer the matching TechBySSBot group over the wildcard group', () => {
+  const rules = [
+    'User-agent: *',
+    'Disallow: /news',
+    'Disallow: /private',
+    'User-agent: TechBySSBot',
+    'Allow: /news',
+    'Disallow: /private$',
+  ].join('\n');
+  assert.equal(allowedByRobots(rules, '/news/latest-story', 'TechBySSBot'), true);
+  assert.equal(allowedByRobots(rules, '/private', 'TechBySSBot'), false);
+  assert.equal(allowedByRobots(rules, '/news/latest-story', 'OtherBot'), false);
+});
+
+
+test('robots matching uses the most specific product token when multiple agent tokens match', () => {
+  const rules = [
+    'User-agent: TechBy',
+    'Disallow: /',
+    'User-agent: TechBySSBot',
+    'Allow: /articles/',
+    'Disallow: /private',
+  ].join('\n');
+  assert.equal(allowedByRobots(rules, '/articles/story', 'TechBySSBot'), true);
+  assert.equal(allowedByRobots(rules, '/private/story', 'TechBySSBot'), false);
+});
+
+test('category relevance filters developer-only and corporate-board articles before Gemini', () => {
+  assert.equal(isSourceRelevantToCategory('mobile-apps', {
+    publisher: 'Google Play News',
+    title: 'New API tools for Android app developers',
+    text: 'This release is intended for developers building apps.',
+  }), false);
+  assert.equal(isSourceRelevantToCategory('pc-tips', {
+    publisher: 'Mozilla',
+    title: 'Mozilla Thunderbird welcomes new members to its board of directors',
+    text: 'The announcement discusses new corporate board appointments.',
+  }), false);
+  assert.equal(isSourceRelevantToCategory('pc-tips', {
+    publisher: 'Windows Experience Blog',
+    title: 'Windows 11 accessibility settings improve keyboard navigation',
+    text: 'The article explains Windows settings and useful keyboard navigation options.',
+  }), true);
+  assert.equal(isSourceRelevantToCategory('mobile-apps', {
+    publisher: 'Signal Blog',
+    title: 'Introducing Secure Backups for Signal',
+    text: 'Signal users can protect message history with secure backups.',
+  }), true);
+});
+
+test('source discovery skips a corporate board announcement and takes the relevant PC tips article', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (input) => {
+    const url = new URL(input);
+    if (url.pathname === '/robots.txt') return new Response('', { status: 404 });
+    if (url.pathname === '/index') {
+      return new Response([
+        '<a href="/2026/12/10/mozilla-board">Mozilla Thunderbird welcomes new members to its board of directors after corporate appointments</a>',
+        '<a href="/2026/12/11/windows-accessibility">Windows 11 accessibility settings add useful keyboard navigation controls for PC users</a>',
+      ].join(''), { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } });
+    }
+    const board = url.pathname.includes('mozilla-board');
+    const title = board
+      ? 'Mozilla Thunderbird welcomes new members to its board of directors'
+      : 'Windows 11 accessibility settings add useful keyboard navigation controls';
+    const body = board
+      ? 'Mozilla announced corporate board appointments and leadership changes. '.repeat(18)
+      : 'Windows 11 accessibility settings include keyboard navigation options, display controls, and practical ways to make PC use easier. '.repeat(12);
+    const html = `<meta property="article:published_time" content="2026-12-11T08:00:00Z"><article><h1>${title}</h1><p>${body}</p></article>`;
+    return new Response(html, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } });
+  };
+  const originalLog = console.log;
+  const messages = [];
+  console.log = (message) => messages.push(String(message));
+  try {
+    const found = await discoverSourcesForCategory({
+      slug: 'pc-tips',
+      sources: [{ publisher: 'Mozilla', indexUrl: 'https://category-filter-unique.example.test/index', allowHosts: ['category-filter-unique.example.test'] }],
+    }, [], new Date('2026-12-21T10:00:00Z'), 0);
+    assert.equal(found.length, 1);
+    assert.match(found[0].title, /Windows 11 accessibility/);
+    assert.ok(messages.some((message) => message.includes('[topic-skip] pc-tips')));
+  } finally {
+    globalThis.fetch = originalFetch;
+    console.log = originalLog;
+  }
+});
 
 test('robots.txt HTTP errors are reported distinctly and blocked sources are not fetched', async () => {
   const originalFetch = globalThis.fetch;
