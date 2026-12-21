@@ -40,34 +40,40 @@
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
   "lastRunDate": "2026-12-21",
-  "categoryCursor": 3,
+  "categoryCursor": 2,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
-    "mobile-tips": 2,
+    "mobile-tips": 5,
     "pc-tips": 0,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 3,
+    "mobile-apps": 0,
     "gadgets": 0
   },
   "dailyStats": {
     "date": "2026-12-21",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 3,
+    "aiAttempts": 6,
     "attemptedSourceUrls": [
       "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
       "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped",
-      "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda"
+      "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda",
+      "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+      "https://blog.mozilla.org/en/mozilla/leadership/anil-dash-maelle-gavet-thunderbird",
+      "https://signal.org/blog/protecting-your-privacy",
+      "https://blog.mozilla.org/en/mozilla/post-quantum-transition",
+      "https://www.howtogeek.com/native-linux-esp32-redefine-raspberry-pi-in-2027",
+      "https://www.makeuseof.com/excels-flatten-function"
     ],
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
         "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 2,
-        "reason": "दिए गए स्रोत मुख्य रूप से डेवलपर्स और ऐप स्टोर की आंतरिक घोषणाओं (जैसे Apple Group Purchases और Google Play developer tools) से संबंधित हैं। इनमें आम मोबाइल ऐप उपयोगकर्ताओं के लिए कोई सीधी, उपयोग-केंद्रित या व्यावहारिक जानकारी नहीं है जो मोबाइल ऐप्स श्रेणी के संपादकीय फोकस से मेल खाती हो। | शीर्षक की लंबाई सही नहीं है। | विवरण की लंबाई सही नहीं है। | परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य बिंदु जरूरी हैं। | कम-से-कम 5 मुख्य सेक्शन जरूरी हैं। | कम-से-कम 3 FAQ जरूरी हैं। | निष्कर्ष पर्",
-        "checkedAt": "2026-12-20T19:33:52.690Z",
+        "sourcesFound": 3,
+        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
+        "checkedAt": "2026-12-21T11:06:31.192Z",
         "qualityRetryCount": 2
       },
       "pc-tips": {
@@ -76,8 +82,14 @@
         "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
         "checkedAt": "2026-12-20T19:33:52.690Z",
         "qualityRetryCount": 1
+      },
+      "mobile-tips": {
+        "status": "स्रोत/विषय इस श्रेणी के लिए अनुपयुक्त",
+        "sourcesFound": 3,
+        "reason": "दिए गए स्रोत मोबाइल टिप्स और ट्रिक्स की श्रेणी से मेल नहीं खाते। स्रोत 1 मोज़िला के पोस्ट-क्वांटम क्रिप्टोग्राफी ट्रांज़िशन से जुड़ा है, स्रोत 2 ESP32 पर नेटिव लिनक्स (माइक्रोकंट्रोलर/हार्डवेयर) से जुड़ा है, और स्रोत 3 एक्सेल के नए फंक्शन से संबंधित है। इनमें से कोई भी स्रोत मोबाइल फोन की सेटिंग्स, बैटरी, स्टोरेज या मोबाइल समस्याओं के समाधान से संबंधित नहीं है।",
+        "checkedAt": "2026-12-21T11:06:31.192Z"
       }
     },
-    "updatedAt": "2026-12-20T19:34:11.253Z"
+    "updatedAt": "2026-12-21T11:07:12.038Z"
   }
 }
