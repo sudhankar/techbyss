@@ -40,42 +40,42 @@
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
   "lastRunDate": "2026-12-22",
-  "categoryCursor": 2,
+  "categoryCursor": 3,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
     "mobile-tips": 2,
-    "pc-tips": 3,
+    "pc-tips": 0,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 0,
+    "mobile-apps": 3,
     "gadgets": 0
   },
   "dailyStats": {
     "date": "2026-12-22",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 6,
+    "aiAttempts": 9,
     "attemptedSourceUrls": [
       "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
       "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda",
-      "https://signal.org/blog/protecting-your-privacy"
+      "https://signal.org/blog/protecting-your-privacy",
+      "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook"
     ],
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
-        "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 3,
-        "reason": "कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।",
-        "checkedAt": "2026-12-21T22:44:06.391Z",
-        "qualityRetryCount": 1
+        "status": "स्रोत/विषय इस श्रेणी के लिए अनुपयुक्त",
+        "sourcesFound": 1,
+        "reason": "यह स्रोत अमेरिकी किशोरों (US teens) और अमेरिकी राज्यों के अटॉर्नी जनरल के समझौते से जुड़ा नीतिगत मामला है, जो आम भारतीय उपयोगकर्ताओं के रोजमर्रा के मोबाइल ऐप उपयोग, सेटअप या गाइड के दायरे में सीधा और प्रासंगिक नहीं बैठता।",
+        "checkedAt": "2026-12-22T10:41:20.483Z"
       },
       "pc-tips": {
         "status": "Gemini/प्रकाशन त्रुटि",
         "sourcesFound": 3,
         "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-21T19:23:46.162Z",
-        "attempt": 3
+        "checkedAt": "2026-12-22T10:41:20.483Z",
+        "attempt": 9
       },
       "mobile-tips": {
         "status": "Gemini/प्रकाशन त्रुटि",
@@ -85,6 +85,6 @@
         "attempt": 6
       }
     },
-    "updatedAt": "2026-12-21T22:44:29.663Z"
+    "updatedAt": "2026-12-22T10:42:00.245Z"
   }
 }
