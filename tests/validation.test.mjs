@@ -112,3 +112,23 @@ test('originality check requires references to two publishers when two sources a
   });
   assert.ok(errors.some((message) => message.includes('दो अलग प्रकाशकों')));
 });
+
+
+test('app-guide articles require at least three usable step-by-step steps', () => {
+  const article = {
+    publishable: true,
+    title: 'Example App को सही तरीके से इस्तेमाल करने की पूरी गाइड',
+    description: 'यह गाइड Example App के आधिकारिक फीचर और सुरक्षित उपयोग को समझाती है। '.repeat(2),
+    intro: 'यह विस्तृत परिचय पाठक को ऐप और उसके उपयोग के बारे में जानकारी देता है। '.repeat(6),
+    keyPoints: ['एक', 'दो', 'तीन', 'चार'],
+    steps: [{ title: 'चरण 1', description: 'ऐप की सेटिंग खोलें और उपलब्ध विकल्प पढ़ें।' }, { title: 'चरण 2', description: 'स्रोत में बताए गए विकल्प को चुनें और सेव करें।' }],
+    sections: Array.from({ length: 5 }, (_, index) => ({ heading: `सेक्शन ${index + 1}`, paragraphs: ['पहला उपयोगी और तथ्य-आधारित पैराग्राफ। '.repeat(6), 'दूसरा अलग और उपयोगी पैराग्राफ। '.repeat(6)] })),
+    faq: [{ question: 'प्रश्न एक?', answer: 'उत्तर एक।' }, { question: 'प्रश्न दो?', answer: 'उत्तर दो।' }, { question: 'प्रश्न तीन?', answer: 'उत्तर तीन।' }],
+    conclusion: 'यह पर्याप्त लंबा निष्कर्ष पाठक को व्यावहारिक अगला कदम बताता है। '.repeat(5),
+    tags: ['Example App', 'ऐप गाइड', 'Android'], sourceIndexes: [1], slug: 'example-app-guide',
+  };
+  const errors = validateGeneratedArticle(article, {
+    category: { slug: 'mobile-apps' }, sources: [{ text: 'आधिकारिक help सामग्री।' }], contentMode: 'app-guide',
+  });
+  assert.ok(errors.some((message) => message.includes('कम-से-कम 3')));
+});

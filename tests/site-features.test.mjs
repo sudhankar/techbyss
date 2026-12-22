@@ -51,3 +51,22 @@ test('social sharing supports WhatsApp, Facebook, Telegram, X and copy-link fall
     "document.execCommand('copy')",
   ]) assert.ok(share.includes(fragment), `Missing share feature: ${fragment}`);
 });
+
+
+test('mobile app guide articles show an official Google Play listing link', async () => {
+  const article = await read('../src/pages/[category]/[slug].astro');
+  const schema = await read('../src/content.config.ts');
+  assert.match(article, /data\.contentType === 'app-guide'/);
+  assert.match(article, /data\.appStoreUrl/);
+  assert.match(article, /\{data\.appName\} को Google Play Store पर देखें/);
+  assert.match(schema, /appStoreUrl: z\.string\(\)\.url\(\)\.optional\(\)/);
+});
+
+test('the daily publisher sets Flash primary and Flash-Lite fallback without enabling billing', async () => {
+  const workflow = await read('../.github/workflows/daily-content.yml');
+  const publisher = await read('../scripts/publish-daily.mjs');
+  assert.match(workflow, /GEMINI_MODEL: gemini-3\.8-flash/);
+  assert.match(workflow, /GEMINI_FALLBACK_MODEL: gemini-3\.5-flash-lite/);
+  assert.match(publisher, /categoryAttempts === 1 \? primaryGeminiModel : fallbackGeminiModel/);
+  assert.match(publisher, /app-guide-fallback/);
+});

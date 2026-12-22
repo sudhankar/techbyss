@@ -262,3 +262,54 @@ test('robots.txt HTTP errors are reported distinctly and blocked sources are not
     console.log = originalLog;
   }
 });
+
+test('mobile-apps news filtering rejects Play developer/API announcements even if Android is mentioned', () => {
+  assert.equal(isSourceRelevantToCategory('mobile-apps', {
+    publisher: 'Google Android',
+    title: 'Google Play developer tools and new API for app developers',
+    text: 'Android app developers can use these APIs to publish products.',
+  }), false);
+  assert.equal(isSourceRelevantToCategory('mobile-apps', {
+    publisher: 'Google Android',
+    title: 'Google Maps app adds a new feature for everyday navigation',
+    text: 'The change affects people using the Google Maps Android app.',
+  }), true);
+});
+
+test('evergreen official app help pages can be used without a publication date and retain the Play Store listing link', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (input) => {
+    const url = new URL(input);
+    if (url.pathname === '/robots.txt') return new Response('', { status: 404 });
+    if (url.pathname === '/help') {
+      return new Response('<a href="/help/account-security-guide">How to protect your Example App account with privacy and security settings</a>', {
+        status: 200, headers: { 'content-type': 'text/html; charset=utf-8' },
+      });
+    }
+    const body = 'This official help article explains how users can open the account settings, review available privacy controls, turn on the documented security option, and check active sessions. It describes the purpose and limits of each setting and gives clear user-facing guidance. '.repeat(5);
+    return new Response(`<html><head><title>How to protect your Example App account</title></head><body><article><h1>How to protect your Example App account</h1><p>${body}</p></article></body></html>`, {
+      status: 200, headers: { 'content-type': 'text/html; charset=utf-8' },
+    });
+  };
+  try {
+    const { discoverAppGuideSources } = await import('../scripts/lib/source-reader.mjs');
+    const found = await discoverAppGuideSources({
+      slug: 'mobile-apps',
+      appGuides: [{
+        appName: 'Example App',
+        packageName: 'com.example.app',
+        publisher: 'Example App Help',
+        indexUrl: 'https://example-app-help.test/help',
+        allowHosts: ['example-app-help.test'],
+      }],
+    }, [], new Date('2026-12-22T10:00:00Z'), 0);
+    assert.equal(found.length, 1);
+    assert.equal(found[0].contentMode, 'app-guide');
+    assert.equal(found[0].appName, 'Example App');
+    assert.equal(found[0].publishedAt, null);
+    assert.equal(found[0].appStoreUrl, 'https://play.google.com/store/apps/details?id=com.example.app');
+    assert.ok(found[0].text.length >= 700);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
