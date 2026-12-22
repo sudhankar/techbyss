@@ -39,52 +39,44 @@
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
-  "lastRunDate": "2026-12-22",
-  "categoryCursor": 3,
+  "lastRunDate": "2026-12-23",
+  "categoryCursor": 2,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
-    "mobile-tips": 2,
+    "mobile-tips": 5,
     "pc-tips": 0,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 3,
+    "mobile-apps": 0,
     "gadgets": 0
   },
   "dailyStats": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 9,
+    "aiAttempts": 3,
     "attemptedSourceUrls": [
-      "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-      "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda",
-      "https://signal.org/blog/protecting-your-privacy",
-      "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook"
+      "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook",
+      "https://signal.org/blog/protecting-your-privacy"
     ],
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
-        "status": "स्रोत/विषय इस श्रेणी के लिए अनुपयुक्त",
-        "sourcesFound": 1,
-        "reason": "यह स्रोत अमेरिकी किशोरों (US teens) और अमेरिकी राज्यों के अटॉर्नी जनरल के समझौते से जुड़ा नीतिगत मामला है, जो आम भारतीय उपयोगकर्ताओं के रोजमर्रा के मोबाइल ऐप उपयोग, सेटअप या गाइड के दायरे में सीधा और प्रासंगिक नहीं बैठता।",
-        "checkedAt": "2026-12-22T10:41:20.483Z"
-      },
-      "pc-tips": {
-        "status": "Gemini/प्रकाशन त्रुटि",
-        "sourcesFound": 3,
-        "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-22T10:41:20.483Z",
-        "attempt": 9
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
+        "sourcesFound": 2,
+        "reason": "कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।",
+        "checkedAt": "2026-12-22T21:00:32.080Z",
+        "qualityRetryCount": 1
       },
       "mobile-tips": {
         "status": "Gemini/प्रकाशन त्रुटि",
         "sourcesFound": 3,
         "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-21T22:44:06.391Z",
-        "attempt": 6
+        "checkedAt": "2026-12-22T21:00:32.080Z",
+        "attempt": 3
       }
     },
-    "updatedAt": "2026-12-22T10:42:00.245Z"
+    "updatedAt": "2026-12-22T21:02:33.129Z"
   }
 }
