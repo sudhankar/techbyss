@@ -57,7 +57,9 @@ const structured = {
     <header class="article-head"><div class="container">
       <Breadcrumbs items={[{ label: category?.title || 'लेख', href: `/${data.category}/` }, { label: data.title }]} />
       <a class="category-chip" href={`/${data.category}/`}>{category?.title}</a>
+      {data.contentType === 'app-guide' && <span class="app-guide-chip">ऐप गाइड</span>}
       <h1>{data.title}</h1>
+      {data.appStoreUrl && <p class="app-store-cta"><a href={data.appStoreUrl} target="_blank" rel="noopener noreferrer">{data.appName} को Google Play Store पर देखें ↗</a></p>}
       <p class="lead">{data.description}</p>
       <div class="article-meta"><span>✦ {data.author}</span><span>प्रकाशित: {new Date(data.pubDate).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</span><span>{data.readingTime} मिनट पढ़ने का समय</span></div>
       <ShareButtons title={data.title} url={canonical} position="top" />
