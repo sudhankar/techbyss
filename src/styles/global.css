@@ -1009,3 +1009,6 @@ body {
   .article-steps li, .primary-nav a, .internal-links a,
   .sidebar-topic-list a { transition: none !important; }
 }
+
+/* App guide metadata and official Google Play listing link. */
+.app-guide-chip{display:inline-flex;align-items:center;margin-left:8px;padding:4px 10px;border:1px solid rgba(102,216,209,.28);border-radius:999px;background:rgba(102,216,209,.08);color:var(--cyan);font-size:12px;font-weight:700}.app-store-cta{margin:14px 0}.app-store-cta a{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid rgba(102,216,209,.32);border-radius:12px;background:rgba(102,216,209,.08);color:var(--cyan);font-weight:800;font-size:14px;text-decoration:none}.app-store-cta a:hover{background:rgba(102,216,209,.15)}
