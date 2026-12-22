@@ -7,6 +7,9 @@ const article = defineCollection({
     title: z.string(),
     slug: z.string(),
     description: z.string(),
+    contentType: z.enum(['news', 'app-guide']).optional(),
+    appName: z.string().optional(),
+    appStoreUrl: z.string().url().optional(),
     category: z.enum([
       'mobile-apps', 'mobile-tips', 'pc-tips', 'technology',
       'cyber-security', 'gadgets', 'internet-digital-services', 'ai-technology',
