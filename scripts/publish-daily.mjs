@@ -1,9 +1,9 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_AI_ATTEMPTS_PER_RUN, MAX_AI_ATTEMPTS_PER_CATEGORY, SOURCE_ROTATION_STEP } from './sources.mjs';
-import { discoverSourcesForCategory } from './lib/source-reader.mjs';
-import { generateArticle } from './lib/gemini.mjs';
+import { CATEGORY_SOURCES, MAX_POSTS_PER_DAY, MAX_POSTS_PER_RUN, MAX_AI_ATTEMPTS_PER_DAY, MAX_AI_ATTEMPTS_PER_RUN, MAX_AI_ATTEMPTS_PER_CATEGORY, SOURCE_ROTATION_STEP, APP_GUIDE_ROTATION_STEP } from './sources.mjs';
+import { discoverSourcesForCategory, discoverAppGuideSources } from './lib/source-reader.mjs';
+import { generateArticle, DEFAULT_GEMINI_FALLBACK_MODEL, DEFAULT_GEMINI_MODEL } from './lib/gemini.mjs';
 import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from './lib/validation.mjs';
 import { getDailyPublishingBudget, getNextCategoryCursor, getNextPacificMidnight, prioritizeCategoriesByPublicationAge } from './lib/publishing-rotation.mjs';
 
@@ -27,6 +27,8 @@ await loadLocalEnv();
 const CONTENT_DIR = path.join(ROOT, 'src/content/articles');
 const STATE_FILE = path.join(ROOT, 'src/data/publishing-state.json');
 const apiKey = process.env.GEMINI_API_KEY;
+const primaryGeminiModel = process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL;
+const fallbackGeminiModel = process.env.GEMINI_FALLBACK_MODEL || DEFAULT_GEMINI_FALLBACK_MODEL;
 const MAX_SOURCE_SCAN_BUDGET_MS = 12 * 60 * 1000;
 const now = new Date();
 const today = indiaDate(now);
@@ -194,9 +196,29 @@ async function main() {
       ? ((savedSourceCursor % category.sources.length) + category.sources.length) % category.sources.length
       : 0;
     const sourcesToSkip = new Set([...sourceUrls, ...dailyAttemptedSourceUrls]);
-    const sources = await discoverSourcesForCategory(category, [...sourcesToSkip], now, sourceStartIndex);
+    let sources = await discoverSourcesForCategory(category, [...sourcesToSkip], now, sourceStartIndex);
+    let contentMode = 'news';
     if (category.sources.length) {
       sourceCursors[category.slug] = (sourceStartIndex + SOURCE_ROTATION_STEP) % category.sources.length;
+    }
+
+    const guideCursorKey = `${category.slug}-app-guides`;
+    const guideListLength = Array.isArray(category.appGuides) ? category.appGuides.length : 0;
+    const guideStartIndex = Number.isInteger(sourceCursors[guideCursorKey]) ? sourceCursors[guideCursorKey] : 0;
+    const tryAppGuideFallback = async () => {
+      if (category.slug !== 'mobile-apps' || !guideListLength) return [];
+      const guideSources = await discoverAppGuideSources(category, [...sourceUrls, ...dailyAttemptedSourceUrls], now, guideStartIndex);
+      sourceCursors[guideCursorKey] = (guideStartIndex + APP_GUIDE_ROTATION_STEP) % guideListLength;
+      return guideSources;
+    };
+
+    if (!sources.length && category.slug === 'mobile-apps') {
+      const guideSources = await tryAppGuideFallback();
+      if (guideSources.length) {
+        sources = guideSources;
+        contentMode = 'app-guide';
+        console.log('[app-guide-fallback] मोबाइल ऐप्स: ताज़ा खबर न मिलने पर आधिकारिक help source से evergreen गाइड बनेगी।');
+      }
     }
 
     if (!sources.length) {
@@ -231,15 +253,29 @@ async function main() {
       // API request भेजने से पहले reservation persist करें; हर HTTP attempt daily budget में गिना जाएगा।
       await persistProgress();
       try {
-        const draft = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now, qualityFeedback: qualityErrors }));
+        const modelForAttempt = categoryAttempts === 1 ? primaryGeminiModel : fallbackGeminiModel;
+        console.log(`[gemini-model] ${category.slug}: ${modelForAttempt} (${contentMode})`);
+        const draft = normalizeKnownBrandNames(await generateArticle({ apiKey, category, sources, now, qualityFeedback: qualityErrors, model: modelForAttempt }));
         // 200 response मिलने पर स्रोत इस दिन दोबारा किसी दूसरी category में reuse नहीं होंगे।
         for (const source of sources) dailyAttemptedSourceUrls.add(source.url);
 
         // Gemini's explicit publishable:false is an editorial rejection, not a structure
         // repair request. Skip this category immediately and preserve the remaining run budget.
         if (draft?.publishable === false) {
-          categoryRejected = true;
           const reason = String(draft.reason || 'उपलब्ध स्रोत इस श्रेणी के लिए उपयुक्त नहीं हैं।').slice(0, 500);
+          if (category.slug === 'mobile-apps' && categoryAttempts < MAX_AI_ATTEMPTS_PER_CATEGORY && attemptsThisRun < maxAttemptsThisRun) {
+            const guideSources = await tryAppGuideFallback();
+            if (guideSources.length) {
+              sources = guideSources;
+              contentMode = 'app-guide';
+              qualityErrors = [];
+              results[category.slug] = { status: 'अगली आधिकारिक app-guide सामग्री का प्रयास', sourcesFound: sources.length, reason, checkedAt: now.toISOString() };
+              console.log(`[app-guide-fallback] mobile-apps: पिछला स्रोत अनुपयुक्त; ${sources[0].appName} की आधिकारिक help सामग्री से गाइड का प्रयास होगा।`);
+              await persistProgress();
+              continue;
+            }
+          }
+          categoryRejected = true;
           results[category.slug] = {
             status: 'स्रोत/विषय इस श्रेणी के लिए अनुपयुक्त',
             sourcesFound: sources.length,
@@ -252,7 +288,7 @@ async function main() {
         }
 
         generated = draft;
-        const currentErrors = validateGeneratedArticle(generated, { category, sources, publishedTitleKeys: [...titleKeys] });
+        const currentErrors = validateGeneratedArticle(generated, { category, sources, publishedTitleKeys: [...titleKeys], contentMode });
         if (currentErrors.length) {
           qualityErrors = currentErrors;
           generated = null;
@@ -361,6 +397,11 @@ async function main() {
         slug: finalSlug,
         description: generated.description.trim(),
         category: category.slug,
+        ...(contentMode === 'app-guide' && sources[0]?.appName ? {
+          contentType: 'app-guide',
+          appName: sources[0].appName,
+          appStoreUrl: sources[0].appStoreUrl,
+        } : {}),
         pubDate,
         author: 'TechBySS Editorial Desk',
         readingTime: Math.max(4, Math.ceil(wordCount / 180)),
