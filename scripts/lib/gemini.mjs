@@ -1,7 +1,8 @@
-const DEFAULT_MODEL = 'gemini-3.5-flash-lite';
+const DEFAULT_MODEL = 'gemini-3.8-flash';
+export const DEFAULT_GEMINI_FALLBACK_MODEL = 'gemini-3.5-flash-lite';
 
 const CATEGORY_GUIDANCE = {
-  'mobile-apps': 'मोबाइल ऐप्स: Android/iOS ऐप के वास्तविक फीचर, ऐप अपडेट, मैसेजिंग/प्रोडक्टिविटी ऐप, privacy, permissions और उपयोगकर्ता पर असर। केवल developer-only जानकारी को तभी लें जब आम user पर सीधा असर साफ हो।',
+  'mobile-apps': 'मोबाइल ऐप्स: आम भारतीय उपयोगकर्ताओं के लिए ऐप का परिचय, फीचर-आधारित समीक्षा, रोजमर्रा के उपयोग, अकाउंट/सेटअप, privacy और permissions की समझ तथा step-by-step गाइड। developer-only घोषणा तभी लें जब आम user पर सीधा असर स्पष्ट हो।',
   'mobile-tips': 'मोबाइल टिप्स: फोन की settings, battery, storage, permissions, privacy और रोजमर्रा की समस्या का सुरक्षित, version-aware समाधान।',
   'pc-tips': 'PC टिप्स: Windows/PC troubleshooting, settings, accessibility, security और productivity के व्यावहारिक तरीके।',
   technology: 'टेक्नोलॉजी समझें: cloud, internet, networking और नई तकनीक को सरल उदाहरणों तथा वास्तविक उपयोग से समझाएँ।',
@@ -11,12 +12,14 @@ const CATEGORY_GUIDANCE = {
   'ai-technology': 'AI और भविष्य की तकनीक: AI product updates, वास्तविक capabilities, सीमाएँ, उपयोग और जोखिम को स्पष्ट अंतर के साथ समझाएँ।',
 };
 
-export async function generateArticle({ apiKey, category, sources, now, qualityFeedback = [] }) {
+export async function generateArticle({ apiKey, category, sources, now, qualityFeedback = [], model: requestedModel }) {
   if (!apiKey) throw new Error('GitHub Secret GEMINI_API_KEY उपलब्ध नहीं है।');
-  const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
+  const model = requestedModel || process.env.GEMINI_MODEL || DEFAULT_MODEL;
+  const appGuideMode = sources.some((source) => source.contentMode === 'app-guide');
+  const appGuideSource = appGuideMode ? sources.find((source) => source.contentMode === 'app-guide') : null;
   const categoryGuidance = CATEGORY_GUIDANCE[category.slug] || '';
   const sourceBlock = sources.map((source, index) =>
-    `स्रोत ${index + 1}\nप्रकाशक: ${source.publisher}\nशीर्षक: ${source.title}\nURL: ${source.url}\nप्रकाशित तिथि: ${source.publishedAt || 'तिथि उपलब्ध नहीं'}\nस्रोत से निकले तथ्य और मूल सामग्री (केवल तथ्य समझने के लिए; भाषा/शैली की नकल नहीं करनी है):\n${source.text}`,
+    `स्रोत ${index + 1}\nप्रकाशक: ${source.publisher}\nशीर्षक: ${source.title}\nURL: ${source.url}\nप्रकाशित तिथि: ${source.publishedAt || 'Evergreen help page; publication date लागू नहीं'}${source.appName ? `\nऐप: ${source.appName}\nGoogle Play Store लिंक: ${source.appStoreUrl}` : ''}\nस्रोत से निकले तथ्य और मूल सामग्री (केवल तथ्य समझने के लिए; भाषा/शैली की नकल नहीं करनी है):\n${source.text}`,
   ).join('\n\n----------------\n\n');
 
   const prompt = `आप TechBySS के लिए भारत के पाठकों को तकनीक समझाने वाले अनुभवी हिंदी संपादक हैं। लेख सीधे स्वाभाविक हिंदी में लिखना है; पहले अंग्रेज़ी में लिखकर उसका हिंदी अनुवाद बिल्कुल न करें।
@@ -25,11 +28,20 @@ export async function generateArticle({ apiKey, category, sources, now, qualityF
 श्रेणी: ${category.title} (${category.slug})
 इस श्रेणी का संपादकीय फोकस: ${categoryGuidance}
 
+${appGuideMode ? `## विशेष मोड: Google Play ऐप गाइड / फीचर-आधारित समीक्षा
+यह ताज़ा समाचार नहीं, बल्कि ${appGuideSource.appName} के लिए evergreen उपयोग-गाइड है। इसे 'ऐप कैसे काम आता है', व्यावहारिक उपयोग, उपलब्ध आधिकारिक फीचर, शुरुआती सेटअप, privacy/settings और सीमाओं के आधार पर लिखें।
+- उपलब्ध official help सामग्री के आधार पर 3–7 सही, क्रमबद्ध और उपयोगी steps दें; source से पुष्टि न होने वाला tap-path या button-name न गढ़ें।
+- यह hands-on review नहीं है। ऐप खुद चलाने, speed/performance जाँचने, व्यक्तिगत अनुभव, Play Store rating, डाउनलोड संख्या या user reviews पढ़ने का दावा बिल्कुल न करें। इसे स्पष्ट रूप से feature-based overview/guide कहें।
+- कीमत, विज्ञापन, subscription, permissions, supported Android version और data practices तभी बताएं जब source में साफ प्रमाण हो; अन्यथा लिखें कि उपलब्ध स्रोत से पुष्टि नहीं हुई।
+- लेख का उद्देश्य: पाठक समझे कि ${appGuideSource.appName} क्या काम करता है, किनके लिए उपयोगी हो सकता है, मुख्य काम कैसे करें और कौन-सी बातें जाँचें। कोई feature source में न हो तो उसे शामिल न करें।
+- इस मोड में एक आधिकारिक help source पर्याप्त है; sourceIndexes में [1] दें। Google Play लिंक पाठक को listing तक ले जाने के लिए है, इसे किसी rating या review का प्रमाण न मानें।
+` : ''}
 ## श्रेणी-संगति की अनिवार्य जाँच
 - हर स्रोत का मुख्य विषय चुनी गई श्रेणी के सीधे दायरे में होना चाहिए। केवल publisher का नाम या तकनीकी शब्द देखकर स्रोत न चुनें।
 - PC टिप्स में Windows/PC की settings, troubleshooting, accessibility, security या productivity से जुड़ी उपयोगकर्ता-केंद्रित जानकारी ही लें। कंपनी की नियुक्ति, बोर्ड बदलाव, निवेश या सामान्य कॉर्पोरेट घोषणा को PC टिप्स न बनाएं।
 - मोबाइल ऐप्स में आम उपयोगकर्ता के ऐप, फीचर, privacy या उपयोग पर स्पष्ट असर होना चाहिए।
 - यदि दिए गए स्रोतों का मुख्य विषय श्रेणी से मेल नहीं खाता, तो publishable=false लौटाएँ; जबरन angle न बनाएँ।
+- मोबाइल ऐप्स की app-guide मोड में app-specific official help page से उपयोग/सेटिंग/feature guide बनाएं; इसे ताज़ा समाचार या hands-on review न कहें।
 
 ## भाषा और लेखन शैली — सबसे महत्वपूर्ण निर्देश
 - ऐसी साफ, सहज और जीवित हिंदी लिखें जैसी कोई अच्छा भारतीय टेक पत्रकार पाठक को समझाते समय लिखे। भाषा न सरकारी नोटिस जैसी हो, न शब्दकोश वाला अनुवाद और न ही मशीन से बनी हुई।
@@ -65,6 +77,7 @@ export async function generateArticle({ apiKey, category, sources, now, qualityF
 - विषय के अनुसार 5 से 6 अलग sections रखें। हर section में कम-से-कम 2 ठोस paragraphs हों और हर paragraph कम-से-कम 100 अक्षरों का हो। छोटे placeholder या एक-वाक्य वाले paragraphs न दें।
 - 4–6 keyPoints दें, जो लेख के वास्तविक निष्कर्ष हों—सामान्य slogans नहीं।
 - किसी प्रक्रिया, setting, installation या troubleshooting की बात हो तभी 3–7 छोटे और सही steps दें; अन्यथा steps खाली array रखें।
+- app-guide मोड में source से समर्थित कम-से-कम 3 steps दें; असमर्थित बटन/मेनू का नाम न गढ़ें।
 - कम-से-कम 3 उपयोगी FAQ दें। FAQ में लेख में न समझाई गई नई अप्रमाणित जानकारी न जोड़ें।
 - conclusion कम-से-कम 180 अक्षरों का हो। मुख्य बात और पाठक के लिए अगला व्यावहारिक विचार दें; पूरी सामग्री को दोबारा न दोहराएँ।
 - slug छोटे अंग्रेज़ी अक्षरों में kebab-case हो, 4–70 अक्षर। कम-से-कम 3 विषय-विशिष्ट tags दें; सामान्य और दोहराए हुए SEO keywords न भरें।

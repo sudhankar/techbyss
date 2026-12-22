@@ -1,4 +1,4 @@
-import { MAX_SOURCE_ARTICLES_PER_GEMINI, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY } from '../sources.mjs';
+import { MAX_SOURCE_ARTICLES_PER_GEMINI, MAX_SOURCE_PUBLISHERS_TO_SCAN_PER_CATEGORY, MAX_APP_GUIDE_PUBLISHERS_TO_SCAN } from '../sources.mjs';
 const USER_AGENT = 'TechBySSBot (+https://techbyss.pages.dev/editorial-policy/)';
 const BOT_NAME = 'TechBySSBot';
 const FETCH_TIMEOUT_MS = 8_000;
@@ -174,9 +174,11 @@ export function allowedByRobots(robotsText, pathname, userAgent = BOT_NAME) {
 
 const CATEGORY_RELEVANCE = {
   'mobile-apps': {
-    include: /\b(?:whatsapp|telegram|signal|messenger|instagram|facebook|threads|snapchat|gmail|google messages|google photos|google maps|android|ios|iphone|chrome|firefox|browser|app|apps|application|messaging|chat|play store|app store|privacy|permission|backup|calling|video call)\b/i,
+    // Match the user-facing app/product in the headline. Generic mentions of Android
+    // buried in an article body must not turn developer news into consumer app content.
+    include: /\b(?:whatsapp|telegram|signal|messenger|instagram|facebook|threads|snapchat|gmail|google messages|google photos|google maps|chrome|firefox|outlook|google drive|files by google|app update|app feature|messaging app|mobile app|video call|chat app)\b/i,
     publisherAllow: /^(?:telegram blog|signal blog)$/i,
-    excludeTitle: /\b(?:developer|developers|developer tools|sdk|api|app store connect|play console|for developers|group purchases api)\b/i,
+    excludeTitle: /\b(?:developer|developers|developer tools|sdk|api|app store connect|play console|for developers|group purchases api|developer conference|enterprise developer|developer account)\b/i,
   },
   'mobile-tips': {
     include: /\b(?:android|iphone|ios|smartphone|mobile|phone|battery|storage|permission|privacy|settings?|notification|browser|chrome|firefox|backup|screen time|accessibility|wi-?fi|bluetooth|camera|keyboard|data usage|app cache)\b/i,
@@ -209,6 +211,11 @@ export function isSourceRelevantToCategory(categorySlug, { publisher = '', title
   const rules = CATEGORY_RELEVANCE[categorySlug];
   if (!rules) return true;
   if (rules.excludeTitle?.test(title)) return false;
+  if (categorySlug === 'mobile-apps') {
+    if (rules.publisherAllow?.test(publisher)) return true;
+    if (!rules.include.test(title)) return false;
+    return rules.include.test(`${title}\n${String(text).slice(0, 3_000)}`);
+  }
   if (rules.publisherAllow?.test(publisher)) return true;
   const searchable = `${title}\n${String(text).slice(0, 3_000)}`;
   return rules.include.test(searchable);
@@ -429,3 +436,72 @@ export async function discoverSourcesForCategory(categoryConfig, publishedSource
   }
   return found;
 }
+
+/**
+ * Discover one evergreen app guide from an official app/help publisher.
+ * Unlike news articles, these pages need not have a publication date. Robots rules,
+ * allowed-host checks, published-URL dedupe, and minimum source text still apply.
+ */
+export async function discoverAppGuideSources(categoryConfig, publishedSourceUrls = [], now = new Date(), sourceStartIndex = 0) {
+  const guides = Array.isArray(categoryConfig?.appGuides) ? categoryConfig.appGuides : [];
+  if (categoryConfig?.slug !== 'mobile-apps' || !guides.length) return [];
+  const published = new Set(publishedSourceUrls);
+  const rotatedGuides = rotateSourceList(guides, sourceStartIndex).slice(0, MAX_APP_GUIDE_PUBLISHERS_TO_SCAN);
+
+  for (const guide of rotatedGuides) {
+    try {
+      const indexPermission = await robotsPermission(guide.indexUrl);
+      if (indexPermission !== 'allowed') {
+        const reason = indexPermission === 'disallowed'
+          ? 'robots.txt में TechBySSBot के लिए Disallow नियम है'
+          : 'robots.txt उपलब्ध नहीं हुआ; सुरक्षा के लिए स्रोत छोड़ा गया';
+        console.log(`[app-guide-robots-skip] ${guide.publisher}: ${reason}।`);
+        continue;
+      }
+      const { html: indexHtml, finalUrl } = await fetchText(guide.indexUrl, MAX_INDEX_HTML);
+      const base = new URL(finalUrl);
+      if (!guide.allowHosts.includes(base.hostname)) continue;
+      let candidates = collectLinks(indexHtml, base.href, guide.allowHosts).slice(0, MAX_CANDIDATES_PER_INDEX);
+      // Some help centers render as a single long FAQ document instead of a link index.
+      if (!candidates.length) candidates = [{ url: base.href.replace(/\/$/, ''), anchorText: `${guide.appName} आधिकारिक मदद और उपयोग गाइड` }];
+
+      for (const candidate of candidates) {
+        if (published.has(candidate.url)) continue;
+        if ((await robotsPermission(candidate.url)) !== 'allowed') continue;
+        try {
+          const { html, finalUrl: articleUrl } = candidate.url === base.href.replace(/\/$/, '')
+            ? { html: indexHtml, finalUrl }
+            : await fetchText(candidate.url, MAX_ARTICLE_HTML);
+          const articleHost = new URL(articleUrl).hostname;
+          if (!guide.allowHosts.includes(articleHost) || (await robotsPermission(articleUrl)) !== 'allowed') continue;
+          const text = extractArticleText(html);
+          if (text.length < 700) continue;
+          const title = extractTitle(html, candidate.anchorText);
+          if (!title || title.length < 10 || title.length > 220) continue;
+          const canonical = new URL(articleUrl);
+          canonical.hash = '';
+          const url = canonical.href.replace(/\/$/, '');
+          if (published.has(url)) continue;
+          console.log(`[app-guide-source] ${guide.appName}: आधिकारिक help सामग्री मिली — ${title.slice(0, 110)}।`);
+          return [{
+            publisher: guide.publisher,
+            title: title.slice(0, 220),
+            url,
+            publishedAt: null,
+            text,
+            contentMode: 'app-guide',
+            appName: guide.appName,
+            packageName: guide.packageName,
+            appStoreUrl: `https://play.google.com/store/apps/details?id=${encodeURIComponent(guide.packageName)}`,
+          }];
+        } catch (error) {
+          console.warn(`[app-guide-source-skip] ${candidate.url}: ${error.message}`);
+        }
+      }
+    } catch (error) {
+      console.warn(`[app-guide-index-skip] ${guide.indexUrl}: ${error.message}`);
+    }
+  }
+  return [];
+}
+
