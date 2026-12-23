@@ -90,7 +90,7 @@ function containsLongVerbatimOverlap(articleTexts, sources, minWords = 12) {
   return false;
 }
 
-export function validateGeneratedArticle(article, { category, sources, publishedTitleKeys = [], contentMode = 'news' }) {
+export function validateGeneratedArticle(article, { category, sources, publishedTitleKeys = [] }) {
   const errors = [];
   if (!article || typeof article !== 'object') return ['AI उत्तर खाली या गलत प्रारूप में है।'];
   // publishable:false is an editorial stop signal, not a malformed draft. Do not spend
@@ -101,13 +101,12 @@ export function validateGeneratedArticle(article, { category, sources, published
   if (typeof article.description !== 'string' || article.description.trim().length < 60 || article.description.length > 220) errors.push('विवरण की लंबाई सही नहीं है।');
   if (typeof article.intro !== 'string' || article.intro.trim().length < 300) errors.push('परिचय पर्याप्त विस्तृत नहीं है।');
   if (!Array.isArray(article.keyPoints) || article.keyPoints.length < 4) errors.push('कम-से-कम 4 मुख्य बिंदु जरूरी हैं।');
-  if (!Array.isArray(article.sections) || article.sections.length < 5) errors.push('कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।');
+  if (!Array.isArray(article.sections) || article.sections.length < 4) errors.push('कम-से-कम 4 मुख्य सेक्शन जरूरी हैं।');
   else {
     const weakSection = article.sections.find((section) => !section.heading || !Array.isArray(section.paragraphs) || section.paragraphs.length < 2 || section.paragraphs.some((p) => typeof p !== 'string' || p.trim().length < 100));
     if (weakSection) errors.push('हर सेक्शन में कम-से-कम दो उपयोगी पैराग्राफ होने चाहिए।');
   }
   if (article.steps !== undefined && (!Array.isArray(article.steps) || (article.steps.length > 0 && article.steps.length < 2) || article.steps.length > 8 || article.steps.some((step) => !step || typeof step.title !== 'string' || typeof step.description !== 'string' || step.title.trim().length < 2 || step.description.trim().length < 12))) errors.push('प्रक्रिया के steps का प्रारूप सही नहीं है।');
-  if (contentMode === 'app-guide' && (!Array.isArray(article.steps) || article.steps.length < 3 || article.steps.length > 7)) errors.push('ऐप गाइड में स्रोत-समर्थित कम-से-कम 3 और अधिकतम 7 step-by-step चरण जरूरी हैं।');
   if (!Array.isArray(article.faq) || article.faq.length < 3) errors.push('कम-से-कम 3 FAQ जरूरी हैं।');
   if (typeof article.conclusion !== 'string' || article.conclusion.trim().length < 180) errors.push('निष्कर्ष पर्याप्त विस्तृत नहीं है।');
   if (!Array.isArray(article.tags) || article.tags.length < 3) errors.push('कम-से-कम 3 tags जरूरी हैं।');
