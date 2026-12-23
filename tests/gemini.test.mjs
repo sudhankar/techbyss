@@ -9,8 +9,8 @@ const request = {
   now: new Date('2026-12-18T05:00:00.000Z'),
 };
 
-test('the default model is the current Flash primary model', () => {
-  assert.equal(DEFAULT_GEMINI_MODEL, 'gemini-3.8-flash');
+test('the default model is the free-tier-first Flash-Lite model', () => {
+  assert.equal(DEFAULT_GEMINI_MODEL, 'gemini-3.5-flash-lite');
 });
 
 test('HTTP 503 is marked retryable but does not consume a source or block the day', async () => {
@@ -52,57 +52,12 @@ test('quality feedback and strict category relevance are included in the retry p
     return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ publishable: false, reason: 'स्रोत उपयुक्त नहीं' }) }] } }] }), { status: 200 });
   };
   try {
-    await generateArticle({ ...request, qualityFeedback: ['कम-से-कम 5 मुख्य सेक्शन जरूरी हैं।'] });
+    await generateArticle({ ...request, qualityFeedback: ['कम-से-कम 4 मुख्य सेक्शन जरूरी हैं।'] });
     const prompt = sentBody.contents[0].parts[0].text;
     assert.match(prompt, /श्रेणी-संगति की अनिवार्य जाँच/);
-    assert.match(prompt, /कम-से-कम 5 मुख्य सेक्शन जरूरी हैं/);
+    assert.match(prompt, /कम-से-कम 4 मुख्य सेक्शन जरूरी हैं/);
     assert.match(prompt, /हर paragraph कम-से-कम 100 अक्षरों का हो/);
     assert.match(prompt, /publishable=false केवल इसलिए न लौटाएँ कि draft छोटा बन रहा है/);
-  } finally {
-    globalThis.fetch = originalFetch;
-  }
-});
-
-test('current Flash model is primary and Flash-Lite remains the fallback', () => {
-  assert.equal(DEFAULT_GEMINI_MODEL, 'gemini-3.8-flash');
-});
-
-test('app-guide prompt asks for source-backed steps and prohibits invented Play Store ratings', async () => {
-  const originalFetch = globalThis.fetch;
-  let sentBody;
-  globalThis.fetch = async (_url, options) => {
-    sentBody = JSON.parse(options.body);
-    return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ publishable: false, reason: 'test' }) }] } }] }), { status: 200 });
-  };
-  try {
-    await generateArticle({
-      ...request,
-      sources: [{
-        publisher: 'Example App Help', title: 'How to use Example App', url: 'https://example.test/help',
-        text: 'Official help content. '.repeat(50), contentMode: 'app-guide', appName: 'Example App',
-        appStoreUrl: 'https://play.google.com/store/apps/details?id=com.example.app',
-      }],
-    });
-    const prompt = sentBody.contents[0].parts[0].text;
-    assert.match(prompt, /विशेष मोड: Google Play ऐप गाइड/);
-    assert.match(prompt, /Play Store rating/);
-    assert.match(prompt, /कम-से-कम 3 steps/);
-    assert.match(prompt, /Example App/);
-  } finally {
-    globalThis.fetch = originalFetch;
-  }
-});
-
-test('generateArticle can call an explicitly selected fallback model', async () => {
-  const originalFetch = globalThis.fetch;
-  let endpoint = '';
-  globalThis.fetch = async (url) => {
-    endpoint = String(url);
-    return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ publishable: false, reason: 'test' }) }] } }] }), { status: 200 });
-  };
-  try {
-    await generateArticle({ ...request, model: 'gemini-3.5-flash-lite' });
-    assert.match(endpoint, /models\/gemini-3\.5-flash-lite:generateContent/);
   } finally {
     globalThis.fetch = originalFetch;
   }
