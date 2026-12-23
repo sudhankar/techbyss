@@ -39,51 +39,45 @@
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
-  "lastRunDate": "2026-12-23",
-  "categoryCursor": 4,
+  "lastRunDate": "2026-12-24",
+  "categoryCursor": 2,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
-    "mobile-tips": 2,
+    "mobile-tips": 5,
     "pc-tips": 0,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 0,
+    "mobile-apps": 3,
     "gadgets": 0,
     "mobile-apps-app-guides": 6
   },
   "dailyStats": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 9,
+    "aiAttempts": 3,
     "attemptedSourceUrls": [
-      "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook",
       "https://signal.org/blog/protecting-your-privacy",
-      "https://telegram.org/blog/protected-content-delete-by-date-and-more"
+      "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook"
     ],
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
-        "status": "कोई योग्य नया स्रोत नहीं मिला",
-        "sourcesFound": 0,
-        "checkedAt": "2026-12-23T16:50:46.623Z"
+        "status": "गुणवत्ता जाँच में अस्वीकृत",
+        "sourcesFound": 2,
+        "reason": "कम-से-कम 4 मुख्य सेक्शन जरूरी हैं। | कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।",
+        "checkedAt": "2026-12-23T20:52:45.949Z",
+        "qualityRetryCount": 1
       },
       "mobile-tips": {
         "status": "Gemini/प्रकाशन त्रुटि",
         "sourcesFound": 3,
         "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-23T16:50:46.623Z",
-        "attempt": 8
-      },
-      "pc-tips": {
-        "status": "Gemini/प्रकाशन त्रुटि",
-        "sourcesFound": 3,
-        "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-23T16:50:46.623Z",
-        "attempt": 9
+        "checkedAt": "2026-12-23T20:52:45.949Z",
+        "attempt": 3
       }
     },
-    "updatedAt": "2026-12-23T16:51:29.993Z"
+    "updatedAt": "2026-12-23T20:55:19.108Z"
   }
 }
