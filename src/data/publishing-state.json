@@ -40,23 +40,23 @@
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
   "lastRunDate": "2026-12-23",
-  "categoryCursor": 3,
+  "categoryCursor": 4,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
-    "mobile-tips": 5,
-    "pc-tips": 3,
+    "mobile-tips": 2,
+    "pc-tips": 0,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 3,
+    "mobile-apps": 0,
     "gadgets": 0,
-    "mobile-apps-app-guides": 3
+    "mobile-apps-app-guides": 6
   },
   "dailyStats": {
     "date": "2026-12-23",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 6,
+    "aiAttempts": 9,
     "attemptedSourceUrls": [
       "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook",
       "https://signal.org/blog/protecting-your-privacy",
@@ -65,27 +65,25 @@
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
-        "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 1,
-        "reason": "परिचय पर्याप्त विस्तृत नहीं है। | कम-से-कम 4 मुख्य सेक्शन जरूरी हैं।",
-        "checkedAt": "2026-12-23T10:45:49.349Z",
-        "qualityRetryCount": 1
+        "status": "कोई योग्य नया स्रोत नहीं मिला",
+        "sourcesFound": 0,
+        "checkedAt": "2026-12-23T16:50:46.623Z"
       },
       "mobile-tips": {
         "status": "Gemini/प्रकाशन त्रुटि",
         "sourcesFound": 3,
         "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-22T21:00:32.080Z",
-        "attempt": 3
+        "checkedAt": "2026-12-23T16:50:46.623Z",
+        "attempt": 8
       },
       "pc-tips": {
         "status": "Gemini/प्रकाशन त्रुटि",
         "sourcesFound": 3,
-        "reason": "Gemini API network/timeout error: The operation was aborted due to timeout",
-        "checkedAt": "2026-12-23T10:45:49.349Z",
-        "attempt": 6
+        "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+        "checkedAt": "2026-12-23T16:50:46.623Z",
+        "attempt": 9
       }
     },
-    "updatedAt": "2026-12-23T10:48:31.549Z"
+    "updatedAt": "2026-12-23T16:51:29.993Z"
   }
 }
