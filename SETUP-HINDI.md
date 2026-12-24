@@ -22,7 +22,7 @@
 4. बनी हुई Key को Copy करें और अपने पास सुरक्षित रखें।
 5. Google Cloud Console में Billing Account न जोड़ें। AI Studio में Paid Tier/Upgrade की जरूरत नहीं है।
 
-**ध्यान दें:** Free Tier के मॉडल/सीमाएँ Google बदल सकता है। इस प्रोजेक्ट में डिफ़ॉल्ट `gemini-3.5-flash-lite` है। Gemini के Free Tier में Google के अनुसार आपके prompts और responses का उपयोग उनके उत्पाद सुधारने में हो सकता है। किसी व्यक्ति का निजी डेटा या गोपनीय जानकारी इस API में न भेजें।
+**ध्यान दें:** Free Tier के मॉडल/सीमाएँ Google बदल सकता है। इस प्रोजेक्ट में स्वचालित queue refill में `gemini-3.8-flash` और fallback `gemini-3.5-flash-lite` configured हैं। Gemini के Free Tier में Google के अनुसार आपके prompts और responses का उपयोग उनके उत्पाद सुधारने में हो सकता है। किसी व्यक्ति का निजी डेटा या गोपनीय जानकारी इस API में न भेजें।
 
 ## चरण 2 — ZIP को कंप्यूटर में खोलना
 
@@ -98,7 +98,7 @@ API Key को किसी भी `.js`, `.json`, `.env` या README फा�
 5. पहली बार **Run workflow** दबाकर एक बार परीक्षण करें।
 6. Run पूरा होने पर हरा tick दिखना चाहिए। Logs खोलकर देखें कि कितने लेख बने।
 
-Workflow रोज़ सुबह लगभग **9:00 बजे भारतीय समय** पर चलता है। GitHub के scheduled workflows कभी-कभी व्यस्तता के कारण देर से शुरू हो सकते हैं।
+Workflow रोज़ **सुबह 9:07, दोपहर 3:07 और रात 9:07 (IST)** पर चलता है। हर run पहले queue stock जाँचता है; 60 से कम approved पोस्ट होने पर Gemini Free से एक नई पोस्ट तैयार करने की कोशिश करता है, फिर एक approved पोस्ट publish करता है। GitHub के scheduled workflows कभी-कभी व्यस्तता के कारण देर से शुरू हो सकते हैं।
 
 ## चरण 7 — पहली वेबसाइट जाँच
 
@@ -114,7 +114,8 @@ TechBySS का अपना RSS केवल आपकी साइट के �
 
 ## चरण 8 — रोज़ क्या होगा?
 
-- GitHub Actions रोज़ अधिकतम दो पोस्ट बनाने की कोशिश करेगा।
+- GitHub Actions रोज़ अधिकतम दो तैयार पोस्ट प्रकाशित करेगा।
+- queue में 60 से कम approved पोस्ट होने पर workflow नई पोस्ट तैयार करने की कोशिश करेगा।
 - दोनों पोस्ट अलग-अलग कैटेगरी से होंगी। कैटेगरी बारी-बारी से बदलेगी।
 - केवल निर्धारित आधिकारिक HTML पेज पढ़े जाएँगे। RSS/iframe नहीं।
 - स्रोत पेज की robots.txt अनुमति, तारीख और सामग्री जाँची जाएगी।
@@ -145,3 +146,8 @@ TechBySS का अपना RSS केवल आपकी साइट के �
 - विज्ञापन: `src/config/ads.ts` (डिफॉल्ट बंद)
 
 किसी भी Key को सार्वजनिक कोड में कभी न डालें।
+
+
+## मौजूदा repository में केवल बदली हुई फाइलें अपडेट करना
+
+यदि आपकी `techbyss` repository पहले से मौजूद है, तो पूरी ZIP दोबारा अपलोड न करें। `TechBySS — Final Queue Automation` पैकेज के अंदर `techbyss-main/` के paths को repository में उसी path पर रखें। समान नाम वाली फाइलें replace करें और नई फाइलें add करें; बाकी मौजूदा फाइलें न हटाएँ। इस पैच में मुख्य बदलाव daily workflow, `package.json`, queue scripts, tests और `src/content/queue/approved-articles.json` में 72 शुरुआती पोस्ट हैं। `GEMINI_API_KEY` repository secret पहले से मौजूद है तो उसे बदलने की जरूरत नहीं।

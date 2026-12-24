@@ -1,0 +1,35 @@
+TechBySS अंतिम Queue Automation पैच — केवल बदली/नई फाइलें
+
+इस पैकेज में पूरा प्रोजेक्ट नहीं है। इसे मौजूदा GitHub repository के root में merge करें। समान paths वाली फाइलें replace करें और नई फाइलें add करें। बाकी project files को न हटाएँ।
+
+मुख्य फाइलें:
+- .github/workflows/daily-content.yml
+- package.json
+- scripts/publish-queue.mjs
+- scripts/replenish-queue.mjs
+- src/content/queue/approved-articles.json (72 शुरुआती पोस्ट, 8 categories में 9-9)
+- tests/site-features.test.mjs
+- README.md, SETUP-HINDI.md, QUEUE-GUIDE-HI.md
+
+स्वचालन:
+- दिन में तीन scheduled runs (IST)
+- queue stock 60 से कम हो तो Gemini Free से अधिकतम 1 नया लेख/run बनाने का प्रयास
+- हर run अधिकतम 2 Gemini API attempts
+- प्रति run अधिकतम 1 approved पोस्ट publish; India date में अधिकतम 2
+- Gemini/source failure पर पहले से तैयार posts फिर भी publish हो सकती हैं
+- robots.txt, category relevance, source indexes, duplicate title और long verbatim overlap checks
+- कमजोर/अपर्याप्त मसौदा queue में नहीं जाता
+
+एक बार की जरूरत:
+GitHub repository secret GEMINI_API_KEY में Google AI Studio की Free API key रखें। Paid billing/fallback configure न करें।
+
+जाँच:
+- 50/50 Node automated tests पास
+- JavaScript syntax checks पास
+- YAML parser ने workflow पढ़ा
+- 72 queue articles का JSON/structure/category/slug audit पास
+- publish:queue smoke test में एक post सही प्रकाशित हुई और queue 72 से 71 हुई
+- Astro production build और वास्तविक Cloudflare deployment इस runtime में नहीं जाँचे जा सके; GitHub Actions का अगला Build Check इसकी जाँच करेगा
+
+संपादकीय सीमा:
+शुरुआती पोस्ट सामान्य evergreen जानकारी हैं, किसी बाहरी लेख का सीधा अनुवाद या copy नहीं। Similarity checks copyright का कानूनी प्रमाणपत्र नहीं हैं। भविष्य के generated posts केवल configured sources के आधार पर, source references सहित, validation पास होने पर ही queue में जाएँगी। कोई भी automated process शून्य factual/copyright risk की गारंटी नहीं दे सकता।
