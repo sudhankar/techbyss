@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-19T19:16:53.231Z",
+  "lastPublishedAt": "2026-12-24T13:28:39.763Z",
   "lastRunDate": "2026-12-24",
-  "categoryCursor": 3,
+  "categoryCursor": 4,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -54,8 +54,10 @@
   },
   "dailyStats": {
     "date": "2026-12-24",
-    "publishedCount": 0,
-    "publishedCategories": [],
+    "publishedCount": 1,
+    "publishedCategories": [
+      "technology"
+    ],
     "aiAttempts": 6,
     "attemptedSourceUrls": [
       "https://signal.org/blog/protecting-your-privacy",
@@ -86,6 +88,14 @@
         "attempt": 6
       }
     },
-    "updatedAt": "2026-12-24T10:53:58.608Z"
+    "updatedAt": "2026-12-24T10:53:58.608Z",
+    "queuePublished": [
+      {
+        "file": "cloud-storage-selection-guide.json",
+        "slug": "cloud-storage-selection-guide",
+        "category": "technology",
+        "publishedAt": "2026-12-24T13:28:39.763Z"
+      }
+    ]
   }
 }
