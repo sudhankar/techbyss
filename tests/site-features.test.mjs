@@ -62,11 +62,41 @@ test('mobile app guide articles show an official Google Play listing link', asyn
   assert.match(schema, /appStoreUrl: z\.string\(\)\.url\(\)\.optional\(\)/);
 });
 
-test('the daily publisher sets Flash primary and Flash-Lite fallback without enabling billing', async () => {
+test('daily publishing consumes the pre-approved queue without requiring Gemini', async () => {
   const workflow = await read('../.github/workflows/daily-content.yml');
-  const publisher = await read('../scripts/publish-daily.mjs');
-  assert.match(workflow, /GEMINI_MODEL: gemini-3\.8-flash/);
-  assert.match(workflow, /GEMINI_FALLBACK_MODEL: gemini-3\.5-flash-lite/);
-  assert.match(publisher, /categoryAttempts === 1 \? primaryGeminiModel : fallbackGeminiModel/);
-  assert.match(publisher, /app-guide-fallback/);
+  const publisher = await read('../scripts/publish-queue.mjs');
+  assert.match(workflow, /npm run publish:queue/);
+  assert.match(workflow, /npm run replenish:queue/);
+  assert.match(workflow, /GEMINI_API_KEY: \$\{\{ secrets\.GEMINI_API_KEY \}\}/);
+  assert.doesNotMatch(publisher, /GEMINI_API_KEY|GEMINI_MODEL|GOOGLE_API_KEY|BILLING|PAID_TIER/);
+  assert.match(publisher, /queueStatus === 'approved'/);
+  assert.match(publisher, /MAX_PER_DAY = 2/);
+  assert.match(publisher, /MAX_PER_RUN = 1/);
+});
+
+test('queue replenishment is a separate best-effort step and publishes only validated drafts', async () => {
+  const workflow = await read('../.github/workflows/daily-content.yml');
+  const refill = await read('../scripts/replenish-queue.mjs');
+  assert.match(workflow, /continue-on-error: true/);
+  assert.match(refill, /TARGET_STOCK = 60/);
+  assert.match(refill, /validateGeneratedArticle/);
+  assert.match(refill, /discoverSourcesForCategory/);
+  assert.match(refill, /queueStatus = 'approved'/);
+});
+
+test('the starter queue contains 72 approved original evergreen guides balanced across eight categories', async () => {
+  const queue = JSON.parse(await read('../src/content/queue/approved-articles.json'));
+  assert.equal(queue.length, 72);
+  const counts = new Map();
+  const slugs = new Set();
+  for (const article of queue) {
+    assert.equal(article.queueStatus, 'approved');
+    assert.ok(!slugs.has(article.slug));
+    slugs.add(article.slug);
+    counts.set(article.category, (counts.get(article.category) || 0) + 1);
+    assert.ok(article.sections.length >= 4);
+    assert.ok(article.faq.length >= 3);
+  }
+  assert.equal(counts.size, 8);
+  for (const count of counts.values()) assert.equal(count, 9);
 });
