@@ -37,24 +37,29 @@ jobs:
       - name: Install packages
         run: npm install
 
-      - name: Generate one article within the shared daily budget
-        id: publisher
+      - name: Refill the approved article queue from permitted sources (free Gemini only)
+        id: refill
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.8-flash
           GEMINI_FALLBACK_MODEL: gemini-3.5-flash-lite
-        run: npm run publish:daily
+        run: npm run replenish:queue
+
+      - name: Publish one pre-approved article from the local queue
+        id: publisher
+        run: npm run publish:queue
 
       - name: Validate website build
         run: npm run build
 
-      # Save publisher state even if generation or the site build fails.
+      # Save queue and publisher state even if the site build fails.
       - name: Commit new articles and publishing state
         if: ${{ always() && steps.checkout.outcome == 'success' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/content/articles src/data/publishing-state.json
+          git add src/content/articles src/content/queue src/data/publishing-state.json
           if git diff --cached --quiet; then
             echo "No article changes to commit today."
           else
