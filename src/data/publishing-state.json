@@ -40,34 +40,35 @@
   ],
   "lastPublishedAt": "2026-12-19T19:16:53.231Z",
   "lastRunDate": "2026-12-24",
-  "categoryCursor": 2,
+  "categoryCursor": 3,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
     "mobile-tips": 5,
-    "pc-tips": 0,
+    "pc-tips": 3,
     "technology": 1,
     "cyber-security": 3,
-    "mobile-apps": 3,
+    "mobile-apps": 0,
     "gadgets": 0,
-    "mobile-apps-app-guides": 6
+    "mobile-apps-app-guides": 9
   },
   "dailyStats": {
     "date": "2026-12-24",
     "publishedCount": 0,
     "publishedCategories": [],
-    "aiAttempts": 3,
+    "aiAttempts": 6,
     "attemptedSourceUrls": [
       "https://signal.org/blog/protecting-your-privacy",
-      "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook"
+      "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook",
+      "https://support.microsoft.com/en-us/outlook/create-an-email-signature-from-a-template"
     ],
     "quotaBlocked": false,
     "results": {
       "mobile-apps": {
         "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 2,
-        "reason": "कम-से-कम 4 मुख्य सेक्शन जरूरी हैं। | कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।",
-        "checkedAt": "2026-12-23T20:52:45.949Z",
+        "sourcesFound": 1,
+        "reason": "कम-से-कम 4 मुख्य सेक्शन जरूरी हैं।",
+        "checkedAt": "2026-12-24T10:51:16.249Z",
         "qualityRetryCount": 1
       },
       "mobile-tips": {
@@ -76,8 +77,15 @@
         "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
         "checkedAt": "2026-12-23T20:52:45.949Z",
         "attempt": 3
+      },
+      "pc-tips": {
+        "status": "Gemini/प्रकाशन त्रुटि",
+        "sourcesFound": 3,
+        "reason": "Gemini API network/timeout error: The operation was aborted due to timeout",
+        "checkedAt": "2026-12-24T10:51:16.249Z",
+        "attempt": 6
       }
     },
-    "updatedAt": "2026-12-23T20:55:19.108Z"
+    "updatedAt": "2026-12-24T10:53:58.608Z"
   }
 }
