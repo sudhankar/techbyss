@@ -5,13 +5,15 @@ import { CATEGORY_SOURCES } from './sources.mjs';
 import { discoverSourcesForCategory } from './lib/source-reader.mjs';
 import { generateArticle, DEFAULT_GEMINI_FALLBACK_MODEL, DEFAULT_GEMINI_MODEL } from './lib/gemini.mjs';
 import { makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle, indiaDate } from './lib/validation.mjs';
+import { refillBudgetForDate } from './lib/queue-policy.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const QUEUE_DIR = path.join(ROOT, 'src/content/queue');
 const QUEUE_FILE = path.join(QUEUE_DIR, 'approved-articles.json');
 const ARTICLES_DIR = path.join(ROOT, 'src/content/articles');
 const STATE_FILE = path.join(ROOT, 'src/data/publishing-state.json');
-const TARGET_STOCK = 60;
+// Queue stock is deliberately NOT a generation gate: keep replenishing while posts publish.
+const MAX_GENERATIONS_PER_DAY = 2;
 const MAX_GENERATIONS_PER_RUN = 1;
 const MAX_ATTEMPTS_PER_RUN = 2;
 const MAX_SCAN_MS = 12 * 60 * 1000;
@@ -56,10 +58,15 @@ async function main() {
   }
   const counts = await countQueueByCategory();
   const stock = Object.values(counts).reduce((sum, value) => sum + value, 0);
-  console.log(`[refill] स्वीकृत queue stock ${stock}; लक्ष्य ${TARGET_STOCK}।`);
-  if (stock >= TARGET_STOCK) { console.log('[refill-skip] स्टॉक पर्याप्त है।'); return; }
-
   const state = await readJson(STATE_FILE, {});
+  const today = indiaDate();
+  const refillBudget = refillBudgetForDate(state, today, MAX_GENERATIONS_PER_DAY);
+  console.log(`[refill] स्वीकृत queue stock ${stock}; आज Gemini से ${refillBudget.generatedCount}/${MAX_GENERATIONS_PER_DAY} नई पोस्ट जुड़ीं।`);
+  if (refillBudget.remaining <= 0) {
+    console.log('[refill-daily-limit] आज की Free Gemini generation योजना पूरी; अगली India-date में फिर कोशिश होगी।');
+    return;
+  }
+
   const usedUrls = new Set([...(state.publishedSourceUrls || []), ...(state.queueSourceUrls || [])]);
   const titles = await collectTitles();
   const categories = [...CATEGORY_SOURCES].sort((a, b) => counts[a.slug] - counts[b.slug]);
@@ -73,7 +80,7 @@ async function main() {
     if (Date.now() - scanStarted > MAX_SCAN_MS) { console.warn('[refill-scan-limit] 12 मिनट का source scan budget पूरा; अगली scheduled run आगे बढ़ेगी।'); break; }
     const category = orderedCategories[categoryIndex];
     lastCategoryIndex = (cursor + categoryIndex + 1) % categories.length;
-    if (generated >= MAX_GENERATIONS_PER_RUN || attempts >= MAX_ATTEMPTS_PER_RUN) break;
+    if (generated >= Math.min(MAX_GENERATIONS_PER_RUN, refillBudget.remaining) || attempts >= MAX_ATTEMPTS_PER_RUN) break;
     console.log(`[refill-category] ${category.slug}: queue में ${counts[category.slug]} पोस्ट।`);
     let sources = await discoverSourcesForCategory(category, [...usedUrls], new Date(), Number(state.queueSourceCursors?.[category.slug] || 0));
     if (!sources.length) { console.log(`[refill-no-source] ${category.slug}: अनुमति/प्रासंगिकता/तारीख जाँच में उपयुक्त स्रोत नहीं मिला।`); continue; }
@@ -116,7 +123,8 @@ async function main() {
         state.queueSourceCursors ||= {};
         state.queueSourceCursors[category.slug] = (Number(state.queueSourceCursors[category.slug] || 0) + 1) % Math.max(1, category.sources.length);
         state.queueCategoryCursor = lastCategoryIndex;
-        state.queueRefill = { date: indiaDate(), lastGeneratedAt: new Date().toISOString(), lastCategory: category.slug, lastTitle: draft.title, attempts };
+        state.queueRefillStats = { date: today, generatedCount: refillBudget.generatedCount + generated + 1 };
+        state.queueRefill = { date: today, lastGeneratedAt: new Date().toISOString(), lastCategory: category.slug, lastTitle: draft.title, attempts };
         await fs.writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
         console.log(`[refill-approved] ${draft.title} [${category.slug}]`);
         generated += 1;
@@ -130,6 +138,6 @@ async function main() {
   }
   state.queueCategoryCursor = lastCategoryIndex;
   await fs.writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
-  console.log(`[refill-done] इस run में ${generated} नई approved पोस्ट; Gemini प्रयास ${attempts}/${MAX_ATTEMPTS_PER_RUN}।`);
+  console.log(`[refill-done] इस run में ${generated} नई approved पोस्ट; आज कुल ${refillBudget.generatedCount + generated}/${MAX_GENERATIONS_PER_DAY}; Gemini प्रयास ${attempts}/${MAX_ATTEMPTS_PER_RUN}।`);
 }
 main().catch((error) => { console.error(`[refill-fatal] ${error.message}`); process.exitCode = 1; });
