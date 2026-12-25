@@ -1,35 +1,30 @@
-TechBySS अंतिम Queue Automation पैच — केवल बदली/नई फाइलें
+TechBySS Queue Reliability + Continuous Refill Patch
+केवल बदली/नई फाइलें — पूरा प्रोजेक्ट नहीं
 
-इस पैकेज में पूरा प्रोजेक्ट नहीं है। इसे मौजूदा GitHub repository के root में merge करें। समान paths वाली फाइलें replace करें और नई फाइलें add करें। बाकी project files को न हटाएँ।
+इस ZIP को GitHub repository के root में खोलें/अपलोड करें। समान paths वाली फाइलें replace करें और नई फाइल add करें। बाकी files न हटाएँ।
 
-मुख्य फाइलें:
-- .github/workflows/daily-content.yml
-- package.json
-- scripts/publish-queue.mjs
-- scripts/replenish-queue.mjs
-- src/content/queue/approved-articles.json (72 शुरुआती पोस्ट, 8 categories में 9-9)
-- tests/site-features.test.mjs
-- README.md, SETUP-HINDI.md, QUEUE-GUIDE-HI.md
+इस पैच में:
+- scripts/publish-queue.mjs — खराब/अधूरी/duplicate queue item को rejected करके अगली सही पोस्ट देखता है; एक खराब item पूरे run को नहीं रोकता।
+- scripts/replenish-queue.mjs — 60-post stock threshold हटाई गई है। Gemini Free हर scheduled run में, stock चाहे जितना हो, अधिकतम एक नई पोस्ट बनाने का प्रयास करता है।
+- scripts/lib/queue-policy.mjs — publisher की साझा validation और daily refill budget logic।
+- tests/queue-policy.test.mjs — नई queue policy के tests और सभी 72 शुरुआती पोस्टों की preflight जाँच।
+- tests/site-features.test.mjs — पुराने 60-stock-threshold test को नई व्यवस्था के अनुसार अपडेट किया।
+- QUEUE-GUIDE-HI.md — नई व्यवस्था का हिंदी विवरण।
 
-स्वचालन:
-- दिन में तीन scheduled runs (IST)
-- queue stock 60 से कम हो तो Gemini Free से अधिकतम 1 नया लेख/run बनाने का प्रयास
-- हर run अधिकतम 2 Gemini API attempts
-- प्रति run अधिकतम 1 approved पोस्ट publish; India date में अधिकतम 2
-- Gemini/source failure पर पहले से तैयार posts फिर भी publish हो सकती हैं
-- robots.txt, category relevance, source indexes, duplicate title और long verbatim overlap checks
-- कमजोर/अपर्याप्त मसौदा queue में नहीं जाता
+Generation/publishing नियम:
+- दिन में 3 scheduled runs (IST)।
+- हर run में अधिकतम 1 नई Gemini पोस्ट; एक India-date में अधिकतम 2 सफल नई पोस्ट।
+- Daily generation cap सफलतापूर्वक queue में जुड़ी पोस्टों पर गिना जाता है, असफल प्रयासों पर नहीं। इसलिए Gemini 503/timeout/source failure के बाद अगली scheduled run फिर कोशिश कर सकती है।
+- Queue stock पर कोई 60 की सीमा/gate नहीं। सामान्य स्थिति में Gemini अधिकतम 2 पोस्ट/दिन जोड़ सकता है और publisher अधिकतम 2 पोस्ट/दिन निकालता है।
+- हर run में अधिकतम 2 Gemini model/API attempts; केवल configured Free API key/models, कोई paid billing या paid fallback नहीं।
+- Publisher खराब item को rejected status/reason देकर अगली valid approved पोस्ट प्रकाशित करने की कोशिश करता है।
+- कमजोर generated draft को queue में डालने से पहले मौजूदा source, category, structure और originality validation जारी रहती है।
 
-एक बार की जरूरत:
-GitHub repository secret GEMINI_API_KEY में Google AI Studio की Free API key रखें। Paid billing/fallback configure न करें।
+स्थानीय सत्यापन:
+- पूरे मौजूदा project पर `node --test tests/*.test.mjs`: 54 tests passed, 0 failed।
+- बदली हुई JavaScript files के `node --check` syntax checks पास।
+- सभी 72 शुरुआती queue articles नई publisher preflight जाँच पास करते हैं।
+- Live Gemini API, GitHub Actions और Cloudflare deployment की वास्तविक end-to-end जाँच यहाँ संभव नहीं थी।
 
-जाँच:
-- 50/50 Node automated tests पास
-- JavaScript syntax checks पास
-- YAML parser ने workflow पढ़ा
-- 72 queue articles का JSON/structure/category/slug audit पास
-- publish:queue smoke test में एक post सही प्रकाशित हुई और queue 72 से 71 हुई
-- Astro production build और वास्तविक Cloudflare deployment इस runtime में नहीं जाँचे जा सके; GitHub Actions का अगला Build Check इसकी जाँच करेगा
-
-संपादकीय सीमा:
-शुरुआती पोस्ट सामान्य evergreen जानकारी हैं, किसी बाहरी लेख का सीधा अनुवाद या copy नहीं। Similarity checks copyright का कानूनी प्रमाणपत्र नहीं हैं। भविष्य के generated posts केवल configured sources के आधार पर, source references सहित, validation पास होने पर ही queue में जाएँगी। कोई भी automated process शून्य factual/copyright risk की गारंटी नहीं दे सकता।
+महत्वपूर्ण सीमा:
+Gemini Free quota/availability, source availability, GitHub Actions और Cloudflare बाहरी सेवाएँ हैं। इसलिए हर दिन ठीक 2 नई Gemini पोस्ट बनने की गारंटी नहीं दी जा सकती। Free quota fail होने पर कोई paid API चालू नहीं होगी; अगली scheduled run फिर कोशिश करेगी। यदि Gemini कई दिनों तक विफल रहे तो stock घट सकता है।

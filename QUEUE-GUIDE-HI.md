@@ -3,11 +3,13 @@
 ## यह व्यवस्था कैसे चलेगी
 
 - `src/content/queue/approved-articles.json` में 72 शुरुआती evergreen पोस्ट हैं: हर श्रेणी में 9। दो पोस्ट प्रतिदिन के हिसाब से यह लगभग 36 दिन का स्टॉक है।
-- GitHub Actions दिन में तीन बार चलता है। हर run पहले कतार जाँचता है; 60 से कम approved पोस्ट हों तो Gemini Free API से अधिकतम एक नई पोस्ट बनाने की कोशिश करता है।
+- GitHub Actions दिन में तीन बार चलता है। हर run पहले Gemini Free API से अधिकतम एक नई पोस्ट बनाने की कोशिश करता है—Queue में 60, 70 या 10 पोस्ट हों, generation पर कोई 60-post threshold नहीं है।
+- Free usage को नियंत्रित रखने के लिए अधिकतम 2 सफल नई पोस्ट प्रति India-date जोड़ी जाएँगी। यह गिनती सफलतापूर्वक queue में जुड़ी पोस्टों की है, असफल प्रयासों की नहीं। यदि किसी run में Gemini 503/timeout/quota error दे, तो अगली scheduled run फिर कोशिश कर सकती है।
 - नई पोस्ट के लिए allowlisted स्रोत खोजे जाते हैं। हर index और article URL पर `robots.txt` की अनुमति जाँची जाती है। Disallowed या unavailable नियमों को bypass नहीं किया जाता।
 - Gemini का मसौदा केवल तभी queue में जाता है जब category relevance, आवश्यक sections/paragraphs/FAQ, source indexes, duplicate title और 12-शब्द लगातार verbatim overlap checks पास हों।
-- उसके बाद उसी run में अधिकतम एक पहले से approved पोस्ट प्रकाशित होती है। कुल दैनिक सीमा दो पोस्ट है और श्रेणी rotation लागू है।
-- Gemini API quota, network या source समस्या के कारण refill न हो पाए तो पहले से तैयार पोस्टें प्रकाशित होती रहेंगी। कोई fabricated पोस्ट नहीं बनाई जाएगी।
+- उसके बाद उसी run में अधिकतम एक पहले से approved पोस्ट प्रकाशित होती है। कुल दैनिक सीमा दो पोस्ट है और श्रेणी rotation लागू है। इस तरह सामान्य स्थिति में Gemini प्रतिदिन अधिकतम दो पोस्ट जोड़ता है और publisher अधिकतम दो पोस्ट निकालता है; stock को 60 पर रोककर refill बंद नहीं किया जाता।
+- Gemini API quota, network या source समस्या के कारण refill न हो पाए तो पहले से तैयार पोस्टें प्रकाशित होती रहेंगी। अगली scheduled run पुनः प्रयास करेगी। कोई fabricated पोस्ट नहीं बनाई जाएगी।
+- Queue में कोई खराब/अधूरी/duplicate पोस्ट मिले तो उसे `rejected` status और कारण के साथ चिह्नित किया जाएगा; publisher अगली approved और valid पोस्ट देखेगा। एक खराब item बाकी queue को block नहीं करेगा।
 
 ## एक बार का GitHub setup
 
