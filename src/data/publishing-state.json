@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-24T13:28:39.763Z",
-  "lastRunDate": "2026-12-24",
-  "categoryCursor": 4,
+  "lastPublishedAt": "2026-12-25T16:50:55.287Z",
+  "lastRunDate": "2026-12-25",
+  "categoryCursor": 5,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -53,49 +53,19 @@
     "mobile-apps-app-guides": 9
   },
   "dailyStats": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "publishedCount": 1,
     "publishedCategories": [
-      "technology"
+      "cyber-security"
     ],
-    "aiAttempts": 6,
-    "attemptedSourceUrls": [
-      "https://signal.org/blog/protecting-your-privacy",
-      "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook",
-      "https://support.microsoft.com/en-us/outlook/create-an-email-signature-from-a-template"
-    ],
-    "quotaBlocked": false,
-    "results": {
-      "mobile-apps": {
-        "status": "गुणवत्ता जाँच में अस्वीकृत",
-        "sourcesFound": 1,
-        "reason": "कम-से-कम 4 मुख्य सेक्शन जरूरी हैं।",
-        "checkedAt": "2026-12-24T10:51:16.249Z",
-        "qualityRetryCount": 1
-      },
-      "mobile-tips": {
-        "status": "Gemini/प्रकाशन त्रुटि",
-        "sourcesFound": 3,
-        "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "checkedAt": "2026-12-23T20:52:45.949Z",
-        "attempt": 3
-      },
-      "pc-tips": {
-        "status": "Gemini/प्रकाशन त्रुटि",
-        "sourcesFound": 3,
-        "reason": "Gemini API network/timeout error: The operation was aborted due to timeout",
-        "checkedAt": "2026-12-24T10:51:16.249Z",
-        "attempt": 6
-      }
-    },
-    "updatedAt": "2026-12-24T10:53:58.608Z",
     "queuePublished": [
       {
-        "file": "cloud-storage-selection-guide.json",
-        "slug": "cloud-storage-selection-guide",
-        "category": "technology",
-        "publishedAt": "2026-12-24T13:28:39.763Z"
+        "file": "cyber-security-email-security.json",
+        "slug": "cyber-security-email-security",
+        "category": "cyber-security",
+        "publishedAt": "2026-12-25T16:50:55.287Z"
       }
     ]
-  }
+  },
+  "queueCategoryCursor": 2
 }
