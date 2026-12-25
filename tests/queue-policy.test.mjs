@@ -42,9 +42,11 @@ test('refill budget is independent of current queue stock and resets on India-da
   assert.deepEqual(refillBudgetForDate(state, '2026-12-25', 2), { generatedCount: 1, remaining: 1 });
 });
 
-test('all 72 starter queue articles pass the publisher preflight rules', async () => {
+test('every article currently remaining in the live queue passes publisher preflight rules', async () => {
   const queue = JSON.parse(await readFile(new URL('../src/content/queue/approved-articles.json', import.meta.url), 'utf8'));
-  assert.equal(queue.length, 72);
+  assert.ok(Array.isArray(queue));
+  const slugs = queue.map(article => article.slug);
+  assert.equal(new Set(slugs).size, slugs.length, 'queue में duplicate slug नहीं होने चाहिए');
   const failures = queue.flatMap(article => validateQueuedArticle(article).map(error => `${article.slug}: ${error}`));
   assert.deepEqual(failures, []);
 });

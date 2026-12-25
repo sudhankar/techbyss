@@ -86,19 +86,20 @@ test('queue replenishment is a separate best-effort step and publishes only vali
   assert.match(refill, /queueStatus = 'approved'/);
 });
 
-test('the starter queue contains 72 approved original evergreen guides balanced across eight categories', async () => {
+test('all articles remaining in the live queue are approved, unique, and structurally complete', async () => {
   const queue = JSON.parse(await read('../src/content/queue/approved-articles.json'));
-  assert.equal(queue.length, 72);
+  assert.ok(Array.isArray(queue));
   const counts = new Map();
   const slugs = new Set();
+  const allowedCategories = new Set(['mobile-apps', 'mobile-tips', 'pc-tips', 'technology', 'cyber-security', 'gadgets', 'internet-digital-services', 'ai-technology']);
   for (const article of queue) {
     assert.equal(article.queueStatus, 'approved');
     assert.ok(!slugs.has(article.slug));
     slugs.add(article.slug);
+    assert.ok(allowedCategories.has(article.category), `unknown category: ${article.category}`);
     counts.set(article.category, (counts.get(article.category) || 0) + 1);
-    assert.ok(article.sections.length >= 4);
-    assert.ok(article.faq.length >= 3);
+    assert.ok(Array.isArray(article.sections) && article.sections.length >= 4);
+    assert.ok(Array.isArray(article.faq) && article.faq.length >= 3);
   }
-  assert.equal(counts.size, 8);
-  for (const count of counts.values()) assert.equal(count, 9);
+  assert.ok(counts.size <= allowedCategories.size);
 });
