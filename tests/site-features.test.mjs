@@ -78,7 +78,9 @@ test('queue replenishment is a separate best-effort step and publishes only vali
   const workflow = await read('../.github/workflows/daily-content.yml');
   const refill = await read('../scripts/replenish-queue.mjs');
   assert.match(workflow, /continue-on-error: true/);
-  assert.match(refill, /TARGET_STOCK = 60/);
+  assert.match(refill, /MAX_GENERATIONS_PER_DAY = 2/);
+  assert.doesNotMatch(refill, /TARGET_STOCK|स्टॉक पर्याप्त है/);
+  assert.match(refill, /refillBudgetForDate/);
   assert.match(refill, /validateGeneratedArticle/);
   assert.match(refill, /discoverSourcesForCategory/);
   assert.match(refill, /queueStatus = 'approved'/);
