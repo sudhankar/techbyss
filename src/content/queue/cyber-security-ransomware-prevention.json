@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "Ransomware से बचाव के लिए backup रणनीति",
   "slug": "cyber-security-ransomware-prevention",
-  "description": "Ransomware से बचाव के लिए backup रणनीति के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "Ransomware की स्थिति में केवल antivirus पर निर्भर रहने के बजाय पहले से बनाई गई recoverable backup copy सबसे अहम बचावों में से एक है।",
   "category": "cyber-security",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
-    "ransomware prevention",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "ransomware",
+    "offline backup",
+    "cyber resilience",
+    "data recovery"
   ],
-  "intro": "Ransomware से बचाव के लिए backup रणनीति पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। अलग backup copy और restore अभ्यास और संक्रमण संदेह पर device isolate कर विशेषज्ञ सहायता को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "Ransomware की स्थिति में केवल antivirus पर निर्भर रहने के बजाय पहले से बनाई गई recoverable backup copy सबसे अहम बचावों में से एक है। Backup connected drive पर ही रहे तो malware या compromised account उस तक भी पहुँच सकता है। अलग location पर copy रखें, restore का अभ्यास करें और suspicious incident में device को network से अलग करें।",
   "keyPoints": [
-    "अलग backup copy और restore अभ्यास",
-    "संक्रमण संदेह पर device isolate कर विशेषज्ञ सहायता",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "महत्वपूर्ण data की offline या अलग account वाली backup copy रखें।",
+    "Backup का restore test नियमित रूप से करें।",
+    "OS, browser और apps के security updates लगाएँ।",
+    "Incident में device isolate करें और evidence सुरक्षित रखें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि ransomware prevention से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "महत्वपूर्ण data की offline या अलग account वाली backup copy रखें।",
+      "description": "महत्वपूर्ण data की offline या अलग account वाली backup copy रखें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "Backup का restore test नियमित रूप से करें।",
+      "description": "Backup का restore test नियमित रूप से करें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "OS, browser और apps के security updates लगाएँ।",
+      "description": "OS, browser और apps के security updates लगाएँ।"
+    },
+    {
+      "title": "Incident में device isolate करें और evidence सुरक्षित रखें।",
+      "description": "Incident में device isolate करें और evidence सुरक्षित रखें।"
     }
   ],
   "sections": [
     {
-      "heading": "Ransomware Prevention को अपने उपयोग से जोड़ें",
+      "heading": "Backup strategy बनाएँ",
       "paragraphs": [
-        "अलग backup copy और restore अभ्यास को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "कौन-सी files critical हैं—business records, family photos, invoices या project folders—उनकी सूची बनाएं। Backup schedule data बदलने की गति के अनुसार रखें।",
+        "कम-से-कम एक copy ऐसी जगह रखें जो रोज़मर्रा के computer से लगातार जुड़ी न हो। अलग cloud account या offline drive risk को एक ही password/endpoint पर निर्भर होने से बचाती है।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Restore करके भरोसा जाँचें",
       "paragraphs": [
-        "संक्रमण संदेह पर device isolate कर विशेषज्ञ सहायता पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "Backup पूरा दिखना पर्याप्त नहीं। Sample files restore करें और देखें कि वे खुलती हैं, सही version हैं और जरूरी folder structure मौजूद है।",
+        "Restore test को अलग test machine या isolated recovery environment में करें। केवल backup file खुलना पर्याप्त नहीं; साफ system पर जरूरी folders, application data और business workflow वापस चलाकर देखें।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Entry points कम करें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "Software updates, MFA, least-privilege accounts और email attachment सावधानी ransomware के अवसर घटाते हैं। Unknown macros और executable files न खोलें।",
+        "Remote desktop या remote management service की जरूरत न हो तो disable करें। Office network में पुराने systems और shared accounts की नियमित समीक्षा जरूरी है।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "संदेह पर incident response करें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "Files अचानक unreadable हों या ransom note दिखे तो device को Wi-Fi/Ethernet से अलग करें। उसे बार-बार reboot या cleanup करने से पहले incident-response guidance लें।",
+        "Organization में IT/security team को तुरंत सूचित करें। Backup drive को संक्रमित device से न जोड़ें और ransom payment करने से पहले law-enforcement तथा specialist advice लें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "क्या cloud sync ransomware से बचाता है?",
+      "answer": "जरूरी नहीं। Encrypted या deleted files sync हो सकती हैं। Version history और separate backup की उपलब्धता देखें।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "क्या ransom देने से data वापस मिलता है?",
+      "answer": "कोई भरोसा नहीं। Payment से decryption या data deletion की गारंटी नहीं मिलती।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "Backup कितनी बार test करना चाहिए?",
+      "answer": "उस data के महत्व और बदलाव की दर के अनुरूप; महत्वपूर्ण business data के restore test का schedule रखें।"
     }
   ],
-  "conclusion": "Ransomware से बचाव के लिए backup रणनीति के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। अलग backup copy और restore अभ्यास और संक्रमण संदेह पर device isolate कर विशेषज्ञ सहायता को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "Ransomware के बाद सबसे कठिन सवाल data वापस पाने का होता है। अलग backup, restore test और incident isolation की तैयारी पहले से रखें; connected sync को अकेला backup न समझें।",
+  "sources": [
+    {
+      "title": "CISA and MS-ISAC Ransomware Guide",
+      "publisher": "CISA and MS-ISAC",
+      "url": "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C_.pdf"
+    },
+    {
+      "title": "Back up and restore with Windows Backup",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/back-up-and-restore-with-windows-backup"
+    }
+  ],
   "visual": "security",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

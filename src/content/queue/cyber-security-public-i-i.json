@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "Public Wi-Fi इस्तेमाल करते समय सावधानियाँ",
   "slug": "cyber-security-public-i-i",
-  "description": "Public Wi-Fi इस्तेमाल करते समय सावधानियाँ के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "Public Wi-Fi में जुड़े होना अपने-आप यह नहीं बताता कि नेटवर्क किसका है या उसमें कौन-कौन मौजूद है।",
   "category": "cyber-security",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
     "public Wi-Fi",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "network safety",
+    "privacy",
+    "cyber security"
   ],
-  "intro": "Public Wi-Fi इस्तेमाल करते समय सावधानियाँ पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। network name की पुष्टि और संवेदनशील काम का जोखिम और HTTPS, device sharing बंद और trusted connection को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "Public Wi-Fi में जुड़े होना अपने-आप यह नहीं बताता कि नेटवर्क किसका है या उसमें कौन-कौन मौजूद है। Airport, cafe या hotel में नकली hotspot का नाम असली नेटवर्क जैसा हो सकता है। संवेदनशील काम के लिए mobile data या trusted connection बेहतर है; यदि public network इस्तेमाल करें तो sharing बंद और site identity जाँचें।",
   "keyPoints": [
-    "network name की पुष्टि और संवेदनशील काम का जोखिम",
-    "HTTPS, device sharing बंद और trusted connection",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "Network name staff या official notice से verify करें।",
+    "File/printer sharing और auto-join बंद रखें।",
+    "HTTPS site और सही domain की पुष्टि करें।",
+    "Sensitive banking काम के लिए trusted network चुनें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि public Wi-Fi से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "Network name staff या official notice से verify करें।",
+      "description": "Network name staff या official notice से verify करें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "File/printer sharing और auto-join बंद रखें।",
+      "description": "File/printer sharing और auto-join बंद रखें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "HTTPS site और सही domain की पुष्टि करें।",
+      "description": "HTTPS site और सही domain की पुष्टि करें।"
+    },
+    {
+      "title": "Sensitive banking काम के लिए trusted network चुनें।",
+      "description": "Sensitive banking काम के लिए trusted network चुनें।"
     }
   ],
   "sections": [
     {
-      "heading": "Public Wi-Fi को अपने उपयोग से जोड़ें",
+      "heading": "सही hotspot चुनें",
       "paragraphs": [
-        "network name की पुष्टि और संवेदनशील काम का जोखिम को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "किसी खुले Wi-Fi के नाम से असली संस्था का पता नहीं चलता। Staff से exact SSID पूछें; समान नाम वाले कई networks दिखें तो अनुमान से connect न करें।",
+        "Captive portal में login करना पड़े तो URL और संस्था की branding देखें। Public Wi-Fi password और personal account password कभी एक न रखें।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Device sharing सीमित करें",
       "paragraphs": [
-        "HTTPS, device sharing बंद और trusted connection पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "File sharing, AirDrop/nearby sharing और network discovery की जरूरत न हो तो बंद रखें। इससे आसपास के unknown devices के साथ अनावश्यक exposure घटता है।",
+        "Auto-join को केवल trusted networks तक सीमित करें। काम पूरा होने पर network forget करने से फोन भविष्य में उसी नाम वाले नकली hotspot से अपने-आप नहीं जुड़ेगा।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Sensitive traffic को समझें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "HTTPS encryption आपके device और website के बीच data की सुरक्षा में मदद करता है, लेकिन गलत site पर login करने से नहीं बचाता। Domain spelling और browser warning देखें।",
+        "Banking या admin account के लिए mobile data/विश्वसनीय network चुनें। VPN केवल trusted provider का हो; VPN लगाने से phishing या fake site का खतरा खत्म नहीं होता।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "काम के बाद साफ-सफाई करें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "Public computer पर password save न करें और काम के बाद logout करें। Phone पर file transfer prompt आए तो अनजान device request स्वीकार न करें।",
+        "Hotel या event network में shared printer या local portal का उपयोग करने से पहले जरूरत तय करें। संवेदनशील documents खुले network पर साझा करने से बचें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "क्या Public Wi-Fi पर banking बिल्कुल असंभव है?",
+      "answer": "तकनीकी रूप से service खुल सकती है, लेकिन जोखिम अधिक है; trusted network या mobile data बेहतर विकल्प है।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "क्या VPN सब कुछ सुरक्षित कर देता है?",
+      "answer": "नहीं। VPN कुछ network traffic को protect कर सकता है, लेकिन fake website और phishing से नहीं बचाता।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "किसी network का नाम सही दिखे तो क्या वह असली है?",
+      "answer": "नहीं। SSID की पुष्टि venue staff या official notice से करें।"
     }
   ],
-  "conclusion": "Public Wi-Fi इस्तेमाल करते समय सावधानियाँ के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। network name की पुष्टि और संवेदनशील काम का जोखिम और HTTPS, device sharing बंद और trusted connection को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "Public Wi-Fi को trusted home network जैसा न समझें। सही SSID verify करें, sharing बंद रखें और sensitive login या payment के लिए बेहतर connection चुनें।",
+  "sources": [
+    {
+      "title": "Stay Safe Online: Simple Tips for Adults",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+    },
+    {
+      "title": "Secure Our World",
+      "publisher": "CISA",
+      "url": "https://www.cisa.gov/secure-our-world"
+    }
+  ],
   "visual": "security",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

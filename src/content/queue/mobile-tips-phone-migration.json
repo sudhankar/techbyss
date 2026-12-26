@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "फोन बदलने से पहले डेटा ट्रांसफर की तैयारी",
   "slug": "mobile-tips-phone-migration",
-  "description": "फोन बदलने से पहले डेटा ट्रांसफर की तैयारी के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "नया फोन लेते समय photos और contacts transfer करना आसान दिखता है, लेकिन authenticator, banking apps, chat backups और eSIM जैसी चीजें अलग प्रक्रिया।",
   "category": "mobile-tips",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
     "phone migration",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "data transfer",
+    "eSIM",
+    "mobile backup"
   ],
-  "intro": "फोन बदलने से पहले डेटा ट्रांसफर की तैयारी पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। contacts, photos, messages और authenticator access की सूची और पुराना फोन reset करने से पहले verification को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "नया फोन लेते समय photos और contacts transfer करना आसान दिखता है, लेकिन authenticator, banking apps, chat backups और eSIM जैसी चीजें अलग प्रक्रिया माँग सकती हैं। पुराना फोन तभी मिटाएँ जब नए device पर जरूरी data खुल जाए और account में फिर से login करने का रास्ता आपके पास हो।",
   "keyPoints": [
-    "contacts, photos, messages और authenticator access की सूची",
-    "पुराना फोन reset करने से पहले verification",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "Contacts, photos, messages और documents की सूची बनाएँ।",
+    "Authenticator तथा banking apps के नए-device steps पढ़ें।",
+    "eSIM और messaging backup की प्रक्रिया carrier/app से जाँचें।",
+    "पुराने phone को reset करने से पहले सब कुछ verify करें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि phone migration से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "Contacts, photos, messages और documents की सूची बनाएँ।",
+      "description": "Contacts, photos, messages और documents की सूची बनाएँ।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "Authenticator तथा banking apps के नए-device steps पढ़ें।",
+      "description": "Authenticator तथा banking apps के नए-device steps पढ़ें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "eSIM और messaging backup की प्रक्रिया carrier/app से जाँचें।",
+      "description": "eSIM और messaging backup की प्रक्रिया carrier/app से जाँचें।"
+    },
+    {
+      "title": "पुराने phone को reset करने से पहले सब कुछ verify करें।",
+      "description": "पुराने phone को reset करने से पहले सब कुछ verify करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Phone Migration को अपने उपयोग से जोड़ें",
+      "heading": "पहले data inventory बनाएँ",
       "paragraphs": [
-        "contacts, photos, messages और authenticator access की सूची को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "Gallery, downloads, voice recordings, contacts, calendar और notes के अलावा app-specific folders भी देखें। जो data cloud sync में नहीं है उसे अलग export करना पड़ सकता है।",
+        "किस account में data है, email address लिख लें। कई बार नए phone में दूसरी profile sign in होने से पुराने photos या contacts missing दिखाई देते हैं।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Account access सुरक्षित रखें",
       "paragraphs": [
-        "पुराना फोन reset करने से पहले verification पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "Authenticator app के transfer/export विकल्प देखें और backup codes सुरक्षित रखें। Banking app या payment wallet नए device पर device binding दोबारा कर सकता है।",
+        "यदि पुराने phone पर OTP या recovery notification आती है तो migration पूरा होने तक उसे सक्रिय रखें। SIM transfer और device activation की timing carrier से जाँचें।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Transfer के बाद sample जाँचें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "नए phone में कुछ पुराने और नए photos, contacts तथा documents खोलें। Messaging history की date range और attachments भी देखें।",
+        "कुछ transfer tools app data के हर हिस्से को copy नहीं करते। ऐसे apps की official migration instructions अपनाएँ और login credentials पहले से उपलब्ध रखें।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "पुराने phone को अंतिम चरण में reset करें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "नए device पर calls, SMS, internet, authenticator और महत्वपूर्ण apps काम कर रहे हों तभी पुराना phone sign out/reset करें।",
+        "Work profile, eSIM, memory card और activation lock का अलग ध्यान रखें। पुराना device बेचने या देने से पहले previous account linkage हटाने की पुष्टि करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "क्या cable transfer हर app का data ले जाता है?",
+      "answer": "नहीं। App-specific data और authentication अलग से migrate करना पड़ सकता है।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "Authenticator का क्या करें?",
+      "answer": "उसकी official transfer प्रक्रिया और recovery codes का उपयोग करें; पुराने phone को पहले reset न करें।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "पुराना phone कब reset करना सुरक्षित है?",
+      "answer": "जब नए phone पर जरूरी files खुलें, accounts login हों और communication/2FA काम कर रहे हों।"
     }
   ],
-  "conclusion": "फोन बदलने से पहले डेटा ट्रांसफर की तैयारी के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। contacts, photos, messages और authenticator access की सूची और पुराना फोन reset करने से पहले verification को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "फोन बदलने में सफलता सिर्फ photos transfer होने से तय नहीं होती। Accounts, 2FA, eSIM और app data की पुष्टि करें; उसके बाद ही पुराने device को reset करें।",
+  "sources": [
+    {
+      "title": "Copy apps and data from an Android to a new Android device",
+      "publisher": "Android Help",
+      "url": "https://support.google.com/android/answer/13761358?hl=en-IN"
+    },
+    {
+      "title": "How to transfer and back up data using Smart Switch",
+      "publisher": "Samsung India Support",
+      "url": "https://www.samsung.com/in/support/mobile-devices/how-to-transfer-and-backup-data-using-smart-switch-on-a-galaxy-phone/"
+    }
+  ],
   "visual": "mobile",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

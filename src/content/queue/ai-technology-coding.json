@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "AI से code बनवाते समय सुरक्षा समीक्षा क्यों जरूरी है",
   "slug": "ai-technology-coding",
-  "description": "AI से code बनवाते समय सुरक्षा समीक्षा क्यों जरूरी है के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "AI से code का पहला draft जल्दी मिल सकता है, लेकिन चल जाना और सुरक्षित होना अलग बातें हैं।",
   "category": "ai-technology",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
     "AI coding",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "secure development",
+    "code review",
+    "software security"
   ],
-  "intro": "AI से code बनवाते समय सुरक्षा समीक्षा क्यों जरूरी है पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। dependency, secrets और generated code की जाँच और tests और human review के बिना production deploy न करना को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "AI से code का पहला draft जल्दी मिल सकता है, लेकिन चल जाना और सुरक्षित होना अलग बातें हैं। generated code को ऐसे देखें जैसे किसी अनजान contributor ने pull request भेजी हो: dependency, input validation, permission checks और secrets की समीक्षा जरूरी है। खासकर login, payment और file upload जैसे हिस्सों में केवल AI के आत्मविश्वास पर भरोसा न करें।",
   "keyPoints": [
-    "dependency, secrets और generated code की जाँच",
-    "tests और human review के बिना production deploy न करना",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "AI से सुझाए package का नाम और maintainer registry में जाँचें।",
+    "SQL, file access और authentication वाले code की अलग समीक्षा करें।",
+    "API key और passwords को source code या prompt में न रखें।",
+    "Tests, dependency scan और human review के बाद ही deploy करें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि AI coding से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "AI से सुझाए package का नाम और maintainer registry में जाँचें।",
+      "description": "AI से सुझाए package का नाम और maintainer registry में जाँचें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "SQL, file access और authentication वाले code की अलग समीक्षा करें।",
+      "description": "SQL, file access और authentication वाले code की अलग समीक्षा करें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "API key और passwords को source code या prompt में न रखें।",
+      "description": "API key और passwords को source code या prompt में न रखें।"
+    },
+    {
+      "title": "Tests, dependency scan और human review के बाद ही deploy करें।",
+      "description": "Tests, dependency scan और human review के बाद ही deploy करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Ai Coding को अपने उपयोग से जोड़ें",
+      "heading": "पहले बदलाव का दायरा तय करें",
       "paragraphs": [
-        "dependency, secrets और generated code की जाँच को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "AI को पूरा project बदलने के बजाय एक छोटा, स्पष्ट काम दें। उसे input, expected output, error cases और किन files को न छूना है, यह बताएँ।",
+        "Diff में देखिए कि model ने माँगे गए काम से बाहर configuration, build script या permission logic तो नहीं बदली। अप्रत्याशित बदलाव को समझे बिना स्वीकार न करें।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Dependency और data flow जाँचें",
       "paragraphs": [
-        "tests और human review के बिना production deploy न करना पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "AI कभी-कभी ऐसा package सुझा सकता है जिसका नाम मिलता-जुलता हो या जो registry में मौजूद ही न हो। install करने से पहले package page, publisher, release history और project activity देखें।",
+        "Code में user input कहाँ से आता है और कहाँ पहुँचता है, यह trace करें। SQL query, shell command, file path और HTML output में validation या escaping छूटी हो तो सुधारें।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Security review को tests से जोड़ें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "Authentication और authorization अलग checks हैं: user का login होना यह साबित नहीं करता कि उसे हर record देखने का अधिकार है। हर sensitive endpoint पर ownership और role की जाँच होनी चाहिए।",
+        "Tests में गलत password, expired session, दूसरे user की file और malformed input जैसे cases शामिल करें। Secret scanning और dependency audit को भी pull request के साथ चलाएँ।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "Merge से पहले जवाबदेही रखें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "Reviewer को यह समझना चाहिए कि code किस तरह काम करता है और failure होने पर असर क्या होगा। जिस बदलाव को लेखक समझा नहीं सकता, उसे production में भेजना जल्दबाजी होगी।",
+        "AI-generated diff, test results और dependency changes का record रखें। बड़े बदलाव को छोटे हिस्सों में बाँटने से rollback और bug की वजह ढूँढना आसान रहता है।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "AI से बना code सुरक्षित होता है?",
+      "answer": "नहीं। उसकी सुरक्षा इस बात पर निर्भर करती है कि logic, dependencies और access controls की समीक्षा और testing हुई है या नहीं।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "AI package install करने को कहे तो क्या करें?",
+      "answer": "Package registry पर exact नाम खोजें, maintainer और release history जाँचें, फिर dependency scan चलाएँ। केवल AI की recommendation पर install न करें।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "क्या automated scanner पर्याप्त है?",
+      "answer": "नहीं। Scanner ज्ञात patterns पकड़ता है; business logic और access-control की गलतियाँ समझने के लिए human review भी जरूरी है।"
     }
   ],
-  "conclusion": "AI से code बनवाते समय सुरक्षा समीक्षा क्यों जरूरी है के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। dependency, secrets और generated code की जाँच और tests और human review के बिना production deploy न करना को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "AI को सहायक developer मानें, security reviewer नहीं। छोटे बदलाव, स्पष्ट tests, dependency verification और किसी जिम्मेदार व्यक्ति की समीक्षा—इन चार चरणों के बिना generated code को production तक न पहुँचाएँ।",
+  "sources": [
+    {
+      "title": "Secure Coding with AI Cheat Sheet",
+      "publisher": "OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
+    },
+    {
+      "title": "IDE and AI-Assisted Development Security",
+      "publisher": "OWASP DevSecOps Guideline",
+      "url": "https://owasp.github.io/DevSecOpsGuideline/2-Process/2-2-Develop/2-2-2-IDE-and-AI-assisted-development/"
+    }
+  ],
   "visual": "ai",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

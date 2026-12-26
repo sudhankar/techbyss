@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "Passkey और password में बुनियादी अंतर",
   "slug": "technology-passkeys",
-  "description": "Passkey और password में बुनियादी अंतर के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "Passkey password की तरह याद रखी जाने वाली secret string नहीं है।",
   "category": "technology",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
     "passkeys",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "passwordless login",
+    "FIDO",
+    "account security"
   ],
-  "intro": "Passkey और password में बुनियादी अंतर पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। device-bound credentials और phishing resistance का विचार और सभी खातों में उपलब्धता और recovery विकल्प को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "Passkey password की तरह याद रखी जाने वाली secret string नहीं है। यह cryptographic credential का उपयोग करती है, जिसे आम तौर पर device का screen lock या biometric unlock सक्रिय करता है। Phishing-resistant login का लाभ मिल सकता है, लेकिन पुराने devices, shared accounts और recovery की तैयारी फिर भी जरूरी है।",
   "keyPoints": [
-    "device-bound credentials और phishing resistance का विचार",
-    "सभी खातों में उपलब्धता और recovery विकल्प",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "Passkey किस device/account में save होगी, समझें।",
+    "Recovery और दूसरे device से sign-in का रास्ता जाँचें।",
+    "Shared computer पर passkey creation से पहले सावधानी रखें।",
+    "पुराने password और MFA विकल्प को policy के अनुसार संभालें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि passkeys से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "Passkey किस device/account में save होगी, समझें।",
+      "description": "Passkey किस device/account में save होगी, समझें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "Recovery और दूसरे device से sign-in का रास्ता जाँचें।",
+      "description": "Recovery और दूसरे device से sign-in का रास्ता जाँचें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "Shared computer पर passkey creation से पहले सावधानी रखें।",
+      "description": "Shared computer पर passkey creation से पहले सावधानी रखें।"
+    },
+    {
+      "title": "पुराने password और MFA विकल्प को policy के अनुसार संभालें।",
+      "description": "पुराने password और MFA विकल्प को policy के अनुसार संभालें।"
     }
   ],
   "sections": [
     {
-      "heading": "Passkeys को अपने उपयोग से जोड़ें",
+      "heading": "Passkey का काम समझें",
       "paragraphs": [
-        "device-bound credentials और phishing resistance का विचार को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "Login के समय service challenge भेजती है और device private key से response sign करता है; private key सीधे website को नहीं भेजी जाती। User को सामान्यतः fingerprint, face या screen lock से approval देना होता है।",
+        "यह password reuse और fake login page पर password type करने वाले जोखिम को घटा सकता है। फिर भी compromised device या social engineering के हर रूप से सुरक्षा की गारंटी नहीं।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Credential कहाँ सुरक्षित है, जानें",
       "paragraphs": [
-        "सभी खातों में उपलब्धता और recovery विकल्प पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "कुछ ecosystems passkeys को cloud account के जरिए sync कर सकते हैं, जबकि कुछ device-bound हो सकती हैं। Setup के समय provider और sync behavior पढ़ें।",
+        "यदि phone खो जाए तो दूसरे device से login कैसे होगा? पहले से account recovery, backup key या alternate sign-in method की उपलब्धता समझें।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Shared और public devices पर सोचें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "Personal passkey को public computer पर create या save करना उचित नहीं हो सकता। Device profile और account ownership का नियंत्रण आपके पास होना चाहिए।",
+        "Work account पर organization policy passkey storage को सीमित कर सकती है। Admin guidance के अनुसार approved device और authenticator इस्तेमाल करें।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "Account security साथ रखें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "Passkey setup के बाद account recovery email, phone और backup methods जाँचें। पुराना password रखना या हटाना service policy पर निर्भर है।",
+        "हर महत्वपूर्ण account में passkey उपलब्ध नहीं हो सकती। जहां न हो वहाँ unique password और MFA रखें; passkey को एकमात्र recovery path न मानें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "क्या passkey password से हमेशा सुरक्षित है?",
+      "answer": "यह phishing resistance बढ़ाती है, लेकिन device, account recovery और social engineering के जोखिम बने रहते हैं।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "Phone खो जाए तो passkey खो जाएगी?",
+      "answer": "यह storage/sync method और account recovery पर निर्भर है। पहले alternate sign-in route जानें।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "क्या हर website passkey support करती है?",
+      "answer": "नहीं। Service के login settings में availability देखें।"
     }
   ],
-  "conclusion": "Passkey और password में बुनियादी अंतर के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। device-bound credentials और phishing resistance का विचार और सभी खातों में उपलब्धता और recovery विकल्प को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "Passkey login को आसान और phishing-resistant बना सकती है, लेकिन setup से पहले credential storage और recovery समझें। Device खोने की स्थिति का रास्ता तैयार रखें।",
+  "sources": [
+    {
+      "title": "Passkeys",
+      "publisher": "FIDO Alliance",
+      "url": "https://fidoalliance.org/passkeys/"
+    },
+    {
+      "title": "Make your account more secure",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+    }
+  ],
   "visual": "network",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

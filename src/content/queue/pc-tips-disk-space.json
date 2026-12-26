@@ -1,88 +1,109 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "PC में खाली disk space बनाए रखने का सुरक्षित तरीका",
   "slug": "pc-tips-disk-space",
-  "description": "PC में खाली disk space बनाए रखने का सुरक्षित तरीका के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "Windows drive में जगह कम होने पर downloads folder या system folder को अंधाधुंध delete करना जोखिम भरा है।",
   "category": "pc-tips",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
-    "disk space",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "Windows storage",
+    "disk cleanup",
+    "Storage Sense",
+    "PC maintenance"
   ],
-  "intro": "PC में खाली disk space बनाए रखने का सुरक्षित तरीका पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। temporary files, downloads और recycle bin का प्रबंधन और व्यक्तिगत फाइल हटाने से पहले backup को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "Windows drive में जगह कम होने पर downloads folder या system folder को अंधाधुंध delete करना जोखिम भरा है। पहले Storage settings में देखें कि Apps, Temporary files, System reserved और personal files में कितना space है। Built-in Cleanup recommendations चुनी हुई files दिखाती हैं; हटाने से पहले हर category का अर्थ पढ़ें।",
   "keyPoints": [
-    "temporary files, downloads और recycle bin का प्रबंधन",
-    "व्यक्तिगत फाइल हटाने से पहले backup",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "Settings के Storage breakdown से मुख्य category पहचानें।",
+    "Temporary और personal files में फर्क करें।",
+    "Cleanup recommendations को item-by-item review करें।",
+    "Windows.old या backup files हटाने से पहले rollback का असर समझें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि disk space से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "Settings के Storage breakdown से मुख्य category पहचानें।",
+      "description": "Settings के Storage breakdown से मुख्य category पहचानें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "Temporary और personal files में फर्क करें।",
+      "description": "Temporary और personal files में फर्क करें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "Cleanup recommendations को item-by-item review करें।",
+      "description": "Cleanup recommendations को item-by-item review करें।"
+    },
+    {
+      "title": "Windows.old या backup files हटाने से पहले rollback का असर समझें।",
+      "description": "Windows.old या backup files हटाने से पहले rollback का असर समझें।"
     }
   ],
   "sections": [
     {
-      "heading": "Disk Space को अपने उपयोग से जोड़ें",
+      "heading": "Storage report पढ़ें",
       "paragraphs": [
-        "temporary files, downloads और recycle bin का प्रबंधन को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "Settings में System > Storage से categories का size देखें। Installed apps, temporary files और personal documents अलग कारणों से जगह लेते हैं।",
+        "Drive properties में free space और total capacity देखें। यदि update install नहीं हो पा रहा तो Windows को अस्थायी working space भी चाहिए हो सकती है।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Safe cleanup options पहचानें",
       "paragraphs": [
-        "व्यक्तिगत फाइल हटाने से पहले backup पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "Temporary files, recycle bin और unused downloads की समीक्षा करें। प्रत्येक category पर click करने से details मिल सकती हैं।",
+        "Windows Update cleanup या Previous Windows installation जैसी categories में rollback और update files हो सकती हैं। इन्हें हटाने से पहले समझें कि हालिया update के बाद पुराने build पर लौटने की जरूरत तो नहीं पड़ सकती।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "System files के असर को समझें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "Previous Windows installation या Windows.old हटाने पर पुराने version में लौटने का विकल्प समाप्त हो सकता है। System files को manually delete करने से boot या update समस्या आ सकती है।",
+        "Cleanup recommendation में selected items की list पढ़ें। यदि item का अर्थ स्पष्ट न हो तो उसे unchecked छोड़ें और official guidance देखें।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "Storage बढ़ने का कारण रोकें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "बार-बार space कम होने पर app cache, offline video, cloud sync और large downloads देखें। जरूरी media को external storage में move करने से पहले copy verify करें।",
+        "Storage Sense जैसे automatic cleanup tools में recycle bin और Downloads retention settings पढ़ें। बहुत कम अवधि रखने से जरूरी files जल्दी हट सकती हैं।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "क्या Windows.old delete करना सुरक्षित है?",
+      "answer": "यह पुराने Windows version में rollback को रोक सकता है। Delete करने से पहले upgrade की स्थिति समझें।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "क्या temporary files सब बेकार होती हैं?",
+      "answer": "हर category एक जैसी नहीं। Cleanup screen में item details पढ़ें।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "Drive भरने पर PC धीमा हो सकता है?",
+      "answer": "कम free space updates और temporary work को प्रभावित कर सकता है; लेकिन हर slow PC का कारण storage नहीं।"
     }
   ],
-  "conclusion": "PC में खाली disk space बनाए रखने का सुरक्षित तरीका के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। temporary files, downloads और recycle bin का प्रबंधन और व्यक्तिगत फाइल हटाने से पहले backup को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "Disk cleanup में पहले storage breakdown पढ़ें, फिर चुनी हुई categories हटाएँ। Personal files और rollback data को बिना backup या समझे delete न करें।",
+  "sources": [
+    {
+      "title": "Storage settings in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/storage-settings-in-windows"
+    },
+    {
+      "title": "Free up drive space in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+    },
+    {
+      "title": "HP PCs - Improving PC performance (Windows)",
+      "publisher": "HP Support",
+      "url": "https://support.hp.com/us-en/document/ish_1997135-1444257-16"
+    }
+  ],
   "visual": "pc",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

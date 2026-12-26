@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "कंप्यूटर में अज्ञात USB लगाने से पहले सावधानी",
   "slug": "pc-tips-safety",
-  "description": "कंप्यूटर में अज्ञात USB लगाने से पहले सावधानी के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "Unknown USB drive दिखने में सामान्य storage device लग सकती है, लेकिन उसमें malicious files, misleading shortcuts या unsafe hardware हो सकता है।",
   "category": "pc-tips",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
     "USB safety",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "removable media",
+    "malware prevention",
+    "PC security"
   ],
-  "intro": "कंप्यूटर में अज्ञात USB लगाने से पहले सावधानी पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। अनजान storage device और auto-run जोखिम और संस्था के PC पर IT policy का पालन को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "Unknown USB drive दिखने में सामान्य storage device लग सकती है, लेकिन उसमें malicious files, misleading shortcuts या unsafe hardware हो सकता है। Office computer पर organization की removable-media policy मानें। घर में भी अनजान pendrive को सीधे मुख्य PC में लगाकर files न खोलें; source verify करें और security software updated रखें।",
   "keyPoints": [
-    "अनजान storage device और auto-run जोखिम",
-    "संस्था के PC पर IT policy का पालन",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "USB drive का owner और source verify करें।",
+    "AutoPlay और unknown shortcuts/files से सावधान रहें।",
+    "Office device पर IT policy के बिना media न लगाएँ।",
+    "Sensitive data transfer के बाद drive को सुरक्षित रखें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि USB safety से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "USB drive का owner और source verify करें।",
+      "description": "USB drive का owner और source verify करें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "AutoPlay और unknown shortcuts/files से सावधान रहें।",
+      "description": "AutoPlay और unknown shortcuts/files से सावधान रहें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "Office device पर IT policy के बिना media न लगाएँ।",
+      "description": "Office device पर IT policy के बिना media न लगाएँ।"
+    },
+    {
+      "title": "Sensitive data transfer के बाद drive को सुरक्षित रखें।",
+      "description": "Sensitive data transfer के बाद drive को सुरक्षित रखें।"
     }
   ],
   "sections": [
     {
-      "heading": "Usb Safety को अपने उपयोग से जोड़ें",
+      "heading": "Source पूछें",
       "paragraphs": [
-        "अनजान storage device और auto-run जोखिम को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "किसी parking lot, event या अनजान व्यक्ति से मिली USB को उपयोग में न लें। Drive का label या brand उसकी अंदरूनी सामग्री के सुरक्षित होने का प्रमाण नहीं है।",
+        "यदि file किसी colleague ने भेजी है तो known communication channel से पूछें कि drive उसी ने दी है। Unexpected USB मिलने पर organization security team को दें।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "AutoRun और file extensions पर ध्यान दें",
       "paragraphs": [
-        "संस्था के PC पर IT policy का पालन पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "Windows file extensions छिपा सकता है, जिससे shortcut या executable file document जैसी दिख सकती है। Known file type और actual extension पढ़ें।",
+        "Unknown shortcut, script या executable को खोलने से बचें। यदि device की contents देखना जरूरी हो तो organization-approved scanning process अपनाएँ।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Sensitive environment की policy मानें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "Workplace, lab और public systems में removable storage पर अलग नियम हो सकते हैं। Personal USB लगाने से data leakage या malware का जोखिम बढ़ सकता है।",
+        "किसी company laptop में USB control लगा हो तो उसे bypass न करें। IT team से approved media या secure file-transfer method लें।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "Transfer के बाद drive सुरक्षित रखें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "Important files की copy verify करें और sensitive data को unencrypted removable drive पर न छोड़ें। Work use में approved encryption solution का पालन करें।",
+        "Drive को सुरक्षित जगह रखें और गलत device में लगने से बचाएँ। खो जाने पर उसमें मौजूद data और organization policy के अनुसार report करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "क्या antivirus scan हर USB को सुरक्षित बना देता है?",
+      "answer": "नहीं। Scan मदद करता है, लेकिन unknown hardware और zero-day risk खत्म नहीं करता।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "क्या USB मिलने पर उसे format कर दें?",
+      "answer": "यदि source अज्ञात है तो उसे अपने PC में लगाना ही जोखिमपूर्ण हो सकता है। Organization को report करें।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "क्या office PC पर personal USB लगाना ठीक है?",
+      "answer": "पहले workplace IT policy देखें; कई environments में removable media प्रतिबंधित होता है।"
     }
   ],
-  "conclusion": "कंप्यूटर में अज्ञात USB लगाने से पहले सावधानी के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। अनजान storage device और auto-run जोखिम और संस्था के PC पर IT policy का पालन को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "USB drive का उपयोग तभी करें जब उसका source विश्वसनीय हो और transfer की अनुमति हो। Unknown media को सीधे मुख्य PC में न लगाएँ और office policy का पालन करें।",
+  "sources": [
+    {
+      "title": "Stay Safe Online: Simple Tips for Adults",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+    },
+    {
+      "title": "Secure Our World",
+      "publisher": "CISA",
+      "url": "https://www.cisa.gov/secure-our-world"
+    }
+  ],
   "visual": "pc",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

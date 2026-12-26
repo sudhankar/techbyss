@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "Online payment के दौरान सुरक्षित आदतें",
   "slug": "cyber-security-payment-safety",
-  "description": "Online payment के दौरान सुरक्षित आदतें के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "Online payment में सबसे जरूरी जाँच transaction confirm करने से पहले होती है।",
   "category": "cyber-security",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
-    "payment safety",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "online payment",
+    "UPI safety",
+    "payment fraud",
+    "cyber security"
   ],
-  "intro": "Online payment के दौरान सुरक्षित आदतें पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। merchant identity, amount और payment approval जाँचना और OTP/PIN किसी से साझा न करना को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "Online payment में सबसे जरूरी जाँच transaction confirm करने से पहले होती है। Merchant, amount, recipient UPI ID या bank account और payment request का उद्देश्य मिलाएँ। पैसे प्राप्त करने के नाम पर PIN डालने, screen-sharing app install करने या remote access देने को सामान्य payment प्रक्रिया न समझें।",
   "keyPoints": [
-    "merchant identity, amount और payment approval जाँचना",
-    "OTP/PIN किसी से साझा न करना",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "Payee name और UPI ID/merchant details दोबारा पढ़ें।",
+    "Collect request और money transfer का अंतर समझें।",
+    "OTP, UPI PIN और card security code किसी को न बताएँ।",
+    "Transaction ID और complaint channel सुरक्षित रखें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि payment safety से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "Payee name और UPI ID/merchant details दोबारा पढ़ें।",
+      "description": "Payee name और UPI ID/merchant details दोबारा पढ़ें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "Collect request और money transfer का अंतर समझें।",
+      "description": "Collect request और money transfer का अंतर समझें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "OTP, UPI PIN और card security code किसी को न बताएँ।",
+      "description": "OTP, UPI PIN और card security code किसी को न बताएँ।"
+    },
+    {
+      "title": "Transaction ID और complaint channel सुरक्षित रखें।",
+      "description": "Transaction ID और complaint channel सुरक्षित रखें।"
     }
   ],
   "sections": [
     {
-      "heading": "Payment Safety को अपने उपयोग से जोड़ें",
+      "heading": "Recipient की पहचान करें",
       "paragraphs": [
-        "merchant identity, amount और payment approval जाँचना को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "QR code scan करने पर app में दिखने वाला payee name और ID पढ़ें। QR code केवल payment address का रास्ता है; वह merchant की वैधता अपने-आप साबित नहीं करता।",
+        "नए vendor या social media seller को payment से पहले उसकी identity, return terms और contact details independently verify करें। केवल profile photo या follower count भरोसेमंद proof नहीं है।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Payment prompt समझें",
       "paragraphs": [
-        "OTP/PIN किसी से साझा न करना पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "UPI PIN सामान्यतः आपके account से payment authorize करता है; पैसे पाने के लिए PIN डालने की मांग पर रुकें। Collect request के amount और payer details पढ़े बिना approve न करें।",
+        "किसी के कहने पर remote-control या screen-sharing app install न करें। ऐसी access से दूसरा व्यक्ति payment screen और OTP देख सकता है।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Secure device और network रखें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "Payment करते समय phone lock, app lock और OS updates पर ध्यान दें। Public computer या दूसरे के phone पर banking session खुला न छोड़ें।",
+        "SMS/notification में आए payment link की जगह official bank या payment app खोलें। यदि app में transaction record और SMS में अंतर हो तो provider से पुष्टि करें।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "Dispute के लिए record रखें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "Transaction reference, timestamp, recipient details और conversation का record सुरक्षित रखें। गलती या fraud दिखे तो bank/payment provider के official support channel पर तुरंत शिकायत करें।",
+        "OTP/PIN साझा हो गया हो तो account और card सुरक्षा कदम तुरंत अपनाएँ। स्थानीय cybercrime reporting की official प्रक्रिया और bank की emergency support line का उपयोग करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "क्या पैसे पाने के लिए UPI PIN चाहिए?",
+      "answer": "सामान्य UPI receipt पाने के लिए PIN डालने की मांग पर संदेह करें; PIN payment authorize करता है।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "QR scan करना सुरक्षित है?",
+      "answer": "QR destination छिपा सकता है। Scan के बाद payee name, ID और amount verify करें।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "गलत transfer हो जाए तो क्या करें?",
+      "answer": "तुरंत bank/payment provider के official support channel पर transaction reference के साथ शिकायत करें।"
     }
   ],
-  "conclusion": "Online payment के दौरान सुरक्षित आदतें के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। merchant identity, amount और payment approval जाँचना और OTP/PIN किसी से साझा न करना को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "Payment confirmation से पहले recipient और amount verify करें। PIN या OTP किसी को न दें और transaction record रखें, ताकि समस्या पर तेजी से शिकायत कर सकें।",
+  "sources": [
+    {
+      "title": "UPI Frequently Asked Questions",
+      "publisher": "NPCI",
+      "url": "https://www.npci.org.in/what-we-do/upi/faqs"
+    },
+    {
+      "title": "Secure Our World",
+      "publisher": "CISA",
+      "url": "https://www.cisa.gov/secure-our-world"
+    }
+  ],
   "visual": "security",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

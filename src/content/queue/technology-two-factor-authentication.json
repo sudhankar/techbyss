@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "Two-factor authentication कैसे काम करता है",
   "slug": "technology-two-factor-authentication",
-  "description": "Two-factor authentication कैसे काम करता है के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "Two-factor authentication में password के अलावा दूसरा proof माँगा जाता है—जैसे authenticator code, security key या device prompt।",
   "category": "technology",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
     "two-factor authentication",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "MFA",
+    "account security",
+    "backup codes"
   ],
-  "intro": "Two-factor authentication कैसे काम करता है पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। पासवर्ड के अलावा दूसरे प्रमाण की भूमिका और recovery codes सुरक्षित रखने का तरीका को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "Two-factor authentication में password के अलावा दूसरा proof माँगा जाता है—जैसे authenticator code, security key या device prompt। इससे केवल password जान लेने वाला व्यक्ति तुरंत account में प्रवेश नहीं कर पाता। लेकिन recovery codes और second factor की सुरक्षा भी उतनी ही जरूरी है; उन्हें उसी account के खुले inbox में न छोड़ें।",
   "keyPoints": [
-    "पासवर्ड के अलावा दूसरे प्रमाण की भूमिका",
-    "recovery codes सुरक्षित रखने का तरीका",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "Authenticator app या security key जैसे विकल्प समझें।",
+    "Backup codes offline और सुरक्षित रखें।",
+    "Recovery email/phone भी मजबूत रखें।",
+    "Unexpected MFA prompt को approve न करें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि two-factor authentication से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "Authenticator app या security key जैसे विकल्प समझें।",
+      "description": "Authenticator app या security key जैसे विकल्प समझें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "Backup codes offline और सुरक्षित रखें।",
+      "description": "Backup codes offline और सुरक्षित रखें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "Recovery email/phone भी मजबूत रखें।",
+      "description": "Recovery email/phone भी मजबूत रखें।"
+    },
+    {
+      "title": "Unexpected MFA prompt को approve न करें।",
+      "description": "Unexpected MFA prompt को approve न करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Two-Factor Authentication को अपने उपयोग से जोड़ें",
+      "heading": "दो factors का मतलब समझें",
       "paragraphs": [
-        "पासवर्ड के अलावा दूसरे प्रमाण की भूमिका को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "पहला factor आम तौर पर password होता है; दूसरा possession या device-based proof हो सकता है। दो अलग passwords रखना true two-factor नहीं है।",
+        "SMS code आसान है, लेकिन SIM swap और message interception के जोखिम हो सकते हैं। Service में authenticator app, passkey या hardware security key उपलब्ध हो तो विकल्प तुलना करें।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Setup को पूरा करें",
       "paragraphs": [
-        "recovery codes सुरक्षित रखने का तरीका पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "Account settings में 2-Step Verification/Two-factor विकल्प खोलें और trusted device या authenticator register करें। Setup के दौरान दिए backup codes को सुरक्षित जगह save करें।",
+        "नया phone लेने से पहले authenticator transfer/recovery प्रक्रिया पढ़ें। यदि phone खो गया और कोई alternate factor नहीं है तो account recovery कठिन हो सकती है।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Login prompts पर सतर्क रहें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "यदि आप login नहीं कर रहे और approval prompt आता है तो उसे reject करें। बार-बार prompts आना password compromise या push fatigue attack का संकेत हो सकता है।",
+        "Code किसी caller, chat या “support agent” को न दें। Official provider भी आपसे MFA code साझा करने को नहीं कहता।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "Account recovery test करें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "Backup codes का उपयोग कैसे होगा, यह provider की guidance में पढ़ें। उन्हें password manager या सुरक्षित offline location में रखें।",
+        "किसी नए device पर sign-in की जरूरत पड़ने से पहले alternate factor काम करता है या नहीं जाँचें। Test करते समय मौजूदा session खुला रखें और backup code की एक-बार-उपयोग वाली शर्त समझ लें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "SMS MFA बेकार है?",
+      "answer": "यह single password से बेहतर हो सकता है, लेकिन SIM-related risk है। Service के stronger विकल्प देखें।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "Backup code कहाँ रखें?",
+      "answer": "Password से अलग सुरक्षित स्थान पर; public note या उसी account के unprotected email में नहीं।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "बिना login किए MFA prompt आए तो?",
+      "answer": "Reject करें, password बदलें, sessions और account activity जाँचें।"
     }
   ],
-  "conclusion": "Two-factor authentication कैसे काम करता है के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। पासवर्ड के अलावा दूसरे प्रमाण की भूमिका और recovery codes सुरक्षित रखने का तरीका को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "2FA password की कमजोरी का जोखिम घटाती है, लेकिन recovery और prompt approval की सावधानी जरूरी है। दूसरा factor अपने नियंत्रण में रखें और unexpected request को reject करें।",
+  "sources": [
+    {
+      "title": "Make your account more secure",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+    },
+    {
+      "title": "Secure Our World",
+      "publisher": "CISA",
+      "url": "https://www.cisa.gov/secure-our-world"
+    }
+  ],
   "visual": "network",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

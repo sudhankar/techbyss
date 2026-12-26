@@ -1,88 +1,104 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "Wi-Fi router बदलने से पहले किन बातों की सूची बनाएँ",
   "slug": "technology-i-i-router",
-  "description": "Wi-Fi router बदलने से पहले किन बातों की सूची बनाएँ के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "Router बदलने से पहले यह पता करें कि समस्या coverage की है, internet speed की या पुराने device की compatibility की।",
   "category": "technology",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
-    "Wi-Fi router",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "router replacement",
+    "Wi-Fi setup",
+    "network security",
+    "home internet"
   ],
-  "intro": "Wi-Fi router बदलने से पहले किन बातों की सूची बनाएँ पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। coverage, device compatibility और security settings और default credentials और firmware update को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "Router बदलने से पहले यह पता करें कि समस्या coverage की है, internet speed की या पुराने device की compatibility की। नया router खरीदने पर भी अगर वह गलत जगह रखा है या ISP modem के साथ compatible नहीं है तो लाभ सीमित रहेगा। पुरानी Wi-Fi settings और connected devices की सूची पहले तैयार करें।",
   "keyPoints": [
-    "coverage, device compatibility और security settings",
-    "default credentials और firmware update",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "Current router model और ISP connection type नोट करें।",
+    "Dead zones और wired-device जरूरत का नक्शा बनाएं।",
+    "Wi-Fi security तथा firmware support की तुलना करें।",
+    "Replacement के बाद admin और guest settings फिर configure करें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि Wi-Fi router से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "Current router model और ISP connection type नोट करें।",
+      "description": "Current router model और ISP connection type नोट करें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "Dead zones और wired-device जरूरत का नक्शा बनाएं।",
+      "description": "Dead zones और wired-device जरूरत का नक्शा बनाएं।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "Wi-Fi security तथा firmware support की तुलना करें।",
+      "description": "Wi-Fi security तथा firmware support की तुलना करें।"
+    },
+    {
+      "title": "Replacement के बाद admin और guest settings फिर configure करें।",
+      "description": "Replacement के बाद admin और guest settings फिर configure करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Wi-Fi Router को अपने उपयोग से जोड़ें",
+      "heading": "मौजूदा समस्या अलग करें",
       "paragraphs": [
-        "coverage, device compatibility और security settings को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "एक कमरे में signal कमजोर है या सभी devices पर internet धीमा? Wired Ethernet test और अलग device से तुलना करने पर ISP fault और Wi-Fi coverage का फर्क समझ आता है।",
+        "Router logs और modem/ONT status देखें। बार-बार disconnect हो तो ISP से line status पूछें; केवल नया router लेना हर बार समाधान नहीं।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "नई जरूरतों की सूची बनाएं",
       "paragraphs": [
-        "default credentials और firmware update पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "कितने devices जुड़े हैं, कौन-से 2.4GHz band चाहते हैं और किसे wired connection चाहिए, यह नोट करें। Smart-home devices पुराने Wi-Fi modes पर निर्भर हो सकते हैं।",
+        "घर के floors, walls और router placement का rough map बनाएं। यदि कई dead zones हैं तो mesh nodes की location और wired backhaul की संभावना देखें।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "Compatibility और security जाँचें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "ISP से पूछें कि नया router ONT/modem के साथ कैसे configure होगा और क्या PPPoE/VLAN settings की जरूरत है। WAN port की क्षमता plan से मेल खानी चाहिए।",
+        "खरीदने से पहले admin interface में VLAN/PPPoE profile save करने, IPv6, WPA3 और automatic firmware update जैसी सुविधाएँ देखें। ISP द्वारा दिए गए router की bridge mode शर्तें भी पूछें, ताकि नया उपकरण लगाने पर connection setup अटके नहीं।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "Switch करते समय पुराने network को संभालें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "नया router setup करने से पहले ISP credentials और पुराने Wi-Fi name/password का record सुरक्षित रखें। समान SSID रखने पर devices reconnect हो सकते हैं, पर पुराने saved credentials mismatch भी हो सकते हैं।",
+        "Setup के बाद admin password, encryption, firmware और guest access जाँचें। फिर phones, printers, cameras और smart devices की connectivity अलग-अलग test करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "क्या नया router internet plan की speed बढ़ा देगा?",
+      "answer": "नहीं। Wi-Fi bottleneck कम हो सकता है, लेकिन ISP plan और line speed की सीमा बनी रहती है।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "क्या पुराने Wi-Fi devices नए router पर चलेंगे?",
+      "answer": "अक्सर compatibility options होते हैं, लेकिन security mode और frequency support देखना जरूरी है।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "क्या पुराने router का नाम/password रखना सुरक्षित है?",
+      "answer": "सुविधाजनक हो सकता है, लेकिन पहले admin security और पुराने credentials बदलने की जरूरत देखें।"
     }
   ],
-  "conclusion": "Wi-Fi router बदलने से पहले किन बातों की सूची बनाएँ के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। coverage, device compatibility और security settings और default credentials और firmware update को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "Router बदलने से पहले समस्या पहचानें और ISP compatibility जाँचें। नए device को सुरक्षित configure करें और हर connected device को test करने के बाद पुराना router retire करें।",
+  "sources": [
+    {
+      "title": "Secure Our World",
+      "publisher": "CISA",
+      "url": "https://www.cisa.gov/secure-our-world"
+    },
+    {
+      "title": "Stay Safe Online: Simple Tips for Adults",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+    }
+  ],
   "visual": "network",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }

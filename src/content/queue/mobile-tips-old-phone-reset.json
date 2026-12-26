@@ -1,88 +1,109 @@
 {
   "queueStatus": "approved",
   "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
+    "reviewedBy": "TechBySS automated content audit",
+    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
   },
   "title": "पुराने फोन को देने या बेचने से पहले सुरक्षित तैयारी",
   "slug": "mobile-tips-old-phone-reset",
-  "description": "पुराने फोन को देने या बेचने से पहले सुरक्षित तैयारी के लिए जरूरी बातों, सुरक्षित जाँच और आम गलतियों को सरल हिंदी में समझें। अपने डिवाइस या सेवा के आधिकारिक निर्देशों से अंतिम पुष्टि करें।",
+  "description": "पुराना फोन बेचने या किसी को देने से पहले केवल factory reset दबाना पर्याप्त तैयारी नहीं है।",
   "category": "mobile-tips",
   "pubDate": "2026-12-24T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 6,
+  "readingTime": 4,
   "tags": [
-    "old phone reset",
-    "डिजिटल जानकारी",
-    "व्यावहारिक गाइड"
+    "factory reset",
+    "phone resale",
+    "data transfer",
+    "device security"
   ],
-  "intro": "पुराने फोन को देने या बेचने से पहले सुरक्षित तैयारी पर निर्णय लेते समय केवल सुविधा या लोकप्रियता देखना काफी नहीं होता। account sign-out, SIM/eSIM, memory card और device encryption और factory reset के बाद account/device सूची की जाँच को साथ रखकर स्थिति समझना ज्यादा उपयोगी है। इस मार्गदर्शिका में किसी खास कंपनी, मॉडल या सेवा के बारे में अपुष्ट दावा नहीं किया गया है। अलग-अलग डिवाइस और सेवाओं में विकल्पों के नाम बदल सकते हैं, इसलिए जहाँ जरूरत हो वहाँ अपने उत्पाद की आधिकारिक सहायता सामग्री से पुष्टि करें।",
+  "intro": "पुराना फोन बेचने या किसी को देने से पहले केवल factory reset दबाना पर्याप्त तैयारी नहीं है। पहले photos, contacts, authenticator और messaging data का backup verify करें; फिर accounts, SIM/eSIM और memory card की स्थिति साफ करें। नए मालिक को device देने से पहले activation lock और account binding सही तरीके से हटना चाहिए।",
   "keyPoints": [
-    "account sign-out, SIM/eSIM, memory card और device encryption",
-    "factory reset के बाद account/device सूची की जाँच",
-    "बदलाव से पहले backup और recovery विकल्प समझें।",
-    "अस्पष्ट जानकारी पर अनुमान लगाने के बजाय आधिकारिक सहायता लें।"
+    "नए device या backup में जरूरी data खोलकर verify करें।",
+    "Google/Apple account और work profile सही ढंग से remove करें।",
+    "Physical SIM, eSIM और memory card की जाँच करें।",
+    "Reset के बाद setup screen तक पहुँच और account lock की पुष्टि करें।"
   ],
   "steps": [
     {
-      "title": "अपनी जरूरत तय करें",
-      "description": "पहले यह स्पष्ट करें कि old phone reset से जुड़ी कौन-सी समस्या हल करनी है और कौन-सा परिणाम चाहिए।"
+      "title": "नए device या backup में जरूरी data खोलकर verify करें।",
+      "description": "नए device या backup में जरूरी data खोलकर verify करें।"
     },
     {
-      "title": "आधिकारिक जानकारी देखें",
-      "description": "सेवा या डिवाइस की आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें।"
+      "title": "Google/Apple account और work profile सही ढंग से remove करें।",
+      "description": "Google/Apple account और work profile सही ढंग से remove करें।"
     },
     {
-      "title": "कम जोखिम वाला बदलाव करें",
-      "description": "एक बार में एक बदलाव करें और उसका असर जाँचें; जरूरत हो तो पहले की स्थिति वापस करें।"
+      "title": "Physical SIM, eSIM और memory card की जाँच करें।",
+      "description": "Physical SIM, eSIM और memory card की जाँच करें।"
+    },
+    {
+      "title": "Reset के बाद setup screen तक पहुँच और account lock की पुष्टि करें।",
+      "description": "Reset के बाद setup screen तक पहुँच और account lock की पुष्टि करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Old Phone Reset को अपने उपयोग से जोड़ें",
+      "heading": "Data transfer की पुष्टि करें",
       "paragraphs": [
-        "account sign-out, SIM/eSIM, memory card और device encryption को अपनी वास्तविक जरूरत के संदर्भ में देखें। हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है, इसलिए किसी दूसरे व्यक्ति की setting या खरीदारी का निर्णय सीधे अपनाना सही नहीं होगा। पहले यह लिख लें कि आप किस समस्या को हल करना चाहते हैं और कौन-सी जानकारी आपके निर्णय को प्रभावित करेगी।",
-        "यदि विकल्प स्पष्ट न हो तो उसे चालू या स्वीकार करने से पहले संबंधित सेवा की help सामग्री पढ़ें। स्क्रीन पर दिख रहे शब्दों और आपके खाते की स्थिति को ध्यान से मिलाएँ। किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें।"
+        "Contacts, photos, downloaded files, chat history और authenticator access की अलग सूची बनाएं। नए phone पर कुछ files खोलकर देखें; केवल “backup complete” label देखकर पुराना device reset न करें।",
+        "Banking app और authenticator के recovery steps विशेष रूप से जाँचें। कुछ services नए device पर फिर से verification माँगती हैं, इसलिए पुराने phone को जल्दबाजी में मिटाने से account lockout हो सकता है।"
       ]
     },
     {
-      "heading": "फैसला करने से पहले जरूरी जाँच",
+      "heading": "Accounts और device protection हटाएँ",
       "paragraphs": [
-        "factory reset के बाद account/device सूची की जाँच पर खास ध्यान दें। नियम, कीमत, उपलब्धता और menu layout समय के साथ बदल सकते हैं; इसलिए पुराने screenshot या अनजान ब्लॉग की निर्देश-सूची पर निर्भर रहने के बजाय आधिकारिक दस्तावेज़ खोलें। यदि जानकारी उपलब्ध नहीं है, तो अनुमान लगाने की जगह उस सुविधा को फिलहाल छोड़ देना बेहतर हो सकता है।",
-        "जो बदलाव निजी डेटा, भुगतान, account access या डिवाइस की सुरक्षा को प्रभावित करता है, उसे करने से पहले backup और recovery का रास्ता समझ लें। संभव हो तो पहले कम जोखिम वाले विकल्प से शुरुआत करें और बदलाव का असर देखकर आगे बढ़ें।"
+        "कई phones में anti-theft या activation lock account से जुड़ा रहता है। Device transfer से पहले official account settings से sign out/remove करने के निर्देश पढ़ें।",
+        "Work या school profile वाला phone हो तो organization administrator की प्रक्रिया अपनाएँ। Personal reset से पहले managed device की ownership release जरूरी हो सकती है।"
       ]
     },
     {
-      "heading": "सामान्य गलतियों से बचें",
+      "heading": "SIM और storage संभालें",
       "paragraphs": [
-        "जल्दबाजी में सभी permissions, notifications या sharing विकल्प स्वीकार कर लेना सुविधाजनक लग सकता है, लेकिन बाद में यह समझना कठिन हो जाता है कि कौन-सा बदलाव किस कारण किया गया था। एक बार में एक setting बदलें और जरूरत पड़ने पर उसे वापस करने का तरीका भी जानें।",
-        "किसी अनजान संदेश, विज्ञापन या third-party निर्देश में दिए गए download link और login page पर भरोसा न करें। सेवा का पता स्वयं टाइप करें या पहले से मौजूद आधिकारिक ऐप खोलें। संदेह होने पर संवेदनशील जानकारी साझा करने से रुकें और सहायता के आधिकारिक माध्यम से पुष्टि करें।"
+        "Physical SIM निकालें और memory card की अलग जाँच करें। eSIM transfer या deletion carrier तथा device प्रक्रिया पर निर्भर हो सकता है; नया phone पर service चलने की पुष्टि करें।",
+        "कुछ devices में internal storage encryption और reset behavior model के अनुसार अलग होता है। निर्माता की official instructions देखें; reset के दौरान phone को power से जुड़ा रखें।"
       ]
     },
     {
-      "heading": "नियमित समीक्षा और आगे की तैयारी",
+      "heading": "Reset के बाद handover जाँचें",
       "paragraphs": [
-        "यह जाँच केवल पहली बार करने की चीज नहीं है। उपयोग बदलने, नया device जोड़ने, account साझा करने या software update के बाद संबंधित settings दोबारा देखना उपयोगी रहता है। पुरानी access जरूरत खत्म हो चुकी हो तो उसे हटाएँ और महत्वपूर्ण जानकारी की अलग copy बनाए रखें।",
-        "यदि कोई विकल्प आपके डिवाइस में मौजूद नहीं है, तो किसी अनजान utility को install करके उसकी नकल करने की कोशिश न करें। निर्माता या सेवा प्रदाता की आधिकारिक सहायता देखें। गंभीर सुरक्षा समस्या, अनधिकृत भुगतान या डेटा खोने की स्थिति में जल्द अधिकृत सहायता लें।"
+        "Reset पूरा होने के बाद welcome/setup screen दिखाई देनी चाहिए। यदि पुराना account माँगा जा रहा है तो device अभी भी previous owner से linked हो सकता है।",
+        "फोन देने से पहले case, charger और accessories से personal SIM, SD card या handwritten PIN जैसी चीजें हटाएँ। Receipt और condition की जानकारी स्पष्ट रूप से दें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ये निर्देश हर डिवाइस पर एक जैसे होंगे?",
-      "answer": "नहीं। menu, सुविधा और उपलब्ध विकल्प डिवाइस, operating system, संस्करण तथा सेवा के अनुसार बदल सकते हैं। अपने उत्पाद की आधिकारिक सहायता से पुष्टि करें।"
+      "question": "Factory reset से backup भी बन जाता है?",
+      "answer": "नहीं। Reset data मिटाता है; backup अलग प्रक्रिया है और उसे पहले verify करना चाहिए।"
     },
     {
-      "question": "क्या इन सुझावों से हर जोखिम खत्म हो जाता है?",
-      "answer": "नहीं। ये सामान्य सावधानियाँ बेहतर निर्णय लेने में मदद करती हैं, लेकिन पूर्ण सुरक्षा या निश्चित परिणाम की गारंटी नहीं देतीं।"
+      "question": "eSIM अपने-आप नए phone में चली जाती है?",
+      "answer": "यह carrier और device support पर निर्भर है। Transfer की प्रक्रिया अपने operator से जाँचें।"
     },
     {
-      "question": "जानकारी स्पष्ट न हो तो क्या करें?",
-      "answer": "अनुमान से setting बदलने या अनजान ऐप install करने के बजाय आधिकारिक सहायता माध्यम से पुष्टि करें। संवेदनशील काम को तब तक रोकें।"
+      "question": "Reset के बाद पुराना account क्यों माँगा जाता है?",
+      "answer": "Anti-theft protection या activation lock के कारण। Previous owner को official process से device unlink करना पड़ सकता है।"
     }
   ],
-  "conclusion": "पुराने फोन को देने या बेचने से पहले सुरक्षित तैयारी के मामले में सबसे उपयोगी तरीका है कि पहले अपनी जरूरत समझें, फिर उपलब्ध आधिकारिक जानकारी के आधार पर छोटे और जाँचे जा सकने वाले कदम उठाएँ। account sign-out, SIM/eSIM, memory card और device encryption और factory reset के बाद account/device सूची की जाँच को ध्यान में रखने से जल्दबाजी में गलत विकल्प चुनने की संभावना घट सकती है। यह सामान्य जानकारी है; किसी खास device, app या service के लिए उसके वर्तमान निर्देश और शर्तें जरूर देखें।",
-  "sources": [],
+  "conclusion": "फोन transfer की शुरुआत backup से करें, reset से नहीं। Data और account recovery verify करने के बाद ही SIM, account binding और device reset की प्रक्रिया पूरी करें।",
+  "sources": [
+    {
+      "title": "Reset your Android device to factory settings",
+      "publisher": "Android Help",
+      "url": "https://support.google.com/android/answer/6088915?hl=en"
+    },
+    {
+      "title": "How to perform a factory reset on your Samsung Galaxy device",
+      "publisher": "Samsung India Support",
+      "url": "https://www.samsung.com/in/support/mobile-devices/perform-a-factory-reset-on-samsung-galaxy-device/"
+    },
+    {
+      "title": "Back up or restore data on your Android device",
+      "publisher": "Android Help",
+      "url": "https://support.google.com/android/answer/2819582?hl=en-IN"
+    }
+  ],
   "visual": "mobile",
-  "editorialNote": "मौलिक evergreen व्याख्यात्मक लेख। किसी बाहरी लेख का अनुवाद, सारांश या कॉपी नहीं। सामान्य सलाह; मॉडल/संस्करण के अनुसार विकल्प बदल सकते हैं।"
+  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
 }
