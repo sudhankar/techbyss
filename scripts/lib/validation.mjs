@@ -90,47 +90,57 @@ function containsLongVerbatimOverlap(articleTexts, sources, minWords = 12) {
   return false;
 }
 
+function countArticleWords(article) {
+  const values = [
+    article?.intro,
+    ...(Array.isArray(article?.sections) ? article.sections.flatMap((section) => [section?.heading, ...(section?.paragraphs || []), ...(section?.bullets || [])]) : []),
+    ...(Array.isArray(article?.steps) ? article.steps.flatMap((step) => [step?.title, step?.description]) : []),
+    ...(Array.isArray(article?.faq) ? article.faq.flatMap((item) => [item?.question, item?.answer]) : []),
+    article?.conclusion,
+  ];
+  return values.reduce((sum, value) => sum + (String(value || '').match(/[\p{L}\p{N}]+/gu) || []).length, 0);
+}
+
 export function validateGeneratedArticle(article, { category, sources, publishedTitleKeys = [] }) {
   const errors = [];
   if (!article || typeof article !== 'object') return ['AI उत्तर खाली या गलत प्रारूप में है।'];
-  // publishable:false is an editorial stop signal, not a malformed draft. Do not spend
-  // another Gemini attempt asking it to repair structure when the sources/topic are unsuitable.
   if (article.publishable === false) return [String(article.reason || 'AI ने उपलब्ध स्रोतों को इस श्रेणी के लिए अनुपयुक्त बताया।').slice(0, 500)];
   if (article.publishable !== true) errors.push('AI ने publishable=true नहीं लौटाया।');
   if (typeof article.title !== 'string' || article.title.trim().length < 18 || article.title.length > 150) errors.push('शीर्षक की लंबाई सही नहीं है।');
-  if (typeof article.description !== 'string' || article.description.trim().length < 60 || article.description.length > 220) errors.push('विवरण की लंबाई सही नहीं है।');
-  if (typeof article.intro !== 'string' || article.intro.trim().length < 300) errors.push('परिचय पर्याप्त विस्तृत नहीं है।');
-  if (!Array.isArray(article.keyPoints) || article.keyPoints.length < 4) errors.push('कम-से-कम 4 मुख्य बिंदु जरूरी हैं।');
-  if (!Array.isArray(article.sections) || article.sections.length < 4) errors.push('कम-से-कम 4 मुख्य सेक्शन जरूरी हैं।');
+  if (typeof article.description !== 'string' || article.description.trim().length < 120 || article.description.length > 220) errors.push('विवरण 120–220 अक्षरों का स्पष्ट सार होना चाहिए।');
+  if (typeof article.intro !== 'string' || article.intro.trim().length < 400) errors.push('परिचय कम-से-कम 400 अक्षरों का स्पष्ट और उपयोगी संदर्भ होना चाहिए।');
+  if (!Array.isArray(article.keyPoints) || article.keyPoints.length < 5 || article.keyPoints.some((point) => typeof point !== 'string' || point.trim().length < 25)) errors.push('कम-से-कम 5 विषय-विशेष मुख्य बिंदु जरूरी हैं।');
+  if (!Array.isArray(article.sections) || article.sections.length < 6) errors.push('कम-से-कम 6 विषय-विशेष मुख्य सेक्शन जरूरी हैं।');
   else {
-    const weakSection = article.sections.find((section) => !section.heading || !Array.isArray(section.paragraphs) || section.paragraphs.length < 2 || section.paragraphs.some((p) => typeof p !== 'string' || p.trim().length < 100));
-    if (weakSection) errors.push('हर सेक्शन में कम-से-कम दो उपयोगी पैराग्राफ होने चाहिए।');
+    const weakSection = article.sections.find((section) => !section.heading || section.heading.trim().length < 6 || !Array.isArray(section.paragraphs) || section.paragraphs.length < 2 || section.paragraphs.some((p) => typeof p !== 'string' || p.trim().length < 220));
+    if (weakSection) errors.push('हर सेक्शन में कम-से-कम दो विस्तृत, उपयोगी पैराग्राफ (220+ अक्षर) होने चाहिए।');
+    const sectionWords = article.sections.reduce((sum, section) => sum + (Array.isArray(section.paragraphs) ? section.paragraphs.reduce((sub, paragraph) => sub + (String(paragraph).match(/[\p{L}\p{N}]+/gu) || []).length, 0) : 0), 0);
+    if (sectionWords < 900) errors.push(`मुख्य लेख में कम-से-कम 900 शब्दों की वास्तविक व्याख्या जरूरी है (अभी ${sectionWords})।`);
   }
-  if (article.steps !== undefined && (!Array.isArray(article.steps) || (article.steps.length > 0 && article.steps.length < 2) || article.steps.length > 8 || article.steps.some((step) => !step || typeof step.title !== 'string' || typeof step.description !== 'string' || step.title.trim().length < 2 || step.description.trim().length < 12))) errors.push('प्रक्रिया के steps का प्रारूप सही नहीं है।');
-  if (!Array.isArray(article.faq) || article.faq.length < 3) errors.push('कम-से-कम 3 FAQ जरूरी हैं।');
-  if (typeof article.conclusion !== 'string' || article.conclusion.trim().length < 180) errors.push('निष्कर्ष पर्याप्त विस्तृत नहीं है।');
-  if (!Array.isArray(article.tags) || article.tags.length < 3) errors.push('कम-से-कम 3 tags जरूरी हैं।');
-  const availableSources = Array.isArray(sources) ? sources : [];
-  const appGuideMode = availableSources.some((source) => source?.contentMode === 'app-guide');
-  const availablePublishers = new Set(availableSources.map((source) => String(source?.publisher || '').trim().toLocaleLowerCase('en-US')).filter(Boolean));
-  if (!appGuideMode && (availableSources.length < 2 || availablePublishers.size < 2)) {
-    errors.push('इस श्रेणी के लिए कम-से-कम दो अलग प्रकाशकों के उपयोगी स्रोत मिलने जरूरी हैं।');
+  const appGuideMode = Array.isArray(sources) && sources.some((source) => source.contentMode === 'app-guide');
+  const minimumSteps = appGuideMode ? 3 : 5;
+  if (!Array.isArray(article.steps) || article.steps.length < minimumSteps || article.steps.length > 8 || article.steps.some((step) => !step || typeof step.title !== 'string' || typeof step.description !== 'string' || step.title.trim().length < 4 || step.description.trim().length < 120)) {
+    errors.push(`इस मार्गदर्शिका में कम-से-कम ${minimumSteps} वास्तविक steps चाहिए; हर step में निर्देश और परिणाम जाँचने का तरीका हो।`);
   }
-  if (!Array.isArray(article.sourceIndexes) || article.sourceIndexes.length < 1) errors.push('स्रोत संदर्भ नहीं मिले।');
+  if (!Array.isArray(article.faq) || article.faq.length < 5 || article.faq.some((item) => !item || typeof item.question !== 'string' || typeof item.answer !== 'string' || item.question.trim().length < 8 || item.answer.trim().length < 80)) {
+    errors.push('कम-से-कम 5 FAQ चाहिए और हर उत्तर कम-से-कम 80 अक्षरों का स्पष्ट उत्तर होना चाहिए।');
+  }
+  if (typeof article.conclusion !== 'string' || article.conclusion.trim().length < 250) errors.push('निष्कर्ष कम-से-कम 250 अक्षरों का होना चाहिए।');
+  if (!Array.isArray(article.tags) || article.tags.length < 4) errors.push('कम-से-कम 4 विषय-विशेष tags जरूरी हैं।');
+  if (!Array.isArray(article.sourceIndexes) || article.sourceIndexes.length < (appGuideMode ? 1 : 2)) errors.push('पर्याप्त स्रोत संदर्भ नहीं मिले।');
   else {
-    if (article.sourceIndexes.some((index) => !Number.isInteger(index) || index < 1 || index > availableSources.length)) errors.push('AI ने गलत source index दिया।');
-    const citedPublishers = new Set(article.sourceIndexes
-      .map((index) => availableSources[index - 1]?.publisher)
-      .map((publisher) => String(publisher || '').trim().toLocaleLowerCase('en-US'))
-      .filter(Boolean));
-    if (!appGuideMode && citedPublishers.size < 2) errors.push('कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।');
-    if (appGuideMode && !article.sourceIndexes.length) errors.push('ऐप गाइड के आधिकारिक help source का संदर्भ जरूरी है।');
+    if (article.sourceIndexes.some((index) => !Number.isInteger(index) || index < 1 || index > (sources?.length || 0))) errors.push('AI ने गलत source index दिया।');
+    const selected = [...new Set(article.sourceIndexes)].map((index) => sources?.[index - 1]).filter(Boolean);
+    const selectedUrls = new Set(selected.map((source) => source.url).filter((url) => typeof url === 'string' && /^https?:\/\//i.test(url)));
+    const availablePublishers = new Set((sources || []).map((source) => source?.publisher).filter(Boolean));
+    const selectedPublishers = new Set(selected.map((source) => source?.publisher).filter(Boolean));
+    if (!appGuideMode && selectedUrls.size < 2) errors.push('कम-से-कम दो अलग स्रोत URLs का तथ्यात्मक उपयोग और संदर्भ जरूरी है।');
+    if (!appGuideMode && availablePublishers.size >= 2 && selectedPublishers.size < 2) errors.push('उपलब्ध अलग-अलग प्रकाशकों में से कम-से-कम दो के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।');
   }
-
+  if (countArticleWords(article) < 1400) errors.push(`पूरा लेख पर्याप्त विस्तृत नहीं है; कम-से-कम 1,400 शब्द जरूरी हैं (अभी ${countArticleWords(article)})।`);
   if (Array.isArray(sources) && containsLongVerbatimOverlap(articleTextForOriginalityCheck(article), sources, 12)) {
     errors.push('लेख के किसी भी हिस्से में स्रोत से 12 या अधिक शब्द लगातार समान मिले; कॉपी/सीधा अनुवाद-जैसा अंश हटाकर नया लेख बनाना जरूरी है।');
   }
-
   const slug = makeSlug(article.slug);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || slug.length < 4) errors.push('URL slug सही नहीं है।');
   if (normalizeTitle(article.title) && publishedTitleKeys.includes(normalizeTitle(article.title))) errors.push('इसी शीर्षक का लेख पहले प्रकाशित हो चुका है।');

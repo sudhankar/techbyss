@@ -12,53 +12,6 @@ const CATEGORY_GUIDANCE = {
   'ai-technology': 'AI और भविष्य की तकनीक: AI product updates, वास्तविक capabilities, सीमाएँ, उपयोग और जोखिम को स्पष्ट अंतर के साथ समझाएँ।',
 };
 
-export function parseGeminiJsonResponse(rawText) {
-  const cleaned = String(rawText || '')
-    .replace(/^\uFEFF/, '')
-    .trim()
-    .replace(/^```(?:json)?\s*/i, '')
-    .replace(/\s*```$/, '')
-    .trim();
-  try {
-    const parsed = JSON.parse(cleaned);
-    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
-  } catch { /* try one balanced object below */ }
-
-  // Recover a top-level JSON object if the model adds a short preface or suffix.
-  const start = cleaned.indexOf('{');
-  if (start >= 0) {
-    let depth = 0;
-    let inString = false;
-    let escaped = false;
-    for (let index = start; index < cleaned.length; index += 1) {
-      const char = cleaned[index];
-      if (inString) {
-        if (escaped) escaped = false;
-        else if (char === '\\') escaped = true;
-        else if (char === '"') inString = false;
-        continue;
-      }
-      if (char === '"') inString = true;
-      else if (char === '{') depth += 1;
-      else if (char === '}') {
-        depth -= 1;
-        if (depth === 0) {
-          try {
-            const parsed = JSON.parse(cleaned.slice(start, index + 1));
-            if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
-          } catch { /* malformed object; do not accept a nested fragment */ }
-          break;
-        }
-      }
-    }
-  }
-  const wrapped = new Error('Gemini का उत्तर वैध JSON नहीं था या JSON अधूरा था।');
-  wrapped.retryable = true;
-  wrapped.sourceConsumed = true;
-  wrapped.parseFailure = true;
-  throw wrapped;
-}
-
 export async function generateArticle({ apiKey, category, sources, now, qualityFeedback = [], model: requestedModel }) {
   if (!apiKey) throw new Error('GitHub Secret GEMINI_API_KEY उपलब्ध नहीं है।');
   const model = requestedModel || process.env.GEMINI_MODEL || DEFAULT_MODEL;
@@ -120,17 +73,20 @@ ${appGuideMode ? `## विशेष मोड: Google Play ऐप गाइड 
 - स्वास्थ्य/वित्तीय सलाह, राजनीतिक दावे, exploit instructions या गैरकानूनी गतिविधियों की विधि न लिखें। Cyber safety लेख में केवल रोकथाम और सुरक्षित कदम दें।
 - पूरा लेख TechBySS पर पढ़ने योग्य हो। पाठक को मूल स्रोत पढ़ने के लिए मजबूर न करें; URLs केवल references के लिए हैं।
 
-## संरचना — नीचे की सभी न्यूनतम सीमाएँ अनिवार्य हैं
-- title 18–150 अक्षरों का स्पष्ट, स्वाभाविक शीर्षक हो; description 120–160 अक्षरों का सार हो।
-- intro लगभग 80–120 शब्दों का और कम-से-कम 300 अक्षरों का हो। सीधे बताएँ कि पाठक को यह विषय क्यों जानना चाहिए।
-- विषय के अनुसार 4 से 6 अलग sections रखें। हर section में कम-से-कम 2 ठोस paragraphs हों और हर paragraph कम-से-कम 100 अक्षरों का हो। छोटे placeholder या एक-वाक्य वाले paragraphs न दें।
-- 4–6 keyPoints दें, जो लेख के वास्तविक निष्कर्ष हों—सामान्य slogans नहीं।
-- किसी प्रक्रिया, setting, installation या troubleshooting की बात हो तभी 3–7 छोटे और सही steps दें; अन्यथा steps खाली array रखें।
-- app-guide मोड में source से समर्थित कम-से-कम 3 steps दें; असमर्थित बटन/मेनू का नाम न गढ़ें।
-- कम-से-कम 3 उपयोगी FAQ दें। FAQ में लेख में न समझाई गई नई अप्रमाणित जानकारी न जोड़ें।
-- conclusion कम-से-कम 180 अक्षरों का हो। मुख्य बात और पाठक के लिए अगला व्यावहारिक विचार दें; पूरी सामग्री को दोबारा न दोहराएँ।
-- slug छोटे अंग्रेज़ी अक्षरों में kebab-case हो, 4–70 अक्षर। कम-से-कम 3 विषय-विशिष्ट tags दें; सामान्य और दोहराए हुए SEO keywords न भरें।
-- यदि स्रोत उपयुक्त हैं, तो संरचना पूरी करना आपकी जिम्मेदारी है; publishable=false केवल इसलिए न लौटाएँ कि draft छोटा बन रहा है। यदि तथ्य/विषय ही अपर्याप्त या असंगत हैं, तभी publishable=false दें।
+## संरचना और ज्ञान की गहराई — नीचे की सभी न्यूनतम सीमाएँ अनिवार्य हैं
+- title 18–150 अक्षरों का स्पष्ट, स्वाभाविक शीर्षक हो; description 120–180 अक्षरों का विषय-विशेष सार हो।
+- intro 80–120 शब्दों का, कम-से-कम 400 अक्षरों का हो। शुरुआत विषय की असली समस्या/उपयोग से करें; generic प्रस्तावना न दें।
+- 6 अलग, विषय-विशेष sections अनिवार्य हैं। हर section में कम-से-कम 2 विस्तृत paragraphs हों और हर paragraph कम-से-कम 220 अक्षरों का हो। छह sections के मुख्य paragraphs में कुल कम-से-कम 900 शब्द हों।
+- हर section एक अलग सवाल का उत्तर दे: यह कैसे काम करता है, तैयारी क्या है, सही विकल्प कैसे चुनें, वास्तविक प्रक्रिया क्या है, नतीजा कैसे verify करें, और गलती/सीमा/सुरक्षा में क्या करें। विषय के अनुसार इन headings को स्वाभाविक नाम दें; एक ही generic headings हर लेख में न लगाएँ।
+- सामान्य सलाह जैसे “आधिकारिक जानकारी देखें”, “अपनी जरूरत समझें” या “सावधानी रखें” अकेले paragraph नहीं माने जाएँगे। उसके बाद पाठक को ठोस रूप से क्या करना है, कहाँ देखना है, क्या तुलना करनी है, और सही परिणाम कैसे पहचानना है—यह समझाएँ।
+- प्रक्रिया/setting/troubleshooting guide में 5–7 वास्तविक steps अनिवार्य हैं। हर step का विवरण कम-से-कम 120 अक्षरों का हो; केवल step title को description में दोहराना अमान्य है। Version के अनुसार menu path बदल सकता है तो यह स्पष्ट लिखें और केवल source-backed path दें।
+- 5–7 keyPoints दें, जो लेख के वास्तविक ज्ञान/निर्णय हों; generic slogans नहीं।
+- कम-से-कम 5 FAQ दें। हर उत्तर कम-से-कम 80 अक्षरों का हो और वास्तविक संदेह/अपवाद का समाधान करे।
+- conclusion कम-से-कम 250 अक्षरों का हो; पाठक को अगला व्यावहारिक कदम बताए, लेकिन पूरा लेख दोबारा न दोहराए।
+- पूरा लेख सामान्यतः 1,400–1,900 शब्दों का हो; 900 शब्द से कम मुख्य sections वाला लेख कभी publishable नहीं है। लंबाई एक ही बात दोहराकर पूरी न करें।
+- slug छोटे अंग्रेज़ी अक्षरों में kebab-case हो, 4–70 अक्षर। कम-से-कम 4 विषय-विशेष tags दें।
+- स्रोतों के तथ्य उपयोग करते समय sourceIndexes में हर उपयोग किए गए source को दर्ज करें। सामान्य लेख में कम-से-कम 2 अलग URLs का तथ्यात्मक उपयोग करें; यदि source pool में अलग publishers हैं तो कम-से-कम 2 publishers का उपयोग करें। app-guide में एक official help source पर्याप्त हो सकता है।
+- यदि source पर्याप्त जानकारी नहीं देता, तो अधिक facts न गढ़ें। उस category में उपलब्ध दूसरा उपयुक्त source खोजने दें या publishable=false लौटाएँ। छोटी सामग्री को filler से लंबा न करें।
 
 केवल वैध JSON लौटाएँ, Markdown code fence नहीं। Schema:
 {
@@ -140,12 +96,12 @@ ${appGuideMode ? `## विशेष मोड: Google Play ऐप गाइड 
   "slug": "english-kebab-case",
   "description": "120-160 अक्षरों का सार",
   "intro": "80-120 शब्दों का स्वाभाविक परिचय",
-  "keyPoints": ["...", "...", "...", "..."],
-  "steps": [{"title":"चरण 1", "description":"..."}, {"title":"चरण 2", "description":"..."}],
+  "keyPoints": ["कम-से-कम 5 वास्तविक निष्कर्ष"],
+  "steps": [{"title":"वास्तविक चरण", "description":"कम-से-कम 120 अक्षरों का निर्देश और verification"}],
   "sections": [
-    {"heading":"...", "paragraphs":["...", "..."], "bullets":["..."], "note":"वैकल्पिक"}
+    {"heading":"विषय-विशेष सवाल", "paragraphs":["कम-से-कम 220 अक्षरों का ठोस explanation", "कम-से-कम 220 अक्षरों का practical example / verification / troubleshooting"]}
   ],
-  "faq": [{"question":"...", "answer":"..."}],
+  "faq": [{"question":"...", "answer":"कम-से-कम 80 अक्षरों का उपयोगी उत्तर"}],
   "conclusion": "...",
   "tags": ["..."],
   "sourceIndexes": [1],
@@ -163,7 +119,7 @@ ${sourceBlock}`;
     generationConfig: {
       responseMimeType: 'application/json',
       thinkingConfig: { thinkingLevel: 'LOW' },
-      maxOutputTokens: 9000,
+      maxOutputTokens: 10000,
     },
   });
 
@@ -199,14 +155,30 @@ ${sourceBlock}`;
     throw wrapped;
   }
 
-  const text = payload?.candidates?.[0]?.content?.parts?.map((part) => part.text || '').join('').trim();
+  const candidate = payload?.candidates?.[0];
+  const text = candidate?.content?.parts?.map((part) => part.text || '').join('').trim();
+  const finishReason = candidate?.finishReason || 'unknown';
   if (!text) {
-    const wrapped = new Error('Gemini ने लेख का टेक्स्ट नहीं लौटाया।');
+    const wrapped = new Error(`Gemini ने लेख का टेक्स्ट नहीं लौटाया (finishReason: ${finishReason})।`);
     wrapped.sourceConsumed = true;
     wrapped.retryable = true;
     throw wrapped;
   }
-  return parseGeminiJsonResponse(text);
+  try {
+    const cleaned = text.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '').trim();
+    try { return JSON.parse(cleaned); } catch {
+      const first = cleaned.indexOf('{');
+      const last = cleaned.lastIndexOf('}');
+      if (first >= 0 && last > first) return JSON.parse(cleaned.slice(first, last + 1));
+      throw new Error('JSON object नहीं मिला');
+    }
+  } catch {
+    const snippet = text.slice(0, 280).replace(/\s+/g, ' ');
+    const wrapped = new Error(`Gemini का उत्तर वैध JSON नहीं था (finishReason: ${finishReason}); नमूना: ${snippet}`);
+    wrapped.sourceConsumed = true;
+    wrapped.retryable = true;
+    throw wrapped;
+  }
 }
 
 export const DEFAULT_GEMINI_MODEL = DEFAULT_MODEL;
