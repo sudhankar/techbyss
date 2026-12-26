@@ -1,100 +1,136 @@
 {
-  "title": "USB-C cable खरीदते समय सही specification पहचानें",
+  "title": "USB-C Cable खरीदने से पहले Data Speed, Charging Wattage और Display Support पहचानें",
   "slug": "gadgets-cable",
-  "description": "USB-C connector का आकार देखकर cable की पूरी क्षमता पता नहीं चलती।",
+  "description": "USB-C का आकार देखकर cable की speed या charging तय नहीं होती। सही cable चुनने के लिए data standard, USB Power Delivery, E-marker और device compatibility समझें।",
   "category": "gadgets",
-  "pubDate": "2026-12-25T20:50:57.597Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "USB-C cable",
     "USB Power Delivery",
     "data transfer",
-    "gadget buying"
+    "E-marker",
+    "DisplayPort"
   ],
-  "intro": "USB-C connector का आकार देखकर cable की पूरी क्षमता पता नहीं चलती। दो cables का plug एक जैसा हो सकता है, लेकिन उनकी data speed, charging power और video support अलग हो सकते हैं। Cable, charger और device—तीनों की supported capability साथ मिलनी चाहिए। खरीदने से पहले अपने device के specification और cable की स्पष्ट rating देखें; केवल “fast charging” या “high speed” जैसे अस्पष्ट label पर भरोसा न करें।",
+  "intro": "USB-C का आकार देखकर cable की speed या charging तय नहीं होती। सही cable चुनने के लिए data standard, USB Power Delivery, E-marker और device compatibility समझें। USB-C एक connector का आकार और reversible plug design बताता है, पूरी cable capability नहीं। दो USB-C cables देखने में एक जैसी हो सकती हैं, लेकिन एक केवल USB 2.0 data दे सकती है जबकि दूसरी तेज data या video signal support कर सकती है। इसलिए खरीदते समय packaging/specification पर data speed, power rating और supported features अलग-अलग देखें। Charging के लिए तीन चीजें साथ काम करती हैं: charger, cable और phone/laptop. USB Power Delivery में charger और device अपनी supported power profile negotiate करते हैं।",
   "keyPoints": [
-    "Connector shape और data/charging capability को अलग समझें।",
-    "Cable की supported wattage और charger/device की सीमा मिलाएँ।",
-    "Data rate और video output की जरूरत अलग से जाँचें।",
-    "लंबाई, certification/marking और seller की return policy देखें।"
+    "Device की जरूरत लिखें — Phone/laptop का charging wattage, external SSD की data speed और monitor की display requirement अलग note करें।",
+    "Cable पर केवल connector नहीं देखें — USB-C के साथ data standard, power rating, E-marker/certification और video support की specification देखें।",
+    "Charger और device की rating मिलाएँ — USB-PD profile, charger output और device input compare करें; सबसे कम supported component वास्तविक सीमा तय करेगा।",
+    "Data speed test की अपेक्षा तय करें — USB 2.0 और USB 3.x/USB4 cable के फर्क को समझें; SSD/drive port भी उसी standard को support करे।",
+    "Display support verify करें — Laptop port में DisplayPort Alt Mode/USB4/Thunderbolt support और monitor input की पुष्टि करें।"
   ],
   "steps": [
     {
-      "title": "Connector shape और data/charging capability",
-      "description": "Connector shape और data/charging capability को अलग समझें।"
+      "title": "Device की जरूरत लिखें",
+      "description": "Phone/laptop का charging wattage, external SSD की data speed और monitor की display requirement अलग note करें। इसलिए खरीदते समय packaging/specification पर data speed, power rating और supported features अलग-अलग देखें।"
     },
     {
-      "title": "Cable की supported wattage और charger/device",
-      "description": "Cable की supported wattage और charger/device की सीमा मिलाएँ।"
+      "title": "Cable पर केवल connector नहीं देखें",
+      "description": "USB-C के साथ data standard, power rating, E-marker/certification और video support की specification देखें। केवल “100 W cable” लिखे होने से हर device उतनी power नहीं लेगा।"
     },
     {
-      "title": "Data rate और video output की जरूरत अलग से जा",
-      "description": "Data rate और video output की जरूरत अलग से जाँचें।"
+      "title": "Charger और device की rating मिलाएँ",
+      "description": "USB-PD profile, charger output और device input compare करें; सबसे कम supported component वास्तविक सीमा तय करेगा। Laptop charging के लिए device manufacturer की required wattage तथा cable की rating दोनों match करें।"
     },
     {
-      "title": "लंबाई",
-      "description": "लंबाई, certification/marking और seller की return policy देखें।"
+      "title": "Data speed test की अपेक्षा तय करें",
+      "description": "USB 2.0 और USB 3.x/USB4 cable के फर्क को समझें; SSD/drive port भी उसी standard को support करे। Computer के port और cable दोनों में वही तेज standard support होना चाहिए।"
+    },
+    {
+      "title": "Display support verify करें",
+      "description": "Laptop port में DisplayPort Alt Mode/USB4/Thunderbolt support और monitor input की पुष्टि करें। Cable का “charging only” होना या data/video support सीमित होना packaging में लिखा हो सकता है; अस्पष्ट listing से बचें।"
+    },
+    {
+      "title": "पहले उपयोग में cable जाँचें",
+      "description": "Charging stability, heat, connector fit और file transfer test करें; damaged cable तुरंत बदलें। एक ही cable को power bank, phone, SSD और monitor के लिए लेने से पहले उन सभी के required power/data/video standards की तुलना करें।"
     }
   ],
   "sections": [
     {
-      "heading": "पहले connector और protocol पहचानें",
+      "heading": "Device की जरूरत लिखें",
       "paragraphs": [
-        "USB-C reversible connector का physical design है; यह अपने-आप किसी एक data speed या charging rate की गारंटी नहीं देता। Device specification में USB generation, Thunderbolt/USB4 support और video output जैसे अलग विवरण हो सकते हैं।",
-        "Laptop, phone, dock और external drive के manuals में port की capability देखें। केवल port का USB-C होना यह नहीं बताता कि वह display output या high-speed data transfer support करता है।"
+        "USB-C एक connector का आकार और reversible plug design बताता है, पूरी cable capability नहीं। दो USB-C cables देखने में एक जैसी हो सकती हैं, लेकिन एक केवल USB 2.0 data दे",
+        "सकती है जबकि दूसरी तेज data या video signal support कर सकती है। इसलिए खरीदते समय packaging/specification पर data speed, power rating और supported features अलग-अलग देखें।"
       ]
     },
     {
-      "heading": "Charging power को तीन हिस्सों में मिलाएँ",
+      "heading": "Cable पर केवल connector नहीं देखें",
       "paragraphs": [
-        "USB Power Delivery में charger, device और cable की negotiation और supported power levels मायने रखते हैं। यदि इनमें से कोई हिस्सा कम क्षमता का है तो charging उसी सीमा के अनुसार होगी।",
-        "Cable पर wattage या supported power का स्पष्ट विवरण देखें। High-power USB-C cable में electronic marking की जरूरत हो सकती है; rating अस्पष्ट हो तो seller या manufacturer से exact model documentation माँगें।"
+        "Charging के लिए तीन चीजें साथ काम करती हैं: charger, cable और phone/laptop. USB Power Delivery में charger और device अपनी supported power profile negotiate करते हैं।",
+        "अगर charger 100 W दे सकता है लेकिन cable या laptop उससे कम support करता है तो वास्तविक charging सबसे सीमित component के हिसाब से होगी। केवल “100 W cable” लिखे होने से हर device उतनी power नहीं लेगा।"
       ]
     },
     {
-      "heading": "Data speed और display output अलग जाँचें",
+      "heading": "Charger और device की rating मिलाएँ",
       "paragraphs": [
-        "बड़ी video files या external SSD के लिए data rate महत्वपूर्ण है। सामान्य charging cable धीमे data mode तक सीमित हो सकती है, जबकि high-speed cable की specification अलग होती है।",
-        "Monitor जोड़ना है तो laptop port, cable और display के video mode/refresh rate की संयुक्त compatibility देखें। USB-C connector होने का अर्थ यह नहीं कि हर cable हर monitor resolution या refresh rate चला देगी।"
+        "High-power USB-C cables में Electronic Marker (E-marker) chip cable की supported current/capability बताने में मदद कर सकती है। USB-IF की cable specification और certified product marking पढ़ें।",
+        "बहुत सस्ती unbranded cable में printed rating की पुष्टि कठिन हो सकती है। Laptop charging के लिए device manufacturer की required wattage तथा cable की rating दोनों match करें।"
       ]
     },
     {
-      "heading": "उपयोग के हिसाब से खरीदें",
+      "heading": "Data speed test की अपेक्षा तय करें",
       "paragraphs": [
-        "Phone charging के लिए certified या manufacturer-recommended power rating वाली cable पर्याप्त हो सकती है; external SSD, dock या monitor के लिए data/video specification भी चाहिए। जरूरत से अधिक महँगी cable लेने से पहले वास्तविक device limit समझें।",
-        "Cable की length और thickness भी उपयोग पर असर डाल सकती है। खरीद के बाद packaging और model number संभालें, और यदि device अपेक्षित speed या charging नहीं देता तो पहले दूसरे port/charger/cable से अलग-अलग परीक्षण करें।"
+        "Data transfer के लिए USB 2.0, USB 3.x और USB4 जैसी अलग standards/versions की speed अलग होती है। USB-C connector देखकर USB4 या Thunderbolt support मान लेना गलत है।",
+        "External SSD के साथ धीमी cable लगाने पर drive की क्षमता होते हुए भी transfer धीमा रहेगा। Computer के port और cable दोनों में वही तेज standard support होना चाहिए।"
+      ]
+    },
+    {
+      "heading": "Display support verify करें",
+      "paragraphs": [
+        "कुछ USB-C cables video output भी support करती हैं, लेकिन हर cable नहीं। DisplayPort Alt Mode, USB4 या Thunderbolt capability device और cable दोनों पर निर्भर है।",
+        "Monitor चलाने के लिए laptop port की specification और monitor input देखें। Cable का “charging only” होना या data/video support सीमित होना packaging में लिखा हो सकता है; अस्पष्ट listing से बचें।"
+      ]
+    },
+    {
+      "heading": "पहले उपयोग में cable जाँचें",
+      "paragraphs": [
+        "Cable खरीदने के बाद connector में ढील, गर्मी, intermittent disconnect और charging drop देखें। Phone/laptop को charge करते समय cable को मोड़कर या दबाकर इस्तेमाल न करें।",
+        "Damaged insulation या exposed wire हो तो बदलें। एक ही cable को power bank, phone, SSD और monitor के लिए लेने से पहले उन सभी के required power/data/video standards की तुलना करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या हर USB-C cable laptop charge कर सकती है?",
-      "answer": "नहीं। Cable, charger और laptop की supported power limits अलग हो सकती हैं; तीनों की compatibility जाँचें।"
+      "question": "क्या हर USB-C cable fast charging देती है?",
+      "answer": "नहीं। USB-C connector केवल shape बताता है। Charging wattage cable, charger, protocol और device की combined compatibility पर निर्भर है।"
     },
     {
-      "question": "क्या USB-C cable से हर monitor चल जाएगा?",
-      "answer": "नहीं। Host port, cable और monitor को आवश्यक video mode support करना चाहिए।"
+      "question": "क्या USB-C cable से monitor चल जाएगा?",
+      "answer": "हर cable से नहीं। Laptop port और cable को required video mode support करना चाहिए; monitor input भी compatible होना चाहिए।"
     },
     {
-      "question": "क्या ज्यादा watt वाली cable हमेशा ज्यादा तेज charge करेगी?",
-      "answer": "नहीं। Device और charger की सीमा तथा USB Power Delivery negotiation भी मायने रखती है।"
+      "question": "E-marker क्या करता है?",
+      "answer": "कुछ higher-capability USB-C cables में E-marker chip cable की supported current/power capability बताती है, ताकि connected devices सुरक्षित negotiation कर सकें।"
+    },
+    {
+      "question": "क्या USB 2.0 cable से SSD धीमी चलेगी?",
+      "answer": "हाँ, USB 2.0 data speed तेज SSD की पूरी क्षमता का उपयोग नहीं कर पाएगी। Cable, computer port और drive interface तीनों देखें।"
+    },
+    {
+      "question": "क्या अधिक wattage वाली cable से phone खराब हो सकता है?",
+      "answer": "सही standard-compliant USB-PD system में power negotiation device की जरूरत के अनुसार होती है। फिर भी reputable certified cable/charger लें और damaged/unknown accessory से बचें।"
     }
   ],
-  "conclusion": "USB-C cable खरीदने से पहले अपने उपयोग को साफ करें: charging, fast data transfer या monitor connection। Connector का आकार नहीं, बल्कि cable, charger और device की वास्तविक supported capability निर्णय का आधार होनी चाहिए।",
+  "conclusion": "Cable खरीदने के बाद connector में ढील, गर्मी, intermittent disconnect और charging drop देखें। Phone/laptop को charge करते समय cable को मोड़कर या दबाकर इस्तेमाल न करें। Damaged insulation या exposed wire हो तो बदलें। एक ही cable को power bank, phone, SSD और monitor के लिए लेने से पहले उन सभी के required power/data/video standards की तुलना करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "USB Power Delivery",
       "publisher": "USB Implementers Forum",
-      "url": "https://usb.org/usb-charger-pd"
+      "title": "USB Type-C cable और connector specification",
+      "url": "https://www.usb.org/usb-type-cr-cable-and-connector-specification"
     },
     {
-      "title": "DisplayPort FAQ",
-      "publisher": "VESA / DisplayPort",
-      "url": "https://www.displayport.org/faq/"
+      "publisher": "USB Implementers Forum",
+      "title": "USB Power Delivery जानकारी",
+      "url": "https://www.usb.org/usb-charger-pd"
+    },
+    {
+      "publisher": "Intel Support",
+      "title": "Processor specifications कैसे समझें",
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000055611/processors.html"
     }
   ],
-  "visual": "gadgets",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है। इस प्रकाशित लेख की सामग्री 26 दिसंबर 2026 को संशोधित की गई।",
-  "updatedDate": "2026-12-26T00:00:00.000Z"
+  "visual": "cable",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।"
 }
