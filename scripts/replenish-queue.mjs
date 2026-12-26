@@ -5,7 +5,7 @@ import { CATEGORY_SOURCES } from './sources.mjs';
 import { discoverSourcesForCategory } from './lib/source-reader.mjs';
 import { generateArticle, DEFAULT_GEMINI_FALLBACK_MODEL, DEFAULT_GEMINI_MODEL } from './lib/gemini.mjs';
 import { makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle, indiaDate } from './lib/validation.mjs';
-import { refillBudgetForDate, advanceQueueSourceCursor } from './lib/queue-policy.mjs';
+import { refillBudgetForDate } from './lib/queue-policy.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const QUEUE_DIR = path.join(ROOT, 'src/content/queue');
@@ -82,20 +82,11 @@ async function main() {
     lastCategoryIndex = (cursor + categoryIndex + 1) % categories.length;
     if (generated >= Math.min(MAX_GENERATIONS_PER_RUN, refillBudget.remaining) || attempts >= MAX_ATTEMPTS_PER_RUN) break;
     console.log(`[refill-category] ${category.slug}: queue में ${counts[category.slug]} पोस्ट।`);
-    const sourceStart = Number(state.queueSourceCursors?.[category.slug] || 0);
-    let sources = await discoverSourcesForCategory(category, [...usedUrls], new Date(), sourceStart);
-    // Advance even when Gemini later rejects a draft or returns broken JSON; the next scheduled retry should inspect another publisher window.
-    advanceQueueSourceCursor(state, category.slug, category.sources.length);
-    await fs.writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
-    const sourcePublishers = new Set(sources.map((source) => String(source?.publisher || '').trim().toLocaleLowerCase('en-US')).filter(Boolean));
-    const appGuideMode = sources.some((source) => source?.contentMode === 'app-guide');
-    if (!sources.length || (!appGuideMode && (sources.length < 2 || sourcePublishers.size < 2))) {
-      console.log(`[refill-no-source] ${category.slug}: ${appGuideMode ? 'आधिकारिक help source' : 'दो अलग प्रकाशकों के उपयुक्त स्रोत'} नहीं मिले; Gemini प्रयास बचाया गया।`);
-      continue;
-    }
+    let sources = await discoverSourcesForCategory(category, [...usedUrls], new Date(), Number(state.queueSourceCursors?.[category.slug] || 0));
+    if (!sources.length) { console.log(`[refill-no-source] ${category.slug}: अनुमति/प्रासंगिकता/तारीख जाँच में उपयुक्त स्रोत नहीं मिला।`); continue; }
 
     const models = [primaryModel, fallbackModel].filter((value, index, all) => value && all.indexOf(value) === index);
-    const qualityFeedback = [];
+    let qualityFeedback = [];
     for (const model of models) {
       if (attempts >= MAX_ATTEMPTS_PER_RUN) break;
       attempts += 1;
@@ -105,14 +96,20 @@ async function main() {
         if (errors.length) {
           console.warn(`[refill-reject] ${category.slug}/${model}: ${errors.join(' | ')}`);
           if (draft?.publishable === false) break;
-          qualityFeedback.push(...errors);
+          qualityFeedback = errors;
           continue;
         }
         draft.slug = makeSlug(draft.slug);
         const queue = await readQueue();
         if (queue.some((item) => item.slug === draft.slug)) { console.warn(`[refill-duplicate] ${draft.slug} पहले से queue में है।`); break; }
         const selectedSources = [...new Set(draft.sourceIndexes)].map((index) => sources[index - 1]);
+        const appGuideSource = selectedSources.find((source) => source?.contentMode === 'app-guide');
         draft.sources = selectedSources.map((source) => ({ title: source.title, publisher: source.publisher, url: source.url, publishedAt: source.publishedAt }));
+        if (appGuideSource) {
+          draft.contentType = 'app-guide';
+          draft.appName = appGuideSource.appName;
+          draft.appStoreUrl = appGuideSource.appStoreUrl;
+        }
         delete draft.sourceIndexes;
         delete draft.publishable;
         delete draft.reason;
@@ -131,6 +128,8 @@ async function main() {
         await fs.writeFile(QUEUE_FILE, `${JSON.stringify(queue, null, 2)}\n`, 'utf8');
         selectedSources.forEach((source) => usedUrls.add(source.url));
         state.queueSourceUrls = [...usedUrls].slice(-2000);
+        state.queueSourceCursors ||= {};
+        state.queueSourceCursors[category.slug] = (Number(state.queueSourceCursors[category.slug] || 0) + 1) % Math.max(1, category.sources.length);
         state.queueCategoryCursor = lastCategoryIndex;
         state.queueRefillStats = { date: today, generatedCount: refillBudget.generatedCount + generated + 1 };
         state.queueRefill = { date: today, lastGeneratedAt: new Date().toISOString(), lastCategory: category.slug, lastTitle: draft.title, attempts };
@@ -140,8 +139,9 @@ async function main() {
         break;
       } catch (error) {
         console.warn(`[refill-error] ${category.slug}/${model}: ${error.message}`);
-        if (!error.retryable && !error.quotaBlocked) break;
+        qualityFeedback = [`पिछले मॉडल का उत्तर उपयोग नहीं किया जा सका: ${String(error.message).slice(0, 420)}। अब स्वतंत्र JSON मसौदा दें और उत्तर को वैध JSON object के रूप में पूरा करें।`];
         if (error.quotaBlocked) { console.warn('[refill-quota] Gemini free quota/access सीमा; paid billing नहीं की जाएगी।'); return; }
+        if (!error.retryable) break;
       }
     }
   }
