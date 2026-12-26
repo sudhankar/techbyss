@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { DEFAULT_GEMINI_MODEL, generateArticle } from '../scripts/lib/gemini.mjs';
+import { DEFAULT_GEMINI_MODEL, generateArticle, parseGeminiJsonResponse } from '../scripts/lib/gemini.mjs';
 
 const request = {
   apiKey: 'test-key-with-enough-length',
@@ -61,4 +61,11 @@ test('quality feedback and strict category relevance are included in the retry p
   } finally {
     globalThis.fetch = originalFetch;
   }
+});
+
+
+test('Gemini JSON parser accepts fenced and prefaced JSON objects without accepting broken data', () => {
+  assert.deepEqual(parseGeminiJsonResponse('```json\n{\"publishable\":false,\"reason\":\"not relevant\"}\n```'), { publishable: false, reason: 'not relevant' });
+  assert.deepEqual(parseGeminiJsonResponse('यह रहा JSON: {\"publishable\":true,\"title\":\"उदाहरण\"} धन्यवाद'), { publishable: true, title: 'उदाहरण' });
+  assert.throws(() => parseGeminiJsonResponse('{\"publishable\": true'), (error) => error.retryable === true && error.parseFailure === true);
 });

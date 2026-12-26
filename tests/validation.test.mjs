@@ -92,7 +92,7 @@ test('originality check scans the introduction, not only section paragraphs', ()
   assert.ok(errors.some((message) => message.includes('12 या अधिक शब्द')));
 });
 
-test('originality check requires references to two publishers when two sources are supplied', () => {
+test('a generated article must have and cite two distinct source publishers', () => {
   const article = {
     publishable: true,
     title: 'एक पर्याप्त लंबा टेक्नोलॉजी लेख शीर्षक',
@@ -106,9 +106,52 @@ test('originality check requires references to two publishers when two sources a
     sourceIndexes: [1],
     slug: 'sample-article',
   };
-  const errors = validateGeneratedArticle(article, {
+  const samePublisherErrors = validateGeneratedArticle({ ...article, sourceIndexes: [1, 2] }, {
     category: { slug: 'technology' },
-    sources: [{ text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' }, { text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' }],
+    sources: [
+      { publisher: 'Publisher A', text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' },
+      { publisher: 'Publisher A', text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' },
+    ],
   });
-  assert.ok(errors.some((message) => message.includes('दो अलग प्रकाशकों')));
+  assert.ok(samePublisherErrors.some((message) => message.includes('दो अलग प्रकाशकों')));
+
+  const oneCitedPublisherErrors = validateGeneratedArticle(article, {
+    category: { slug: 'technology' },
+    sources: [
+      { publisher: 'Publisher A', text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' },
+      { publisher: 'Publisher B', text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' },
+    ],
+  });
+  assert.ok(oneCitedPublisherErrors.some((message) => message.includes('दो अलग प्रकाशकों')));
+
+  const validErrors = validateGeneratedArticle({ ...article, sourceIndexes: [1, 2] }, {
+    category: { slug: 'technology' },
+    sources: [
+      { publisher: 'Publisher A', text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' },
+      { publisher: 'Publisher B', text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' },
+    ],
+  });
+  assert.ok(!validErrors.some((message) => message.includes('दो अलग प्रकाशकों')));
+});
+
+
+test('an official single-source app guide is allowed by the app-guide exception', () => {
+  const article = {
+    publishable: true,
+    title: 'एक पर्याप्त लंबा ऐप उपयोग मार्गदर्शिका शीर्षक',
+    description: 'यह ऐप मार्गदर्शिका उपयोगकर्ताओं को उपलब्ध सुविधाओं और सुरक्षित सेटिंग की जानकारी देती है।',
+    intro: 'यह स्वतंत्र और पर्याप्त विस्तृत परिचय है। '.repeat(10),
+    keyPoints: ['एक','दो','तीन','चार'],
+    sections: Array.from({ length: 4 }, (_, index) => ({ heading: `सेक्शन ${index}`, paragraphs: ['यह अलग और उपयोगी पैराग्राफ है। '.repeat(8), 'यह दूसरा स्वतंत्र पैराग्राफ है। '.repeat(8)] })),
+    faq: [{ question: 'प्रश्न एक?', answer: 'उत्तर।' }, { question: 'प्रश्न दो?', answer: 'उत्तर।' }, { question: 'प्रश्न तीन?', answer: 'उत्तर।' }],
+    conclusion: 'यह एक पर्याप्त विस्तृत स्वतंत्र निष्कर्ष है। '.repeat(8),
+    tags: ['ऐप','गाइड','सेटिंग'],
+    sourceIndexes: [1],
+    slug: 'official-app-guide',
+  };
+  const errors = validateGeneratedArticle(article, {
+    category: { slug: 'mobile-apps' },
+    sources: [{ publisher: 'Official App Help', contentMode: 'app-guide', text: 'आधिकारिक सहायता जानकारी।' }],
+  });
+  assert.ok(!errors.some((message) => message.includes('दो अलग प्रकाशकों')));
 });
