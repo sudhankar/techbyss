@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-25T20:50:57.597Z",
+  "lastPublishedAt": "2026-12-26T08:05:16.073Z",
   "lastRunDate": "2026-12-26",
-  "categoryCursor": 6,
+  "categoryCursor": 7,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -54,9 +54,10 @@
   },
   "dailyStats": {
     "date": "2026-12-26",
-    "publishedCount": 1,
+    "publishedCount": 2,
     "publishedCategories": [
-      "gadgets"
+      "gadgets",
+      "internet-digital-services"
     ],
     "queuePublished": [
       {
@@ -64,8 +65,17 @@
         "slug": "gadgets-cable",
         "category": "gadgets",
         "publishedAt": "2026-12-25T20:50:57.597Z"
+      },
+      {
+        "file": "email-inbox-organization-security.json",
+        "slug": "email-inbox-organization-security",
+        "category": "internet-digital-services",
+        "publishedAt": "2026-12-26T08:05:16.073Z"
       }
     ]
   },
-  "queueCategoryCursor": 4
+  "queueCategoryCursor": 6,
+  "queueSourceCursors": {
+    "mobile-tips": 1
+  }
 }
