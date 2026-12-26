@@ -12,6 +12,53 @@ const CATEGORY_GUIDANCE = {
   'ai-technology': 'AI और भविष्य की तकनीक: AI product updates, वास्तविक capabilities, सीमाएँ, उपयोग और जोखिम को स्पष्ट अंतर के साथ समझाएँ।',
 };
 
+export function parseGeminiJsonResponse(rawText) {
+  const cleaned = String(rawText || '')
+    .replace(/^\uFEFF/, '')
+    .trim()
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/, '')
+    .trim();
+  try {
+    const parsed = JSON.parse(cleaned);
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+  } catch { /* try one balanced object below */ }
+
+  // Recover a top-level JSON object if the model adds a short preface or suffix.
+  const start = cleaned.indexOf('{');
+  if (start >= 0) {
+    let depth = 0;
+    let inString = false;
+    let escaped = false;
+    for (let index = start; index < cleaned.length; index += 1) {
+      const char = cleaned[index];
+      if (inString) {
+        if (escaped) escaped = false;
+        else if (char === '\\') escaped = true;
+        else if (char === '"') inString = false;
+        continue;
+      }
+      if (char === '"') inString = true;
+      else if (char === '{') depth += 1;
+      else if (char === '}') {
+        depth -= 1;
+        if (depth === 0) {
+          try {
+            const parsed = JSON.parse(cleaned.slice(start, index + 1));
+            if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+          } catch { /* malformed object; do not accept a nested fragment */ }
+          break;
+        }
+      }
+    }
+  }
+  const wrapped = new Error('Gemini का उत्तर वैध JSON नहीं था या JSON अधूरा था।');
+  wrapped.retryable = true;
+  wrapped.sourceConsumed = true;
+  wrapped.parseFailure = true;
+  throw wrapped;
+}
+
 export async function generateArticle({ apiKey, category, sources, now, qualityFeedback = [], model: requestedModel }) {
   if (!apiKey) throw new Error('GitHub Secret GEMINI_API_KEY उपलब्ध नहीं है।');
   const model = requestedModel || process.env.GEMINI_MODEL || DEFAULT_MODEL;
@@ -156,15 +203,10 @@ ${sourceBlock}`;
   if (!text) {
     const wrapped = new Error('Gemini ने लेख का टेक्स्ट नहीं लौटाया।');
     wrapped.sourceConsumed = true;
+    wrapped.retryable = true;
     throw wrapped;
   }
-  try {
-    return JSON.parse(text.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, ''));
-  } catch {
-    const wrapped = new Error('Gemini का उत्तर वैध JSON नहीं था।');
-    wrapped.sourceConsumed = true;
-    throw wrapped;
-  }
+  return parseGeminiJsonResponse(text);
 }
 
 export const DEFAULT_GEMINI_MODEL = DEFAULT_MODEL;

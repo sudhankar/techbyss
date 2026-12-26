@@ -110,13 +110,21 @@ export function validateGeneratedArticle(article, { category, sources, published
   if (!Array.isArray(article.faq) || article.faq.length < 3) errors.push('कम-से-कम 3 FAQ जरूरी हैं।');
   if (typeof article.conclusion !== 'string' || article.conclusion.trim().length < 180) errors.push('निष्कर्ष पर्याप्त विस्तृत नहीं है।');
   if (!Array.isArray(article.tags) || article.tags.length < 3) errors.push('कम-से-कम 3 tags जरूरी हैं।');
+  const availableSources = Array.isArray(sources) ? sources : [];
+  const appGuideMode = availableSources.some((source) => source?.contentMode === 'app-guide');
+  const availablePublishers = new Set(availableSources.map((source) => String(source?.publisher || '').trim().toLocaleLowerCase('en-US')).filter(Boolean));
+  if (!appGuideMode && (availableSources.length < 2 || availablePublishers.size < 2)) {
+    errors.push('इस श्रेणी के लिए कम-से-कम दो अलग प्रकाशकों के उपयोगी स्रोत मिलने जरूरी हैं।');
+  }
   if (!Array.isArray(article.sourceIndexes) || article.sourceIndexes.length < 1) errors.push('स्रोत संदर्भ नहीं मिले।');
   else {
-    if (article.sourceIndexes.some((index) => !Number.isInteger(index) || index < 1 || index > sources.length)) errors.push('AI ने गलत source index दिया।');
-    const uniqueSourceIndexes = new Set(article.sourceIndexes);
-    if (Array.isArray(sources) && sources.length >= 2 && uniqueSourceIndexes.size < 2) {
-      errors.push('कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।');
-    }
+    if (article.sourceIndexes.some((index) => !Number.isInteger(index) || index < 1 || index > availableSources.length)) errors.push('AI ने गलत source index दिया।');
+    const citedPublishers = new Set(article.sourceIndexes
+      .map((index) => availableSources[index - 1]?.publisher)
+      .map((publisher) => String(publisher || '').trim().toLocaleLowerCase('en-US'))
+      .filter(Boolean));
+    if (!appGuideMode && citedPublishers.size < 2) errors.push('कम-से-कम दो अलग प्रकाशकों के स्रोतों का तथ्यात्मक उपयोग और संदर्भ जरूरी है।');
+    if (appGuideMode && !article.sourceIndexes.length) errors.push('ऐप गाइड के आधिकारिक help source का संदर्भ जरूरी है।');
   }
 
   if (Array.isArray(sources) && containsLongVerbatimOverlap(articleTextForOriginalityCheck(article), sources, 12)) {
