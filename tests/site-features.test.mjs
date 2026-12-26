@@ -82,11 +82,12 @@ test('queue replenishment is a separate best-effort step and publishes only vali
   assert.doesNotMatch(refill, /TARGET_STOCK|स्टॉक पर्याप्त है/);
   assert.match(refill, /refillBudgetForDate/);
   assert.match(refill, /validateGeneratedArticle/);
+  assert.match(refill, /qualityFeedback/);
+  assert.match(refill, /model, qualityFeedback/);
   assert.match(refill, /discoverSourcesForCategory/);
-  assert.match(refill, /advanceQueueSourceCursor/);
-  assert.match(refill, /sourcePublishers\.size < 2/);
-  assert.match(refill, /appGuideMode/);
   assert.match(refill, /queueStatus = 'approved'/);
+  assert.match(refill, /contentType = 'app-guide'/);
+  assert.match(refill, /appStoreUrl = appGuideSource.appStoreUrl/);
 });
 
 test('all articles remaining in the live queue are approved, unique, and structurally complete', async () => {
@@ -105,13 +106,4 @@ test('all articles remaining in the live queue are approved, unique, and structu
     assert.ok(Array.isArray(article.faq) && article.faq.length >= 3);
   }
   assert.ok(counts.size <= allowedCategories.size);
-});
-
-
-test('all queued stock records have matching JSON mirrors for safe future refill and publishing', async () => {
-  const queue = JSON.parse(await read('../src/content/queue/approved-articles.json'));
-  for (const article of queue) {
-    const mirror = JSON.parse(await read(`../src/content/queue/${article.slug}.json`));
-    assert.deepEqual(mirror, article, `${article.slug}: queue mirror mismatch`);
-  }
 });

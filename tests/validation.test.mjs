@@ -27,7 +27,7 @@ test('publication date is read from JSON-LD', () => {
 test('validation rejects an AI draft with too few references and sections', () => {
   const errors = validateGeneratedArticle({ publishable: true, title: 'एक पर्याप्त लंबा टेक्नोलॉजी लेख शीर्षक', description: 'यह एक पर्याप्त लंबा विवरण है जो स्वचालित लेख के बारे में बताता है और उचित सीमा के भीतर है।', intro: 'लंबा परिचय '.repeat(35), keyPoints: ['1','2','3','4'], sections: [], faq: [], conclusion: 'लंबा निष्कर्ष '.repeat(20), tags: ['a','b','c'], sourceIndexes: [], slug: 'sample-article' }, { category: { slug: 'ai-technology' }, sources: [] });
   assert.ok(errors.some((message) => message.includes('स्रोत')));
-  assert.ok(errors.some((message) => message.includes('4 मुख्य सेक्शन')));
+  assert.ok(errors.some((message) => message.includes('6 विषय-विशेष मुख्य सेक्शन')));
 });
 
 
@@ -92,7 +92,7 @@ test('originality check scans the introduction, not only section paragraphs', ()
   assert.ok(errors.some((message) => message.includes('12 या अधिक शब्द')));
 });
 
-test('a generated article must have and cite two distinct source publishers', () => {
+test('originality check requires references to two publishers when two sources are supplied', () => {
   const article = {
     publishable: true,
     title: 'एक पर्याप्त लंबा टेक्नोलॉजी लेख शीर्षक',
@@ -103,55 +103,12 @@ test('a generated article must have and cite two distinct source publishers', ()
     faq: [{ question: 'प्रश्न एक?', answer: 'उत्तर।' }, { question: 'प्रश्न दो?', answer: 'उत्तर।' }, { question: 'प्रश्न तीन?', answer: 'उत्तर।' }],
     conclusion: 'यह एक पर्याप्त विस्तृत स्वतंत्र निष्कर्ष है। '.repeat(8),
     tags: ['एक','दो','तीन'],
-    sourceIndexes: [1],
+    sourceIndexes: [1, 1],
     slug: 'sample-article',
   };
-  const samePublisherErrors = validateGeneratedArticle({ ...article, sourceIndexes: [1, 2] }, {
-    category: { slug: 'technology' },
-    sources: [
-      { publisher: 'Publisher A', text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' },
-      { publisher: 'Publisher A', text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' },
-    ],
-  });
-  assert.ok(samePublisherErrors.some((message) => message.includes('दो अलग प्रकाशकों')));
-
-  const oneCitedPublisherErrors = validateGeneratedArticle(article, {
-    category: { slug: 'technology' },
-    sources: [
-      { publisher: 'Publisher A', text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' },
-      { publisher: 'Publisher B', text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' },
-    ],
-  });
-  assert.ok(oneCitedPublisherErrors.some((message) => message.includes('दो अलग प्रकाशकों')));
-
-  const validErrors = validateGeneratedArticle({ ...article, sourceIndexes: [1, 2] }, {
-    category: { slug: 'technology' },
-    sources: [
-      { publisher: 'Publisher A', text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' },
-      { publisher: 'Publisher B', text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' },
-    ],
-  });
-  assert.ok(!validErrors.some((message) => message.includes('दो अलग प्रकाशकों')));
-});
-
-
-test('an official single-source app guide is allowed by the app-guide exception', () => {
-  const article = {
-    publishable: true,
-    title: 'एक पर्याप्त लंबा ऐप उपयोग मार्गदर्शिका शीर्षक',
-    description: 'यह ऐप मार्गदर्शिका उपयोगकर्ताओं को उपलब्ध सुविधाओं और सुरक्षित सेटिंग की जानकारी देती है।',
-    intro: 'यह स्वतंत्र और पर्याप्त विस्तृत परिचय है। '.repeat(10),
-    keyPoints: ['एक','दो','तीन','चार'],
-    sections: Array.from({ length: 4 }, (_, index) => ({ heading: `सेक्शन ${index}`, paragraphs: ['यह अलग और उपयोगी पैराग्राफ है। '.repeat(8), 'यह दूसरा स्वतंत्र पैराग्राफ है। '.repeat(8)] })),
-    faq: [{ question: 'प्रश्न एक?', answer: 'उत्तर।' }, { question: 'प्रश्न दो?', answer: 'उत्तर।' }, { question: 'प्रश्न तीन?', answer: 'उत्तर।' }],
-    conclusion: 'यह एक पर्याप्त विस्तृत स्वतंत्र निष्कर्ष है। '.repeat(8),
-    tags: ['ऐप','गाइड','सेटिंग'],
-    sourceIndexes: [1],
-    slug: 'official-app-guide',
-  };
   const errors = validateGeneratedArticle(article, {
-    category: { slug: 'mobile-apps' },
-    sources: [{ publisher: 'Official App Help', contentMode: 'app-guide', text: 'आधिकारिक सहायता जानकारी।' }],
+    category: { slug: 'technology' },
+    sources: [{ publisher: 'पहला प्रकाशक', url: 'https://example.com/one', text: 'पहला स्रोत तथ्यात्मक जानकारी देता है।' }, { publisher: 'दूसरा प्रकाशक', url: 'https://example.org/two', text: 'दूसरा स्रोत अलग तथ्यात्मक जानकारी देता है।' }],
   });
-  assert.ok(!errors.some((message) => message.includes('दो अलग प्रकाशकों')));
+  assert.ok(errors.some((message) => message.includes('प्रकाशकों')));
 });

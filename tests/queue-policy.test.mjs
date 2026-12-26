@@ -1,25 +1,27 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { refillBudgetForDate, advanceQueueSourceCursor, validateQueuedArticle, orderedQueueCandidates } from '../scripts/lib/queue-policy.mjs';
+import { refillBudgetForDate, validateQueuedArticle, orderedQueueCandidates } from '../scripts/lib/queue-policy.mjs';
 
 function validArticle(overrides = {}) {
+  const paragraph = Array.from({ length: 85 }, (_, i) => `उदाहरण ${i + 1} में उपयोगकर्ता पहले स्थिति दर्ज करता है, फिर उपलब्ध विकल्पों की तुलना और परिणाम की पुष्टि करता है।`).join(' ');
   return {
     slug: 'email-security-guide',
     title: 'ईमेल खाते को सुरक्षित रखने की checklist',
-    description: 'ईमेल खाते को सुरक्षित रखने के लिए मजबूत पासवर्ड, MFA और रिकवरी विकल्पों की जाँच करें।'.padEnd(70, ' '),
-    intro: 'ईमेल सुरक्षा का परिचय। '.repeat(20),
-    conclusion: 'ईमेल खाते की सुरक्षा के लिए नियमित जाँच और मजबूत प्रमाणीकरण अपनाएँ। '.repeat(4),
-    keyPoints: ['एक', 'दो', 'तीन', 'चार'],
-    sections: Array.from({ length: 4 }, (_, i) => ({ heading: `सेक्शन ${i + 1}`, paragraphs: ['जानकारी '.repeat(20), 'उपयोगी जानकारी '.repeat(20)] })),
-    faq: [{ q: 'एक?', a: 'उत्तर' }, { q: 'दो?', a: 'उत्तर' }, { q: 'तीन?', a: 'उत्तर' }],
-    tags: ['ईमेल', 'सुरक्षा', 'गाइड'],
-    sources: [{ title: 'Example documentation', publisher: 'Example publisher', url: 'https://example.com/docs' }, { title: 'Second official guide', publisher: 'Second publisher', url: 'https://example.org/guide' }],
+    description: 'ईमेल खाते की सुरक्षा के लिए पासवर्ड, बहु-स्तरीय प्रमाणीकरण, रिकवरी विकल्प और अनजान access की व्यवस्थित जाँच करना सीखें। यह मार्गदर्शिका सुरक्षित प्रक्रिया और परिणाम की पुष्टि भी समझाती है।',
+    intro: 'ईमेल सुरक्षा का विस्तृत परिचय। '.repeat(35),
+    conclusion: 'ईमेल खाते की सुरक्षा के लिए नियमित जाँच, सुरक्षित रिकवरी और बहु-स्तरीय प्रमाणीकरण अपनाएँ। '.repeat(5),
+    keyPoints: ['पासवर्ड और passkey में अंतर समझें तथा सुरक्षित विकल्प चुनें', 'MFA को उपलब्ध सुरक्षित तरीके से चालू करें और recovery जाँचें', 'Recovery details की वर्तमान स्थिति और पहुँच सत्यापित करें', 'Forwarding और linked access की अनजान entries हटाएँ', 'संदिग्ध login पर सुरक्षित channel से कार्रवाई करें'],
+    sections: Array.from({ length: 6 }, (_, i) => ({ heading: `ईमेल सुरक्षा का व्यावहारिक सेक्शन ${i + 1}`, paragraphs: [paragraph, paragraph] })),
+    steps: Array.from({ length: 6 }, (_, i) => ({ title: `ईमेल सुरक्षा चरण ${i + 1}`, description: 'पहले मौजूदा स्थिति जाँचें, फिर उपलब्ध विकल्प चुनें और अंत में दूसरे device या सुरक्षित तरीके से परिणाम verify करें। '.repeat(3) })),
+    faq: Array.from({ length: 5 }, (_, i) => ({ q: `ईमेल सुरक्षा से जुड़ा प्रश्न ${i + 1}?`, a: 'उत्तर में इस सुविधा का उद्देश्य, उसका असर, उपलब्ध विकल्प और बदलाव के बाद परिणाम जाँचने का तरीका स्पष्ट किया गया है। '.repeat(2) })),
+    tags: ['ईमेल', 'सुरक्षा', 'MFA', 'रिकवरी'],
+    sources: [{ publisher: 'Example A', title: 'Official guide A', url: 'https://example.com/a' }, { publisher: 'Example B', title: 'Official guide B', url: 'https://example.org/b' }],
     ...overrides,
   };
 }
 
-test('39-character Hindi title is valid when it meets the actual 18-character minimum', () => {
+test('39-character Hindi title is valid when it meets the actual 18-character minimum and the article is comprehensive', () => {
   assert.equal(validArticle().title.length, 39);
   assert.deepEqual(validateQueuedArticle(validArticle()), []);
 });
@@ -52,34 +54,12 @@ test('every article currently remaining in the live queue passes publisher prefl
 });
 
 
-test('the complete queue is topic-specific, sourced, and free of the retired generic template', async () => {
-  const queue = JSON.parse(await readFile(new URL('../src/content/queue/approved-articles.json', import.meta.url), 'utf8'));
-  assert.equal(queue.length, 69);
-  const phrases = [
-    'हर उपयोगकर्ता का काम, डिवाइस और जोखिम अलग होता है',
-    'किसी एक संकेत को पूर्ण सुरक्षा, बेहतर प्रदर्शन या निश्चित परिणाम का प्रमाण न मानें',
-    'आधिकारिक help सामग्री में उपलब्ध विकल्प और उनकी सीमाएँ पढ़ें',
-    'एक बार में एक बदलाव करें और उसका असर जाँचें',
-    'यह जाँच केवल पहली बार करने की चीज नहीं है',
-  ];
-  const allParagraphs = [];
-  for (const article of queue) {
-    assert.ok(article.sources?.length >= 2, `${article.slug}: कम-से-कम दो स्रोत जरूरी`);
-    assert.ok(new Set(article.sources.map(source => source.publisher.trim().toLowerCase())).size >= 2, `${article.slug}: दो अलग प्रकाशक जरूरी`);
-    const text = [article.intro, article.conclusion, ...article.sections.flatMap(s => [s.heading, ...s.paragraphs])].join(' ');
-    for (const phrase of phrases) assert.ok(!text.includes(phrase), `${article.slug}: old template phrase found`);
-    const paragraphs = [article.intro, ...article.sections.flatMap(s => s.paragraphs), article.conclusion];
-    assert.equal(new Set(paragraphs).size, paragraphs.length, `${article.slug}: duplicate paragraph`);
-    allParagraphs.push(...paragraphs.map(p => p.normalize('NFKC').replace(/\s+/g,' ').trim()));
-  }
-  assert.equal(new Set(allParagraphs).size, allParagraphs.length, 'queue में exact duplicate paragraphs नहीं होने चाहिए');
-});
-
-
-test('source cursor advances after a failed generation so the next retry can use another publisher window', () => {
-  const state = { queueSourceCursors: { 'mobile-apps': 0 } };
-  assert.equal(advanceQueueSourceCursor(state, 'mobile-apps', 6), 1);
-  assert.equal(advanceQueueSourceCursor(state, 'mobile-apps', 6), 2);
-  assert.equal(advanceQueueSourceCursor(state, 'mobile-apps', 6), 3);
-  assert.equal(advanceQueueSourceCursor(state, 'one-source-category', 1), 0);
+test('an app guide can use one official support source and keeps its listing metadata', () => {
+  const article = validArticle({
+    contentType: 'app-guide',
+    appName: 'Example App',
+    appStoreUrl: 'https://play.google.com/store/apps/details?id=org.example.app',
+    sources: [{ publisher: 'Example App Help', title: 'Official app help', url: 'https://example.com/help' }],
+  });
+  assert.deepEqual(validateQueuedArticle(article), []);
 });

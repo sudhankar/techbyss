@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { DEFAULT_GEMINI_MODEL, generateArticle, parseGeminiJsonResponse } from '../scripts/lib/gemini.mjs';
+import { DEFAULT_GEMINI_MODEL, generateArticle } from '../scripts/lib/gemini.mjs';
 
 const request = {
   apiKey: 'test-key-with-enough-length',
@@ -52,20 +52,31 @@ test('quality feedback and strict category relevance are included in the retry p
     return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ publishable: false, reason: 'स्रोत उपयुक्त नहीं' }) }] } }] }), { status: 200 });
   };
   try {
-    await generateArticle({ ...request, qualityFeedback: ['कम-से-कम 4 मुख्य सेक्शन जरूरी हैं।'] });
+    await generateArticle({ ...request, qualityFeedback: ['कम-से-कम 6 विषय-विशेष मुख्य सेक्शन जरूरी हैं।'] });
     const prompt = sentBody.contents[0].parts[0].text;
     assert.match(prompt, /श्रेणी-संगति की अनिवार्य जाँच/);
-    assert.match(prompt, /कम-से-कम 4 मुख्य सेक्शन जरूरी हैं/);
-    assert.match(prompt, /हर paragraph कम-से-कम 100 अक्षरों का हो/);
-    assert.match(prompt, /publishable=false केवल इसलिए न लौटाएँ कि draft छोटा बन रहा है/);
+    assert.match(prompt, /6 अलग, विषय-विशेष sections अनिवार्य हैं/);
+    assert.match(prompt, /हर paragraph कम-से-कम 220 अक्षरों का हो/);
+    assert.match(prompt, /लंबाई एक ही बात दोहराकर पूरी न करें/);
   } finally {
     globalThis.fetch = originalFetch;
   }
 });
 
 
-test('Gemini JSON parser accepts fenced and prefaced JSON objects without accepting broken data', () => {
-  assert.deepEqual(parseGeminiJsonResponse('```json\n{\"publishable\":false,\"reason\":\"not relevant\"}\n```'), { publishable: false, reason: 'not relevant' });
-  assert.deepEqual(parseGeminiJsonResponse('यह रहा JSON: {\"publishable\":true,\"title\":\"उदाहरण\"} धन्यवाद'), { publishable: true, title: 'उदाहरण' });
-  assert.throws(() => parseGeminiJsonResponse('{\"publishable\": true'), (error) => error.retryable === true && error.parseFailure === true);
+test('malformed Gemini JSON is marked retryable so the fallback model can try', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => new Response(JSON.stringify({
+    candidates: [{ finishReason: 'STOP', content: { parts: [{ text: 'यह JSON नहीं है और इसमें object नहीं है।' }] } }],
+  }), { status: 200 });
+  try {
+    await assert.rejects(generateArticle(request), (error) => {
+      assert.equal(error.retryable, true);
+      assert.equal(error.sourceConsumed, true);
+      assert.match(error.message, /finishReason: STOP/);
+      return true;
+    });
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
 });
