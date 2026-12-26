@@ -1,104 +1,146 @@
 {
-  "title": "ईमेल इनबॉक्स को व्यवस्थित और सुरक्षित रखने के आसान तरीके",
+  "title": "Gmail Inbox को Labels, Filters और Search से व्यवस्थित करें",
   "slug": "email-inbox-organization-security",
-  "description": "Inbox में हजारों unread messages होने से जरूरी alert, invoice या password reset mail छूट सकता है।",
+  "description": "Gmail में जरूरी बैंक, काम और account-recovery mail को अलग रखें। Labels, Filters, Search और Archive को computer पर क्रम से बनाना सीखें।",
   "category": "internet-digital-services",
-  "pubDate": "2026-12-26T08:05:16.073Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
+    "Gmail",
     "email organization",
-    "Gmail security",
-    "inbox filters",
-    "account safety"
+    "labels",
+    "filters",
+    "search operators"
   ],
-  "intro": "Inbox में हजारों unread messages होने से जरूरी alert, invoice या password reset mail छूट सकता है। केवल messages delete करने की जगह labels, filters और search operators का उपयोग करें। साथ ही forwarding, delegate access और recovery settings देखें, क्योंकि inbox organization और account security एक-दूसरे से जुड़े हैं।",
+  "intro": "Gmail में जरूरी बैंक, काम और account-recovery mail को अलग रखें। Labels, Filters, Search और Archive को computer पर क्रम से बनाना सीखें। Gmail में label और folder एक ही चीज नहीं हैं। Folder-based service में message एक जगह रखा जा सकता है, जबकि Gmail label एक message पर कई labels लगा सकता है। उदाहरण के लिए बिजली बिल वाले mail पर “Bills” और “2026” दोनों labels लग सकते हैं। Label message को inbox से अपने-आप नहीं हटाता; Archive अलग action है। इस अंतर को समझकर system बनाना जरूरी है। पहले केवल 4–6 labels बनाएँ: Action Required, Bills, Purchases, Travel, Work और Reference।",
   "keyPoints": [
-    "Banking, work और personal mail के लिए अलग labels बनाएँ।",
-    "Filters को पहले छोटे sample पर test करें।",
-    "Forwarding और delegated access में unknown entries हटाएँ।",
-    "Archive और delete का अंतर समझें।"
+    "पहले Labels बनाएँ — Gmail computer पर left panel के Labels के पास Create new label चुनें। “Bills”, “Work” और “Action Required” जैसे सीमित, समझने योग्य नाम रखें।",
+    "एक sender की पहचान करें — किसी असली invoice mail को खोलें और From address का पूरा domain देखें। Display name पर भरोसा न करें; sender की legitimacy पहले verify करें।",
+    "Search criteria भरें — Search options में From, Subject और Has the words भरें। Search दबाकर 5–10 matching messages खोलें और गलत matches भी देखें।",
+    "Filter बनाएँ और केवल Label लगाएँ — Create filter चुनें, Apply the label टिक करें और सही label चुनें। पहले चरण में auto-delete या forwarding action न जोड़ें।",
+    "Filter का परिणाम जाँचें — कुछ दिनों बाद वही search दोबारा चलाएँ। जरूरी mail Inbox में रह रहे हैं और केवल intended label लग रहा है, यह पुष्टि करें।"
+  ],
+  "steps": [
+    {
+      "title": "पहले Labels बनाएँ",
+      "description": "Gmail computer पर left panel के Labels के पास Create new label चुनें। “Bills”, “Work” और “Action Required” जैसे सीमित, समझने योग्य नाम रखें। इस अंतर को समझकर system बनाना जरूरी है।"
+    },
+    {
+      "title": "एक sender की पहचान करें",
+      "description": "किसी असली invoice mail को खोलें और From address का पूरा domain देखें। Display name पर भरोसा न करें; sender की legitimacy पहले verify करें। हर label का उद्देश्य स्पष्ट रखें, नहीं तो बहुत अधिक labels खोज को कठिन बना देंगे।"
+    },
+    {
+      "title": "Search criteria भरें",
+      "description": "Search options में From, Subject और Has the words भरें। Search दबाकर 5–10 matching messages खोलें और गलत matches भी देखें। फिर search options में “Create filter” चुनें।"
+    },
+    {
+      "title": "Filter बनाएँ और केवल Label लगाएँ",
+      "description": "Create filter चुनें, Apply the label टिक करें और सही label चुनें। पहले चरण में auto-delete या forwarding action न जोड़ें। बैंक alert, password reset और security warning के लिए auto-delete filter न बनाएं।"
+    },
+    {
+      "title": "Filter का परिणाम जाँचें",
+      "description": "कुछ दिनों बाद वही search दोबारा चलाएँ। जरूरी mail Inbox में रह रहे हैं और केवल intended label लग रहा है, यह पुष्टि करें। `older_than:1y` जैसे search से पुराना mail मिल सकता है; bulk delete करने से पहले result count और sample messages जाँचें।"
+    },
+    {
+      "title": "गलत rule हटाएँ और mail वापस पाएँ",
+      "description": "Settings > Filters and blocked addresses में rule edit/delete करें। Archive mail All Mail/Search से खोजें; Trash mail Trash से निर्धारित अवधि के भीतर restore करें। किसी महत्वपूर्ण mail का backup चाहिए तो उसे local export या trusted archive में रखें।"
+    }
   ],
   "sections": [
     {
-      "heading": "Inbox की श्रेणियाँ तय करें",
+      "heading": "पहले Labels बनाएँ",
       "paragraphs": [
-        "एक व्यावहारिक ढाँचा बनाएं: Action Required, Bills, Travel, Work और Receipts। हर mail को folder में डालना जरूरी नहीं; कुछ providers labels और search से बेहतर काम करते हैं।",
-        "Important messages पर star या follow-up marker लगाएँ। लेकिन filter इतना broad न हो कि bank alert या account recovery mail अनजाने में archive हो जाए।"
+        "Gmail में label और folder एक ही चीज नहीं हैं। Folder-based service में message एक जगह रखा जा सकता है, जबकि Gmail label एक message पर कई labels लगा सकता है।",
+        "उदाहरण के लिए बिजली बिल वाले mail पर “Bills” और “2026” दोनों labels लग सकते हैं। Label message को inbox से अपने-आप नहीं हटाता; Archive अलग action है। इस अंतर को समझकर system बनाना जरूरी है।"
       ]
     },
     {
-      "heading": "Filters को सावधानी से बनाएं",
+      "heading": "एक sender की पहचान करें",
       "paragraphs": [
-        "Sender, subject और keywords के आधार पर filter बनाएँ। पहले filter को केवल label लगाने तक सीमित रखें; auto-delete या auto-forward जैसी कार्रवाई test किए बिना न लगाएँ।",
-        "Newsletters के लिए अलग label और unsubscribe विकल्प रखें। संदिग्ध marketing mail में दिए unsubscribe link पर click करने से पहले sender की legitimacy देखें।"
+        "पहले केवल 4–6 labels बनाएँ: Action Required, Bills, Purchases, Travel, Work और Reference। Gmail computer view में बाएँ panel के Labels के पास plus/Create new label विकल्प से नाम दें।",
+        "Nested label चाहिए तो parent label चुनें। मोबाइल app में menu खोलकर Labels तक जाएँ; version के अनुसार विकल्प का नाम बदल सकता है। हर label का उद्देश्य स्पष्ट रखें, नहीं तो बहुत अधिक labels खोज को कठिन बना देंगे।"
       ]
     },
     {
-      "heading": "Security settings साथ में जाँचें",
+      "heading": "Search criteria भरें",
       "paragraphs": [
-        "Forwarding address, delegates, POP/IMAP access और app passwords जैसे options में unfamiliar entry देखें। Attacker forwarding rule बनाकर password बदलने के बाद भी mail की copy पढ़ सकता है।",
-        "Recovery phone/email और recent sign-in activity भी जाँचें। Inbox की सफाई करते समय security alert को junk समझकर हटाना नहीं चाहिए।"
+        "अब filter बनाते समय पहले Gmail search box के search options खोलें। From में exact sender, Subject में bill/invoice जैसा शब्द, Has the words में सुरक्षित keyword और Size/Has attachment जैसे criteria भरें।",
+        "Search दबाकर परिणाम देखें—यही सबसे महत्वपूर्ण test है। यदि query में unrelated mail आ रहे हैं तो filter न बनाएँ; sender address और शब्द अधिक specific करें। फिर search options में “Create filter” चुनें।"
       ]
     },
     {
-      "heading": "Archive और delete का सही उपयोग करें",
+      "heading": "Filter बनाएँ और केवल Label लगाएँ",
       "paragraphs": [
-        "Archive message को inbox से हटाता है, जबकि delete अक्सर trash में भेजता है। Provider की retention अवधि और storage behavior अलग हो सकते हैं।",
-        "Important receipts और legal/financial records को category या export में सुरक्षित रखें। Unneeded mail को bulk delete करने से पहले search query और selected count की जाँच करें।"
+        "Filter actions में “Apply the label” से संबंधित label चुनें। “Also apply filter to matching conversations” केवल तभी चुनें जब पुराने mail पर भी यही label लगाना हो।",
+        "शुरुआत में “Delete it”, “Skip the Inbox” या “Forward it” जैसी actions न चुनें। पहले 7–14 दिन केवल label लगाकर परिणाम जाँचें। बैंक alert, password reset और security warning के लिए auto-delete filter न बनाएं।"
+      ]
+    },
+    {
+      "heading": "Filter का परिणाम जाँचें",
+      "paragraphs": [
+        "Gmail Search में `from:`, `to:`, `subject:`, `has:attachment`, `after:` और `before:` जैसे operators उपयोगी हैं। उदाहरण के लिए `from:bank.example has:attachment` केवल sender और attachment के मेल ढूँढने में मदद करता है—लेकिन वास्तविक domain अपने bank के verified address से लें।",
+        "`older_than:1y` जैसे search से पुराना mail मिल सकता है; bulk delete करने से पहले result count और sample messages जाँचें।"
+      ]
+    },
+    {
+      "heading": "गलत rule हटाएँ और mail वापस पाएँ",
+      "paragraphs": [
+        "Archive और Delete का फर्क याद रखें: Archive message को Inbox से हटाकर All Mail में रखता है; Delete message को Trash में भेजता है, जहाँ वह service की retention अवधि तक रह सकता है।",
+        "गलत filter लगा हो तो Settings में Filters and blocked addresses में जाकर उसे Edit या Delete करें। पहले से label लगे messages को search करके सही label दें। किसी महत्वपूर्ण mail का backup चाहिए तो उसे local export या trusted archive में रखें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "Archive और delete में क्या फर्क है?",
-      "answer": "Archive inbox से हटाता है लेकिन mail account में रहता है; delete उसे trash में भेज सकता है। Provider की policy देखें।"
+      "question": "क्या Gmail Label बनाने से mail Inbox से हट जाता है?",
+      "answer": "नहीं। Label category जैसा tag है और message Inbox में रह सकता है। Inbox से हटाने के लिए Archive अलग action है। एक mail पर कई labels लगाए जा सकते हैं।"
     },
     {
-      "question": "क्या filter account security प्रभावित कर सकता है?",
-      "answer": "हाँ। गलत forwarding या auto-delete rule महत्वपूर्ण alert छिपा सकता है।"
+      "question": "क्या Filter पुराने mails पर भी लागू किया जा सकता है?",
+      "answer": "Filter बनाते समय “Also apply filter to matching conversations” चुनने पर मौजूदा matching mail पर भी action लागू हो सकता है। इसे चुनने से पहले search result ध्यान से जाँचें।"
     },
     {
-      "question": "Inbox zero जरूरी है?",
-      "answer": "नहीं। लक्ष्य जरूरी mail ढूँढना और alerts सुरक्षित रखना है, हर unread संख्या शून्य करना नहीं।"
+      "question": "क्या bank mail को अपने-आप Archive करना ठीक है?",
+      "answer": "सामान्यतः नहीं। Transaction, fraud और password reset alerts छूट सकते हैं। बैंक mail पर केवल label लगाएँ और Inbox में रहने दें; बाद में जरूरत देखकर manually archive करें।"
+    },
+    {
+      "question": "Archive किया हुआ mail कहाँ मिलेगा?",
+      "answer": "Gmail Search या All Mail में मिलेगा। Archive deletion नहीं है। Search query से sender/subject/date के आधार पर खोजें और जरूरत पर Move to Inbox करें।"
+    },
+    {
+      "question": "Filter गलत mail पर लगने लगे तो क्या करें?",
+      "answer": "Settings > Filters and blocked addresses में rule edit या delete करें। फिर query को अधिक specific बनाकर पहले Search preview देखें। पहले से affected messages को search और bulk selection से ठीक किया जा सकता है।"
     }
   ],
-  "conclusion": "Inbox साफ रखने का मतलब हर mail मिटाना नहीं। Labels और filters से जरूरी संदेश अलग करें, फिर forwarding तथा account access की सुरक्षा जाँचें।",
+  "conclusion": "Archive और Delete का फर्क याद रखें: Archive message को Inbox से हटाकर All Mail में रखता है; Delete message को Trash में भेजता है, जहाँ वह service की retention अवधि तक रह सकता है। गलत filter लगा हो तो Settings में Filters and blocked addresses में जाकर उसे Edit या Delete करें। पहले से label लगे messages को search करके सही label दें। किसी महत्वपूर्ण mail का backup चाहिए तो उसे local export या trusted archive में रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Create rules to filter your emails",
       "publisher": "Gmail Help",
-      "url": "https://support.google.com/mail/answer/6579?hl=en-IN"
+      "title": "Gmail में labels बनाना और व्यवस्थित करना",
+      "url": "https://support.google.com/mail/answer/118708"
     },
     {
-      "title": "Automatically forward Gmail messages to another account",
       "publisher": "Gmail Help",
-      "url": "https://support.google.com/mail/answer/10957?hl=en-IN"
+      "title": "Gmail में filters और rules बनाना",
+      "url": "https://support.google.com/mail/answer/6579"
     },
     {
-      "title": "Make your account more secure",
+      "publisher": "Gmail Help",
+      "title": "Gmail search operators का उपयोग",
+      "url": "https://support.google.com/mail/answer/7190"
+    },
+    {
+      "publisher": "Gmail Help",
+      "title": "Gmail में email archive और वापस पाना",
+      "url": "https://support.google.com/mail/answer/9259770"
+    },
+    {
       "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
-  "visual": "network",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है। यह मूल, evergreen मार्गदर्शिका है; इसे किसी एक बाहरी लेख का अनुवाद या पुनर्लेखन बनाकर तैयार नहीं किया गया। इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।",
-  "steps": [
-    {
-      "title": "Banking, work और personal mail के लिए अलग labels बनाएँ।",
-      "description": "Banking, work और personal mail के लिए अलग labels बनाएँ।"
-    },
-    {
-      "title": "Filters को पहले छोटे sample पर test करें।",
-      "description": "Filters को पहले छोटे sample पर test करें।"
-    },
-    {
-      "title": "Forwarding और delegated access में unknown entries हटाएँ।",
-      "description": "Forwarding और delegated access में unknown entries हटाएँ।"
-    },
-    {
-      "title": "Archive और delete का अंतर समझें।",
-      "description": "Archive और delete का अंतर समझें।"
-    }
-  ]
+  "visual": "internet",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।"
 }
