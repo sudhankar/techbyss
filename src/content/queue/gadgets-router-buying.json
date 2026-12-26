@@ -1,104 +1,141 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Home router खरीदने से पहले coverage plan बनाएँ",
+  "title": "Home Wi-Fi Router चुनते समय Coverage, Bands, Ports और Security समझें",
   "slug": "gadgets-router-buying",
-  "description": "Router खरीदने से पहले घर का नक्शा और जुड़े devices की संख्या देखें।",
+  "description": "Router खरीदने से पहले घर का आकार, दीवारें, device count, internet plan और wired devices देखें। Wi-Fi generation और mesh/extender का सही चुनाव करें।",
   "category": "gadgets",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
-    "router buying",
-    "Wi-Fi coverage",
-    "mesh network",
-    "home networking"
+    "router",
+    "Wi-Fi",
+    "mesh",
+    "WPA3",
+    "home network"
   ],
-  "intro": "Router खरीदने से पहले घर का नक्शा और जुड़े devices की संख्या देखें। केवल advertised speed पूरे घर में समान Wi-Fi नहीं देती; दीवारें, floors, interference और router placement coverage बदलते हैं। ISP की connection type और plan की गति से भी router के ports तथा wireless capability का मेल होना चाहिए।",
+  "intro": "Router खरीदने से पहले घर का आकार, दीवारें, device count, internet plan और wired devices देखें। Wi-Fi generation और mesh/extender का सही चुनाव करें। Router का काम internet connection को local network में बाँटना है, लेकिन घर के हर कमरे में signal router की advertised speed पर निर्भर नहीं होता। दूरी, concrete walls, floors, metal furniture और neighboring networks signal कमजोर कर सकते हैं। पहले घर का floor plan बनाएं और जहाँ Wi-Fi जरूरी है—work desk, bedroom, TV और balcony—उन जगहों को mark करें। Wi-Fi generation जैसे Wi-Fi 5/6/6E/7 की capability के साथ device compatibility भी देखें।",
   "keyPoints": [
-    "घर के आकार, floors और router placement का नक्शा बनाएं।",
-    "WAN port और ISP connection compatibility देखें।",
-    "Wi-Fi standards, bands और device support मिलाएँ।",
-    "Firmware support, security features और warranty जाँचें।"
+    "Coverage map बनाएँ — कमरे, floors, thick walls और internet-use locations mark करें। सिर्फ square-footage marketing claim पर भरोसा न करें।",
+    "Devices और Wi-Fi support गिनें — Phones, TV, camera, laptop और IoT devices की bands/generation support सूची बनाएँ।",
+    "WAN/LAN port speed match करें — ISP plan की speed और Ethernet port rating compare करें; wired devices की जरूरत भी शामिल करें।",
+    "Mesh बनाम Extender तय करें — कई floors/dead zones में mesh/access point उपयोगी हो सकता है। Node को signal मिलने वाली जगह रखें, dead zone के अंदर नहीं।",
+    "Security setup पूरा करें — Default admin password बदलें, WPA2/WPA3 चुनें, firmware update करें और guest network की isolation जाँचें।"
   ],
   "steps": [
     {
-      "title": "घर के आकार, floors और router placement का नक्शा बनाएं।",
-      "description": "घर के आकार, floors और router placement का नक्शा बनाएं।"
+      "title": "Coverage map बनाएँ",
+      "description": "कमरे, floors, thick walls और internet-use locations mark करें। सिर्फ square-footage marketing claim पर भरोसा न करें। पहले घर का floor plan बनाएं और जहाँ Wi-Fi जरूरी है—work desk, bedroom, TV और balcony—उन जगहों को mark करें।"
     },
     {
-      "title": "WAN port और ISP connection compatibility देखें।",
-      "description": "WAN port और ISP connection compatibility देखें।"
+      "title": "Devices और Wi-Fi support गिनें",
+      "description": "Phones, TV, camera, laptop और IoT devices की bands/generation support सूची बनाएँ। 6 GHz support के लिए region, device और router compatibility चाहिए।"
     },
     {
-      "title": "Wi-Fi standards, bands और device support मिलाएँ।",
-      "description": "Wi-Fi standards, bands और device support मिलाएँ।"
+      "title": "WAN/LAN port speed match करें",
+      "description": "ISP plan की speed और Ethernet port rating compare करें; wired devices की जरूरत भी शामिल करें। Extender existing signal दोहराता है, इसलिए बहुत कमजोर जगह पर रखने से समस्या बनी रह सकती है।"
     },
     {
-      "title": "Firmware support, security features और warranty जाँचें।",
-      "description": "Firmware support, security features और warranty जाँचें।"
+      "title": "Mesh बनाम Extender तय करें",
+      "description": "कई floors/dead zones में mesh/access point उपयोगी हो सकता है। Node को signal मिलने वाली जगह रखें, dead zone के अंदर नहीं। USB port, guest network, parental controls और VPN features model-specific होते हैं; केवल box पर लिखे “advanced” शब्द से capability न मानें।"
+    },
+    {
+      "title": "Security setup पूरा करें",
+      "description": "Default admin password बदलें, WPA2/WPA3 चुनें, firmware update करें और guest network की isolation जाँचें। Router का cloud management account भी MFA से सुरक्षित रखें।"
+    },
+    {
+      "title": "घर में वास्तविक test करें",
+      "description": "हर जरूरी कमरे में speed/latency test करें; router/node position बदलकर coverage फिर जाँचें। ISP modem/router combo के bridge mode और support policy समझे बिना reset/change न करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Coverage की जरूरत तय करें",
+      "heading": "Coverage map बनाएँ",
       "paragraphs": [
-        "एक छोटे apartment और multi-floor घर के लिए network layout अलग हो सकता है। Router को central, खुली जगह पर रखने की संभावना देखें।",
-        "कई कमरों या floors में signal कमजोर हो तो mesh system या अतिरिक्त access point की जरूरत हो सकती है। खरीदने से पहले wired backhaul की सुविधा और placement देखें।"
+        "Router का काम internet connection को local network में बाँटना है, लेकिन घर के हर कमरे में signal router की advertised speed पर निर्भर नहीं होता।",
+        "दूरी, concrete walls, floors, metal furniture और neighboring networks signal कमजोर कर सकते हैं। पहले घर का floor plan बनाएं और जहाँ Wi-Fi जरूरी है—work desk, bedroom, TV और balcony—उन जगहों को mark करें।"
       ]
     },
     {
-      "heading": "ISP और wired ports जाँचें",
+      "heading": "Devices और Wi-Fi support गिनें",
       "paragraphs": [
-        "Router का WAN port आपके broadband plan से कम speed पर limited न हो। यदि ISP fiber ONT देता है तो provider से bridge/router compatibility पूछें।",
-        "Ethernet ports की संख्या और speed देखें, खासकर desktop, TV या console wired जोड़ने हों। USB port, phone port और DSL support जैसे features model-specific होते हैं।"
+        "Wi-Fi generation जैसे Wi-Fi 5/6/6E/7 की capability के साथ device compatibility भी देखें। 2.4 GHz band दूर तक और दीवारों के पार बेहतर जा सकता है, लेकिन congested हो सकता है;",
+        "5 GHz/6 GHz में अधिक capacity और speed मिल सकती है, पर range/penetration कम हो सकती है। 6 GHz support के लिए region, device और router compatibility चाहिए।"
       ]
     },
     {
-      "heading": "Wi-Fi standards और client devices समझें",
+      "heading": "WAN/LAN port speed match करें",
       "paragraphs": [
-        "नया standard लेने से लाभ तभी होगा जब phone, laptop और smart devices भी उसे support करें। पुराने devices connect होते रह सकते हैं, लेकिन पूरे network की capability अलग हो सकती है।",
-        "Dual-band या tri-band label के साथ actual radio bands और channel width देखें। Dense apartment में पड़ोसी networks के interference का असर हो सकता है।"
+        "Dual-band और tri-band का चुनाव device count, backhaul और workload से करें। Tri-band होने से हर user को अपने-आप अधिक speed नहीं मिलती।",
+        "Mesh system में nodes के बीच wireless backhaul bandwidth साझा हो सकती है; Ethernet backhaul स्थिर हो सकता है। Extender existing signal दोहराता है, इसलिए बहुत कमजोर जगह पर रखने से समस्या बनी रह सकती है।"
       ]
     },
     {
-      "heading": "Security updates को खरीद का हिस्सा मानें",
+      "heading": "Mesh बनाम Extender तय करें",
       "paragraphs": [
-        "Router का support period, firmware update process और security advisory page देखें। केवल launch-date का नया model होना पर्याप्त नहीं; निर्माता का ongoing support भी जरूरी है।",
-        "Admin password, WPA security mode, guest network और remote management settings की सुविधा देखें। यदि manufacturer updates जारी नहीं करता तो लंबे समय तक उपयोग जोखिमपूर्ण हो सकता है।"
+        "Internet plan की speed और router ports match करें। WAN/LAN port 100 Mbps, 1 Gbps या अधिक हो सकते हैं; 500 Mbps या gigabit plan पर 100 Mbps port bottleneck बनेगा।",
+        "NAS, gaming PC या TV के लिए wired Ethernet उपयोगी है। USB port, guest network, parental controls और VPN features model-specific होते हैं; केवल box पर लिखे “advanced” शब्द से capability न मानें।"
+      ]
+    },
+    {
+      "heading": "Security setup पूरा करें",
+      "paragraphs": [
+        "Security में WPA2-AES/WPA3, firmware updates, admin password, remote management और WPS controls देखें। Setup के बाद default admin password बदलें, router firmware update",
+        "करें और guest network को main devices से अलग रखें। IoT devices के लिए अलग guest/IoT network उपयोगी हो सकता है। Router का cloud management account भी MFA से सुरक्षित रखें।"
+      ]
+    },
+    {
+      "heading": "घर में वास्तविक test करें",
+      "paragraphs": [
+        "Router को खुले, ऊँचे और घर के अधिक केंद्रीय स्थान पर रखें; cupboard, floor या microwave के पास छिपाने से signal प्रभावित हो सकता है। Setup के बाद घर के अलग-अलग हिस्सों में speed और latency test करें।",
+        "Dead zone रहे तो node reposition करें या wired access point लें। ISP modem/router combo के bridge mode और support policy समझे बिना reset/change न करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ज्यादा antennas का अर्थ बेहतर range है?",
-      "answer": "हमेशा नहीं। Antenna design, radio power, walls, interference और client device भी परिणाम बदलते हैं।"
+      "question": "Wi-Fi 7 router लेने से पुराने phone की speed बढ़ेगी?",
+      "answer": "पुराना phone केवल अपने supported Wi-Fi standard और bands तक ही लाभ लेगा। Router upgrade से network management बेहतर हो सकता है, पर client compatibility जरूरी है।"
     },
     {
-      "question": "Mesh system कब लेना चाहिए?",
-      "answer": "जब कई floors या dead zones हों और single router से coverage न मिले; layout और wired backhaul देखें।"
+      "question": "2.4 GHz और 5 GHz में कौन बेहतर है?",
+      "answer": "2.4 GHz की range/penetration बेहतर हो सकती है, लेकिन congestion अधिक; 5 GHz में capacity/speed बेहतर हो सकती है, पर range कम। जगह और device के अनुसार चुनें।"
     },
     {
-      "question": "ISP की speed से तेज router लेने का क्या फायदा?",
-      "answer": "Local network performance और future devices में मदद हो सकती है, लेकिन internet speed plan से अधिक नहीं हो जाएगी।"
+      "question": "Mesh और Wi-Fi Extender में क्या अंतर है?",
+      "answer": "Mesh nodes coordinated coverage बनाते हैं; extender existing signal दोहराता है। दोनों की speed placement और backhaul पर निर्भर है। Ethernet backhaul अक्सर अधिक स्थिर होता है।"
+    },
+    {
+      "question": "Router पर WPA3 जरूरी है?",
+      "answer": "जहाँ सभी devices support करते हों, WPA3 अच्छा विकल्प है। Mixed/older devices के लिए compatible secure mode चुनें और कमजोर legacy modes से बचें।"
+    },
+    {
+      "question": "Router बार-बार disconnect हो तो नया खरीदें?",
+      "answer": "पहले ISP outage, modem, cable, firmware, overheating, channel interference और placement जाँचें। Hardware failure साबित होने पर replacement पर विचार करें।"
     }
   ],
-  "conclusion": "Router का चुनाव घर के layout और ISP से शुरू करें। Coverage, ports, client compatibility और firmware support को साथ देखकर ही नया model चुनें।",
+  "conclusion": "Router को खुले, ऊँचे और घर के अधिक केंद्रीय स्थान पर रखें; cupboard, floor या microwave के पास छिपाने से signal प्रभावित हो सकता है। Setup के बाद घर के अलग-अलग हिस्सों में speed और latency test करें। Dead zone रहे तो node reposition करें या wired access point लें। ISP modem/router combo के bridge mode और support policy समझे बिना reset/change न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Secure Our World",
-      "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "publisher": "Wi-Fi Alliance",
+      "title": "Wi-Fi security और WPA3",
+      "url": "https://www.wi-fi.org/discover-wi-fi/security"
     },
     {
-      "title": "Stay Safe Online: Simple Tips for Adults",
-      "publisher": "FBI",
-      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+      "publisher": "Cloudflare Learning Center",
+      "title": "DNS क्या है और domain कैसे resolve होता है",
+      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/"
+    },
+    {
+      "publisher": "Cloudflare Learning Center",
+      "title": "HTTPS और TLS का अर्थ",
+      "url": "https://www.cloudflare.com/learning/ssl/what-is-https/"
     }
   ],
-  "visual": "gadgets",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "router",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

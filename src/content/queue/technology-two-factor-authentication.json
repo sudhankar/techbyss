@@ -1,104 +1,141 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Two-factor authentication कैसे काम करता है",
+  "title": "Two-Factor Authentication (2FA) कैसे काम करता है और सही Method कैसे चुनें",
   "slug": "technology-two-factor-authentication",
-  "description": "Two-factor authentication में password के अलावा दूसरा proof माँगा जाता है—जैसे authenticator code, security key या device prompt।",
+  "description": "Password के अलावा दूसरा प्रमाण account takeover का जोखिम घटाता है। Authenticator app, passkey, security key और recovery codes का अंतर समझें।",
   "category": "technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "two-factor authentication",
+    "2FA",
     "MFA",
-    "account security",
-    "backup codes"
+    "authenticator",
+    "security key",
+    "account safety"
   ],
-  "intro": "Two-factor authentication में password के अलावा दूसरा proof माँगा जाता है—जैसे authenticator code, security key या device prompt। इससे केवल password जान लेने वाला व्यक्ति तुरंत account में प्रवेश नहीं कर पाता। लेकिन recovery codes और second factor की सुरक्षा भी उतनी ही जरूरी है; उन्हें उसी account के खुले inbox में न छोड़ें।",
+  "intro": "Password के अलावा दूसरा प्रमाण account takeover का जोखिम घटाता है। Authenticator app, passkey, security key और recovery codes का अंतर समझें। Authentication factor तीन broad प्रकार के हो सकते हैं: कुछ जो आप जानते हैं (password/PIN), कुछ जो आपके पास है (security key/device) और कुछ जो आप हैं (biometric)। Two-factor authentication में अलग प्रकार के दो proofs उपयोग होते हैं। सिर्फ दो passwords लगाना वास्तविक multi-factor नहीं। MFA login में password leak होने पर भी extra barrier दे सकती है। SMS OTP आसानी से उपलब्ध है, लेकिन SIM swap, number reassignment, message interception और phishing जैसी सीमाएँ हैं।",
   "keyPoints": [
-    "Authenticator app या security key जैसे विकल्प समझें।",
-    "Backup codes offline और सुरक्षित रखें।",
-    "Recovery email/phone भी मजबूत रखें।",
-    "Unexpected MFA prompt को approve न करें।"
+    "Service में उपलब्ध methods देखें — Security settings में passkey, security key, authenticator, push और SMS options compare करें।",
+    "Phishing-resistant method को प्राथमिकता दें — जहाँ supported हो passkey/security key पर विचार करें; recovery/backup key पहले तैयार रखें।",
+    "Authenticator method सुरक्षित setup करें — Official account page पर QR scan करें, codes निजी रखें और setup test करें।",
+    "Backup codes अलग रखें — Secure password manager/offline safe location में रखें; public screenshot/email में न छोड़ें।",
+    "नया phone लेने से पहले transfer करें — Authenticator migration और recovery method test करें; old device access तुरंत न हटाएँ।"
   ],
   "steps": [
     {
-      "title": "Authenticator app या security key जैसे विकल्प समझें।",
-      "description": "Authenticator app या security key जैसे विकल्प समझें।"
+      "title": "Service में उपलब्ध methods देखें",
+      "description": "Security settings में passkey, security key, authenticator, push और SMS options compare करें। MFA login में password leak होने पर भी extra barrier दे सकती है।"
     },
     {
-      "title": "Backup codes offline और सुरक्षित रखें।",
-      "description": "Backup codes offline और सुरक्षित रखें।"
+      "title": "Phishing-resistant method को प्राथमिकता दें",
+      "description": "जहाँ supported हो passkey/security key पर विचार करें; recovery/backup key पहले तैयार रखें। Push approval सुविधा आसान है, पर unexpected login prompt को approve नहीं करना चाहिए; number matching उपलब्ध हो तो उसका उपयोग समझें।"
     },
     {
-      "title": "Recovery email/phone भी मजबूत रखें।",
-      "description": "Recovery email/phone भी मजबूत रखें।"
+      "title": "Authenticator method सुरक्षित setup करें",
+      "description": "Official account page पर QR scan करें, codes निजी रखें और setup test करें। Service जो methods support करे, उनमें stronger method चुनें।"
     },
     {
-      "title": "Unexpected MFA prompt को approve न करें।",
-      "description": "Unexpected MFA prompt को approve न करें।"
+      "title": "Backup codes अलग रखें",
+      "description": "Secure password manager/offline safe location में रखें; public screenshot/email में न छोड़ें। Setup पूरा होने पर sign out करके दूसरे session में login test करें।"
+    },
+    {
+      "title": "नया phone लेने से पहले transfer करें",
+      "description": "Authenticator migration और recovery method test करें; old device access तुरंत न हटाएँ। Organisation account में admin recovery policy और backup factor समझें।"
+    },
+    {
+      "title": "Unexpected prompt पर Deny करें",
+      "description": "Recent login activity, sessions, password और connected apps review करें। Strong unique password, updates और cautious link behavior साथ रखें।"
     }
   ],
   "sections": [
     {
-      "heading": "दो factors का मतलब समझें",
+      "heading": "Service में उपलब्ध methods देखें",
       "paragraphs": [
-        "पहला factor आम तौर पर password होता है; दूसरा possession या device-based proof हो सकता है। दो अलग passwords रखना true two-factor नहीं है।",
-        "SMS code आसान है, लेकिन SIM swap और message interception के जोखिम हो सकते हैं। Service में authenticator app, passkey या hardware security key उपलब्ध हो तो विकल्प तुलना करें।"
+        "Authentication factor तीन broad प्रकार के हो सकते हैं: कुछ जो आप जानते हैं (password/PIN), कुछ जो आपके पास है (security key/device) और कुछ जो आप हैं (biometric)।",
+        "Two-factor authentication में अलग प्रकार के दो proofs उपयोग होते हैं। सिर्फ दो passwords लगाना वास्तविक multi-factor नहीं। MFA login में password leak होने पर भी extra barrier दे सकती है।"
       ]
     },
     {
-      "heading": "Setup को पूरा करें",
+      "heading": "Phishing-resistant method को प्राथमिकता दें",
       "paragraphs": [
-        "Account settings में 2-Step Verification/Two-factor विकल्प खोलें और trusted device या authenticator register करें। Setup के दौरान दिए backup codes को सुरक्षित जगह save करें।",
-        "नया phone लेने से पहले authenticator transfer/recovery प्रक्रिया पढ़ें। यदि phone खो गया और कोई alternate factor नहीं है तो account recovery कठिन हो सकती है।"
+        "SMS OTP आसानी से उपलब्ध है, लेकिन SIM swap, number reassignment, message interception और phishing जैसी सीमाएँ हैं। Authenticator app time-based code बनाती है और cellular network जरूरी नहीं, लेकिन phishing page code real time में capture कर सकती है।",
+        "Push approval सुविधा आसान है, पर unexpected login prompt को approve नहीं करना चाहिए; number matching उपलब्ध हो तो उसका उपयोग समझें।"
       ]
     },
     {
-      "heading": "Login prompts पर सतर्क रहें",
+      "heading": "Authenticator method सुरक्षित setup करें",
       "paragraphs": [
-        "यदि आप login नहीं कर रहे और approval prompt आता है तो उसे reject करें। बार-बार prompts आना password compromise या push fatigue attack का संकेत हो सकता है।",
-        "Code किसी caller, chat या “support agent” को न दें। Official provider भी आपसे MFA code साझा करने को नहीं कहता।"
+        "Security key और passkey phishing-resistant authentication दे सकते हैं क्योंकि credential सही website/service से जुड़ा होता है। Security key खोने की स्थिति में backup key/recovery method जरूरी है।",
+        "Passkey phone/platform account से sync हो सकती है; account recovery और device trust समझें। Service जो methods support करे, उनमें stronger method चुनें।"
       ]
     },
     {
-      "heading": "Account recovery test करें",
+      "heading": "Backup codes अलग रखें",
       "paragraphs": [
-        "Backup codes का उपयोग कैसे होगा, यह provider की guidance में पढ़ें। उन्हें password manager या सुरक्षित offline location में रखें।",
-        "किसी नए device पर sign-in की जरूरत पड़ने से पहले alternate factor काम करता है या नहीं जाँचें। Test करते समय मौजूदा session खुला रखें और backup code की एक-बार-उपयोग वाली शर्त समझ लें।"
+        "2FA चालू करने के लिए service की official Security settings खोलें, identity verify करें और method add करें। Setup के दौरान backup codes मिलें तो उन्हें सुरक्षित जगह रखें।",
+        "QR code authenticator app में scan करते समय official account page पर रहें; code screenshot/forward न करें। Setup पूरा होने पर sign out करके दूसरे session में login test करें।"
+      ]
+    },
+    {
+      "heading": "नया phone लेने से पहले transfer करें",
+      "paragraphs": [
+        "Recovery codes, alternate email/phone और trusted device access की जाँच करें। Phone बदलने या factory reset से पहले authenticator transfer process पूरा करें।",
+        "एक ही phone में sole authenticator और recovery email रखना single point of failure बन सकता है। Organisation account में admin recovery policy और backup factor समझें।"
+      ]
+    },
+    {
+      "heading": "Unexpected prompt पर Deny करें",
+      "paragraphs": [
+        "यदि unexpected 2FA prompt आए तो Deny करें और account password/session review करें। Login alerts, recent devices, app passwords और connected apps देखें। 2FA पूरी सुरक्षा नहीं:",
+        "phishing, malware, session theft और support-channel social engineering के जोखिम रहते हैं। Strong unique password, updates और cautious link behavior साथ रखें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "SMS MFA बेकार है?",
-      "answer": "यह single password से बेहतर हो सकता है, लेकिन SIM-related risk है। Service के stronger विकल्प देखें।"
+      "question": "2FA और MFA में अंतर क्या है?",
+      "answer": "2FA में दो authentication factors होते हैं; MFA व्यापक शब्द है जिसमें दो या अधिक factors हो सकते हैं। Factors अलग प्रकार के होने चाहिए।"
     },
     {
-      "question": "Backup code कहाँ रखें?",
-      "answer": "Password से अलग सुरक्षित स्थान पर; public note या उसी account के unprotected email में नहीं।"
+      "question": "क्या SMS OTP पर्याप्त है?",
+      "answer": "SMS उपयोगी शुरुआती सुरक्षा है, लेकिन SIM swap/phishing के risk हैं। उपलब्ध हो तो passkey/security key या authenticator जैसे विकल्प देखें।"
     },
     {
-      "question": "बिना login किए MFA prompt आए तो?",
-      "answer": "Reject करें, password बदलें, sessions और account activity जाँचें।"
+      "question": "क्या Authenticator code भी phishing हो सकता है?",
+      "answer": "हाँ। Fake login page real-time code capture कर सकता है। सही domain verify करें और passkey/security key जैसे phishing-resistant विकल्प पर विचार करें।"
+    },
+    {
+      "question": "Backup codes क्यों जरूरी हैं?",
+      "answer": "Phone खोने या authenticator unavailable होने पर recovery में मदद करते हैं। इन्हें account password से अलग सुरक्षित रखें।"
+    },
+    {
+      "question": "Unexpected login approval आए तो क्या करें?",
+      "answer": "Deny करें, password और sessions review करें, unfamiliar devices revoke करें और account provider की security guidance अपनाएँ।"
     }
   ],
-  "conclusion": "2FA password की कमजोरी का जोखिम घटाती है, लेकिन recovery और prompt approval की सावधानी जरूरी है। दूसरा factor अपने नियंत्रण में रखें और unexpected request को reject करें।",
+  "conclusion": "यदि unexpected 2FA prompt आए तो Deny करें और account password/session review करें। Login alerts, recent devices, app passwords और connected apps देखें। 2FA पूरी सुरक्षा नहीं: phishing, malware, session theft और support-channel social engineering के जोखिम रहते हैं। Strong unique password, updates और cautious link behavior साथ रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Make your account more secure",
-      "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
     },
     {
-      "title": "Secure Our World",
-      "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "publisher": "FIDO Alliance",
+      "title": "Passkeys कैसे काम करती हैं",
+      "url": "https://fidoalliance.org/passkeys/"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
-  "visual": "network",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "security",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

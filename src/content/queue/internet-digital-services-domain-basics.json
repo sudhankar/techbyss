@@ -1,104 +1,141 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Domain name और website URL को समझें",
+  "title": "Domain Name, DNS और Website URL कैसे काम करते हैं",
   "slug": "internet-digital-services-domain-basics",
-  "description": "Website address को समझने के लिए domain, subdomain और path को अलग-अलग पढ़ना जरूरी है।",
+  "description": "Website खोलते समय domain, subdomain, path, HTTPS और DNS की भूमिका समझें। सही URL पहचानने और fake website से बचने का व्यावहारिक तरीका जानें।",
   "category": "internet-digital-services",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
-    "domain name",
-    "URL basics",
+    "domain",
     "DNS",
-    "phishing awareness"
+    "URL",
+    "HTTPS",
+    "website security"
   ],
-  "intro": "Website address को समझने के लिए domain, subdomain और path को अलग-अलग पढ़ना जरूरी है। Browser में दिखने वाला एक छोटा spelling फर्क आपको दूसरी site पर ले जा सकता है। Domain name की spelling के साथ protocol, hostname और page path देखें; HTTPS होना connection encryption बताता है, site की ईमानदारी की गारंटी नहीं।",
+  "intro": "Website खोलते समय domain, subdomain, path, HTTPS और DNS की भूमिका समझें। सही URL पहचानने और fake website से बचने का व्यावहारिक तरीका जानें। URL कई हिस्सों से बनता है। `https://shop.example.com/products?id=2` में protocol HTTPS है, host `shop.example.com`, path `/products` और query `id=2` है। Domain owner का नाम बताता है, जबकि path website के अंदर specific page बताता है। असली domain पहचानने के लिए host के अंतिम registered domain हिस्से पर ध्यान दें; `example.com.attacker.net` का domain `attacker.net` है, example.com नहीं। DNS इंटरनेट की address book की तरह काम करता है: browser domain name पूछता है और DNS system उसे server के IP address तक पहुँचाने में मदद करता है।",
   "keyPoints": [
-    "Hostname में असली registrable domain पहचानें।",
-    "Lookalike letters और extra hyphen पर ध्यान दें।",
-    "HTTPS को identity proof न समझें।",
-    "Sensitive login से पहले official domain खुद खोलें।"
+    "URL के हिस्से पहचानें — Protocol, hostname, path और query अलग करें। Domain के बाद आने वाले शब्द subdomain/path हो सकते हैं; असली registered domain verify करें।",
+    "Domain को अक्षर-दर-अक्षर पढ़ें — Misspelling, extra hyphen, unusual ending और `example.com.attacker.net` जैसे deceptive host देखें।",
+    "HTTPS को भरोसे का अकेला संकेत न मानें — Certificate connection सुरक्षा देता है; वह merchant या website के ईमानदार होने की guarantee नहीं है।",
+    "Official portal स्वयं खोलें — Bank, government और payment service के लिए saved bookmark/official app उपयोग करें; message के link से login न करें।",
+    "Domain owner हो तो renewal संभालें — Registrar account पर MFA, current recovery email, auto-renewal और DNS change controls जाँचें।"
   ],
   "steps": [
     {
-      "title": "Hostname में असली registrable domain पहचानें।",
-      "description": "Hostname में असली registrable domain पहचानें।"
+      "title": "URL के हिस्से पहचानें",
+      "description": "Protocol, hostname, path और query अलग करें। Domain के बाद आने वाले शब्द subdomain/path हो सकते हैं; असली registered domain verify करें। असली domain पहचानने के लिए host के अंतिम registered domain हिस्से पर ध्यान दें; `example.com.attacker.net` का domain `attacker.net` है, example.com नहीं।"
     },
     {
-      "title": "Lookalike letters और extra hyphen पर ध्यान दें।",
-      "description": "Lookalike letters और extra hyphen पर ध्यान दें।"
+      "title": "Domain को अक्षर-दर-अक्षर पढ़ें",
+      "description": "Misspelling, extra hyphen, unusual ending और `example.com.attacker.net` जैसे deceptive host देखें। सामान्य user को इन्हें बदलने की जरूरत नहीं, लेकिन समझना उपयोगी है कि domain registration, DNS hosting और website hosting अलग सेवाएँ हो सकती हैं।"
     },
     {
-      "title": "HTTPS को identity proof न समझें।",
-      "description": "HTTPS को identity proof न समझें।"
+      "title": "HTTPS को भरोसे का अकेला संकेत न मानें",
+      "description": "Certificate connection सुरक्षा देता है; वह merchant या website के ईमानदार होने की guarantee नहीं है। इसलिए spelling, domain age/official link, contact details और payment destination जाँचें।"
     },
     {
-      "title": "Sensitive login से पहले official domain खुद खोलें।",
-      "description": "Sensitive login से पहले official domain खुद खोलें।"
+      "title": "Official portal स्वयं खोलें",
+      "description": "Bank, government और payment service के लिए saved bookmark/official app उपयोग करें; message के link से login न करें। Registrar की login email विशेष रूप से सुरक्षित रखें, क्योंकि domain transfer और password reset उसी पर निर्भर हो सकते हैं।"
+    },
+    {
+      "title": "Domain owner हो तो renewal संभालें",
+      "description": "Registrar account पर MFA, current recovery email, auto-renewal और DNS change controls जाँचें। Certificate warning bypass न करें।"
+    },
+    {
+      "title": "Website outage में रिकॉर्ड सुरक्षित रखें",
+      "description": "Domain expiry, nameserver, DNS records, hosting और SSL status देखें; record export के बाद ही बदलाव करें। Registrar/host dashboard का status, DNS records और SSL certificate expiry जाँचें; change करने से पहले मौजूदा records का export/screenshot रखें।"
     }
   ],
   "sections": [
     {
-      "heading": "URL के हिस्से अलग करें",
+      "heading": "URL के हिस्से पहचानें",
       "paragraphs": [
-        "उदाहरण के लिए `help.example.com/account/reset` में `example.com` domain, `help` subdomain और `/account/reset` path है। Path बदलने से उसी site के दूसरे page खुलते हैं।",
-        "URL में `https://` protocol है और domain के बाद port, query तथा fragment भी आ सकते हैं। Email में link preview देखें, लेकिन शक हो तो link खोलने के बजाय address खुद टाइप करें।"
+        "URL कई हिस्सों से बनता है। `https://shop.example.com/products?id=2` में protocol HTTPS है, host `shop.example.com`, path `/products` और query `id=2` है।",
+        "Domain owner का नाम बताता है, जबकि path website के अंदर specific page बताता है। असली domain पहचानने के लिए host के अंतिम registered domain हिस्से पर ध्यान दें; `example.com.attacker.net` का domain `attacker.net` है, example.com नहीं।"
       ]
     },
     {
-      "heading": "Lookalike domain पहचानें",
+      "heading": "Domain को अक्षर-दर-अक्षर पढ़ें",
       "paragraphs": [
-        "Scammer असली नाम के आगे-पीछे शब्द जोड़ सकता है या मिलते-जुलते Unicode characters इस्तेमाल कर सकता है। केवल logo या page design देखकर असली site का फैसला न करें।",
-        "Search result advertisement में भी गलत landing page हो सकता है। Bank या government portal के लिए official source से domain लें और bookmark सुरक्षित करें।"
+        "DNS इंटरनेट की address book की तरह काम करता है: browser domain name पूछता है और DNS system उसे server के IP address तक पहुँचाने में मदद करता है।",
+        "DNS records में A/AAAA, CNAME और MX जैसे प्रकार होते हैं। सामान्य user को इन्हें बदलने की जरूरत नहीं, लेकिन समझना उपयोगी है कि domain registration, DNS hosting और website hosting अलग सेवाएँ हो सकती हैं।"
       ]
     },
     {
-      "heading": "DNS की भूमिका समझें",
+      "heading": "HTTPS को भरोसे का अकेला संकेत न मानें",
       "paragraphs": [
-        "DNS domain name को network address से जोड़ने में मदद करता है। यह web browsing का जरूरी हिस्सा है, लेकिन DNS lookup सही होने से website का content वैध सिद्ध नहीं होता।",
-        "DNS over HTTPS जैसे विकल्प query privacy पर असर डाल सकते हैं, पर phishing domain को अपने-आप रोक नहीं देते। Browser security warning और website identity फिर भी जरूरी हैं।"
+        "HTTPS और TLS browser और website के बीच connection encrypt करने तथा certificate के जरिए server identity verify करने में मदद करते हैं। Address bar में lock/connection indicator का अर्थ केवल यह नहीं कि website भरोसेमंद है।",
+        "Scam website भी HTTPS certificate ले सकती है। इसलिए spelling, domain age/official link, contact details और payment destination जाँचें।"
       ]
     },
     {
-      "heading": "Sensitive काम में सही रास्ता अपनाएँ",
+      "heading": "Official portal स्वयं खोलें",
       "paragraphs": [
-        "Password reset, payment या document upload के लिए email/QR link पर निर्भर न रहें। Official app खोलें या पहले से सेव trusted bookmark से जाएँ।",
-        "URL में spelling और domain change दिखे तो credentials न डालें। Suspicious site से आया certificate/HTTPS indicator देखकर निश्चिंत न हों; domain identity जाँचें।"
+        "Domain registration expire हो सकती है और ownership renew न होने पर कोई दूसरा व्यक्ति उसे register कर सकता है। Business owner auto-renewal, registrar account MFA, recovery email, DNS lock/registry lock जैसे उपलब्ध controls समझें।",
+        "Registrar की login email विशेष रूप से सुरक्षित रखें, क्योंकि domain transfer और password reset उसी पर निर्भर हो सकते हैं।"
+      ]
+    },
+    {
+      "heading": "Domain owner हो तो renewal संभालें",
+      "paragraphs": [
+        "Website link खोलने से पहले पूरा domain पढ़ें। URL shortener, QR code और message में आए links को सावधानी से खोलें। Bank या government portal तक पहुँचने के लिए search result advertisement पर निर्भर न रहें;",
+        "पहले से saved official address, official app या verified government directory से जाएँ। Certificate warning bypass न करें।"
+      ]
+    },
+    {
+      "heading": "Website outage में रिकॉर्ड सुरक्षित रखें",
+      "paragraphs": [
+        "अगर आपकी website नहीं खुल रही तो एक साथ DNS records बदलने से पहले जाँचें कि domain renew है, nameserver सही हैं और hosting service active है। DNS propagation में समय लग सकता है, लेकिन हर outage propagation नहीं होता।",
+        "Registrar/host dashboard का status, DNS records और SSL certificate expiry जाँचें; change करने से पहले मौजूदा records का export/screenshot रखें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या subdomain अलग website हो सकता है?",
-      "answer": "यह उसी registered domain के अंतर्गत हो सकता है, लेकिन अलग service या administrator द्वारा चलाया जा सकता है।"
+      "question": "क्या HTTPS website हमेशा सुरक्षित होती है?",
+      "answer": "HTTPS connection को encrypt करता है और certificate validate करता है, पर scam site भी HTTPS इस्तेमाल कर सकती है। Domain identity और business legitimacy अलग से जाँचें।"
     },
     {
-      "question": "HTTPS lock icon का मतलब site असली है?",
-      "answer": "नहीं। यह browser और website के बीच encrypted connection बताता है, legitimacy की गारंटी नहीं।"
+      "question": "Domain और Hosting में क्या फर्क है?",
+      "answer": "Domain website का human-readable address है; hosting वह server/service है जहाँ website files और application चलती हैं। DNS domain को hosting तक point करता है।"
     },
     {
-      "question": "Domain ownership कैसे जाँचें?",
-      "answer": "Registrar/registration information के लिए ICANN lookup tools का उपयोग करें; privacy protection के कारण कुछ owner details छिपी हो सकती हैं।"
+      "question": "DNS बदलने पर website तुरंत क्यों नहीं बदलती?",
+      "answer": "Resolvers पुराने records cache कर सकते हैं और TTL असर डालता है। लेकिन change सही है, registrar active है और hosting काम कर रही है—यह भी जाँचें।"
+    },
+    {
+      "question": "क्या URL shortener पर भरोसा कर सकते हैं?",
+      "answer": "Short URL destination छिपाता है। Sensitive login/payment के लिए उसे खोलने से पहले trusted preview/checker या official website से destination verify करें।"
+    },
+    {
+      "question": "Certificate warning को bypass करना चाहिए?",
+      "answer": "नहीं। यह गलत domain, expired certificate या network interception का संकेत हो सकता है। आगे बढ़ने से पहले official support/network से कारण पता करें।"
     }
   ],
-  "conclusion": "URL पढ़ना digital safety की बुनियादी skill है। Domain spelling और hostname पहचानें, फिर संवेदनशील काम के लिए official app या verified bookmark से site खोलें।",
+  "conclusion": "अगर आपकी website नहीं खुल रही तो एक साथ DNS records बदलने से पहले जाँचें कि domain renew है, nameserver सही हैं और hosting service active है। DNS propagation में समय लग सकता है, लेकिन हर outage propagation नहीं होता। Registrar/host dashboard का status, DNS records और SSL certificate expiry जाँचें; change करने से पहले मौजूदा records का export/screenshot रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "The Domain Name System",
-      "publisher": "ICANN",
-      "url": "https://www.icann.org/resources/pages/dns-2022-09-13-en"
+      "publisher": "Cloudflare Learning Center",
+      "title": "DNS क्या है और domain कैसे resolve होता है",
+      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/"
     },
     {
-      "title": "DNS overview",
       "publisher": "Cloudflare Learning Center",
-      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/"
+      "title": "HTTPS और TLS का अर्थ",
+      "url": "https://www.cloudflare.com/learning/ssl/what-is-https/"
+    },
+    {
+      "publisher": "Federal Trade Commission",
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
     }
   ],
   "visual": "internet",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

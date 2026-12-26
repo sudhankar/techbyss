@@ -1,104 +1,145 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Digital footprint को समझें और कम करें",
+  "title": "Digital Footprint क्या है और उसे कम करने के व्यावहारिक तरीके",
   "slug": "technology-digital-footprint",
-  "description": "Internet पर छोड़ी गई जानकारी केवल आपकी public posts नहीं होती।",
+  "description": "Online search, social posts, app permissions और पुराने accounts से digital footprint बनता है। अपनी सार्वजनिक जानकारी खोजने और exposure कम करने का तरीका सीखें।",
   "category": "technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "digital footprint",
     "online privacy",
-    "account cleanup",
-    "data deletion"
+    "location privacy",
+    "social media"
   ],
-  "intro": "Internet पर छोड़ी गई जानकारी केवल आपकी public posts नहीं होती। पुराने accounts, comments, profile photos, app permissions और data broker records मिलकर digital footprint बनाते हैं। इसे पूरी तरह मिटाना हमेशा संभव नहीं, लेकिन पुराने accounts बंद करने, public visibility घटाने और permissions review करने से अनावश्यक exposure कम किया जा सकता है।",
+  "intro": "Online search, social posts, app permissions और पुराने accounts से digital footprint बनता है। अपनी सार्वजनिक जानकारी खोजने और exposure कम करने का तरीका सीखें। Digital footprint में वह जानकारी शामिल हो सकती है जो आप खुद publish करते हैं—posts, comments, photos, public profiles—और कुछ data जो services आपके उपयोग से जोड़ती हैं, जैसे searches, location, cookies और account activity। हर data collection गलत नहीं, पर यह समझना जरूरी है कि कौन-सी जानकारी public है, कौन service account में रखती है और कौन third party के साथ साझा हो सकती है। पहला audit अपने नाम, username, पुराने email address और public business name से करें।",
   "keyPoints": [
-    "पुराने email और social accounts की सूची बनाएँ।",
-    "Public profile और search visibility settings देखें।",
-    "App permissions तथा connected sign-in revoke करें।",
-    "Data deletion/export request का record रखें।"
+    "अपना public footprint खोजें — अपने नाम, username और पुराने email से search करें; परिणाम का URL और source site note करें।",
+    "Social posts और tags audit करें — Profile visibility, old posts, tagged photos और contact discoverability settings जाँचें।",
+    "Connected apps हटाएँ — Unused third-party apps/websites की access revoke करें; जरूरी integration का effect समझें।",
+    "Location permission सीमित करें — App-wise precise/background location देखें और “while using” विकल्प जहाँ उपयुक्त हो चुनें।",
+    "पुराने accounts की सुरक्षित सफाई करें — Data export और subscription जाँचकर unused accounts delete/deactivate करें; recovery dependencies पहले बदलें।"
   ],
   "steps": [
     {
-      "title": "पुराने email और social accounts की सूची बनाएँ।",
-      "description": "पुराने email और social accounts की सूची बनाएँ।"
+      "title": "अपना public footprint खोजें",
+      "description": "अपने नाम, username और पुराने email से search करें; परिणाम का URL और source site note करें। हर data collection गलत नहीं, पर यह समझना जरूरी है कि कौन-सी जानकारी public है, कौन service account में रखती है और कौन third party के साथ साझा हो सकती है।"
     },
     {
-      "title": "Public profile और search visibility settings देखें।",
-      "description": "Public profile और search visibility settings देखें।"
+      "title": "Social posts और tags audit करें",
+      "description": "Profile visibility, old posts, tagged photos और contact discoverability settings जाँचें। यदि कोई गलत/private data मिला तो website owner या platform के removal/reporting process की पहचान करें।"
     },
     {
-      "title": "App permissions तथा connected sign-in revoke करें।",
-      "description": "App permissions तथा connected sign-in revoke करें।"
+      "title": "Connected apps हटाएँ",
+      "description": "Unused third-party apps/websites की access revoke करें; जरूरी integration का effect समझें। Public post को delete करने के बाद भी screenshots/copies रह सकते हैं।"
     },
     {
-      "title": "Data deletion/export request का record रखें।",
-      "description": "Data deletion/export request का record रखें।"
+      "title": "Location permission सीमित करें",
+      "description": "App-wise precise/background location देखें और “while using” विकल्प जहाँ उपयुक्त हो चुनें। Location permission बंद करने से emergency, delivery या navigation feature प्रभावित हो सकता है।"
+    },
+    {
+      "title": "पुराने accounts की सुरक्षित सफाई करें",
+      "description": "Data export और subscription जाँचकर unused accounts delete/deactivate करें; recovery dependencies पहले बदलें। Browser tracking controls मदद करते हैं, लेकिन fingerprinting/cookies का पूरा अंत नहीं करते।"
+    },
+    {
+      "title": "नियमित review trigger तय करें",
+      "description": "Data breach, phone change या profile change पर privacy और account security पुनः जाँचें। किसी data removal service को भुगतान करने से पहले उसकी authority, fee और actual removal limits समझें; हर online record मिटाना संभव नहीं।"
     }
   ],
   "sections": [
     {
-      "heading": "अपनी online मौजूदगी खोजें",
+      "heading": "अपना public footprint खोजें",
       "paragraphs": [
-        "अपने नाम, पुराना username और public email से search करें। पुराने forum accounts, resumes, public profile और shared documents मिल सकते हैं।",
-        "Search result हटाना और original website से data हटाना अलग प्रक्रिया है। पहले source page की privacy/deletion policy देखें और सही owner से request करें।"
+        "Digital footprint में वह जानकारी शामिल हो सकती है जो आप खुद publish करते हैं—posts, comments, photos, public profiles—और कुछ data जो services आपके उपयोग से जोड़ती हैं, जैसे searches, location, cookies और account activity।",
+        "हर data collection गलत नहीं, पर यह समझना जरूरी है कि कौन-सी जानकारी public है, कौन service account में रखती है और कौन third party के साथ साझा हो सकती है।"
       ]
     },
     {
-      "heading": "Account inventory बनाएं",
+      "heading": "Social posts और tags audit करें",
       "paragraphs": [
-        "Password manager में saved logins और email inbox के sign-up confirmations से पुराने accounts पहचानें। उन सेवाओं को अलग mark करें जिन्हें अब उपयोग नहीं करते।",
-        "Account delete करने से पहले purchase history, documents या subscriptions की जरूरत देखें। किसी दूसरे service में “Sign in with…” dependency हो तो alternate login जोड़ें।"
+        "पहला audit अपने नाम, username, पुराने email address और public business name से करें। Search results और social profile privacy settings देखें। Search result में दिखाई देने वाली जानकारी website के मूल page पर हो सकती है;",
+        "केवल search engine से hide होना source deletion नहीं। यदि कोई गलत/private data मिला तो website owner या platform के removal/reporting process की पहचान करें।"
       ]
     },
     {
-      "heading": "Visibility और permissions घटाएँ",
+      "heading": "Connected apps हटाएँ",
       "paragraphs": [
-        "Social profiles में phone, birthday, location और contact discoverability की settings देखें। Public post archive को review करें और अनावश्यक profile details हटाएँ।",
-        "Connected apps में पुराने integrations revoke करें। Phone permissions और browser extensions भी data collection में हिस्सा ले सकते हैं; उन्हें अलग से जाँचें।"
+        "Social accounts में profile visibility, old posts, tagged photos, friend lists, public groups और contact discoverability जाँचें। पुराने posts को एक-एक करके देखना मुश्किल हो तो platform का Activity Log/Privacy Checkup उपयोग करें।",
+        "Third-party apps और connected websites की permissions revoke करें जिनका उपयोग नहीं करते। Public post को delete करने के बाद भी screenshots/copies रह सकते हैं।"
       ]
     },
     {
-      "heading": "Deletion और आगे की आदतें अपनाएँ",
+      "heading": "Location permission सीमित करें",
       "paragraphs": [
-        "Service की official deletion request करें और confirmation रखें। कुछ services legal या security कारण से सीमित records रख सकती हैं, इसलिए policy पढ़ें।",
-        "भविष्य में हर app पर वही public profile और personal details न दें। Sign-up के समय minimum required data दें और account activity की वार्षिक समीक्षा करें।"
+        "Location privacy में app permission, precise location, background access, photo metadata और location sharing शामिल हैं। Android/iPhone location settings में app-wise access देखें।",
+        "Maps/navigation को use के समय location दे सकते हैं; weather widget को हमेशा precise location जरूरी न हो। Location permission बंद करने से emergency, delivery या navigation feature प्रभावित हो सकता है।"
+      ]
+    },
+    {
+      "heading": "पुराने accounts की सुरक्षित सफाई करें",
+      "paragraphs": [
+        "Account security digital footprint का हिस्सा है। पुराने accounts पर unique password/MFA रखें; unused services delete करने से पहले data export और billing देख लें।",
+        "Email aliases और recovery address का उपयोग करके future signups को अलग रखना आसान हो सकता है। Browser tracking controls मदद करते हैं, लेकिन fingerprinting/cookies का पूरा अंत नहीं करते।"
+      ]
+    },
+    {
+      "heading": "नियमित review trigger तय करें",
+      "paragraphs": [
+        "हर महीने privacy audit जरूरी नहीं, लेकिन बड़े बदलाव—नया phone, job change, public profile, data breach या account deletion—के बाद review करें।",
+        "बच्चों/परिवार की photos और personal details public करने से पहले consent और future impact सोचें। किसी data removal service को भुगतान करने से पहले उसकी authority, fee और actual removal limits समझें; हर online record मिटाना संभव नहीं।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या digital footprint पूरी तरह मिटाया जा सकता है?",
-      "answer": "हमेशा नहीं। Copies, archives और legal retention रह सकते हैं; exposure घटाना अधिक व्यावहारिक लक्ष्य है।"
+      "question": "क्या Digital Footprint पूरी तरह मिटाया जा सकता है?",
+      "answer": "नहीं। Copies, backups, legal retention और दूसरे लोगों के screenshots रह सकते हैं। लक्ष्य exposure कम करना और गलत data का official removal request करना है।"
     },
     {
-      "question": "Search result हटवाने से website data हटेगा?",
-      "answer": "नहीं। Search indexing और source website दो अलग स्तर हैं।"
+      "question": "Search result हटाने से original page हट जाता है?",
+      "answer": "नहीं। Search engine de-indexing और website source removal अलग प्रक्रियाएँ हैं। Original site owner/platform से भी संपर्क करना पड़ सकता है।"
     },
     {
-      "question": "पहले कौन-से पुराने accounts बंद करें?",
-      "answer": "वे जिन्हें आप नहीं उपयोग करते और जिनमें sensitive data है; पहले data export और linked logins जाँचें।"
+      "question": "क्या Location पूरी तरह बंद कर देनी चाहिए?",
+      "answer": "नहीं जरूरी। Navigation/emergency जैसी services को location चाहिए हो सकती है। App-wise, purpose-based permission बेहतर है।"
+    },
+    {
+      "question": "क्या Browser private mode footprint मिटाता है?",
+      "answer": "नहीं। Private mode local history/cookies को सीमित कर सकता है, लेकिन websites, network providers या account sign-in activity से पूरी anonymity नहीं मिलती।"
+    },
+    {
+      "question": "Unused account delete करने से पहले क्या करें?",
+      "answer": "Data export, billing, linked logins, recovery email, shared files और ownership transfer की जाँच करें।"
     }
   ],
-  "conclusion": "Digital footprint की सफाई में पुराने accounts, public details और app access को क्रम से देखें। हर record मिटना संभव नहीं, लेकिन नई जानकारी साझा करने और पुराने data का exposure नियंत्रित किया जा सकता है।",
+  "conclusion": "हर महीने privacy audit जरूरी नहीं, लेकिन बड़े बदलाव—नया phone, job change, public profile, data breach या account deletion—के बाद review करें। बच्चों/परिवार की photos और personal details public करने से पहले consent और future impact सोचें। किसी data removal service को भुगतान करने से पहले उसकी authority, fee और actual removal limits समझें; हर online record मिटाना संभव नहीं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Manage your Google data and privacy",
-      "publisher": "Google Account",
-      "url": "https://myaccount.google.com/data-and-privacy"
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     },
     {
-      "title": "How to download your Google data",
+      "publisher": "Apple Support",
+      "title": "iPhone पर Location Services नियंत्रित करना",
+      "url": "https://support.apple.com/en-in/102647"
+    },
+    {
+      "publisher": "OpenAI Help Center",
+      "title": "Consumer services में डेटा का उपयोग",
+      "url": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
+    },
+    {
       "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/3024190?hl=en"
+      "title": "Google Account का डेटा डाउनलोड करना",
+      "url": "https://support.google.com/accounts/answer/3024190"
     }
   ],
-  "visual": "network",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "privacy",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

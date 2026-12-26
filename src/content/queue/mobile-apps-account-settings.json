@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "ऐप के account और profile settings की नियमित जाँच",
+  "title": "मोबाइल ऐप के account और profile settings की पूरी जाँच कैसे करें",
   "slug": "mobile-apps-account-settings",
-  "description": "कई ऐप में profile की छोटी setting यह तय करती है कि आपका phone number, email, activity या posts कौन देख सकता है।",
+  "description": "एक ऐप में नाम, phone number, recovery email, visibility और connected accounts बदल सकते हैं। गलत profile setting से account recovery और privacy दोनों प्रभावित होते हैं।",
   "category": "mobile-apps",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
-    "app settings",
-    "account privacy",
-    "recovery options",
-    "mobile apps"
+    "account settings",
+    "profile privacy",
+    "recovery email",
+    "connected accounts"
   ],
-  "intro": "कई ऐप में profile की छोटी setting यह तय करती है कि आपका phone number, email, activity या posts कौन देख सकता है। Account settings को केवल शुरुआत में भरकर छोड़ देना ठीक नहीं; नए feature, phone change या public profile बनाने के बाद इन विकल्पों की समीक्षा जरूरी है। Recovery details और active sessions भी इसी जाँच का हिस्सा हैं।",
+  "intro": "एक ऐप में नाम, phone number, recovery email, visibility और connected accounts बदल सकते हैं। गलत profile setting से account recovery और privacy दोनों प्रभावित होते हैं। कई ऐप में profile केवल नाम और तस्वीर नहीं होती; वही account पहचान, recovery और दूसरे लोगों को दिखने वाली जानकारी नियंत्रित करता है। Phone number या email पुराना हो तो password भूलने पर recovery code उसी पते पर जा सकता है जिस तक अब आपकी पहुँच नहीं। इसलिए profile edit करने से पहले current recovery channel को काम करता हुआ जाँचें। Account settings में आम तौर पर Personal information, Login and security, Privacy, Connected accounts और Notifications जैसे हिस्से मिलते हैं।",
   "keyPoints": [
-    "Profile visibility और public contact details की समीक्षा करें।",
-    "Recovery email/phone सही और आपके नियंत्रण में रखें।",
-    "पुराने devices और third-party app connections हटाएँ।",
-    "Account deletion और data download का रास्ता पहले जानें।"
+    "Profile का public preview देखें — ऐप में View profile as या public profile option हो तो उससे जाँचें कि अनजान व्यक्ति क्या देख सकता है।",
+    "Recovery details पहले सत्यापित करें — Settings में email और phone number की spelling तथा access जाँचें; नया address जोड़ने पर verification पूरा करें।",
+    "Visibility अलग-अलग नियंत्रित करें — Photo, bio, birthday, last seen और contact discovery की audience अलग हो सकती है; हर field का audience चुनें।",
+    "Connected login methods जाँचें — Google/Apple/Facebook sign-in या third-party services की सूची देखें; अज्ञात access revoke करने से पहले alternate login जोड़ें।",
+    "Active sessions review करें — Login devices, sessions और trusted devices की सूची में अपना device पहचानें; अनजान session sign out करें और password बदलें।"
   ],
   "steps": [
     {
-      "title": "Profile visibility और public contact details की समीक्षा करें।",
-      "description": "Profile visibility और public contact details की समीक्षा करें।"
+      "title": "Profile का public preview देखें",
+      "description": "ऐप में View profile as या public profile option हो तो उससे जाँचें कि अनजान व्यक्ति क्या देख सकता है। इसलिए profile edit करने से पहले current recovery channel को काम करता हुआ जाँचें।"
     },
     {
-      "title": "Recovery email/phone सही और आपके नियंत्रण में रखें।",
-      "description": "Recovery email/phone सही और आपके नियंत्रण में रखें।"
+      "title": "Recovery details पहले सत्यापित करें",
+      "description": "Settings में email और phone number की spelling तथा access जाँचें; नया address जोड़ने पर verification पूरा करें। बच्चों या shared family devices पर audience setting विशेष रूप से सावधानी से चुनें।"
     },
     {
-      "title": "पुराने devices और third-party app connections हटाएँ।",
-      "description": "पुराने devices और third-party app connections हटाएँ।"
+      "title": "Visibility अलग-अलग नियंत्रित करें",
+      "description": "Photo, bio, birthday, last seen और contact discovery की audience अलग हो सकती है; हर field का audience चुनें। Password update के बाद अन्य active sessions और trusted devices की सूची देखना भी जरूरी है।"
     },
     {
-      "title": "Account deletion और data download का रास्ता पहले जानें।",
-      "description": "Account deletion और data download का रास्ता पहले जानें।"
+      "title": "Connected login methods जाँचें",
+      "description": "Google/Apple/Facebook sign-in या third-party services की सूची देखें; अज्ञात access revoke करने से पहले alternate login जोड़ें। Third-party access की सूची में अनजान service मिले तो revoke करें और संबंधित app का password बदलें।"
+    },
+    {
+      "title": "Active sessions review करें",
+      "description": "Login devices, sessions और trusted devices की सूची में अपना device पहचानें; अनजान session sign out करें और password बदलें। Public profile preview उपलब्ध हो तो उसी view से देखें कि अनजान व्यक्ति को क्या दिख रहा है।"
+    },
+    {
+      "title": "बदलाव के बाद recovery test करें",
+      "description": "सुरक्षित तरीके से sign-out/login या recovery option की जाँच करें; कोई भी verification code दूसरे व्यक्ति को न दें। हर 3–6 महीने और phone number/email बदलने पर profile review करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Public profile का दायरा समझें",
+      "heading": "Profile का public preview देखें",
       "paragraphs": [
-        "Profile photo, display name, bio और contact details search या दूसरे users को दिख सकते हैं। App के preview या “view as” विकल्प से देखें कि अनजान व्यक्ति को क्या दिखाई देता है।",
-        "हर platform पर private account का अर्थ एक जैसा नहीं। कुछ जानकारी profile private होने पर भी group members, shared contacts या public comments में दिख सकती है।"
+        "कई ऐप में profile केवल नाम और तस्वीर नहीं होती; वही account पहचान, recovery और दूसरे लोगों को दिखने वाली जानकारी नियंत्रित करता है।",
+        "Phone number या email पुराना हो तो password भूलने पर recovery code उसी पते पर जा सकता है जिस तक अब आपकी पहुँच नहीं। इसलिए profile edit करने से पहले current recovery channel को काम करता हुआ जाँचें।"
       ]
     },
     {
-      "heading": "Recovery को वर्तमान रखें",
+      "heading": "Recovery details पहले सत्यापित करें",
       "paragraphs": [
-        "पुराना phone number बंद होने पर password reset में दिक्कत आती है। Recovery email किसी ऐसे inbox से जुड़ा होना चाहिए जिसे आप नियमित रूप से खोलते और सुरक्षित रखते हैं।",
-        "यदि ऐप authenticator या backup codes देता है तो सुरक्षित copy रखें। Recovery code को उसी phone के screenshots में अकेला न छोड़ें जिसे खोने का जोखिम है।"
+        "Account settings में आम तौर पर Personal information, Login and security, Privacy, Connected accounts और Notifications जैसे हिस्से मिलते हैं। अलग ऐप में नाम बदल सकता है।",
+        "Profile photo या public bio संपादित करने से पहले देखें कि वह public, followers, contacts या केवल आपके लिए दिखाई देती है। बच्चों या shared family devices पर audience setting विशेष रूप से सावधानी से चुनें।"
       ]
     },
     {
-      "heading": "Connected access की सूची देखें",
+      "heading": "Visibility अलग-अलग नियंत्रित करें",
       "paragraphs": [
-        "“Sign in with…” या connected apps की सूची में पुराने services दिख सकते हैं। जिन integrations का अब उपयोग नहीं है, उन्हें revoke करें।",
-        "किसी family/shared device पर login किया था तो session sign out करना पर्याप्त नहीं हो सकता; device list में उसे remove भी करना पड़ सकता है।"
+        "Phone/email बदलना हो तो पहले नए पते पर access सुनिश्चित करें। ऐप verification code भेजे तो केवल उसी official app/site में दर्ज करें; किसी फोन कॉल या chat पर code न बताएं।",
+        "यदि पुराना नंबर हटाने से पहले नया verify नहीं किया तो recovery chain टूट सकती है। Password update के बाद अन्य active sessions और trusted devices की सूची देखना भी जरूरी है।"
       ]
     },
     {
-      "heading": "Change के बाद test करें",
+      "heading": "Connected login methods जाँचें",
       "paragraphs": [
-        "Privacy setting बदलने के बाद दूसरे account या logged-out browser से public view देखना उपयोगी है। केवल toggle की स्थिति देखकर यह न मानें कि सभी पुरानी posts भी छिप गईं।",
-        "Profile में contact discovery, phone/email से खोजे जाने और tag/mention controls अलग-अलग देखें। Private profile का toggle हर पुराने public comment, group post या पहले share किए गए link को अपने-आप वापस नहीं लेता।"
+        "Connected accounts या “Continue with Google/Apple/Facebook” जैसी सुविधा का अर्थ है कि sign-in अलग provider के भरोसे चल सकता है।",
+        "Account unlink करने पर login प्रभावित हो सकता है, इसलिए पहले alternate password या recovery method जोड़ें। Third-party access की सूची में अनजान service मिले तो revoke करें और संबंधित app का password बदलें।"
+      ]
+    },
+    {
+      "heading": "Active sessions review करें",
+      "paragraphs": [
+        "Profile में public details कम रखें। जन्मतिथि, घर का पता, work schedule, school, travel plans और phone number अनावश्यक रूप से public न करें।",
+        "यदि ऐप business profile देता है तो business contact और personal contact अलग रखें। Public profile preview उपलब्ध हो तो उसी view से देखें कि अनजान व्यक्ति को क्या दिख रहा है।"
+      ]
+    },
+    {
+      "heading": "बदलाव के बाद recovery test करें",
+      "paragraphs": [
+        "बदलाव के बाद app से sign out करके recovery method और login flow जाँचें, लेकिन ऐसा तभी करें जब password तथा recovery device आपके पास हो।",
+        "Settings का screenshot लेते समय password, code या personal data छिपाएँ। हर 3–6 महीने और phone number/email बदलने पर profile review करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या private profile होने से सब कुछ छिप जाता है?",
-      "answer": "नहीं। Profile fields, group activity और पुराने public posts अलग नियमों से दिख सकते हैं।"
+      "question": "Profile email बदलना सुरक्षित कब है?",
+      "answer": "जब नया inbox आपके नियंत्रण में हो और verification पूरा हो जाए। पुराना recovery address हटाने से पहले नया address सफलतापूर्वक जाँचें।"
     },
     {
-      "question": "Recovery number कब बदलना चाहिए?",
-      "answer": "जब नंबर बंद होने वाला हो या अब आपके नियंत्रण में न हो; पहले नया method verify करें।"
+      "question": "Connected account हटाने से क्या होगा?",
+      "answer": "अगर वही एकमात्र login method है तो आप account में प्रवेश खो सकते हैं। पहले password या दूसरा recovery method जोड़ें।"
     },
     {
-      "question": "पुराने connected apps हटाने से क्या होगा?",
-      "answer": "उन apps का account access बंद हो सकता है। जरूरी service हो तो पहले देखें कि login या data export पर असर तो नहीं पड़ेगा।"
+      "question": "कौन-सी profile जानकारी public नहीं रखनी चाहिए?",
+      "answer": "Home address, रोज का schedule, personal phone, school/location और ऐसी जानकारी न दिखाएँ जो पहचान या account recovery में इस्तेमाल हो सकती है।"
+    },
+    {
+      "question": "क्या हर ऐप में privacy setting एक जगह मिलती है?",
+      "answer": "नहीं। Profile, Account, Security और Privacy अलग sections में हो सकते हैं; ऐप के current help page से नाम मिलाएँ।"
+    },
+    {
+      "question": "अनजान session मिले तो क्या करें?",
+      "answer": "उसे sign out करें, password बदलें, MFA लगाएँ और recovery details तथा connected app access की भी समीक्षा करें।"
     }
   ],
-  "conclusion": "Account settings में profile visibility, recovery और connected devices—तीनों देखें। बदलाव के बाद public view और recovery access जाँचें, ताकि privacy बढ़ाते हुए खुद अपने account से बाहर न हो जाएँ।",
+  "conclusion": "बदलाव के बाद app से sign out करके recovery method और login flow जाँचें, लेकिन ऐसा तभी करें जब password तथा recovery device आपके पास हो। Settings का screenshot लेते समय password, code या personal data छिपाएँ। हर 3–6 महीने और phone number/email बदलने पर profile review करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Change app permissions on your Android phone",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/9431959?hl=en"
+      "publisher": "Google Android Help",
+      "title": "ऐप की permissions बदलना",
+      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
     },
     {
-      "title": "Make your account more secure",
       "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
+    },
+    {
+      "publisher": "Instagram Help Center",
+      "title": "हैक हुए Instagram account को सुरक्षित और recover करना",
+      "url": "https://srt.facebook.com/help/instagram/149494825257596/"
     }
   ],
-  "visual": "apps",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "mobile",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

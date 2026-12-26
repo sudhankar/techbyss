@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Cloud account बंद करने से पहले डेटा कैसे निकालें",
+  "title": "Cloud Account बंद करने से पहले अपना डेटा सुरक्षित तरीके से Export करें",
   "slug": "internet-digital-services-cloud-account-export",
-  "description": "Cloud account बंद करने या provider बदलने से पहले files डाउनलोड करना ही पूरी तैयारी नहीं है।",
+  "description": "Cloud account बंद करने पर photos, email, files और contacts खो सकते हैं। Google या दूसरे cloud account का data export करके उसकी copy verify करना सीखें।",
   "category": "internet-digital-services",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "cloud export",
+    "Google Takeout",
     "data portability",
-    "account migration",
     "backup"
   ],
-  "intro": "Cloud account बंद करने या provider बदलने से पहले files डाउनलोड करना ही पूरी तैयारी नहीं है। Export archive में selected products, shared files, version history और account ownership की सीमाएँ हो सकती हैं। Download के बाद archive खोलें, important folders verify करें और यह समझें कि export बनाना account से data delete नहीं करता।",
+  "intro": "Cloud account बंद करने पर photos, email, files और contacts खो सकते हैं। Google या दूसरे cloud account का data export करके उसकी copy verify करना सीखें। Cloud account में अलग-अलग services का data जुड़ा हो सकता है: Drive files, Photos, contacts, mail, calendar, app settings और sign-in identity। Account deletion से सिर्फ एक folder नहीं, कई सेवाएँ प्रभावित हो सकती हैं। इसलिए पहले inventory बनाएं और तय करें कि क्या रखना है, किस format में export चाहिए और क्या किसी दूसरे account को transfer करना है। Google Account के data export tool में data select करने के बाद file type, archive size और delivery method चुनना होता है।",
   "keyPoints": [
-    "Export में शामिल products और date range देखें।",
-    "Archive खोलकर files और folder structure verify करें।",
-    "Shared files की ownership और access अलग से जाँचें।",
-    "नए storage पर sample restore करके confirm करें।"
+    "Cloud data की सूची बनाएं — Drive, Photos, Mail, Contacts, Calendar और connected apps में क्या जरूरी है लिखें। Shared या family-owned files भी अलग पहचानें।",
+    "Official Export tool खोलें — अपने cloud provider के account privacy/data section से export शुरू करें। केवल जरूरी services चुनें और archive format/size समझें।",
+    "Archive Download और Extract करें — पूरी download होने दें। ZIP/TGZ को extract करके folders, JSON, MBOX और media files की मौजूदगी जाँचें।",
+    "Sample restore/import test करें — कुछ photos/documents खोलें, contacts import test करें और email archive पढ़ने की प्रक्रिया verify करें।",
+    "दूसरे account में transfer जाँचें — Ownership, share permissions, file count, timestamps और storage quota देखें। पुराने account का access अभी न हटाएँ।"
   ],
   "steps": [
     {
-      "title": "Export में शामिल products और date range देखें।",
-      "description": "Export में शामिल products और date range देखें।"
+      "title": "Cloud data की सूची बनाएं",
+      "description": "Drive, Photos, Mail, Contacts, Calendar और connected apps में क्या जरूरी है लिखें। Shared या family-owned files भी अलग पहचानें। इसलिए पहले inventory बनाएं और तय करें कि क्या रखना है, किस format में export चाहिए और क्या किसी दूसरे account को transfer करना है।"
     },
     {
-      "title": "Archive खोलकर files और folder structure verify करें।",
-      "description": "Archive खोलकर files और folder structure verify करें।"
+      "title": "Official Export tool खोलें",
+      "description": "अपने cloud provider के account privacy/data section से export शुरू करें। केवल जरूरी services चुनें और archive format/size समझें। Format और metadata की सीमा समझें।"
     },
     {
-      "title": "Shared files की ownership और access अलग से जाँचें।",
-      "description": "Shared files की ownership और access अलग से जाँचें।"
+      "title": "Archive Download और Extract करें",
+      "description": "पूरी download होने दें। ZIP/TGZ को extract करके folders, JSON, MBOX और media files की मौजूदगी जाँचें। Email export MBOX में हो तो compatible mail client से खोलने का तरीका पहले जाँचें।"
     },
     {
-      "title": "नए storage पर sample restore करके confirm करें।",
-      "description": "नए storage पर sample restore करके confirm करें।"
+      "title": "Sample restore/import test करें",
+      "description": "कुछ photos/documents खोलें, contacts import test करें और email archive पढ़ने की प्रक्रिया verify करें। Export file में बहुत निजी डेटा होता है, इसलिए public link या shared computer पर न छोड़ें।"
+    },
+    {
+      "title": "दूसरे account में transfer जाँचें",
+      "description": "Ownership, share permissions, file count, timestamps और storage quota देखें। पुराने account का access अभी न हटाएँ। पुरानी service बंद करने से पहले नए account में data खुलने और दूसरों को access मिलने की पुष्टि करें।"
+    },
+    {
+      "title": "Deletion तभी करें जब सब सुरक्षित हो",
+      "description": "दो अलग सुरक्षित copies रखें, billing cancel करें, recovery route/linked services बदलें और export confirmation सुरक्षित करें। Account deletion से पहले export archive को कम-से-कम दो सुरक्षित जगह रखें; फिर ही deletion request और उसकी confirmation संभालें।"
     }
   ],
   "sections": [
     {
-      "heading": "Export scope तय करें",
+      "heading": "Cloud data की सूची बनाएं",
       "paragraphs": [
-        "Photos, documents, email, contacts, calendar और activity records अलग services में हो सकते हैं। जिन data categories की जरूरत है उन्हें export screen पर explicitly select करें।",
-        "Shared drive या दूसरे व्यक्ति की files आपके account export में पूरी तरह शामिल हों, यह जरूरी नहीं। Ownership और access permission की सूची पहले तैयार करें।"
+        "Cloud account में अलग-अलग services का data जुड़ा हो सकता है: Drive files, Photos, contacts, mail, calendar, app settings और sign-in identity।",
+        "Account deletion से सिर्फ एक folder नहीं, कई सेवाएँ प्रभावित हो सकती हैं। इसलिए पहले inventory बनाएं और तय करें कि क्या रखना है, किस format में export चाहिए और क्या किसी दूसरे account को transfer करना है।"
       ]
     },
     {
-      "heading": "Archive और format समझें",
+      "heading": "Official Export tool खोलें",
       "paragraphs": [
-        "Export एक या कई archive files में आ सकता है। File format service के अनुसार ZIP, JSON, MBOX या original document formats हो सकता है।",
-        "Archive के साथ index/readme file हो तो उसे देखें। बहुत बड़ी export में कई parts बन सकते हैं; सभी parts download हुए हैं या नहीं जाँचें।"
+        "Google Account के data export tool में data select करने के बाद file type, archive size और delivery method चुनना होता है। सभी services चुनने पर export बड़ा और कई हिस्सों में हो सकता है।",
+        "सिर्फ जरूरी products चुनें; लेकिन “Photos” चुनने का मतलब यह नहीं कि सभी shared albums या comments ठीक उसी तरह दूसरे platform पर import हो जाएंगे। Format और metadata की सीमा समझें।"
       ]
     },
     {
-      "heading": "Data integrity की पुष्टि करें",
+      "heading": "Archive Download और Extract करें",
       "paragraphs": [
-        "Download के बाद files खोलें, photo count और महत्वपूर्ण folders मिलाएँ। Corrupt archive या incomplete part को समय रहते फिर से export करें।",
-        "यदि provider original format के बदले generic format देता है तो sample import करके देखें कि formatting और metadata कितना सुरक्षित रहता है।"
+        "Export तैयार होने पर ZIP/TGZ file download करें। Windows में Extract All और Mac में Archive Utility से खोलें। अंदर JSON, HTML, MBOX या original media files हो सकती हैं।",
+        "JSON files सामान्य text editor में पढ़ी जा सकती हैं, लेकिन उन्हें सीधे user-friendly document नहीं समझना चाहिए। Email export MBOX में हो तो compatible mail client से खोलने का तरीका पहले जाँचें।"
       ]
     },
     {
-      "heading": "Transition के बाद access बंद करें",
+      "heading": "Sample restore/import test करें",
       "paragraphs": [
-        "नए storage में data पहुंचने और account dependencies हल होने पर ही पुराना account बंद करें। Shared link recipients और external app connections भी review करें।",
-        "Export की copy encrypted drive में सुरक्षित रखें। Public computer या temporary folder में archive छोड़ने से privacy risk हो सकता है।"
+        "सिर्फ download पूरा होना पर्याप्त नहीं। Sample photos खोलें, documents का size देखें, contacts import करके count मिलाएँ और email archive में तारीख/attachments की जाँच करें। Folder structure और file names की तुलना मूल service से करें।",
+        "Archive के checksum उपलब्ध हों तो verify करें; encrypted destination पर दूसरी copy रखें। Export file में बहुत निजी डेटा होता है, इसलिए public link या shared computer पर न छोड़ें।"
+      ]
+    },
+    {
+      "heading": "दूसरे account में transfer जाँचें",
+      "paragraphs": [
+        "अगर data दूसरे cloud account में ले जा रहे हैं तो account-to-account transfer, shared folder ownership, permission और storage limit जाँचें।",
+        "Download-and-upload से timestamps, comments, albums, sharing links या file ownership बदल सकते हैं। पुरानी service बंद करने से पहले नए account में data खुलने और दूसरों को access मिलने की पुष्टि करें।"
+      ]
+    },
+    {
+      "heading": "Deletion तभी करें जब सब सुरक्षित हो",
+      "paragraphs": [
+        "अंत में recovery email/phone, paid storage, family plan और connected apps देखें। Export fail हो तो छोटे data set में दोबारा प्रयास करें, stable network उपयोग करें और provider की quota/expiry limit पढ़ें।",
+        "Account deletion से पहले export archive को कम-से-कम दो सुरक्षित जगह रखें; फिर ही deletion request और उसकी confirmation संभालें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "बड़ी export file पूरी download हुई है, कैसे पता करें?",
-      "answer": "यदि कई archive parts दिए गए हों तो सभी files लें, archive खोलें और कुछ महत्वपूर्ण folders तथा file counts जाँचें।"
+      "question": "क्या Data Export से हर चीज वापस import हो जाएगी?",
+      "answer": "नहीं। Export archive में data format के रूप में मिल सकता है; दूसरे provider में comments, albums, permissions, timestamps या app settings उसी रूप में import न हों।"
     },
     {
-      "question": "क्या हर shared file export में मिलेगी?",
-      "answer": "Ownership और permission पर निर्भर है। Shared items की अलग सूची बनाकर owner से copy लें।"
+      "question": "Export archive किस format में मिलेगा?",
+      "answer": "Service के अनुसार ZIP/TGZ, photos, JSON, HTML, MBOX या दूसरे formats हो सकते हैं। हर format खोलने/restore करने के लिए compatible tool चाहिए।"
     },
     {
-      "question": "पुराना cloud account कब बंद करें?",
-      "answer": "जब archive verify हो, critical logins migrate हों और recurring subscriptions/links जाँच लिए गए हों।"
+      "question": "क्या एक बार download करना काफी है?",
+      "answer": "नहीं। Sample files खोलें, contact count और media check करें तथा दूसरी सुरक्षित copy रखें। Broken/partial archive को original account बंद करने के बाद ठीक करना कठिन हो सकता है।"
+    },
+    {
+      "question": "क्या Export file किसी से साझा कर सकते हैं?",
+      "answer": "बहुत सावधानी से। इसमें email, photos, contacts और निजी दस्तावेज़ हो सकते हैं। Public link न बनाएं; encrypted storage और सीमित access उपयोग करें।"
+    },
+    {
+      "question": "Cloud Account delete करने से पहले क्या बदलना चाहिए?",
+      "answer": "Recovery email/phone, “Sign in with” dependencies, shared file ownership, paid subscription, family plans और connected devices का access पहले बदलें।"
     }
   ],
-  "conclusion": "Cloud account बदलने की तैयारी में export, integrity check और ownership तीनों जरूरी हैं। Archive खोलकर data verify करें और dependencies migrate होने के बाद ही पुराना account बंद करें।",
+  "conclusion": "अंत में recovery email/phone, paid storage, family plan और connected apps देखें। Export fail हो तो छोटे data set में दोबारा प्रयास करें, stable network उपयोग करें और provider की quota/expiry limit पढ़ें। Account deletion से पहले export archive को कम-से-कम दो सुरक्षित जगह रखें; फिर ही deletion request और उसकी confirmation संभालें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "How to download your Google data",
       "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/3024190?hl=en"
+      "title": "Google Account का डेटा डाउनलोड करना",
+      "url": "https://support.google.com/accounts/answer/3024190"
     },
     {
-      "title": "Back up and restore with Windows Backup",
-      "publisher": "Microsoft Support",
-      "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/back-up-and-restore-with-windows-backup"
+      "publisher": "Google Drive Help",
+      "title": "Drive files और folders की access manage करना",
+      "url": "https://support.google.com/drive/answer/7166529"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
   "visual": "internet",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

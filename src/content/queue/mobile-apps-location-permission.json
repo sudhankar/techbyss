@@ -1,104 +1,135 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "ऐप में location access को समझदारी से नियंत्रित करें",
+  "title": "मोबाइल ऐप की Location Permission सही तरीके से नियंत्रित करें",
   "slug": "mobile-apps-location-permission",
-  "description": "हर ऐप को हर समय आपकी precise location पता होना जरूरी नहीं है।",
+  "description": "हर ऐप को हमेशा आपकी location जानने की जरूरत नहीं। While using, approximate location और background access में अंतर समझकर privacy बनाए रखें।",
   "category": "mobile-apps",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "location privacy",
-    "Android permissions",
-    "mobile safety",
-    "app settings"
+    "Android permission",
+    "iPhone privacy",
+    "GPS"
   ],
-  "intro": "हर ऐप को हर समय आपकी precise location पता होना जरूरी नहीं है। Map navigation में location का सीधा उपयोग है, लेकिन किसी साधारण note app या calculator के लिए यह अनुमति संदिग्ध हो सकती है। Approximate location, while-using access और one-time permission जैसे विकल्प उपलब्ध हों तो जरूरत के अनुसार सीमित करें।",
+  "intro": "हर ऐप को हमेशा आपकी location जानने की जरूरत नहीं। While using, approximate location और background access में अंतर समझकर privacy बनाए रखें। Location permission का असर इस बात पर निर्भर है कि ऐप आपकी स्थिति कब और कितनी सटीकता से ले सकता है। Maps या ride service को यात्रा के समय location चाहिए; लेकिन flashlight या offline notes app के मुख्य काम के लिए location की जरूरत सामान्यतः स्पष्ट नहीं होती। Permission देने से पहले feature और सुविधा का संबंध समझें। Android में location options में “Allow all the time”, “Allow only while using”, “Ask every time” और “Don’t allow” जैसे विकल्प हो सकते हैं; कुछ versions approximate location भी देते हैं।",
   "keyPoints": [
-    "Location permission को ऐप के मुख्य काम से जोड़कर देखें।",
-    "Precise और approximate access का अंतर समझें।",
-    "Background location केवल स्पष्ट जरूरत पर दें।",
-    "फोन की location history और app access list अलग-अलग जाँचें।"
+    "App का वास्तविक काम पहचानें — ऐप को location किस feature के लिए चाहिए, उसका जवाब पढ़ें। केवल “better experience” पर्याप्त कारण नहीं है।",
+    "Android या iPhone location settings खोलें — Android में App info > Permissions > Location; iPhone में Settings > Privacy & Security > Location Services खोलें।",
+    "कम से कम access चुनें — While using या Ask every time से शुरुआत करें; approximate location उपलब्ध हो तो जरूरत के अनुसार चुनें।",
+    "Background access का कारण जाँचें — Always permission केवल navigation/fitness/safety जैसे स्पष्ट use case में दें और app की policy पढ़ें।",
+    "Feature test करें — Permission बदलने के बाद map, weather या ride feature जाँचें; गलत location पर device GPS/network settings भी देखें।"
   ],
   "steps": [
     {
-      "title": "Location permission को ऐप के मुख्य काम से जोड़कर देखें।",
-      "description": "Location permission को ऐप के मुख्य काम से जोड़कर देखें।"
+      "title": "App का वास्तविक काम पहचानें",
+      "description": "ऐप को location किस feature के लिए चाहिए, उसका जवाब पढ़ें। केवल “better experience” पर्याप्त कारण नहीं है। Permission देने से पहले feature और सुविधा का संबंध समझें।"
     },
     {
-      "title": "Precise और approximate access का अंतर समझें।",
-      "description": "Precise और approximate access का अंतर समझें।"
+      "title": "Android या iPhone location settings खोलें",
+      "description": "Android में App info > Permissions > Location; iPhone में Settings > Privacy & Security > Location Services खोलें। Labels version के अनुसार बदल सकते हैं।"
     },
     {
-      "title": "Background location केवल स्पष्ट जरूरत पर दें।",
-      "description": "Background location केवल स्पष्ट जरूरत पर दें।"
+      "title": "कम से कम access चुनें",
+      "description": "While using या Ask every time से शुरुआत करें; approximate location उपलब्ध हो तो जरूरत के अनुसार चुनें। App permission dialog में “Allow all the time” चुनने से पहले developer की explanation और privacy policy देखें।"
     },
     {
-      "title": "फोन की location history और app access list अलग-अलग जाँचें।",
-      "description": "फोन की location history और app access list अलग-अलग जाँचें।"
+      "title": "Background access का कारण जाँचें",
+      "description": "Always permission केवल navigation/fitness/safety जैसे स्पष्ट use case में दें और app की policy पढ़ें। Approximate location से nearby area मिल सकता है, exact building नहीं; इसलिए banking, emergency या navigation use case में accuracy की जरूरत समझें।"
+    },
+    {
+      "title": "Feature test करें",
+      "description": "Permission बदलने के बाद map, weather या ride feature जाँचें; गलत location पर device GPS/network settings भी देखें। Google/Apple account तथा app के अंदर location sharing अलग से review करें; पुरानी shared links या family access भी बंद करने पड़ सकते हैं।"
+    },
+    {
+      "title": "पुरानी sharing बंद करें",
+      "description": "Live location, account location history और family sharing settings अलग-अलग review करें। यदि कोई ऐप permission बंद करने पर भी location का दावा करता है, तो OS privacy indicators और app support की जाँच करें।"
     }
   ],
   "sections": [
     {
-      "heading": "ऐप को location क्यों चाहिए, पूछें",
+      "heading": "App का वास्तविक काम पहचानें",
       "paragraphs": [
-        "Map को रास्ता दिखाने के लिए location चाहिए, जबकि weather app को शहर भर का अनुमानित स्थान काफी हो सकता है। Permission prompt आने पर feature का संदर्भ समझें।",
-        "ऐप यदि location के बिना भी सामान्य रूप से काम करता है तो पहले “Don’t allow” या सीमित विकल्प आजमाएँ। बाद में जरूरत पड़ने पर permission बदल सकते हैं।"
+        "Location permission का असर इस बात पर निर्भर है कि ऐप आपकी स्थिति कब और कितनी सटीकता से ले सकता है। Maps या ride service को यात्रा के समय location चाहिए;",
+        "लेकिन flashlight या offline notes app के मुख्य काम के लिए location की जरूरत सामान्यतः स्पष्ट नहीं होती। Permission देने से पहले feature और सुविधा का संबंध समझें।"
       ]
     },
     {
-      "heading": "समय और सटीकता सीमित करें",
+      "heading": "Android या iPhone location settings खोलें",
       "paragraphs": [
-        "“Only while using” का मतलब है कि app foreground में होने पर location उपयोग कर सकता है; “Allow all the time” अधिक व्यापक access है। दोनों को एक जैसा न मानें।",
-        "Approximate location से स्थानीय मौसम या broad area जैसी सुविधाएँ काम कर सकती हैं। घर का exact address या movement pattern जानने वाली सुविधा के लिए precise access की जरूरत अलग हो सकती है।"
+        "Android में location options में “Allow all the time”, “Allow only while using”, “Ask every time” और “Don’t allow” जैसे विकल्प हो सकते हैं; कुछ versions approximate location भी देते हैं।",
+        "iPhone में Settings > Privacy & Security > Location Services में app चुनकर access और Precise Location नियंत्रित कर सकते हैं। Labels version के अनुसार बदल सकते हैं।"
       ]
     },
     {
-      "heading": "Background access और history देखें",
+      "heading": "कम से कम access चुनें",
       "paragraphs": [
-        "कुछ apps background में location माँगते हैं ताकि tracking या geofencing चल सके। यदि आपने ऐसा feature चालू नहीं किया, तो हमेशा access देने की वजह समझें।",
-        "Operating system की location settings और app के अंदर की location history दो अलग controls हो सकते हैं। दोनों देखें; एक बंद करने से दूसरे का पुराना record अपने-आप मिटे, यह जरूरी नहीं।"
+        "Background location सबसे संवेदनशील है क्योंकि app screen बंद होने पर भी location ले सकता है। Fitness tracking, navigation या family safety service में इसकी जरूरत हो सकती",
+        "है, लेकिन किसी simple shopping app के लिए कारण पूछना चाहिए। App permission dialog में “Allow all the time” चुनने से पहले developer की explanation और privacy policy देखें।"
       ]
     },
     {
-      "heading": "Permission की नियमित समीक्षा करें",
+      "heading": "Background access का कारण जाँचें",
       "paragraphs": [
-        "नए update के बाद app नई permission माँग सकता है। Settings में permissions by app या permission type देखने का विकल्प मिले तो location list खोलें।",
-        "फोन किसी दूसरे व्यक्ति को देने, travel app हटाने या account बदलने के बाद location access पुनः देखें। अनावश्यक permission हटाने से privacy बेहतर होती है और कुछ background activity भी कम हो सकती है।"
+        "एक बार permission बदलने के बाद app खोलकर feature test करें। यदि map आपकी जगह नहीं दिखाता तो location services, app permission, device location toggle और network/GPS conditions जाँचें।",
+        "Approximate location से nearby area मिल सकता है, exact building नहीं; इसलिए banking, emergency या navigation use case में accuracy की जरूरत समझें।"
+      ]
+    },
+    {
+      "heading": "Feature test करें",
+      "paragraphs": [
+        "Location history, timeline, geotagging और location sharing अलग settings हो सकती हैं। App permission हटाने से पहले से saved location history या shared live location नहीं मिटती।",
+        "Google/Apple account तथा app के अंदर location sharing अलग से review करें; पुरानी shared links या family access भी बंद करने पड़ सकते हैं।"
+      ]
+    },
+    {
+      "heading": "पुरानी sharing बंद करें",
+      "paragraphs": [
+        "हर कुछ महीने location permission list देखें। “Always” access केवल उन्हीं apps को रहने दें जिन्हें background location सचमुच चाहिए।",
+        "यात्रा खत्म होने पर live sharing बंद करें और app की location history retention समझें। यदि कोई ऐप permission बंद करने पर भी location का दावा करता है, तो OS privacy indicators और app support की जाँच करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या approximate location हमेशा पर्याप्त है?",
-      "answer": "हर काम में नहीं। Navigation या emergency feature को precise location चाहिए हो सकती है; मौसम के लिए broad location पर्याप्त हो सकती है।"
+      "question": "Approximate और Precise location में क्या अंतर है?",
+      "answer": "Approximate location आसपास का क्षेत्र दिखा सकती है; Precise location अधिक सटीक स्थिति देती है। App के काम के अनुसार कम सटीक विकल्प पर्याप्त हो सकता है।"
     },
     {
-      "question": "Background location कब दें?",
-      "answer": "जब feature स्पष्ट रूप से background में जरूरी हो और आप उस सुविधा का उपयोग करना चाहते हों।"
+      "question": "क्या permission बंद करने से location history मिटती है?",
+      "answer": "नहीं। App की permission future access को नियंत्रित करती है; account में पहले से saved history या shared location अलग से delete/stop करनी पड़ सकती है।"
     },
     {
-      "question": "Permission हटाने से पुरानी location history मिटती है?",
-      "answer": "नहीं। App account में saved history अलग से delete करनी पड़ सकती है।"
+      "question": "किस app को background location चाहिए?",
+      "answer": "Navigation, fitness tracking या opted-in safety feature को जरूरत हो सकती है। हर ऐप के लिए इसकी आवश्यकता स्वतः न मानें।"
+    },
+    {
+      "question": "Location बंद करने पर Maps क्यों काम नहीं करता?",
+      "answer": "Maps को आपकी स्थिति के लिए permission और device location service चाहिए। Manual address search फिर भी संभव हो सकती है; permission लौटाने से पहले सही app पहचानें।"
+    },
+    {
+      "question": "क्या location sharing अपने-आप समाप्त हो जाती है?",
+      "answer": "अवधि और app पर निर्भर है। Live sharing screen में recipients और duration जाँचें; यात्रा के बाद manually stop करना बेहतर है।"
     }
   ],
-  "conclusion": "Location access को जरूरत, सटीकता और समय—तीनों से सीमित करें। Permission हटाने के साथ ऐप की पुरानी location history और account privacy settings भी देखें।",
+  "conclusion": "हर कुछ महीने location permission list देखें। “Always” access केवल उन्हीं apps को रहने दें जिन्हें background location सचमुच चाहिए। यात्रा खत्म होने पर live sharing बंद करें और app की location history retention समझें। यदि कोई ऐप permission बंद करने पर भी location का दावा करता है, तो OS privacy indicators और app support की जाँच करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Manage location permissions for apps",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/6179507?hl=en-IN"
+      "publisher": "Google Android Help",
+      "title": "ऐप की permissions बदलना",
+      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
     },
     {
-      "title": "Manage apps and app permissions on your Galaxy phone",
-      "publisher": "Samsung Support",
-      "url": "https://www.samsung.com/us/support/answer/ANS10001912/"
+      "publisher": "Apple Support",
+      "title": "iPhone पर Location Services नियंत्रित करना",
+      "url": "https://support.apple.com/en-in/102647"
     }
   ],
-  "visual": "apps",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "mobile",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

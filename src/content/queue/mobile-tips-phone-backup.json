@@ -1,104 +1,145 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "फोन का backup वास्तव में पूरा हुआ या नहीं कैसे जाँचें",
+  "title": "Phone Backup पूरा हुआ या नहीं: Photos, Contacts और Chats की Restore जाँच करें",
   "slug": "mobile-tips-phone-backup",
-  "description": "Backup icon दिखना यह साबित नहीं करता कि आपकी सारी जरूरी तस्वीरें, files और messages सुरक्षित copy में पहुँच गए हैं।",
+  "description": "Backup button दबाना पर्याप्त नहीं। Android और iPhone में photos, contacts, chats और app data की सही copy बनी है या नहीं, यह verify करें।",
   "category": "mobile-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "phone backup",
-    "data recovery",
-    "cloud storage",
-    "mobile safety"
+    "Google Backup",
+    "iCloud",
+    "restore test"
   ],
-  "intro": "Backup icon दिखना यह साबित नहीं करता कि आपकी सारी जरूरी तस्वीरें, files और messages सुरक्षित copy में पहुँच गए हैं। कई services केवल चुने हुए folders या हाल की items को sync करती हैं। Backup की तारीख, account, upload errors और restore का तरीका जाँचें; फिर एक sample file वापस खोलकर पुष्टि करें।",
+  "intro": "Backup button दबाना पर्याप्त नहीं। Android और iPhone में photos, contacts, chats और app data की सही copy बनी है या नहीं, यह verify करें। Backup का अर्थ अलग-अलग services में अलग हो सकता है। Android device backup settings, Google Photos, WhatsApp chat backup और app-specific cloud copy अलग processes हो सकते हैं। iPhone में iCloud Backup, iCloud Photos और computer backup भी अलग हैं। “Backup on” देखकर यह न मानें कि सभी photos, messages और downloads सुरक्षित हो चुके हैं। पहले data inventory बनाएं: contacts, photos/videos, SMS, chats, downloads, notes, authenticator, call logs और app files।",
   "keyPoints": [
-    "Backup account और last successful date देखें।",
-    "Photos, downloads और messaging data की coverage जाँचें।",
-    "Storage quota तथा failed uploads देखें।",
-    "कम-से-कम एक sample restore करके file खोलें।"
+    "क्या-क्या बचाना है लिखें — Photos, contacts, chats, messages, files, notes और authenticator recovery अलग-अलग सूचीबद्ध करें।",
+    "हर category का backup तरीका पहचानें — Android/Google, iCloud, Photos और chat app backups के अलग controls समझें; सब एक toggle में नहीं होते।",
+    "Last successful time देखें — Backup dashboard में तारीख/समय और selected categories जाँचें; pending/error status को complete न मानें।",
+    "Storage और network समस्या ठीक करें — Cloud quota, Wi-Fi-only, battery saver और account sign-in जाँचें। Upload पूरा होने दें।",
+    "Sample restore/access test करें — दूसरे device से photos, contacts या file खोलें; chat app backup date जाँचें। पूरे phone को reset न करें।"
   ],
   "steps": [
     {
-      "title": "Backup account और last successful date देखें।",
-      "description": "Backup account और last successful date देखें।"
+      "title": "क्या-क्या बचाना है लिखें",
+      "description": "Photos, contacts, chats, messages, files, notes और authenticator recovery अलग-अलग सूचीबद्ध करें। “Backup on” देखकर यह न मानें कि सभी photos, messages और downloads सुरक्षित हो चुके हैं।"
     },
     {
-      "title": "Photos, downloads और messaging data की coverage जाँचें।",
-      "description": "Photos, downloads और messaging data की coverage जाँचें।"
+      "title": "हर category का backup तरीका पहचानें",
+      "description": "Android/Google, iCloud, Photos और chat app backups के अलग controls समझें; सब एक toggle में नहीं होते। एक ही category कई account से sync हो तो duplicates का जोखिम समझें।"
     },
     {
-      "title": "Storage quota तथा failed uploads देखें।",
-      "description": "Storage quota तथा failed uploads देखें।"
+      "title": "Last successful time देखें",
+      "description": "Backup dashboard में तारीख/समय और selected categories जाँचें; pending/error status को complete न मानें। Phone को Wi-Fi और power पर रखकर backup पूरा होने दें; app बंद करने से पहले status refresh करें।"
     },
     {
-      "title": "कम-से-कम एक sample restore करके file खोलें।",
-      "description": "कम-से-कम एक sample restore करके file खोलें।"
+      "title": "Storage और network समस्या ठीक करें",
+      "description": "Cloud quota, Wi-Fi-only, battery saver और account sign-in जाँचें। Upload पूरा होने दें। Computer पर encrypted backup कुछ additional data categories रख सकता है; password खोने पर restore कठिन होगा।"
+    },
+    {
+      "title": "Sample restore/access test करें",
+      "description": "दूसरे device से photos, contacts या file खोलें; chat app backup date जाँचें। पूरे phone को reset न करें। Sync और backup में फर्क याद रखें: sync में delete भी दूसरे devices तक जा सकता है।"
+    },
+    {
+      "title": "Device बदलने से ठीक पहले फिर backup करें",
+      "description": "Latest backup timestamp verify करें, account recovery details रखें और पुराना phone सुरक्षित रखें जब तक नया phone सही काम न करे। नियमित backup schedule तय करें और phone बदलने से पहले अंतिम successful backup timestamp दोबारा verify करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Backup scope पढ़ें",
+      "heading": "क्या-क्या बचाना है लिखें",
       "paragraphs": [
-        "कुछ services camera photos को backup करती हैं, लेकिन screenshots, downloads या chat attachments को अलग से select करना पड़ सकता है। Folder list खोलकर जरूरी categories की पुष्टि करें।",
-        "Account बदल जाने पर backup गलत profile में जा सकता है। Phone पर दिखाई दे रहा email address और cloud dashboard का account मिलाएँ।"
+        "Backup का अर्थ अलग-अलग services में अलग हो सकता है। Android device backup settings, Google Photos, WhatsApp chat backup और app-specific cloud copy अलग processes हो सकते हैं।",
+        "iPhone में iCloud Backup, iCloud Photos और computer backup भी अलग हैं। “Backup on” देखकर यह न मानें कि सभी photos, messages और downloads सुरक्षित हो चुके हैं।"
       ]
     },
     {
-      "heading": "Completion और error देखें",
+      "heading": "हर category का backup तरीका पहचानें",
       "paragraphs": [
-        "Last backup timestamp के साथ pending uploads, paused sync और “waiting for Wi-Fi” status जाँचें। Battery saver या network restrictions के कारण upload रुका हो सकता है।",
-        "Storage full होने पर नए backup रुक सकते हैं, जबकि पुराने data दिखते रहें। Cloud storage dashboard में उपलब्ध space देखें और quota बढ़ाने से पहले अनावश्यक files की समीक्षा करें।"
+        "पहले data inventory बनाएं: contacts, photos/videos, SMS, chats, downloads, notes, authenticator, call logs और app files। इनमें से कौन cloud से sync है और कौन केवल phone पर है, यह पहचानें।",
+        "Contacts account में synced हैं या SIM/local storage में—यह भी देखें। एक ही category कई account से sync हो तो duplicates का जोखिम समझें।"
       ]
     },
     {
-      "heading": "Restore का रास्ता समझें",
+      "heading": "Last successful time देखें",
       "paragraphs": [
-        "नया phone setup करते समय कौन-सा backup चुना जाएगा और कौन-सी data category restore होगी, यह documentation में पढ़ें। कुछ apps का backup app-specific account में होता है।",
-        "Sample photo या document को अलग device/browser पर खोलकर देखें। Encrypted backup हो तो recovery password या key उपलब्ध है या नहीं, यह verify करें।"
+        "Android Settings में Google Backup का last backup time और included data देखें। Photos app में Backup complete/remaining items status जाँचें।",
+        "Battery saver, Wi-Fi-only setting, storage quota और account selection backup रोक सकते हैं। Phone को Wi-Fi और power पर रखकर backup पूरा होने दें; app बंद करने से पहले status refresh करें।"
       ]
     },
     {
-      "heading": "दूसरी copy रखें",
+      "heading": "Storage और network समस्या ठीक करें",
       "paragraphs": [
-        "सबसे महत्वपूर्ण documents, family photos और certificates की एक अलग copy external drive या दूसरे storage location में रखें। एक ही cloud account पर पूरा भरोसा न करें।",
-        "External drive को हर समय connected न छोड़ें। Ransomware या accidental delete से बचने के लिए offline copy को सुरक्षित रखें और समय-समय पर restore test करें।"
+        "iPhone में Settings > [your name] > iCloud > iCloud Backup में last successful backup और device list देखें। iCloud Photos चालू होने पर photos backup की तरह अलग sync हो सकते हैं;",
+        "iCloud Backup में उसी data का duplicate copy behavior अलग हो सकता है। Computer पर encrypted backup कुछ additional data categories रख सकता है; password खोने पर restore कठिन होगा।"
+      ]
+    },
+    {
+      "heading": "Sample restore/access test करें",
+      "paragraphs": [
+        "एक असली test के लिए spare phone या trusted computer पर कुछ sample data restore/import करें। पूरे phone को reset करके test न करें।",
+        "Exported contacts file खोलें, selected photos देखें, chat app में backup date verify करें और cloud document को दूसरे device से access करके देखें। Sync और backup में फर्क याद रखें: sync में delete भी दूसरे devices तक जा सकता है।"
+      ]
+    },
+    {
+      "heading": "Device बदलने से ठीक पहले फिर backup करें",
+      "paragraphs": [
+        "Backup fail हो तो cloud storage space, network, account password, device date/time और app permissions देखें। बड़े video/photo collection को Wi-Fi पर upload करें और duplicate files हटाने से पहले separate copy लें।",
+        "Recovery email/phone तथा backup encryption password सुरक्षित रखें। नियमित backup schedule तय करें और phone बदलने से पहले अंतिम successful backup timestamp दोबारा verify करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या backup complete होने का message काफी है?",
-      "answer": "नहीं। Selected folders, account, last sync और restore test भी जाँचें।"
+      "question": "Backup और Sync में क्या अंतर है?",
+      "answer": "Backup अलग सुरक्षित copy देता है; sync devices में current state मिलाता है। Sync में गलती से delete किया data दूसरे device से भी हट सकता है।"
     },
     {
-      "question": "Cloud backup में कुछ photos क्यों नहीं हैं?",
-      "answer": "वे अलग folder में हो सकती हैं, upload paused हो सकता है या storage quota पूरा हो सकता है।"
+      "question": "Photos backup complete कैसे जानें?",
+      "answer": "Google Photos/iCloud Photos में backup status और pending items देखें। Sample photos दूसरे device/browser से खोलकर verify करें।"
     },
     {
-      "question": "क्या एक ही cloud backup पर्याप्त है?",
-      "answer": "महत्वपूर्ण data के लिए अलग location पर दूसरी copy रखना अधिक सुरक्षित है।"
+      "question": "क्या WhatsApp chat phone backup में जरूर शामिल है?",
+      "answer": "यह OS/app configuration और version पर निर्भर करता है। WhatsApp की अपनी chat backup settings और last backup date अलग जाँचें।"
+    },
+    {
+      "question": "Cloud storage भर जाए तो क्या होगा?",
+      "answer": "Backup रुक सकता है या नई files upload नहीं होंगी। Quota, selected data और plan status देखें; बिना दूसरी copy के files delete न करें।"
+    },
+    {
+      "question": "क्या हर महीने पूरा phone reset करके test करना चाहिए?",
+      "answer": "नहीं। Spare device पर sample restore/import test पर्याप्त हो सकता है। Full reset test data loss का जोखिम बढ़ाता है।"
     }
   ],
-  "conclusion": "Backup पर भरोसा तभी करें जब आप जानते हों कि उसमें क्या शामिल है और उसे वापस खोल सकते हैं। Timestamp, selected folders और test restore—इन तीनों की पुष्टि करें।",
+  "conclusion": "Backup fail हो तो cloud storage space, network, account password, device date/time और app permissions देखें। बड़े video/photo collection को Wi-Fi पर upload करें और duplicate files हटाने से पहले separate copy लें। Recovery email/phone तथा backup encryption password सुरक्षित रखें। नियमित backup schedule तय करें और phone बदलने से पहले अंतिम successful backup timestamp दोबारा verify करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Back up or restore data on your Android device",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/2819582?hl=en-IN"
+      "publisher": "Google Android Help",
+      "title": "Android device का backup और restore",
+      "url": "https://support.google.com/android/answer/2819582"
     },
     {
-      "title": "How to transfer and back up data using Smart Switch",
-      "publisher": "Samsung India Support",
-      "url": "https://www.samsung.com/in/support/mobile-devices/how-to-transfer-and-backup-data-using-smart-switch-on-a-galaxy-phone/"
+      "publisher": "Apple Support",
+      "title": "iPhone का backup लेना",
+      "url": "https://support.apple.com/en-in/guide/iphone/iph3ecf67d29/27/ios/27"
+    },
+    {
+      "publisher": "Google Photos Help",
+      "title": "Photos और videos के backup की स्थिति जाँचना",
+      "url": "https://support.google.com/photos/answer/6174018"
+    },
+    {
+      "publisher": "Google Photos Help",
+      "title": "Photos और videos का backup लेना",
+      "url": "https://support.google.com/photos/answer/6193313"
     }
   ],
   "visual": "mobile",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

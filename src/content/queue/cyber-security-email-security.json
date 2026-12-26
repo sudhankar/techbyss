@@ -1,110 +1,151 @@
 {
-  "queueStatus": "published",
-  "editorialReview": {
-    "reviewedBy": "Automated editorial preflight",
-    "note": "मौलिक evergreen मार्गदर्शिका; किसी बाहरी लेख का अनुवाद/पुनर्लेखन नहीं। सामान्य सलाह; तथ्यात्मक/उत्पाद-विशिष्ट बदलावों के लिए आधिकारिक दस्तावेज़ देखें। यह मानव कानूनी या तथ्य-जाँच का दावा नहीं है।"
-  },
-  "title": "ईमेल खाते को सुरक्षित रखने की checklist",
+  "title": "Email Account को Hack और Phishing से बचाएँ: Password, MFA और Recovery की पूरी जाँच",
   "slug": "cyber-security-email-security",
-  "description": "ईमेल account अक्सर दूसरे online accounts की recovery का रास्ता होता है।",
+  "description": "Email account दूसरे accounts की recovery key जैसा है। Password, sign-in sessions, forwarding rules, recovery details और phishing से इसे सुरक्षित करना सीखें।",
   "category": "cyber-security",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "email security",
+    "phishing",
     "MFA",
-    "account recovery",
-    "Gmail safety"
+    "forwarding rules",
+    "account recovery"
   ],
-  "intro": "ईमेल account अक्सर दूसरे online accounts की recovery का रास्ता होता है। इसलिए इसकी सुरक्षा केवल password तक सीमित नहीं है: sign-in method, recovery phone/email, logged-in devices और forwarding/filter rules भी जाँचें। Gmail या दूसरी सेवा में menu के नाम बदल सकते हैं; नीचे दिए गए कदम सामान्य सुरक्षा जाँच हैं और संबंधित सेवा की आधिकारिक सहायता से मिलाए जाने चाहिए।",
+  "intro": "Email account दूसरे accounts की recovery key जैसा है। Password, sign-in sessions, forwarding rules, recovery details और phishing से इसे सुरक्षित करना सीखें। Email account अक्सर bank, shopping, social media और work accounts के password reset link प्राप्त करता है। इसलिए email पर कब्जा होने से attacker कई दूसरे accounts तक पहुँच सकता है। सुरक्षा की शुरुआत unique password और MFA से करें, लेकिन यहीं न रुकें: recovery phone, alternate email, active sessions, forwarding और connected apps भी account access का हिस्सा हैं। पहले Google Account या अपने email provider की official Security page खोलें।",
   "keyPoints": [
-    "ईमेल के लिए अलग, लंबा password या passkey रखें।",
-    "MFA चालू करें और recovery codes को अलग सुरक्षित जगह रखें।",
-    "अनजान sessions, forwarding addresses और filters की समीक्षा करें।",
-    "Recovery phone/email को अद्यतन रखें और पुराने app access हटाएँ।"
+    "Official Security page खोलें — Provider की app/site में खुद sign in करें; email में आए suspicious link से security settings न खोलें।",
+    "Recent sessions देखें — Active devices, login time, browser और security alerts अपने उपयोग से मिलाएँ; unfamiliar session हटाएँ।",
+    "Unique password और MFA सेट करें — Password manager से अलग password बनाएं; passkey/security key/authenticator options और recovery codes तैयार रखें।",
+    "Forwarding और Rules जाँचें — Gmail में Forwarding/Filters और Outlook में Mail Rules देखें; unknown address/action हटाएँ।",
+    "Phishing को report करें — Full sender address और domain देखें, unexpected link/attachment न खोलें और official Report phishing option उपयोग करें।"
   ],
   "steps": [
     {
-      "title": "ईमेल के लिए अलग, लंबा password या passkey रखें।",
-      "description": "ईमेल के लिए अलग, लंबा password या passkey रखें।"
+      "title": "Official Security page खोलें",
+      "description": "Provider की app/site में खुद sign in करें; email में आए suspicious link से security settings न खोलें। सुरक्षा की शुरुआत unique password और MFA से करें, लेकिन यहीं न रुकें: recovery phone, alternate email, active sessions, forwarding और connected apps भी account access का हिस्सा हैं।"
     },
     {
-      "title": "MFA चालू करें और recovery codes को अलग सुरक्षित जगह रखें।",
-      "description": "MFA चालू करें और recovery codes को अलग सुरक्षित जगह रखें।"
+      "title": "Recent sessions देखें",
+      "description": "Active devices, login time, browser और security alerts अपने उपयोग से मिलाएँ; unfamiliar session हटाएँ। Unknown session को sign out करें।"
     },
     {
-      "title": "अनजान sessions, forwarding addresses और filters की समीक्षा करें।",
-      "description": "अनजान sessions, forwarding addresses और filters की समीक्षा करें।"
+      "title": "Unique password और MFA सेट करें",
+      "description": "Password manager से अलग password बनाएं; passkey/security key/authenticator options और recovery codes तैयार रखें। Backup codes को सुरक्षित स्थान पर रखें, inbox में खुले attachment की तरह नहीं।"
     },
     {
-      "title": "Recovery phone/email को अद्यतन रखें और पुराने app access हटाएँ।",
-      "description": "Recovery phone/email को अद्यतन रखें और पुराने app access हटाएँ।"
+      "title": "Forwarding और Rules जाँचें",
+      "description": "Gmail में Forwarding/Filters और Outlook में Mail Rules देखें; unknown address/action हटाएँ। Outlook में Mail > Rules भी अलग से जाँचें।"
+    },
+    {
+      "title": "Phishing को report करें",
+      "description": "Full sender address और domain देखें, unexpected link/attachment न खोलें और official Report phishing option उपयोग करें। OTP, password या recovery code किसी caller/agent को न दें।"
+    },
+    {
+      "title": "Compromise पर recovery करें",
+      "description": "Trusted device से password बदलें, sessions revoke करें, connected apps हटाएँ और provider/bank/IT को report करें। Financial नुकसान या organisation account compromise पर provider/bank/IT team को तुरंत report करें।"
     }
   ],
   "sections": [
     {
-      "heading": "ईमेल को recovery hub मानकर सुरक्षित करें",
+      "heading": "Official Security page खोलें",
       "paragraphs": [
-        "कई websites password reset link ईमेल पर भेजती हैं। यदि कोई व्यक्ति ईमेल खाते तक पहुँच जाए तो वह दूसरे accounts का password reset करने की कोशिश कर सकता है। इसलिए ईमेल account को सामान्य newsletter account की तरह नहीं, बल्कि महत्वपूर्ण पहचान-खाते की तरह सुरक्षित करें।",
-        "सबसे पहले service के account security page पर recent security activity, signed-in devices और recovery options देखें। अनजान device या session दिखे तो उसे sign out करें और password बदलने के बाद दोबारा review करें।"
+        "Email account अक्सर bank, shopping, social media और work accounts के password reset link प्राप्त करता है। इसलिए email पर कब्जा होने से attacker कई दूसरे accounts तक पहुँच सकता है।",
+        "सुरक्षा की शुरुआत unique password और MFA से करें, लेकिन यहीं न रुकें: recovery phone, alternate email, active sessions, forwarding और connected apps भी account access का हिस्सा हैं।"
       ]
     },
     {
-      "heading": "Sign-in को मजबूत बनाएं",
+      "heading": "Recent sessions देखें",
       "paragraphs": [
-        "जहाँ उपलब्ध हो passkey या phishing-resistant security key पर विचार करें। अन्यथा authenticator app या दूसरी उपलब्ध MFA विधि जोड़ें। SMS आधारित code कुछ सुरक्षा देता है, लेकिन SIM swap और phone number takeover जैसे जोखिमों से पूरी तरह नहीं बचाता।",
-        "MFA setup के समय recovery codes मिलें तो उन्हें password manager के सुरक्षित vault या अन्य सुरक्षित offline स्थान में रखें। उन्हें उसी ईमेल inbox में अकेले न रखें जिसकी recovery के लिए वे उपयोग होंगे।"
+        "पहले Google Account या अपने email provider की official Security page खोलें। Recent security activity और Your devices/Active sessions की list देखें। अनजान device, location या sign-in समय दिखे तो उसे अपने उपयोग से मिलाएँ।",
+        "Public Wi-Fi या travel के कारण approximate location बदल सकती है, इसलिए एक संकेत से निर्णय न लें; device, browser और activity details भी देखें। Unknown session को sign out करें।"
       ]
     },
     {
-      "heading": "Recovery और connected access की जाँच करें",
+      "heading": "Unique password और MFA सेट करें",
       "paragraphs": [
-        "Recovery email और phone number ऐसे होने चाहिए जिन पर आपका अभी नियंत्रण हो। पुराना नंबर, बंद mailbox या किसी और का address account recovery को कठिन या असुरक्षित बना सकता है।",
-        "Account security settings में third-party apps, app passwords और connected services की सूची भी देखें। जिन apps का उपयोग बंद है या जिन्हें पहचानते नहीं हैं, उनका access revoke करें।"
+        "Password लंबा, unique और password manager से generated रखें। Email password किसी दूसरे site पर reuse न करें। Google Account में security checkup या provider के equivalent page से password, recovery email/phone और MFA status देखें।",
+        "Passkey या security key उपलब्ध हो तो उसे समझें; authenticator app भी उपयोगी हो सकती है। Backup codes को सुरक्षित स्थान पर रखें, inbox में खुले attachment की तरह नहीं।"
       ]
     },
     {
-      "heading": "Forwarding और filters की समीक्षा करें",
+      "heading": "Forwarding और Rules जाँचें",
       "paragraphs": [
-        "अनधिकृत व्यक्ति inbox में आने वाले संदेश छिपाने, copy किसी दूसरे address पर भेजने या कुछ शब्दों वाले संदेश archive/delete करने के लिए forwarding और filters बदल सकता है। इसलिए settings में forwarding address, filters, delegates और automatic replies देखें।",
-        "यदि अनजान rule मिले तो उसका screenshot या विवरण सुरक्षित करें, rule हटाएँ, password बदलें, sessions revoke करें और recovery details फिर से जाँचें। काम या school account हो तो administrator को भी सूचित करें।"
+        "Forwarding rule attacker के लिए छिपा रास्ता बन सकता है: वह password बदलने के बाद भी कुछ incoming mail दूसरी address पर भेज सकता है। Gmail में Settings > See all settings > Forwarding and POP/IMAP तथा Filters and blocked addresses देखें।",
+        "Unknown forwarding address या rule मिले तो हटाएँ, password बदलें और सभी sessions review करें। Outlook में Mail > Rules भी अलग से जाँचें।"
+      ]
+    },
+    {
+      "heading": "Phishing को report करें",
+      "paragraphs": [
+        "Phishing email में sender display name, logo और भाषा नकली हो सकती है। पूरा sender address/domain देखें, unexpected attachment न खोलें और login link पर click करने के बजाय official app/site स्वयं खोलें।",
+        "“Account बंद हो जाएगा”, “Refund”, “KYC” या “Password expire” जैसे urgency संदेशों पर अलग channel से पुष्टि करें। OTP, password या recovery code किसी caller/agent को न दें।"
+      ]
+    },
+    {
+      "heading": "Compromise पर recovery करें",
+      "paragraphs": [
+        "Connected apps, app passwords और delegated access की review करें। केवल उन्हीं applications को permission रखें जिनका उपयोग करते हैं।",
+        "यदि password/OTP संदिग्ध website पर डाल दिया है तो trusted clean device से password बदलें, sessions revoke करें, MFA reset/backup codes जाँचें और उसी password के reuse वाले accounts भी बदलें। Financial नुकसान या organisation account compromise पर provider/bank/IT team को तुरंत report करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या केवल मजबूत password पर्याप्त है?",
-      "answer": "नहीं। Unique password के साथ MFA, updated recovery options और active sessions की जाँच भी जरूरी है।"
+      "question": "Email account इतना महत्वपूर्ण क्यों है?",
+      "answer": "कई services password reset और security alerts email पर भेजती हैं। Email पर access मिलने से attacker दूसरे accounts reset कर सकता है, इसलिए इसे high-priority account मानें।"
     },
     {
-      "question": "अनजान forwarding rule मिले तो क्या करें?",
-      "answer": "Rule हटाएँ, password बदलें, sessions sign out करें, recovery details और connected apps देखें। Work account हो तो administrator को बताएं।"
+      "question": "क्या Forwarding rule से mail चोरी हो सकता है?",
+      "answer": "हाँ। अनजान forwarding address incoming messages की copy बाहर भेज सकता है। Forwarding settings और inbox rules की नियमित जाँच करें।"
     },
     {
-      "question": "Recovery code कहाँ रखना चाहिए?",
-      "answer": "ऐसी सुरक्षित जगह जहाँ account compromise होने पर भी वह attacker को न मिले; उसे public note या inbox में खुला न छोड़ें।"
+      "question": "क्या केवल Password बदलना पर्याप्त है?",
+      "answer": "नहीं। Active sessions, recovery address/phone, MFA, app passwords, connected apps और forwarding rules भी जाँचें।"
+    },
+    {
+      "question": "Phishing email पहचानने का सबसे अच्छा संकेत क्या है?",
+      "answer": "एक संकेत पर्याप्त नहीं। Sender domain, unexpected urgency, attachment, destination URL और official account activity को मिलाकर जाँचें।"
+    },
+    {
+      "question": "अगर OTP किसी को बता दिया हो तो क्या करें?",
+      "answer": "Trusted device से password बदलें, sessions revoke करें, MFA/recovery settings की समीक्षा करें और financial account प्रभावित हो तो provider/bank को तुरंत सूचना दें।"
     }
   ],
-  "conclusion": "ईमेल सुरक्षा को password तक सीमित न रखें। MFA, recovery options, sessions और forwarding/filter rules की नियमित समीक्षा करें, क्योंकि account का एक छोटा बदलाव दूसरे खातों की सुरक्षा को भी प्रभावित कर सकता है।",
+  "conclusion": "Connected apps, app passwords और delegated access की review करें। केवल उन्हीं applications को permission रखें जिनका उपयोग करते हैं। यदि password/OTP संदिग्ध website पर डाल दिया है तो trusted clean device से password बदलें, sessions revoke करें, MFA reset/backup codes जाँचें और उसी password के reuse वाले accounts भी बदलें। Financial नुकसान या organisation account compromise पर provider/bank/IT team को तुरंत report करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Create rules to filter your emails",
-      "publisher": "Gmail Help",
-      "url": "https://support.google.com/mail/answer/6579?hl=en-IN"
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     },
     {
-      "title": "Automatically forward Gmail messages to another account",
       "publisher": "Gmail Help",
+      "title": "Gmail में forwarding चालू या बंद करना",
       "url": "https://support.google.com/mail/answer/10957?hl=en-IN"
     },
     {
-      "title": "Make your account more secure",
-      "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "publisher": "Federal Trade Commission",
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+    },
+    {
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
+    },
+    {
+      "publisher": "Instagram Help Center",
+      "title": "Instagram पर two-factor authentication चालू करना",
+      "url": "https://srt.facebook.com/help/instagram/566810106808145/"
     }
   ],
   "visual": "security",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है। इस प्रकाशित लेख की सामग्री 26 दिसंबर 2026 को संशोधित की गई।",
-  "publishedMirror": true
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "published",
+  "editorialReview": {
+    "reviewedBy": "Published article replacement",
+    "note": "पुरानी प्रकाशित पोस्ट को विस्तृत विषय-विशेष हिंदी मार्गदर्शिका से बदला गया।"
+  }
 }

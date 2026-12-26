@@ -1,109 +1,146 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "पुराने फोन को देने या बेचने से पहले सुरक्षित तैयारी",
+  "title": "पुराना Android या iPhone बेचने से पहले Backup, Account Removal और Reset करें",
   "slug": "mobile-tips-old-phone-reset",
-  "description": "पुराना फोन बेचने या किसी को देने से पहले केवल factory reset दबाना पर्याप्त तैयारी नहीं है।",
+  "description": "फोन बेचने या किसी को देने से पहले photos, chats, eSIM, banking apps और account locks की सुरक्षित तैयारी करें। Factory reset का सही क्रम सीखें।",
   "category": "mobile-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
+    "old phone",
     "factory reset",
-    "phone resale",
-    "data transfer",
-    "device security"
+    "backup",
+    "Activation Lock",
+    "FRP"
   ],
-  "intro": "पुराना फोन बेचने या किसी को देने से पहले केवल factory reset दबाना पर्याप्त तैयारी नहीं है। पहले photos, contacts, authenticator और messaging data का backup verify करें; फिर accounts, SIM/eSIM और memory card की स्थिति साफ करें। नए मालिक को device देने से पहले activation lock और account binding सही तरीके से हटना चाहिए।",
+  "intro": "फोन बेचने या किसी को देने से पहले photos, chats, eSIM, banking apps और account locks की सुरक्षित तैयारी करें। Factory reset का सही क्रम सीखें। पुराने phone को बेचने से पहले तय करें कि कौन-सा data रखना है: photos/videos, contacts, messages, notes, authenticator codes, WhatsApp backup, downloaded documents और app data। Phone का cloud backup चालू दिखना पर्याप्त नहीं; last backup time, selected categories और restore test देखें। Important files को एक अलग device/storage पर copy करें। Android में Google backup और manufacturer cloud अलग हो सकते हैं।",
   "keyPoints": [
-    "नए device या backup में जरूरी data खोलकर verify करें।",
-    "Google/Apple account और work profile सही ढंग से remove करें।",
-    "Physical SIM, eSIM और memory card की जाँच करें।",
-    "Reset के बाद setup screen तक पहुँच और account lock की पुष्टि करें।"
+    "Backup सूची बनाएं — Photos, contacts, chats, files, notes और authenticator recovery की list बनाएं। Cloud backup के साथ independent copy रखें।",
+    "Backup पूरा और readable verify करें — Last backup date/time देखें, sample photo/file खोलें और जरूरी chat restore process समझें।",
+    "SIM/eSIM और payment services संभालें — Physical SIM निकालें, eSIM transfer/remove carrier से verify करें और banking/wallet apps की device access बदलें।",
+    "Account protection हटाने की प्रक्रिया पढ़ें — Android Google account/FRP तथा iPhone Find My/Activation Lock के official steps समझें; passwords buyer को न दें।",
+    "Official Factory Reset करें — Settings में Reset/Erase विकल्प से प्रक्रिया चलाएँ। Prompts पढ़ें, पर्याप्त battery रखें और reset पूरा होने दें।"
   ],
   "steps": [
     {
-      "title": "नए device या backup में जरूरी data खोलकर verify करें।",
-      "description": "नए device या backup में जरूरी data खोलकर verify करें।"
+      "title": "Backup सूची बनाएं",
+      "description": "Photos, contacts, chats, files, notes और authenticator recovery की list बनाएं। Cloud backup के साथ independent copy रखें। Important files को एक अलग device/storage पर copy करें।"
     },
     {
-      "title": "Google/Apple account और work profile सही ढंग से remove करें।",
-      "description": "Google/Apple account और work profile सही ढंग से remove करें।"
+      "title": "Backup पूरा और readable verify करें",
+      "description": "Last backup date/time देखें, sample photo/file खोलें और जरूरी chat restore process समझें। Authenticator app और banking token transfer का official process पहले पूरा करें; factory reset के बाद recovery मुश्किल हो सकती है।"
     },
     {
-      "title": "Physical SIM, eSIM और memory card की जाँच करें।",
-      "description": "Physical SIM, eSIM और memory card की जाँच करें।"
+      "title": "SIM/eSIM और payment services संभालें",
+      "description": "Physical SIM निकालें, eSIM transfer/remove carrier से verify करें और banking/wallet apps की device access बदलें। Bluetooth watches, earbuds और smart locks जैसे devices unpair करें।"
     },
     {
-      "title": "Reset के बाद setup screen तक पहुँच और account lock की पुष्टि करें।",
-      "description": "Reset के बाद setup screen तक पहुँच और account lock की पुष्टि करें।"
+      "title": "Account protection हटाने की प्रक्रिया पढ़ें",
+      "description": "Android Google account/FRP तथा iPhone Find My/Activation Lock के official steps समझें; passwords buyer को न दें। Reset के बाद setup screen पर पुरानी account activation माँगती है तो device handover अभी complete नहीं हुआ।"
+    },
+    {
+      "title": "Official Factory Reset करें",
+      "description": "Settings में Reset/Erase विकल्प से प्रक्रिया चलाएँ। Prompts पढ़ें, पर्याप्त battery रखें और reset पूरा होने दें। SD card हो तो निकालें या अलग से securely erase करने का तरीका देखें।"
+    },
+    {
+      "title": "Setup screen और account list verify करें",
+      "description": "Phone welcome screen पर हो और आपके account device list से हट चुका हो; तभी handover करें। अगर phone damaged या battery swollen है तो normal sale/transport न करें; authorised service/recycling guidance लें।"
     }
   ],
   "sections": [
     {
-      "heading": "Data transfer की पुष्टि करें",
+      "heading": "Backup सूची बनाएं",
       "paragraphs": [
-        "Contacts, photos, downloaded files, chat history और authenticator access की अलग सूची बनाएं। नए phone पर कुछ files खोलकर देखें; केवल “backup complete” label देखकर पुराना device reset न करें।",
-        "Banking app और authenticator के recovery steps विशेष रूप से जाँचें। कुछ services नए device पर फिर से verification माँगती हैं, इसलिए पुराने phone को जल्दबाजी में मिटाने से account lockout हो सकता है।"
+        "पुराने phone को बेचने से पहले तय करें कि कौन-सा data रखना है: photos/videos, contacts, messages, notes, authenticator codes, WhatsApp backup, downloaded documents और app data।",
+        "Phone का cloud backup चालू दिखना पर्याप्त नहीं; last backup time, selected categories और restore test देखें। Important files को एक अलग device/storage पर copy करें।"
       ]
     },
     {
-      "heading": "Accounts और device protection हटाएँ",
+      "heading": "Backup पूरा और readable verify करें",
       "paragraphs": [
-        "कई phones में anti-theft या activation lock account से जुड़ा रहता है। Device transfer से पहले official account settings से sign out/remove करने के निर्देश पढ़ें।",
-        "Work या school profile वाला phone हो तो organization administrator की प्रक्रिया अपनाएँ। Personal reset से पहले managed device की ownership release जरूरी हो सकती है।"
+        "Android में Google backup और manufacturer cloud अलग हो सकते हैं। Settings में Google Backup status, photos sync और app-specific backup जाँचें। WhatsApp जैसे apps में अलग chat backup flow हो सकता है।",
+        "iPhone में iCloud/Finder backup और Photos sync status verify करें। Authenticator app और banking token transfer का official process पहले पूरा करें; factory reset के बाद recovery मुश्किल हो सकती है।"
       ]
     },
     {
-      "heading": "SIM और storage संभालें",
+      "heading": "SIM/eSIM और payment services संभालें",
       "paragraphs": [
-        "Physical SIM निकालें और memory card की अलग जाँच करें। eSIM transfer या deletion carrier तथा device प्रक्रिया पर निर्भर हो सकता है; नया phone पर service चलने की पुष्टि करें।",
-        "कुछ devices में internal storage encryption और reset behavior model के अनुसार अलग होता है। निर्माता की official instructions देखें; reset के दौरान phone को power से जुड़ा रखें।"
+        "SIM और eSIM के लिए carrier instructions पढ़ें। Physical SIM निकालें; eSIM transfer/remove का क्रम carrier और phone के अनुसार अलग है।",
+        "Banking apps, UPI, wallet और transit card को पुराने phone से deregister/log out करें जहाँ आवश्यक हो। Bluetooth watches, earbuds और smart locks जैसे devices unpair करें।"
       ]
     },
     {
-      "heading": "Reset के बाद handover जाँचें",
+      "heading": "Account protection हटाने की प्रक्रिया पढ़ें",
       "paragraphs": [
-        "Reset पूरा होने के बाद welcome/setup screen दिखाई देनी चाहिए। यदि पुराना account माँगा जा रहा है तो device अभी भी previous owner से linked हो सकता है।",
-        "फोन देने से पहले case, charger और accessories से personal SIM, SD card या handwritten PIN जैसी चीजें हटाएँ। Receipt और condition की जानकारी स्पष्ट रूप से दें।"
+        "Account lock और device protection समझें। Android में Google account removal और factory reset protection (FRP) का असर; iPhone में Find My/Activation Lock और Apple Account sign-out की प्रक्रिया पहले समझें।",
+        "Second-hand buyer को आपका account password न दें। Reset के बाद setup screen पर पुरानी account activation माँगती है तो device handover अभी complete नहीं हुआ।"
+      ]
+    },
+    {
+      "heading": "Official Factory Reset करें",
+      "paragraphs": [
+        "Factory reset शुरू करने से पहले device charge रखें और backup complete verify करें। Official Settings से Erase all content/reset विकल्प चुनें, फिर confirmation prompts पढ़ें।",
+        "कुछ devices में reset से पहले account password/biometric माँगा जा सकता है। Reset बीच में power off न करें। SD card हो तो निकालें या अलग से securely erase करने का तरीका देखें।"
+      ]
+    },
+    {
+      "heading": "Setup screen और account list verify करें",
+      "paragraphs": [
+        "Reset के बाद phone welcome/setup screen पर आए और आपके account से device हट चुका हो, यह पुष्टि करें। IMEI/serial number, purchase invoice और warranty document से buyer की privacy का ध्यान रखें;",
+        "serial number public listing में पूरा न दिखाएँ। अगर phone damaged या battery swollen है तो normal sale/transport न करें; authorised service/recycling guidance लें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "Factory reset से backup भी बन जाता है?",
-      "answer": "नहीं। Reset data मिटाता है; backup अलग प्रक्रिया है और उसे पहले verify करना चाहिए।"
+      "question": "Factory Reset से पहले backup कैसे जाँचें?",
+      "answer": "Backup date/time, categories और sample file restore/open करके देखें। App-specific chats और authenticator recovery अलग हो सकती है।"
     },
     {
-      "question": "eSIM अपने-आप नए phone में चली जाती है?",
-      "answer": "यह carrier और device support पर निर्भर है। Transfer की प्रक्रिया अपने operator से जाँचें।"
+      "question": "क्या SIM निकालने से eSIM भी हट जाती है?",
+      "answer": "नहीं। eSIM digital profile है। Transfer/remove की प्रक्रिया carrier और phone के अनुसार अलग होती है; carrier support से पुष्टि करें।"
     },
     {
-      "question": "Reset के बाद पुराना account क्यों माँगा जाता है?",
-      "answer": "Anti-theft protection या activation lock के कारण। Previous owner को official process से device unlink करना पड़ सकता है।"
+      "question": "FRP या Activation Lock क्यों हटाना जरूरी है?",
+      "answer": "ये चोरी/अनधिकृत reset के बाद device use रोकने के सुरक्षा उपाय हैं। सही owner sign-out/remove करे; buyer को अपना password न दें।"
+    },
+    {
+      "question": "क्या SD card reset में मिटता है?",
+      "answer": "हर phone का behavior समान नहीं। Card निकालें और उसके data की backup/secure erase अलग से करें।"
+    },
+    {
+      "question": "Reset के बाद भी account माँगे तो?",
+      "answer": "Device protection अभी linked account चाह सकती है। पुराना owner official account removal करे; bypass tools या अनजान दुकानदार को credentials न दें।"
     }
   ],
-  "conclusion": "फोन transfer की शुरुआत backup से करें, reset से नहीं। Data और account recovery verify करने के बाद ही SIM, account binding और device reset की प्रक्रिया पूरी करें।",
+  "conclusion": "Reset के बाद phone welcome/setup screen पर आए और आपके account से device हट चुका हो, यह पुष्टि करें। IMEI/serial number, purchase invoice और warranty document से buyer की privacy का ध्यान रखें; serial number public listing में पूरा न दिखाएँ। अगर phone damaged या battery swollen है तो normal sale/transport न करें; authorised service/recycling guidance लें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Reset your Android device to factory settings",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/6088915?hl=en"
+      "publisher": "Google Android Help",
+      "title": "Android device का backup और restore",
+      "url": "https://support.google.com/android/answer/2819582"
     },
     {
-      "title": "How to perform a factory reset on your Samsung Galaxy device",
-      "publisher": "Samsung India Support",
-      "url": "https://www.samsung.com/in/support/mobile-devices/perform-a-factory-reset-on-samsung-galaxy-device/"
+      "publisher": "Apple Support",
+      "title": "iPhone का backup लेना",
+      "url": "https://support.apple.com/en-in/guide/iphone/iph3ecf67d29/27/ios/27"
     },
     {
-      "title": "Back up or restore data on your Android device",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/2819582?hl=en-IN"
+      "publisher": "Apple Support",
+      "title": "iPhone बेचने या देने से पहले तैयारी",
+      "url": "https://support.apple.com/en-in/109511"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
   "visual": "mobile",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

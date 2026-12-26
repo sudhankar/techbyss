@@ -1,104 +1,145 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "फोन की storage भरने से पहले सुरक्षित सफाई कैसे करें",
+  "title": "Android Phone की Storage सुरक्षित तरीके से खाली करें: Cache, Downloads और Photos",
   "slug": "mobile-tips-storage-cleanup",
-  "description": "Phone storage भरने पर सबसे पहले बड़ी files और offline downloads की सूची देखें, न कि अनजान “cleaner” app install करें।",
+  "description": "Phone storage भरने पर random cleaner apps चलाने के बजाय बड़े files, downloads, app cache और photo backup की जाँच करके सुरक्षित जगह बनाएँ।",
   "category": "mobile-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "phone storage",
-    "Android cleanup",
-    "file management",
-    "mobile tips"
+    "Android storage",
+    "clear cache",
+    "photo backup",
+    "downloads"
   ],
-  "intro": "Phone storage भरने पर सबसे पहले बड़ी files और offline downloads की सूची देखें, न कि अनजान “cleaner” app install करें। Messaging media, duplicate videos और app cache अलग-अलग तरह से space लेते हैं। कुछ हटाने से पहले backup verify करें, क्योंकि एक synced folder से delete की गई file cloud और दूसरे device से भी हट सकती है।",
+  "intro": "Phone storage भरने पर random cleaner apps चलाने के बजाय बड़े files, downloads, app cache और photo backup की जाँच करके सुरक्षित जगह बनाएँ। पहले देखें कि storage किस category में भर रही है: Apps, Photos/Videos, Downloads, System या Other. Android Settings > Storage में category breakdown मिलता है; menu manufacturer/version के अनुसार बदलता है। Storage almost full होने पर app updates और camera saves रुक सकते हैं। कम-से-कम इतना free space रखें कि OS updates और temporary files के लिए जगह हो। Files app या manufacturer file manager में Downloads, large videos और duplicate documents पहचानें।",
   "keyPoints": [
-    "Storage breakdown में सबसे बड़ी categories पहचानें।",
-    "Offline downloads और duplicate files review करें।",
-    "App cache और app data को अलग समझें।",
-    "Delete करने से पहले cloud sync और backup की स्थिति देखें।"
+    "Storage breakdown देखें — Settings > Storage में Apps, Photos, Downloads और System categories की स्थिति नोट करें।",
+    "Downloads और large media जाँचें — File manager में size/date sort करें; file खोलकर पहचानें और जरूरी documents का backup लें।",
+    "Cache और Data में अंतर समझें — केवल cache साफ करें जहाँ उचित हो। Clear Data से local files/login हट सकते हैं; पहले backup रखें।",
+    "Photo backup verify करें — Cloud app में backup complete देखें और दूसरे device से sample photo खोलें; तभी Free up space उपयोग करें।",
+    "Streaming/offline downloads हटाएँ — Music/video/maps app के own download manager में unneeded offline content हटाएँ।"
   ],
   "steps": [
     {
-      "title": "Storage breakdown में सबसे बड़ी categories पहचानें।",
-      "description": "Storage breakdown में सबसे बड़ी categories पहचानें।"
+      "title": "Storage breakdown देखें",
+      "description": "Settings > Storage में Apps, Photos, Downloads और System categories की स्थिति नोट करें। कम-से-कम इतना free space रखें कि OS updates और temporary files के लिए जगह हो।"
     },
     {
-      "title": "Offline downloads और duplicate files review करें।",
-      "description": "Offline downloads और duplicate files review करें।"
+      "title": "Downloads और large media जाँचें",
+      "description": "File manager में size/date sort करें; file खोलकर पहचानें और जरूरी documents का backup लें। WhatsApp/Telegram media में forwarded duplicates बहुत जगह ले सकते हैं; app के Storage and Data section से large files चुनकर हटाएँ, पूरा conversation delete करने से पहले backup सोचें।"
     },
     {
-      "title": "App cache और app data को अलग समझें।",
-      "description": "App cache और app data को अलग समझें।"
+      "title": "Cache और Data में अंतर समझें",
+      "description": "केवल cache साफ करें जहाँ उचित हो। Clear Data से local files/login हट सकते हैं; पहले backup रखें। “Cleaner/booster” apps को broad file access देने से बचें।"
     },
     {
-      "title": "Delete करने से पहले cloud sync और backup की स्थिति देखें।",
-      "description": "Delete करने से पहले cloud sync और backup की स्थिति देखें।"
+      "title": "Photo backup verify करें",
+      "description": "Cloud app में backup complete देखें और दूसरे device से sample photo खोलें; तभी Free up space उपयोग करें। सिर्फ thumbnail देखकर original photo cloud में है मान लेना गलती है।"
+    },
+    {
+      "title": "Streaming/offline downloads हटाएँ",
+      "description": "Music/video/maps app के own download manager में unneeded offline content हटाएँ। Unknown `.apk`, obb या system folder हटाने से app break हो सकती है।"
+    },
+    {
+      "title": "Free space दोबारा जाँचें",
+      "description": "Storage screen refresh करें, phone restart करें और system folders/APK को random तरीके से delete न करें। Important files की copy और restore path verify किए बिना delete न करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Space किसने लिया, पता करें",
+      "heading": "Storage breakdown देखें",
       "paragraphs": [
-        "Settings में Photos/Videos, Apps, Downloads और System categories देखें। बड़ी video files और offline maps अक्सर जल्दी जगह घेरते हैं, लेकिन आपका usage अलग हो सकता है।",
-        "File manager में size के हिसाब से sort करें और पुराने downloads की तारीख देखें। केवल नाम देखकर system folder delete न करें।"
+        "पहले देखें कि storage किस category में भर रही है: Apps, Photos/Videos, Downloads, System या Other. Android Settings > Storage में category breakdown मिलता है;",
+        "menu manufacturer/version के अनुसार बदलता है। Storage almost full होने पर app updates और camera saves रुक सकते हैं। कम-से-कम इतना free space रखें कि OS updates और temporary files के लिए जगह हो।"
       ]
     },
     {
-      "heading": "Cache और data में फर्क रखें",
+      "heading": "Downloads और large media जाँचें",
       "paragraphs": [
-        "Cache temporary files होती हैं जिन्हें app दोबारा बना सकता है; App data में login state, drafts और downloaded content हो सकते हैं। Clear data करने से app reset या local information delete हो सकती है।",
-        "किसी app की storage screen पर Cache और User data अलग दिखें तो पहले app के अंदर backup/export विकल्प देखें। Messaging app का media delete करने से जरूरी documents भी हट सकते हैं।"
+        "Files app या manufacturer file manager में Downloads, large videos और duplicate documents पहचानें। File को खोलकर देखें कि वह जरूरी invoice, offline map, course material या app export तो नहीं।",
+        "WhatsApp/Telegram media में forwarded duplicates बहुत जगह ले सकते हैं; app के Storage and Data section से large files चुनकर हटाएँ, पूरा conversation delete करने से पहले backup सोचें।"
       ]
     },
     {
-      "heading": "Cloud और offline copies समझें",
+      "heading": "Cache और Data में अंतर समझें",
       "paragraphs": [
-        "Gallery में cloud icon या sync status देखिए। Cloud-synced photo delete करने पर वह online library से भी हट सकती है; offline download हटाना अक्सर अलग कार्रवाई होती है।",
-        "जगह खाली करने से पहले कुछ महत्वपूर्ण photos को दूसरे device या external drive पर खोलकर देखें। केवल thumbnail दिखाई देना इस बात का प्रमाण नहीं कि full-resolution file सुरक्षित है।"
+        "App cache और app data अलग हैं। Cache temporary files हैं जिन्हें app फिर बना सकता है; Clear storage/data app को sign out कर सकता है और local drafts/downloads हटा सकता है।",
+        "Settings > Apps > [app] > Storage में action का नाम पढ़ें। हर app का data साफ करने से पहले cloud sync और login recovery verify करें। “Cleaner/booster” apps को broad file access देने से बचें।"
       ]
     },
     {
-      "heading": "सफाई के बाद स्थिति दोबारा देखें",
+      "heading": "Photo backup verify करें",
       "paragraphs": [
-        "एक साथ बहुत सारी files delete न करें। छोटी batches में हटाने से गलती होने पर recovery आसान रहती है। Recycle bin/Recently deleted folder का retention period भी समझें।",
-        "यदि storage तुरंत फिर भरती है तो messaging auto-download, camera video resolution और app offline cache settings देखें। कारण बंद किए बिना बार-बार cleanup करना स्थायी समाधान नहीं।"
+        "Photos को cloud पर backup करने से पहले backup complete status जाँचें। “Free up space” जैसी सुविधा local copies हटाती है जबकि cloud copy रहती है—लेकिन तभी जब सही account में upload पूरा हुआ हो।",
+        "Sample photos दूसरे device/browser पर खोलें और trash/Recently Deleted retention समझें। सिर्फ thumbnail देखकर original photo cloud में है मान लेना गलती है।"
+      ]
+    },
+    {
+      "heading": "Streaming/offline downloads हटाएँ",
+      "paragraphs": [
+        "Offline downloads—music, video, maps, streaming content—app के भीतर से manage करें। App uninstall करने पर कुछ downloaded content हट सकता है; कुछ account में फिर download होगा।",
+        "System files या Android/data folders को random file manager से delete न करें। Unknown `.apk`, obb या system folder हटाने से app break हो सकती है।"
+      ]
+    },
+    {
+      "heading": "Free space दोबारा जाँचें",
+      "paragraphs": [
+        "अंत में storage screen refresh करें और free space देखें। अगर “Other/System” असामान्य रूप से बड़ा है, phone restart और app updates के बाद देखें; factory reset अंतिम विकल्प है, पहला नहीं।",
+        "Storage card adoptable/internal format में हो तो उसे निकालने से data inaccessible हो सकता है। Important files की copy और restore path verify किए बिना delete न करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या cache clear करना सुरक्षित है?",
-      "answer": "अक्सर cache दोबारा बन सकती है, लेकिन app data अलग है। दोनों विकल्पों का नाम ध्यान से पढ़ें।"
+      "question": "Clear Cache और Clear Data में क्या फर्क है?",
+      "answer": "Cache temporary data है और दोबारा बन सकती है। Clear Data app को reset/sign out कर सकता है और local content हटा सकता है। Button दबाने से पहले text पढ़ें।"
     },
     {
-      "question": "Cleaner app जरूरी है?",
-      "answer": "नहीं। पहले phone के built-in storage manager और file list का उपयोग करें।"
+      "question": "क्या Cloud Backup पूरा हुए बिना Free up space करें?",
+      "answer": "नहीं। पहले backup status और दूसरे device से sample photos verify करें। अधूरा upload होने पर local originals खो सकते हैं।"
     },
     {
-      "question": "Cloud photo delete करने से क्या होगा?",
-      "answer": "Service की sync setting पर निर्भर है; delete से online copy भी हट सकती है। पहले policy और backup जाँचें।"
+      "question": "क्या Cleaner app install करना जरूरी है?",
+      "answer": "अक्सर नहीं। Built-in Storage/Files और app-specific storage manager अधिक स्पष्ट control देते हैं। Unknown cleaner को broad permissions न दें।"
+    },
+    {
+      "question": "System/Other storage बहुत ज्यादा हो तो क्या करें?",
+      "answer": "पहले restart, OS/app update और category detail देखें। Random system folders delete न करें; लगातार असामान्य हो तो manufacturer support लें।"
+    },
+    {
+      "question": "SD card निकालने से पहले क्या करें?",
+      "answer": "Card को settings से safely eject/unmount करें और data backup लें। Adopted/internal storage के रूप में format card दूसरे phone में पढ़ा न जा सके।"
     }
   ],
-  "conclusion": "Storage साफ करने से पहले data का स्थान समझें। Built-in tools, size sorting और छोटे batches इस्तेमाल करें; unknown cleaner और बिना backup की bulk deletion से बचें।",
+  "conclusion": "अंत में storage screen refresh करें और free space देखें। अगर “Other/System” असामान्य रूप से बड़ा है, phone restart और app updates के बाद देखें; factory reset अंतिम विकल्प है, पहला नहीं। Storage card adoptable/internal format में हो तो उसे निकालने से data inaccessible हो सकता है। Important files की copy और restore path verify किए बिना delete न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Free up storage on your Android device",
-      "publisher": "Android Help",
+      "publisher": "Google Android Help",
+      "title": "Android device में storage खाली करना",
       "url": "https://support.google.com/android/answer/7431795?hl=en-IN"
     },
     {
-      "title": "Manage storage on iPhone",
-      "publisher": "Apple Support",
-      "url": "https://support.apple.com/en-in/guide/iphone/iph47c931112/ios"
+      "publisher": "Google Photos Help",
+      "title": "Photos और videos के backup की स्थिति जाँचना",
+      "url": "https://support.google.com/photos/answer/6174018"
+    },
+    {
+      "publisher": "Google Photos Help",
+      "title": "Photos और videos का backup लेना",
+      "url": "https://support.google.com/photos/answer/6193313"
+    },
+    {
+      "publisher": "Google Android Help",
+      "title": "Android device का backup और restore",
+      "url": "https://support.google.com/android/answer/2819582"
     }
   ],
   "visual": "mobile",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है। स्रोतों में platform/standard-specific निर्देश हैं; पाठक अपने device model और वर्तमान version से मिलान करें।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

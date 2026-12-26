@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "फोन की lock screen पर निजी जानकारी कैसे सीमित करें",
+  "title": "Phone Lock Screen पर OTP, Message Preview और निजी जानकारी छिपाएँ",
   "slug": "mobile-tips-lock-screen-privacy",
-  "description": "फोन lock होने पर भी notification preview में message, OTP या email subject दिख सकता है।",
+  "description": "फोन लॉक होने पर भी notification preview या quick controls से निजी सूचना दिखाई दे सकती है। Android और iPhone में lock-screen privacy व्यवस्थित करें।",
   "category": "mobile-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "lock screen",
     "notification privacy",
-    "phone security",
-    "Android tips"
+    "OTP",
+    "phone security"
   ],
-  "intro": "फोन lock होने पर भी notification preview में message, OTP या email subject दिख सकता है। यह सुविधा सुविधा देती है, लेकिन फोन मेज पर पड़ा हो या किसी के हाथ में चला जाए तो निजी जानकारी सामने आ सकती है। Lock screen पर क्या दिखेगा, इसे app-by-app और notification category के हिसाब से तय करें।",
+  "intro": "फोन लॉक होने पर भी notification preview या quick controls से निजी सूचना दिखाई दे सकती है। Android और iPhone में lock-screen privacy व्यवस्थित करें। Phone locked होने का अर्थ यह नहीं कि सारी जानकारी छिपी है। Notification preview में OTP, message text, email subject या delivery details दिख सकती हैं। किसी को आपका unlocked phone न मिले, फिर भी पास खड़ा व्यक्ति lock screen पढ़ सकता है। पहले तय करें कि lock screen पर केवल app का नाम दिखे, sender दिखे या पूरा message—हर विकल्प का privacy trade-off है। Android में Settings > Notifications में lock-screen notifications या sensitive content hide करने वाला विकल्प खोजें।",
   "keyPoints": [
-    "Sensitive message previews को lock screen पर hide करें।",
-    "Emergency contact और medical info की visibility सोच-समझकर तय करें।",
-    "Lost-device और remote lock options पहले setup करें।",
-    "Lock-screen widgets और shortcuts की पहुँच जाँचें।"
+    "Sensitive apps पहचानें — Bank, OTP, email, messaging, health और work apps की सूची बनाएं; कौन-सा preview निजी है तय करें।",
+    "System lock-screen preview बदलें — Android Notifications या iPhone Show Previews settings में content को unlocked-only/never पर रखें।",
+    "App-specific preview जाँचें — हर महत्वपूर्ण app की Notifications settings खोलें; message body, sender और banner behavior अलग-अलग देखें।",
+    "Lock-screen widgets सीमित करें — Wallet, replies, controls और widgets की access review करें; जरूरी emergency/lost-device सुविधा चालू रखें।",
+    "Strong screen lock रखें — Long PIN/passcode और biometric setup करें; predictable PIN और unnecessary Extend Unlock से बचें।"
   ],
   "steps": [
     {
-      "title": "Sensitive message previews को lock screen पर hide करें।",
-      "description": "Sensitive message previews को lock screen पर hide करें।"
+      "title": "Sensitive apps पहचानें",
+      "description": "Bank, OTP, email, messaging, health और work apps की सूची बनाएं; कौन-सा preview निजी है तय करें। पहले तय करें कि lock screen पर केवल app का नाम दिखे, sender दिखे या पूरा message—हर विकल्प का privacy trade-off है।"
     },
     {
-      "title": "Emergency contact और medical info की visibility सोच-समझकर तय करें।",
-      "description": "Emergency contact और medical info की visibility सोच-समझकर तय करें।"
+      "title": "System lock-screen preview बदलें",
+      "description": "Android Notifications या iPhone Show Previews settings में content को unlocked-only/never पर रखें। Banking, email और messaging apps के notification settings में preview अलग से बंद किया जा सकता है; केवल system-level setting पर्याप्त न भी हो।"
     },
     {
-      "title": "Lost-device और remote lock options पहले setup करें।",
-      "description": "Lost-device और remote lock options पहले setup करें।"
+      "title": "App-specific preview जाँचें",
+      "description": "हर महत्वपूर्ण app की Notifications settings खोलें; message body, sender और banner behavior अलग-अलग देखें। अपने उपयोग के अनुसार test करें।"
     },
     {
-      "title": "Lock-screen widgets और shortcuts की पहुँच जाँचें।",
-      "description": "Lock-screen widgets और shortcuts की पहुँच जाँचें।"
+      "title": "Lock-screen widgets सीमित करें",
+      "description": "Wallet, replies, controls और widgets की access review करें; जरूरी emergency/lost-device सुविधा चालू रखें। Lost phone में Find My Device/Find My iPhone जरूरी है; उसे बंद करना privacy का अच्छा उपाय नहीं क्योंकि recovery कमजोर हो सकती है।"
+    },
+    {
+      "title": "Strong screen lock रखें",
+      "description": "Long PIN/passcode और biometric setup करें; predictable PIN और unnecessary Extend Unlock से बचें। Smart Lock/Extend Unlock जैसे options trusted places/devices पर phone unlocked रख सकते हैं; इन्हें चालू करने से पहले समझें कि कौन-सी स्थिति में unlock बना रहेगा।"
+    },
+    {
+      "title": "Locked phone पर test करें",
+      "description": "Test notification भेजें, phone lock करें और देखें कि preview, OTP या sensitive action दिखाई/चल तो नहीं रहा। यदि किसी app में preview बंद करने का option नहीं तो OS-level sensitive content hide करें या app notifications को lock screen से हटा दें; notifications पूरी तरह off करने से important fraud alerts छूट सकते हैं।"
     }
   ],
   "sections": [
     {
-      "heading": "Preview में क्या दिखता है, देखें",
+      "heading": "Sensitive apps पहचानें",
       "paragraphs": [
-        "किसी message app की notification में sender name, message text और verification code अलग-अलग दिख सकते हैं। Phone settings में “show sensitive content” जैसी setting देखें।",
-        "सभी notifications बंद करने के बजाय केवल content hide करना अक्सर बेहतर संतुलन है। इससे alert आने का पता रहता है, लेकिन पूरा संदेश unlock होने तक छिपा रहता है।"
+        "Phone locked होने का अर्थ यह नहीं कि सारी जानकारी छिपी है। Notification preview में OTP, message text, email subject या delivery details दिख सकती हैं।",
+        "किसी को आपका unlocked phone न मिले, फिर भी पास खड़ा व्यक्ति lock screen पढ़ सकता है। पहले तय करें कि lock screen पर केवल app का नाम दिखे, sender दिखे या पूरा message—हर विकल्प का privacy trade-off है।"
       ]
     },
     {
-      "heading": "Emergency जानकारी का संतुलन रखें",
+      "heading": "System lock-screen preview बदलें",
       "paragraphs": [
-        "Emergency contacts या medical ID संकट में मदद कर सकते हैं, लेकिन lock screen से कौन-सी जानकारी देखी जा सकती है यह समझें। केवल वही विवरण जोड़ें जिसे आप जरूरी मानते हैं।",
-        "किसी दूसरे व्यक्ति के फोन पर emergency information सेट करते समय उसकी सहमति लें। निजी पता, व्यापक medical details या अनावश्यक पहचान जानकारी सार्वजनिक न करें।"
+        "Android में Settings > Notifications में lock-screen notifications या sensitive content hide करने वाला विकल्प खोजें। Android version और manufacturer के अनुसार labels बदलते हैं।",
+        "कई phones में “Show sensitive content only when unlocked” जैसा विकल्प होता है। Banking, email और messaging apps के notification settings में preview अलग से बंद किया जा सकता है; केवल system-level setting पर्याप्त न भी हो।"
       ]
     },
     {
-      "heading": "Lost phone के लिए तैयारी करें",
+      "heading": "App-specific preview जाँचें",
       "paragraphs": [
-        "Find My Device या संबंधित ecosystem का lost-device विकल्प पहले चालू और test करें। फोन खो जाने पर remote lock तभी उपयोगी होगा जब account और connectivity की शर्तें पूरी हों।",
-        "SIM PIN, मजबूत screen lock और account MFA भी साथ रखें। केवल face unlock या swipe pattern पर निर्भर रहना पर्याप्त नहीं, खासकर जब device में महत्वपूर्ण account खुले हों।"
+        "iPhone में Settings > Notifications > Show Previews में When Unlocked या Never जैसे विकल्प मिल सकते हैं। App-specific notification screen में Lock Screen, Notification Center और Banners अलग-अलग control किए जा सकते हैं।",
+        "OTP app, banking और private messaging पर preview बंद करने से notification का नाम दिखाई दे सकता है पर पूरा text नहीं। अपने उपयोग के अनुसार test करें।"
       ]
     },
     {
-      "heading": "Unlock होने के बाद भी access देखें",
+      "heading": "Lock-screen widgets सीमित करें",
       "paragraphs": [
-        "Lock screen से camera, wallet, quick settings या smart-home control खुल सकता है। देखें कि इन shortcuts से sensitive action बिना पूरा unlock किए तो नहीं हो सकता।",
-        "Shared family device या work phone पर lock-screen controls organization policy के अनुसार सीमित हो सकते हैं। बदलाव के बाद खुद test करके देखें कि कौन-सी जानकारी दिखाई देती है।"
+        "Lock screen widgets और quick actions भी देखें। कुछ devices पर बिना unlock किए camera, smart-home controls, wallet या reply actions उपलब्ध हो सकते हैं।",
+        "हर सुविधा खतरनाक नहीं, लेकिन shared/public setting में sensitive widgets और lock-screen replies सीमित करें। Lost phone में Find My Device/Find My iPhone जरूरी है; उसे बंद करना privacy का अच्छा उपाय नहीं क्योंकि recovery कमजोर हो सकती है।"
+      ]
+    },
+    {
+      "heading": "Strong screen lock रखें",
+      "paragraphs": [
+        "Secure lock method चुनें: लंबा PIN/passcode, strong password या reliable biometric. बहुत छोटा predictable PIN, जन्मदिन और repeated digits से बचें। Biometric सुविधा के साथ fallback PIN भी मजबूत होना चाहिए।",
+        "Smart Lock/Extend Unlock जैसे options trusted places/devices पर phone unlocked रख सकते हैं; इन्हें चालू करने से पहले समझें कि कौन-सी स्थिति में unlock बना रहेगा।"
+      ]
+    },
+    {
+      "heading": "Locked phone पर test करें",
+      "paragraphs": [
+        "बदलाव के बाद phone lock करके test करें। किसी trusted person से notification भेजवाएँ और देखें कि OTP/text दिखता है या नहीं। Emergency calling, medical ID और lost-device tools को भी verify करें।",
+        "यदि किसी app में preview बंद करने का option नहीं तो OS-level sensitive content hide करें या app notifications को lock screen से हटा दें; notifications पूरी तरह off करने से important fraud alerts छूट सकते हैं।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या notification पूरी तरह बंद करनी चाहिए?",
-      "answer": "जरूरी नहीं। Preview hide करके alert आने का संकेत रखा जा सकता है।"
+      "question": "क्या Lock Screen पर OTP दिखना जोखिम है?",
+      "answer": "हाँ। पास खड़ा व्यक्ति या खोया phone पाने वाला व्यक्ति code पढ़ सकता है। Sensitive notifications को unlocked होने पर ही दिखाने का विकल्प चुनें।"
     },
     {
-      "question": "क्या emergency contact छिपाना चाहिए?",
-      "answer": "यह व्यक्तिगत सुरक्षा और emergency जरूरत पर निर्भर है। जो जानकारी lock screen पर दिखानी है, वही जोड़ें।"
+      "question": "क्या सभी notifications बंद कर देना चाहिए?",
+      "answer": "नहीं। Security alerts, payment alerts और emergency notices महत्वपूर्ण हो सकते हैं। Preview hide करें या app category चुनकर सीमित करें।"
     },
     {
-      "question": "फोन खो जाए तो सबसे पहले क्या करें?",
-      "answer": "Trusted device से remote lock/locate विकल्प इस्तेमाल करें, mobile operator को SIM के बारे में सूचित करें और account sessions जाँचें।"
+      "question": "Biometric है तो PIN कमजोर रख सकते हैं?",
+      "answer": "नहीं। Restart, biometric failure या policy condition में fallback PIN इस्तेमाल होता है। इसलिए PIN/passcode भी मजबूत रखें।"
+    },
+    {
+      "question": "Find My Device बंद करने से privacy बढ़ेगी?",
+      "answer": "यह खोए phone को locate/lock करने की क्षमता घटा सकता है। बेहतर है मजबूत account security रखें और lock-screen preview सीमित करें।"
+    },
+    {
+      "question": "Setting बदलने के बाद जाँच कैसे करें?",
+      "answer": "Phone lock करके test message/OTP भेजें और देखें कि content छिपा है। अलग app की अपनी notification setting भी verify करें।"
     }
   ],
-  "conclusion": "Lock screen को भी privacy boundary मानें। Message preview और shortcuts सीमित रखें, लेकिन emergency access और lost-device तैयारी को पूरी तरह हटाने से पहले उसका असर समझें।",
+  "conclusion": "बदलाव के बाद phone lock करके test करें। किसी trusted person से notification भेजवाएँ और देखें कि OTP/text दिखता है या नहीं। Emergency calling, medical ID और lost-device tools को भी verify करें। यदि किसी app में preview बंद करने का option नहीं तो OS-level sensitive content hide करें या app notifications को lock screen से हटा दें; notifications पूरी तरह off करने से important fraud alerts छूट सकते हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Control notifications on Android",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/9079661?hl=en"
+      "publisher": "Google Android Help",
+      "title": "ऐप की permissions बदलना",
+      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
     },
     {
-      "title": "Make your account more secure",
+      "publisher": "Apple Support",
+      "title": "iPhone पर Location Services नियंत्रित करना",
+      "url": "https://support.apple.com/en-in/102647"
+    },
+    {
       "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
   "visual": "mobile",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

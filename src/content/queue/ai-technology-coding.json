@@ -1,104 +1,135 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "AI से code बनवाते समय सुरक्षा समीक्षा क्यों जरूरी है",
+  "title": "AI से code बनवाएँ, लेकिन उसे सुरक्षित तरीके से जाँचें",
   "slug": "ai-technology-coding",
-  "description": "AI से code का पहला draft जल्दी मिल सकता है, लेकिन चल जाना और सुरक्षित होना अलग बातें हैं।",
+  "description": "AI coding assistant से code जल्दी बन सकता है, लेकिन उसे चलाने से पहले logic, dependencies, permissions और secrets की समीक्षा करना जरूरी है।",
   "category": "ai-technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "AI coding",
-    "secure development",
-    "code review",
-    "software security"
+    "code security",
+    "software testing",
+    "dependency review"
   ],
-  "intro": "AI से code का पहला draft जल्दी मिल सकता है, लेकिन चल जाना और सुरक्षित होना अलग बातें हैं। generated code को ऐसे देखें जैसे किसी अनजान contributor ने pull request भेजी हो: dependency, input validation, permission checks और secrets की समीक्षा जरूरी है। खासकर login, payment और file upload जैसे हिस्सों में केवल AI के आत्मविश्वास पर भरोसा न करें।",
+  "intro": "AI coding assistant से code जल्दी बन सकता है, लेकिन उसे चलाने से पहले logic, dependencies, permissions और secrets की समीक्षा करना जरूरी है। AI से बना code किसी नए developer के लिखे code की तरह ही माना जाना चाहिए: वह उपयोगी हो सकता है, पर अपने-आप सही या सुरक्षित प्रमाणित नहीं होता। वह ऐसी library सुझा सकता है जो पुरानी हो, गलत API इस्तेमाल कर सकता है या edge case छोड़ सकता है। इसलिए generated code को सीधे production में डालने के बजाय पहले छोटे test project या अलग branch में रखें। काम शुरू करने से पहले AI को पूरा production secret, API key, customer database या निजी repository का संवेदनशील हिस्सा न दें।",
   "keyPoints": [
-    "AI से सुझाए package का नाम और maintainer registry में जाँचें।",
-    "SQL, file access और authentication वाले code की अलग समीक्षा करें।",
-    "API key और passwords को source code या prompt में न रखें।",
-    "Tests, dependency scan और human review के बाद ही deploy करें।"
+    "काम को छोटे हिस्से में बाँटें — AI को एक साथ पूरा application न लिखवाएँ। पहले एक function या स्पष्ट bug दें और expected input-output बताएं।",
+    "पर्यावरण स्पष्ट लिखें — Language, framework, version, operating system और उपलब्ध libraries बताएँ; real secrets की जगह dummy values दें।",
+    "Diff और dependencies पढ़ें — देखें कि AI ने कौन-सी files बदलीं और package.json/lockfile में क्या नया आया। अनजान dependency को registry पर जाँचें।",
+    "Tests अलग से चलाएँ — Unit tests, lint और relevant integration tests चलाएँ। Failure को छिपाने के लिए test हटाने या assertion कमजोर करने न दें।",
+    "Security-sensitive हिस्से जाँचें — Authentication, authorisation, SQL, file access, uploads और cryptography की स्वतंत्र समीक्षा करें।"
   ],
   "steps": [
     {
-      "title": "AI से सुझाए package का नाम और maintainer registry में जाँचें।",
-      "description": "AI से सुझाए package का नाम और maintainer registry में जाँचें।"
+      "title": "काम को छोटे हिस्से में बाँटें",
+      "description": "AI को एक साथ पूरा application न लिखवाएँ। पहले एक function या स्पष्ट bug दें और expected input-output बताएं। इसलिए generated code को सीधे production में डालने के बजाय पहले छोटे test project या अलग branch में रखें।"
     },
     {
-      "title": "SQL, file access और authentication वाले code की अलग समीक्षा करें।",
-      "description": "SQL, file access और authentication वाले code की अलग समीक्षा करें।"
+      "title": "पर्यावरण स्पष्ट लिखें",
+      "description": "Language, framework, version, operating system और उपलब्ध libraries बताएँ; real secrets की जगह dummy values दें। AI से code के साथ assumptions, dependencies, error handling और test cases भी माँगें; इससे समीक्षा का आधार मिलता है।"
     },
     {
-      "title": "API key और passwords को source code या prompt में न रखें।",
-      "description": "API key और passwords को source code या prompt में न रखें।"
+      "title": "Diff और dependencies पढ़ें",
+      "description": "देखें कि AI ने कौन-सी files बदलीं और package.json/lockfile में क्या नया आया। अनजान dependency को registry पर जाँचें। Database migration, authentication, payment, file upload और permission वाले code को अलग से पढ़ें; केवल test pass होना security review का विकल्प नहीं है।"
     },
     {
-      "title": "Tests, dependency scan और human review के बाद ही deploy करें।",
-      "description": "Tests, dependency scan और human review के बाद ही deploy करें।"
+      "title": "Tests अलग से चलाएँ",
+      "description": "Unit tests, lint और relevant integration tests चलाएँ। Failure को छिपाने के लिए test हटाने या assertion कमजोर करने न दें। यदि code file path, shell command या SQL input लेता है तो path traversal, command injection और parameterised query जैसे जोखिम देखें।"
+    },
+    {
+      "title": "Security-sensitive हिस्से जाँचें",
+      "description": "Authentication, authorisation, SQL, file access, uploads और cryptography की स्वतंत्र समीक्षा करें। dependency के नाम और version package registry में जाँचें; अनजान package को केवल इसलिए install न करें कि AI ने उसे सुझाया है।"
+    },
+    {
+      "title": "छोटे चरण में deploy करें",
+      "description": "पहले staging पर चलाएँ, logs देखें और rollback का तरीका तैयार रखें; उसके बाद ही production में बदलें। Code review में किसी दूसरे developer से security-sensitive हिस्से की जाँच कराएँ और production deploy के बाद logs तथा error rate देखें।"
     }
   ],
   "sections": [
     {
-      "heading": "पहले बदलाव का दायरा तय करें",
+      "heading": "काम को छोटे हिस्से में बाँटें",
       "paragraphs": [
-        "AI को पूरा project बदलने के बजाय एक छोटा, स्पष्ट काम दें। उसे input, expected output, error cases और किन files को न छूना है, यह बताएँ।",
-        "Diff में देखिए कि model ने माँगे गए काम से बाहर configuration, build script या permission logic तो नहीं बदली। अप्रत्याशित बदलाव को समझे बिना स्वीकार न करें।"
+        "AI से बना code किसी नए developer के लिखे code की तरह ही माना जाना चाहिए: वह उपयोगी हो सकता है, पर अपने-आप सही या सुरक्षित प्रमाणित नहीं होता।",
+        "वह ऐसी library सुझा सकता है जो पुरानी हो, गलत API इस्तेमाल कर सकता है या edge case छोड़ सकता है। इसलिए generated code को सीधे production में डालने के बजाय पहले छोटे test project या अलग branch में रखें।"
       ]
     },
     {
-      "heading": "Dependency और data flow जाँचें",
+      "heading": "पर्यावरण स्पष्ट लिखें",
       "paragraphs": [
-        "AI कभी-कभी ऐसा package सुझा सकता है जिसका नाम मिलता-जुलता हो या जो registry में मौजूद ही न हो। install करने से पहले package page, publisher, release history और project activity देखें।",
-        "Code में user input कहाँ से आता है और कहाँ पहुँचता है, यह trace करें। SQL query, shell command, file path और HTML output में validation या escaping छूटी हो तो सुधारें।"
+        "काम शुरू करने से पहले AI को पूरा production secret, API key, customer database या निजी repository का संवेदनशील हिस्सा न दें।",
+        "समस्या का छोटा, anonymised उदाहरण दें और बताएं कि कौन-सा language, framework तथा version उपयोग हो रहा है। AI से code के साथ assumptions, dependencies, error handling और test cases भी माँगें; इससे समीक्षा का आधार मिलता है।"
       ]
     },
     {
-      "heading": "Security review को tests से जोड़ें",
+      "heading": "Diff और dependencies पढ़ें",
       "paragraphs": [
-        "Authentication और authorization अलग checks हैं: user का login होना यह साबित नहीं करता कि उसे हर record देखने का अधिकार है। हर sensitive endpoint पर ownership और role की जाँच होनी चाहिए।",
-        "Tests में गलत password, expired session, दूसरे user की file और malformed input जैसे cases शामिल करें। Secret scanning और dependency audit को भी pull request के साथ चलाएँ।"
+        "Code मिलने पर पहले diff देखें: कौन-सी files जोड़ी या बदली गईं, कौन-से packages install हुए और क्या कोई command system-level बदलाव कर रही है। फिर linter, unit tests और dependency audit चलाएँ।",
+        "Database migration, authentication, payment, file upload और permission वाले code को अलग से पढ़ें; केवल test pass होना security review का विकल्प नहीं है।"
       ]
     },
     {
-      "heading": "Merge से पहले जवाबदेही रखें",
+      "heading": "Tests अलग से चलाएँ",
       "paragraphs": [
-        "Reviewer को यह समझना चाहिए कि code किस तरह काम करता है और failure होने पर असर क्या होगा। जिस बदलाव को लेखक समझा नहीं सकता, उसे production में भेजना जल्दबाजी होगी।",
-        "AI-generated diff, test results और dependency changes का record रखें। बड़े बदलाव को छोटे हिस्सों में बाँटने से rollback और bug की वजह ढूँढना आसान रहता है।"
+        "उदाहरण के लिए AI ने login endpoint लिखा है तो जाँचें कि password plain text में store नहीं हो रहा, session expiry है, rate limiting है और error message से account मौजूद होने की जानकारी बाहर नहीं आती।",
+        "यदि code file path, shell command या SQL input लेता है तो path traversal, command injection और parameterised query जैसे जोखिम देखें।"
+      ]
+    },
+    {
+      "heading": "Security-sensitive हिस्से जाँचें",
+      "paragraphs": [
+        "AI का उत्तर पढ़कर यह न मानें कि उसने सभी tests चलाए या vulnerability scan किया है। वह ऐसा दावा कर सकता है जबकि वास्तव में उसने केवल code text बनाया हो।",
+        "dependency के नाम और version package registry में जाँचें; अनजान package को केवल इसलिए install न करें कि AI ने उसे सुझाया है।"
+      ]
+    },
+    {
+      "heading": "छोटे चरण में deploy करें",
+      "paragraphs": [
+        "यदि code समझ में नहीं आता, test fail होता है या generated dependency असामान्य network/file access माँगती है, तो change रोकें। छोटे commits रखें ताकि खराब बदलाव वापस हो सके।",
+        "Code review में किसी दूसरे developer से security-sensitive हिस्से की जाँच कराएँ और production deploy के बाद logs तथा error rate देखें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "AI से बना code सुरक्षित होता है?",
-      "answer": "नहीं। उसकी सुरक्षा इस बात पर निर्भर करती है कि logic, dependencies और access controls की समीक्षा और testing हुई है या नहीं।"
+      "question": "क्या AI का code सीधे production में चलाया जा सकता है?",
+      "answer": "नहीं। Code को सामान्य human-written contribution की तरह review, test और security scan से गुजरना चाहिए। AI output को verified software नहीं मानें।"
     },
     {
-      "question": "AI package install करने को कहे तो क्या करें?",
-      "answer": "Package registry पर exact नाम खोजें, maintainer और release history जाँचें, फिर dependency scan चलाएँ। केवल AI की recommendation पर install न करें।"
+      "question": "क्या AI को API key देना ठीक है?",
+      "answer": "नहीं। Secret key, password, private certificate या customer data prompt में न डालें। जरूरत हो तो dummy placeholder दें और key को secret manager में रखें।"
     },
     {
-      "question": "क्या automated scanner पर्याप्त है?",
-      "answer": "नहीं। Scanner ज्ञात patterns पकड़ता है; business logic और access-control की गलतियाँ समझने के लिए human review भी जरूरी है।"
+      "question": "Tests पास हों तो क्या code सुरक्षित है?",
+      "answer": "Tests केवल जाँचे गए cases पर भरोसा देते हैं। वे access control, dependency compromise या सभी security flaws नहीं पकड़ते; code review और security testing भी करें।"
+    },
+    {
+      "question": "AI ने जो library बताई वह सही है कैसे जानें?",
+      "answer": "Package का exact नाम, maintainer, release history, official repository और known vulnerabilities जाँचें। मिलते-जुलते नाम वाला typo-squatting package न install करें।"
+    },
+    {
+      "question": "कब विशेषज्ञ review जरूरी है?",
+      "answer": "Payment, login, personal data, encryption, admin permissions या production database बदलने वाले code में qualified reviewer से review कराएँ।"
     }
   ],
-  "conclusion": "AI को सहायक developer मानें, security reviewer नहीं। छोटे बदलाव, स्पष्ट tests, dependency verification और किसी जिम्मेदार व्यक्ति की समीक्षा—इन चार चरणों के बिना generated code को production तक न पहुँचाएँ।",
+  "conclusion": "यदि code समझ में नहीं आता, test fail होता है या generated dependency असामान्य network/file access माँगती है, तो change रोकें। छोटे commits रखें ताकि खराब बदलाव वापस हो सके। Code review में किसी दूसरे developer से security-sensitive हिस्से की जाँच कराएँ और production deploy के बाद logs तथा error rate देखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Secure Coding with AI Cheat Sheet",
-      "publisher": "OWASP",
-      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html"
+      "publisher": "NIST",
+      "title": "AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     },
     {
-      "title": "IDE and AI-Assisted Development Security",
-      "publisher": "OWASP DevSecOps Guideline",
-      "url": "https://owasp.github.io/DevSecOpsGuideline/2-Process/2-2-Develop/2-2-2-IDE-and-AI-assisted-development/"
+      "publisher": "OpenAI Help Center",
+      "title": "Consumer services में डेटा का उपयोग",
+      "url": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
     }
   ],
   "visual": "ai",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

@@ -1,109 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "PC में खाली disk space बनाए रखने का सुरक्षित तरीका",
+  "title": "Windows PC में Disk Space खाली करें, बिना जरूरी Files मिटाए",
   "slug": "pc-tips-disk-space",
-  "description": "Windows drive में जगह कम होने पर downloads folder या system folder को अंधाधुंध delete करना जोखिम भरा है।",
+  "description": "C: drive भरने पर Windows update और apps प्रभावित हो सकते हैं। Storage breakdown, temporary files, Downloads और backup जाँचकर सुरक्षित सफाई करें।",
   "category": "pc-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "Windows storage",
     "disk cleanup",
-    "Storage Sense",
-    "PC maintenance"
+    "SSD",
+    "Storage Sense"
   ],
-  "intro": "Windows drive में जगह कम होने पर downloads folder या system folder को अंधाधुंध delete करना जोखिम भरा है। पहले Storage settings में देखें कि Apps, Temporary files, System reserved और personal files में कितना space है। Built-in Cleanup recommendations चुनी हुई files दिखाती हैं; हटाने से पहले हर category का अर्थ पढ़ें।",
+  "intro": "C: drive भरने पर Windows update और apps प्रभावित हो सकते हैं। Storage breakdown, temporary files, Downloads और backup जाँचकर सुरक्षित सफाई करें। Windows में Settings > System > Storage खोलकर देखिए कि Apps, Temporary files, Documents, Pictures और Other कितना स्थान ले रहे हैं। केवल total free space नहीं, category का कारण समझें। “Other” बड़ा हो तो folder sizes identify करें; system folders को manually delete करना जोखिम भरा है। पहले Recycle Bin और Downloads जैसी user-controlled जगहें देखें। Temporary files section में Windows temporary files, thumbnails, delivery optimisation files या previous installation जैसे विकल्प हो सकते हैं।",
   "keyPoints": [
-    "Settings के Storage breakdown से मुख्य category पहचानें।",
-    "Temporary और personal files में फर्क करें।",
-    "Cleanup recommendations को item-by-item review करें।",
-    "Windows.old या backup files हटाने से पहले rollback का असर समझें।"
+    "Storage breakdown खोलें — Settings > System > Storage में category usage और drive free space देखें।",
+    "Temporary file list ध्यान से पढ़ें — हर checkbox का description देखें; Downloads/previous Windows installation को बिना जाँच न हटाएँ।",
+    "Apps को सही तरीके से uninstall करें — Settings > Apps से unused apps हटाएँ; install folder manually delete न करें।",
+    "Cloud-only file behavior समझें — OneDrive Files On-Demand/Free up space से पहले offline access और sync behavior जाँचें।",
+    "Personal files backup करें — Large photos/videos/projects की copy external drive/cloud पर रखें और sample open करके verify करें।"
   ],
   "steps": [
     {
-      "title": "Settings के Storage breakdown से मुख्य category पहचानें।",
-      "description": "Settings के Storage breakdown से मुख्य category पहचानें।"
+      "title": "Storage breakdown खोलें",
+      "description": "Settings > System > Storage में category usage और drive free space देखें। पहले Recycle Bin और Downloads जैसी user-controlled जगहें देखें।"
     },
     {
-      "title": "Temporary और personal files में फर्क करें।",
-      "description": "Temporary और personal files में फर्क करें।"
+      "title": "Temporary file list ध्यान से पढ़ें",
+      "description": "हर checkbox का description देखें; Downloads/previous Windows installation को बिना जाँच न हटाएँ। Windows.old हटाने पर previous Windows version पर rollback का रास्ता बंद हो सकता है।"
     },
     {
-      "title": "Cleanup recommendations को item-by-item review करें।",
-      "description": "Cleanup recommendations को item-by-item review करें।"
+      "title": "Apps को सही तरीके से uninstall करें",
+      "description": "Settings > Apps से unused apps हटाएँ; install folder manually delete न करें। License key, project file और save data का backup रखें।"
     },
     {
-      "title": "Windows.old या backup files हटाने से पहले rollback का असर समझें।",
-      "description": "Windows.old या backup files हटाने से पहले rollback का असर समझें।"
+      "title": "Cloud-only file behavior समझें",
+      "description": "OneDrive Files On-Demand/Free up space से पहले offline access और sync behavior जाँचें। “Free up space” का मतलब local copy हटना हो सकता है—sync/delete behavior पढ़े बिना इसे महत्वपूर्ण project पर लागू न करें।"
+    },
+    {
+      "title": "Personal files backup करें",
+      "description": "Large photos/videos/projects की copy external drive/cloud पर रखें और sample open करके verify करें। Storage Sense automatic cleanup करता है; उसकी schedule/criteria पहले पढ़ें।"
+    },
+    {
+      "title": "Cleanup के बाद कारण monitor करें",
+      "description": "Restart, free space check और largest folders review करें; unknown system folders न मिटाएँ। SSD को पूरी तरह भरना performance/updates को प्रभावित कर सकता है; regular cleanup और file archive plan बनाएँ।"
     }
   ],
   "sections": [
     {
-      "heading": "Storage report पढ़ें",
+      "heading": "Storage breakdown खोलें",
       "paragraphs": [
-        "Settings में System > Storage से categories का size देखें। Installed apps, temporary files और personal documents अलग कारणों से जगह लेते हैं।",
-        "Drive properties में free space और total capacity देखें। यदि update install नहीं हो पा रहा तो Windows को अस्थायी working space भी चाहिए हो सकती है।"
+        "Windows में Settings > System > Storage खोलकर देखिए कि Apps, Temporary files, Documents, Pictures और Other कितना स्थान ले रहे हैं। केवल total free space नहीं, category का कारण समझें।",
+        "“Other” बड़ा हो तो folder sizes identify करें; system folders को manually delete करना जोखिम भरा है। पहले Recycle Bin और Downloads जैसी user-controlled जगहें देखें।"
       ]
     },
     {
-      "heading": "Safe cleanup options पहचानें",
+      "heading": "Temporary file list ध्यान से पढ़ें",
       "paragraphs": [
-        "Temporary files, recycle bin और unused downloads की समीक्षा करें। प्रत्येक category पर click करने से details मिल सकती हैं।",
-        "Windows Update cleanup या Previous Windows installation जैसी categories में rollback और update files हो सकती हैं। इन्हें हटाने से पहले समझें कि हालिया update के बाद पुराने build पर लौटने की जरूरत तो नहीं पड़ सकती।"
+        "Temporary files section में Windows temporary files, thumbnails, delivery optimisation files या previous installation जैसे विकल्प हो सकते हैं। हर item का description पढ़ें।",
+        "“Downloads” को select करने से Downloads folder की व्यक्तिगत files भी हट सकती हैं; यह जरूरी नहीं कि सब temporary हों। Windows.old हटाने पर previous Windows version पर rollback का रास्ता बंद हो सकता है।"
       ]
     },
     {
-      "heading": "System files के असर को समझें",
+      "heading": "Apps को सही तरीके से uninstall करें",
       "paragraphs": [
-        "Previous Windows installation या Windows.old हटाने पर पुराने version में लौटने का विकल्प समाप्त हो सकता है। System files को manually delete करने से boot या update समस्या आ सकती है।",
-        "Cleanup recommendation में selected items की list पढ़ें। यदि item का अर्थ स्पष्ट न हो तो उसे unchecked छोड़ें और official guidance देखें।"
+        "Settings > Apps > Installed apps में size के अनुसार sort करके unneeded software uninstall करें। केवल program folder delete न करें; Settings/Control Panel uninstall प्रक्रिया अपनाएँ।",
+        "Games और editing apps की libraries अलग drive पर move हो सकती हैं, लेकिन launcher का official Move option उपयोग करें। License key, project file और save data का backup रखें।"
       ]
     },
     {
-      "heading": "Storage बढ़ने का कारण रोकें",
+      "heading": "Cloud-only file behavior समझें",
       "paragraphs": [
-        "बार-बार space कम होने पर app cache, offline video, cloud sync और large downloads देखें। जरूरी media को external storage में move करने से पहले copy verify करें।",
-        "Storage Sense जैसे automatic cleanup tools में recycle bin और Downloads retention settings पढ़ें। बहुत कम अवधि रखने से जरूरी files जल्दी हट सकती हैं।"
+        "OneDrive/other cloud service में Files On-Demand जैसी सुविधा local storage कम कर सकती है, पर cloud account/permission और offline access के असर समझें।",
+        "Online-only file खोलने के लिए network चाहिए। “Free up space” का मतलब local copy हटना हो सकता है—sync/delete behavior पढ़े बिना इसे महत्वपूर्ण project पर लागू न करें।"
+      ]
+    },
+    {
+      "heading": "Personal files backup करें",
+      "paragraphs": [
+        "Photos/videos और duplicate files साफ करने से पहले sample file खोलें और external backup रखें। Video editor cache, browser cache और installer packages बड़े हो सकते हैं, लेकिन project cache हटाने पर preview/render दुबारा बनना पड़ सकता है।",
+        "Unknown AppData folder या Windows/System32 file manually न हटाएँ। Storage Sense automatic cleanup करता है; उसकी schedule/criteria पहले पढ़ें।"
+      ]
+    },
+    {
+      "heading": "Cleanup के बाद कारण monitor करें",
+      "paragraphs": [
+        "Cleanup के बाद PC restart करके Storage page refresh करें और free space देखें। Windows Update या app install के लिए पर्याप्त headroom रखें।",
+        "Space फिर जल्दी भर जाए तो Storage settings में largest folder identify करें और backup/sync log देखें। SSD को पूरी तरह भरना performance/updates को प्रभावित कर सकता है; regular cleanup और file archive plan बनाएँ।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या Windows.old delete करना सुरक्षित है?",
-      "answer": "यह पुराने Windows version में rollback को रोक सकता है। Delete करने से पहले upgrade की स्थिति समझें।"
+      "question": "क्या Downloads folder temporary files है?",
+      "answer": "नहीं। उसमें invoices, installers और personal documents हो सकते हैं। Cleanup checkbox चुनने से पहले contents review करें।"
     },
     {
-      "question": "क्या temporary files सब बेकार होती हैं?",
-      "answer": "हर category एक जैसी नहीं। Cleanup screen में item details पढ़ें।"
+      "question": "Windows.old delete करने से क्या होगा?",
+      "answer": "Previous installation हट सकती है और rollback option unavailable हो सकता है। Recent upgrade के बाद इसे हटाने से पहले stability confirm करें।"
     },
     {
-      "question": "Drive भरने पर PC धीमा हो सकता है?",
-      "answer": "कम free space updates और temporary work को प्रभावित कर सकता है; लेकिन हर slow PC का कारण storage नहीं।"
+      "question": "Cloud “Free up space” से file delete होती है?",
+      "answer": "कई services local copy हटाकर cloud copy रखती हैं, लेकिन service-specific sync behavior समझें। दूसरे device से sample file open कर पुष्टि करें।"
+    },
+    {
+      "question": "C: drive कितना खाली रखना चाहिए?",
+      "answer": "एक universal number नहीं है; Windows updates, apps और workload के लिए पर्याप्त headroom रखें। लगातार low-space warning को नजरअंदाज न करें।"
+    },
+    {
+      "question": "AppData folder को delete कर सकते हैं?",
+      "answer": "नहीं, पूरा folder manually हटाना app profiles/settings और system behavior बिगाड़ सकता है। App cleanup या official uninstall tool उपयोग करें।"
     }
   ],
-  "conclusion": "Disk cleanup में पहले storage breakdown पढ़ें, फिर चुनी हुई categories हटाएँ। Personal files और rollback data को बिना backup या समझे delete न करें।",
+  "conclusion": "Cleanup के बाद PC restart करके Storage page refresh करें और free space देखें। Windows Update या app install के लिए पर्याप्त headroom रखें। Space फिर जल्दी भर जाए तो Storage settings में largest folder identify करें और backup/sync log देखें। SSD को पूरी तरह भरना performance/updates को प्रभावित कर सकता है; regular cleanup और file archive plan बनाएँ। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Storage settings in Windows",
       "publisher": "Microsoft Support",
+      "title": "Windows में Storage settings समझना",
       "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/storage-settings-in-windows"
     },
     {
-      "title": "Free up drive space in Windows",
       "publisher": "Microsoft Support",
-      "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+      "title": "Windows Backup से files और settings सुरक्षित करना",
+      "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/back-up-and-restore-with-windows-backup"
     },
     {
-      "title": "HP PCs - Improving PC performance (Windows)",
-      "publisher": "HP Support",
-      "url": "https://support.hp.com/us-en/document/ish_1997135-1444257-16"
+      "publisher": "Microsoft Support",
+      "title": "Windows Update के सामान्य सवाल और उपाय",
+      "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq"
     }
   ],
   "visual": "pc",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

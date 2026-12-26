@@ -1,109 +1,150 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "ईमेल inbox को व्यवस्थित रखने का सरल तरीका",
+  "title": "Gmail Search Operators से पुराने Email और Attachments जल्दी खोजें",
   "slug": "internet-digital-services-email-organization",
-  "description": "ईमेल inbox को व्यवस्थित करने का अच्छा तरीका यह नहीं कि हर message के लिए नया folder बना दिया जाए।",
+  "description": "Gmail में हजारों messages हों तो सही search query से invoice, पुराने attachment और किसी व्यक्ति के mail खोजे जा सकते हैं। सुरक्षित search और archive workflow सीखें।",
   "category": "internet-digital-services",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "email organization",
-    "Gmail filters",
-    "inbox management",
-    "email security"
+    "Gmail search",
+    "email attachment",
+    "search operators",
+    "email productivity"
   ],
-  "intro": "ईमेल inbox को व्यवस्थित करने का अच्छा तरीका यह नहीं कि हर message के लिए नया folder बना दिया जाए। कुछ स्थिर categories, search और filters से पुराना mail भी जल्दी मिल सकता है। पहले अपने काम के अनुसार Action, Bills, Travel और News जैसी सूची बनाएं; फिर auto-archive या delete जैसी aggressive actions test करें।",
+  "intro": "Gmail में हजारों messages हों तो सही search query से invoice, पुराने attachment और किसी व्यक्ति के mail खोजे जा सकते हैं। सुरक्षित search और archive workflow सीखें। Inbox में हर mail को manually folder में डालना जरूरी नहीं। Gmail search operators sender, recipient, subject, attachment और date जैसे fields से messages छाँटते हैं। Query result में matching conversations दिख सकते हैं, message की individual line नहीं। इसलिए bulk selection से पहले कुछ परिणाम खोलकर देखें कि search ने वही mail पकड़ा है जिसकी जरूरत है। `from:person@example.com` sender, `to:me` recipient और `subject:invoice` subject खोजता है।",
   "keyPoints": [
-    "कम और स्पष्ट labels/folders रखें।",
-    "Filter को पहले label-only mode में आजमाएँ।",
-    "Important receipts और account alerts को सुरक्षित रखें।",
-    "Unsubscribe और phishing report को अलग-अलग समझें।"
+    "Sender का exact address देखें — Message खोलकर sender details expand करें। Display name नहीं, पूरा email address/domain note करें।",
+    "Search box में एक operator लगाएँ — पहले `from:` या `subject:` जैसी एक condition से शुरुआत करें और result खोलकर match जाँचें।",
+    "दूसरी condition जोड़ें — `has:attachment`, `filename:pdf`, `after:` या `before:` जोड़ें। एक ही बार में बहुत सारे operators न डालें।",
+    "Bulk action से पहले sample जाँचें — Result count और 3–5 samples देखें। गलत sender/date match हो तो query सुधारें।",
+    "जरूरी mail को Label/Archive करें — Label से category बनाएँ; Archive केवल Inbox से हटाता है, Delete नहीं करता।"
   ],
   "steps": [
     {
-      "title": "कम और स्पष्ट labels/folders रखें।",
-      "description": "कम और स्पष्ट labels/folders रखें।"
+      "title": "Sender का exact address देखें",
+      "description": "Message खोलकर sender details expand करें। Display name नहीं, पूरा email address/domain note करें। इसलिए bulk selection से पहले कुछ परिणाम खोलकर देखें कि search ने वही mail पकड़ा है जिसकी जरूरत है।"
     },
     {
-      "title": "Filter को पहले label-only mode में आजमाएँ।",
-      "description": "Filter को पहले label-only mode में आजमाएँ।"
+      "title": "Search box में एक operator लगाएँ",
+      "description": "पहले `from:` या `subject:` जैसी एक condition से शुरुआत करें और result खोलकर match जाँचें। Date format और search behavior Gmail के current help page से verify करें; timezone और conversation threading के कारण expected count अलग हो सकता है।"
     },
     {
-      "title": "Important receipts और account alerts को सुरक्षित रखें।",
-      "description": "Important receipts और account alerts को सुरक्षित रखें।"
+      "title": "दूसरी condition जोड़ें",
+      "description": "`has:attachment`, `filename:pdf`, `after:` या `before:` जोड़ें। एक ही बार में बहुत सारे operators न डालें। Search operator गलत लिखने पर result कम या शून्य हो सकता है।"
     },
     {
-      "title": "Unsubscribe और phishing report को अलग-अलग समझें।",
-      "description": "Unsubscribe और phishing report को अलग-अलग समझें।"
+      "title": "Bulk action से पहले sample जाँचें",
+      "description": "Result count और 3–5 samples देखें। गलत sender/date match हो तो query सुधारें। Financial record के लिए original portal में भी transaction verify करें।"
+    },
+    {
+      "title": "जरूरी mail को Label/Archive करें",
+      "description": "Label से category बनाएँ; Archive केवल Inbox से हटाता है, Delete नहीं करता। गलत action होने पर Undo तुरंत दिखे तो उसका उपयोग करें; Trash में गया mail retention period तक restore किया जा सकता है।"
+    },
+    {
+      "title": "न मिलने पर सभी folders और accounts देखें",
+      "description": "Spam, Trash, All Mail, alternate account और date format जाँचें; sensitive attachment खोलने से पहले sender verify करें। यदि message नहीं मिल रहा तो spelling, date range, Spam/Trash और alternate email account जाँचें।"
     }
   ],
   "sections": [
     {
-      "heading": "अपनी inbox categories चुनें",
+      "heading": "Sender का exact address देखें",
       "paragraphs": [
-        "एक व्यक्ति के लिए Work, Bills और Personal पर्याप्त हो सकते हैं; दूसरे के लिए Projects और Travel। बहुत ज्यादा folder बनाना maintenance बढ़ाता है।",
-        "Labels और folders का व्यवहार अलग हो सकता है। कुछ services एक mail पर कई labels लगाती हैं, जबकि folder move करने से वह मूल inbox से निकल सकता है।"
+        "Inbox में हर mail को manually folder में डालना जरूरी नहीं। Gmail search operators sender, recipient, subject, attachment और date जैसे fields से messages छाँटते हैं।",
+        "Query result में matching conversations दिख सकते हैं, message की individual line नहीं। इसलिए bulk selection से पहले कुछ परिणाम खोलकर देखें कि search ने वही mail पकड़ा है जिसकी जरूरत है।"
       ]
     },
     {
-      "heading": "Search और filter का सही इस्तेमाल करें",
+      "heading": "Search box में एक operator लगाएँ",
       "paragraphs": [
-        "Sender, subject, date range और attachment के आधार पर search query बनाएं। इससे हर mail को manually folder में डालने की जरूरत कम होती है।",
-        "Filter बनाते समय पहले देखें कि पुराने messages पर भी rule लागू होगा या नहीं। Auto-delete या forward action को test किए बिना enable न करें।"
+        "`from:person@example.com` sender, `to:me` recipient और `subject:invoice` subject खोजता है। `has:attachment` attachment वाले mail दिखाता है। `filename:pdf` PDF attachment खोजने में उपयोगी है।",
+        "`after:2026/01/01 before:2026/02/01` तारीख सीमा देता है। Date format और search behavior Gmail के current help page से verify करें; timezone और conversation threading के कारण expected count अलग हो सकता है।"
       ]
     },
     {
-      "heading": "महत्वपूर्ण mail को बचाएँ",
+      "heading": "दूसरी condition जोड़ें",
       "paragraphs": [
-        "Password reset, payment receipts, warranty और tax-related mail को star या dedicated label दें। लेकिन inbox के बाहर backup/export की जरूरत हो सकती है।",
-        "Suspicious mail को केवल archive न करें; provider के spam/phishing report विकल्प का उपयोग करें। Sender की mailing list से unsubscribe और scam report दो अलग निर्णय हैं।"
+        "एक साथ criteria जोड़ सकते हैं: `from:shop@example.com has:attachment after:2026/01/01`। Exact phrase के लिए quotes उपयोगी हो सकते हैं। `larger:10M` बड़े messages खोज सकता है।",
+        "`in:anywhere` Spam/Trash समेत अधिक व्यापक खोज के लिए उपलब्ध है; sensitive mail खोजते समय unwanted folder results का ध्यान रखें। Search operator गलत लिखने पर result कम या शून्य हो सकता है।"
       ]
     },
     {
-      "heading": "Monthly review करें",
+      "heading": "Bulk action से पहले sample जाँचें",
       "paragraphs": [
-        "Unread newsletter, obsolete filters और storage-heavy attachments की समीक्षा करें। पुराने rule बदल चुके हों तो उन्हें update करें।",
-        "Forwarding address और account delegate list को भी देखें। गलत filter security alert छिपा सकता है, इसलिए organization और security को एक साथ maintain करें।"
+        "पहले result list में sender, subject और date जाँचें। कई बार spoofed sender name और genuine sender address अलग होते हैं। Invoice PDF खोलने से पहले sender domain verify करें;",
+        "unexpected attachment को download या run न करें। Search से मिला mail अपने-आप genuine proof नहीं है। Financial record के लिए original portal में भी transaction verify करें।"
+      ]
+    },
+    {
+      "heading": "जरूरी mail को Label/Archive करें",
+      "paragraphs": [
+        "जरूरी mail मिलने पर उसे label, star, mark important या archive कर सकते हैं। Archive करने से mail delete नहीं होता; search से दोबारा मिल सकता है।",
+        "Bulk action से पहले selection count देखें और यदि search query का परिणाम बहुत बड़ा हो तो date range छोटा करें। गलत action होने पर Undo तुरंत दिखे तो उसका उपयोग करें; Trash में गया mail retention period तक restore किया जा सकता है।"
+      ]
+    },
+    {
+      "heading": "न मिलने पर सभी folders और accounts देखें",
+      "paragraphs": [
+        "बार-बार उपयोग होने वाली query को note या bookmark करें, लेकिन उसमें private address/transaction ID सार्वजनिक न रखें। Search operators बदलते रह सकते हैं;",
+        "`in:anywhere`, `newer_than:` और attachment operators की current syntax Gmail Help में देखें। यदि message नहीं मिल रहा तो spelling, date range, Spam/Trash और alternate email account जाँचें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या हर message को folder करना चाहिए?",
-      "answer": "नहीं। Search और कुछ स्थिर labels पर्याप्त हो सकते हैं।"
+      "question": "क्या Gmail Search operators case-sensitive हैं?",
+      "answer": "आम तौर पर operators के लिए uppercase/lowercase फर्क नहीं होता, लेकिन exact syntax, punctuation और date format महत्वपूर्ण हैं। Gmail Help में current examples देखें।"
     },
     {
-      "question": "Unsubscribe link सुरक्षित है?",
-      "answer": "Legitimate newsletter में उपयोगी है, लेकिन suspicious sender के link पर click करने से पहले sender verify करें।"
+      "question": "`has:attachment` क्या बताता है?",
+      "answer": "यह ऐसे messages खोजता है जिनमें attachment है। Attachment मौजूद होना उस file के safe या genuine होने का प्रमाण नहीं है।"
     },
     {
-      "question": "Auto-delete filter बनाना ठीक है?",
-      "answer": "पहले sample पर test करें और confirm करें कि जरूरी receipts या alerts प्रभावित नहीं होंगे।"
+      "question": "क्या Archive किया mail हमेशा मिल जाएगा?",
+      "answer": "जब तक उसे permanently delete नहीं किया गया, All Mail/Search से मिल सकता है। Trash/Spam की retention और provider policy अलग है।"
+    },
+    {
+      "question": "क्या Search result से सभी mail delete कर देना सुरक्षित है?",
+      "answer": "नहीं। पहले query, sender और selection count जाँचें। Financial, account recovery और legal mail को गलती से हटाना नुकसानदेह हो सकता है।"
+    },
+    {
+      "question": "पुराना mail नहीं मिल रहा तो क्या जाँचें?",
+      "answer": "Date range, spelling, alternate account, Spam/Trash, sender alias और `in:anywhere` जैसे व्यापक search विकल्प देखें।"
     }
   ],
-  "conclusion": "ईमेल संगठन में कम categories और अच्छे search rules अधिक टिकाऊ होते हैं। Filters को धीरे-धीरे लागू करें और सुरक्षा से जुड़े संदेशों को गलती से archive या delete न होने दें।",
+  "conclusion": "बार-बार उपयोग होने वाली query को note या bookmark करें, लेकिन उसमें private address/transaction ID सार्वजनिक न रखें। Search operators बदलते रह सकते हैं; `in:anywhere`, `newer_than:` और attachment operators की current syntax Gmail Help में देखें। यदि message नहीं मिल रहा तो spelling, date range, Spam/Trash और alternate email account जाँचें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Create rules to filter your emails",
       "publisher": "Gmail Help",
-      "url": "https://support.google.com/mail/answer/6579?hl=en-IN"
+      "title": "Gmail search operators का उपयोग",
+      "url": "https://support.google.com/mail/answer/7190"
     },
     {
-      "title": "Automatically forward Gmail messages to another account",
       "publisher": "Gmail Help",
-      "url": "https://support.google.com/mail/answer/10957?hl=en-IN"
+      "title": "Gmail में email archive और वापस पाना",
+      "url": "https://support.google.com/mail/answer/9259770"
     },
     {
-      "title": "Make your account more secure",
-      "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "publisher": "Gmail Help",
+      "title": "Gmail में filters और rules बनाना",
+      "url": "https://support.google.com/mail/answer/6579"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Outlook में inbox rules बनाना और manage करना",
+      "url": "https://support.microsoft.com/en-us/outlook/mail/manage-email-messages-by-using-rules-in-outlook"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Outlook inbox को folders, categories और Sweep से व्यवस्थित करना",
+      "url": "https://support.microsoft.com/en-us/outlook/officeweb/organize-your-inbox?ad=us&rs=en-us&ui=en-us"
     }
   ],
   "visual": "internet",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

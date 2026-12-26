@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "सोशल मीडिया account hijack होने पर शुरुआती कदम",
+  "title": "Social Media Account Hack हो जाए तो सुरक्षित Recovery कैसे करें",
   "slug": "cyber-security-social-account-recovery",
-  "description": "Social media account का access खो जाने पर सबसे पहले उसी email और phone को सुरक्षित करना चाहिए जिनसे recovery होती है।",
+  "description": "Instagram या दूसरे social account पर कब्जा होने पर password, email, sessions और connected apps की एक साथ जाँच जरूरी है। क्रमवार recovery जानें।",
   "category": "cyber-security",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "social media security",
-    "account recovery",
-    "hijacked account",
-    "cyber safety"
+    "social account recovery",
+    "account hacking",
+    "Instagram security",
+    "MFA"
   ],
-  "intro": "Social media account का access खो जाने पर सबसे पहले उसी email और phone को सुरक्षित करना चाहिए जिनसे recovery होती है। Attacker email बदल दे या active sessions बनाए रखे तो password reset के बाद भी account वापस हाथ से निकल सकता है। Official recovery form इस्तेमाल करें और contacts को दूसरे channel से सावधान करें।",
+  "intro": "Instagram या दूसरे social account पर कब्जा होने पर password, email, sessions और connected apps की एक साथ जाँच जरूरी है। क्रमवार recovery जानें। Account takeover के संकेत केवल password बदल जाना नहीं हैं। अनजान posts/messages, profile email/phone change, नए linked accounts, ads/payment activity या followers को suspicious links जाना भी संकेत हो सकता है। पहले यह पता करें कि आप अभी login कर पा रहे हैं या account से पूरी तरह बाहर हैं; दोनों स्थितियों के कदम अलग होंगे। अगर login हो रहा है तो clean trusted device से password बदलें और unknown sessions sign out करें।",
   "keyPoints": [
-    "Recovery email और phone पर अपना नियंत्रण verify करें।",
-    "Official compromised-account recovery route अपनाएँ।",
-    "Unknown sessions और connected apps हटाएँ।",
-    "Friends/followers को दूसरे माध्यम से नकली messages की चेतावनी दें।"
+    "Login स्थिति पहचानें — क्या आप account खोल पा रहे हैं? Login करते समय email/phone/password बदले जाने का message देखें।",
+    "अगर access है तो secure करें — Password बदलें, MFA लगाएँ, unknown sessions sign out करें और third-party app access revoke करें।",
+    "अगर access नहीं है तो official recovery लें — Platform की official hacked-account/recovery page खोलें; DM recovery agents को password/OTP न दें।",
+    "Linked email और phone सुरक्षित करें — Email password, forwarding, recovery channel और mobile number ownership जाँचें।",
+    "Account activity साफ करें — Unauthorized posts, messages, ads, payment methods और admin roles की समीक्षा करें।"
   ],
   "steps": [
     {
-      "title": "Recovery email और phone पर अपना नियंत्रण verify करें।",
-      "description": "Recovery email और phone पर अपना नियंत्रण verify करें।"
+      "title": "Login स्थिति पहचानें",
+      "description": "क्या आप account खोल पा रहे हैं? Login करते समय email/phone/password बदले जाने का message देखें। पहले यह पता करें कि आप अभी login कर पा रहे हैं या account से पूरी तरह बाहर हैं; दोनों स्थितियों के कदम अलग होंगे।"
     },
     {
-      "title": "Official compromised-account recovery route अपनाएँ।",
-      "description": "Official compromised-account recovery route अपनाएँ।"
+      "title": "अगर access है तो secure करें",
+      "description": "Password बदलें, MFA लगाएँ, unknown sessions sign out करें और third-party app access revoke करें। अगर attacker ने email बदलने का alert भेजा है तो provider की official undo/secure link प्रक्रिया जल्दी देखें; email message की authenticity verify करें।"
     },
     {
-      "title": "Unknown sessions और connected apps हटाएँ।",
-      "description": "Unknown sessions और connected apps हटाएँ।"
+      "title": "अगर access नहीं है तो official recovery लें",
+      "description": "Platform की official hacked-account/recovery page खोलें; DM recovery agents को password/OTP न दें। कोई व्यक्ति DM में account वापस दिलाने की गारंटी देकर पैसे या OTP माँगे तो वह दूसरा scam हो सकता है।"
     },
     {
-      "title": "Friends/followers को दूसरे माध्यम से नकली messages की चेतावनी दें।",
-      "description": "Friends/followers को दूसरे माध्यम से नकली messages की चेतावनी दें।"
+      "title": "Linked email और phone सुरक्षित करें",
+      "description": "Email password, forwarding, recovery channel और mobile number ownership जाँचें। Phone number पर SIM-swap का शक हो तो mobile operator से official support लें।"
+    },
+    {
+      "title": "Account activity साफ करें",
+      "description": "Unauthorized posts, messages, ads, payment methods और admin roles की समीक्षा करें। यदि account business/creator है तो admin roles और page access भी जाँचें।"
+    },
+    {
+      "title": "Followers को सावधान करें",
+      "description": "अगर आपके account से suspicious link गया हो तो trusted channel से warning भेजें और future MFA/review रखें। Recovery process platform के प्रकार और account status के अनुसार बदल सकता है; official help page में दी गई current instructions ही मानें।"
     }
   ],
   "sections": [
     {
-      "heading": "Recovery inbox सुरक्षित करें",
+      "heading": "Login स्थिति पहचानें",
       "paragraphs": [
-        "पहले उस email account का password, MFA और active sessions जाँचें जिससे social account recover होता है। यदि inbox compromised है तो attacker reset links फिर intercept कर सकता है।",
-        "Phone number बदल गया हो या SIM खो गई हो तो operator से service secure कराएँ। Recovery form में केवल official platform domain पर जानकारी दें।"
+        "Account takeover के संकेत केवल password बदल जाना नहीं हैं। अनजान posts/messages, profile email/phone change, नए linked accounts, ads/payment activity या followers",
+        "को suspicious links जाना भी संकेत हो सकता है। पहले यह पता करें कि आप अभी login कर पा रहे हैं या account से पूरी तरह बाहर हैं; दोनों स्थितियों के कदम अलग होंगे।"
       ]
     },
     {
-      "heading": "Platform की recovery प्रक्रिया अपनाएँ",
+      "heading": "अगर access है तो secure करें",
       "paragraphs": [
-        "App या website में hacked/compromised account विकल्प खोजें। पहले से trusted device और सामान्य location से प्रक्रिया शुरू करना कभी-कभी identity checks को आसान कर सकता है।",
-        "किसी “account recovery agent” को password या OTP न दें। Social media support के नाम पर पैसे माँगने वाले third-party account पर भरोसा न करें।"
+        "अगर login हो रहा है तो clean trusted device से password बदलें और unknown sessions sign out करें। Accounts Center या account security page में email/phone verify करें, MFA लगाएँ और third-party apps हटाएँ।",
+        "अगर attacker ने email बदलने का alert भेजा है तो provider की official undo/secure link प्रक्रिया जल्दी देखें; email message की authenticity verify करें।"
       ]
     },
     {
-      "heading": "Account लौटने पर access साफ करें",
+      "heading": "अगर access नहीं है तो official recovery लें",
       "paragraphs": [
-        "Password बदलने के बाद active sessions, linked phone/email, connected apps और admin roles जाँचें। Unknown recovery details को हटाकर अपनी सही details verify करें।",
-        "MFA enable करें और backup codes सुरक्षित रखें। यदि platform passkey या authenticator विकल्प देता है, तो account के risk के अनुसार उपयुक्त तरीका चुनें।"
+        "अगर login नहीं हो रहा तो केवल official recovery portal या app के “Forgot password/Need more help” path का उपयोग करें। Username, original email/phone",
+        "और account ownership की मांगी गई पुष्टि पूरी करें। कोई व्यक्ति DM में account वापस दिलाने की गारंटी देकर पैसे या OTP माँगे तो वह दूसरा scam हो सकता है।"
       ]
     },
     {
-      "heading": "Impersonation से लोगों को बचाएँ",
+      "heading": "Linked email और phone सुरक्षित करें",
       "paragraphs": [
-        "Friends और family को alternate channel पर बताएं कि account से आए payment, emergency या gift-card requests verify किए बिना न मानें।",
-        "नकली profile या scam message के screenshots और URLs सुरक्षित रखें। Platform के report विकल्प तथा संबंधित authority को सूचित करें; public accusations बिना पुष्टि न करें।"
+        "जिस email account से social account जुड़ा है उसे भी सुरक्षित करें। Email password बदलें, sessions review करें, forwarding rules और recovery address जाँचें।",
+        "Attacker ने email पर कब्जा रखा तो वह social account का password फिर reset कर सकता है। Phone number पर SIM-swap का शक हो तो mobile operator से official support लें।"
+      ]
+    },
+    {
+      "heading": "Account activity साफ करें",
+      "paragraphs": [
+        "Account वापस मिलने के बाद recent activity देखें: posts, DMs, ad campaigns, payment methods, linked pages और connected apps।",
+        "Followers को छोटा सावधानी संदेश दें कि हाल में भेजे suspicious links न खोलें। यदि account business/creator है तो admin roles और page access भी जाँचें।"
+      ]
+    },
+    {
+      "heading": "Followers को सावधान करें",
+      "paragraphs": [
+        "आगे की सुरक्षा के लिए MFA, recovery codes, unique password और login alerts रखें। Account में recovery email current रखें और suspicious third-party “followers/likes” apps को access न दें।",
+        "Recovery process platform के प्रकार और account status के अनुसार बदल सकता है; official help page में दी गई current instructions ही मानें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या password reset से account पूरी तरह सुरक्षित हो जाता है?",
-      "answer": "नहीं। Recovery details, sessions, connected apps और admin roles भी जाँचने चाहिए।"
+      "question": "क्या hacked account वापस मिलने की गारंटी है?",
+      "answer": "नहीं। Recovery platform की identity checks और उपलब्ध evidence पर निर्भर है। Official process का पालन करें और ownership proof तैयार रखें।"
     },
     {
-      "question": "किसी recovery expert को पैसे देना चाहिए?",
-      "answer": "Official platform recovery process अपनाएँ। Password या OTP माँगने वाले third party से बचें।"
+      "question": "Recovery agent पैसे माँगे तो?",
+      "answer": "उसे password, OTP या payment न दें। केवल platform की official app/site recovery flow अपनाएँ; third-party guarantees scam हो सकती हैं।"
     },
     {
-      "question": "Account वापस मिलते ही क्या करें?",
-      "answer": "Sessions revoke करें, recovery methods verify करें, MFA चालू करें और contacts को सावधान करें।"
+      "question": "Email account भी क्यों सुरक्षित करना चाहिए?",
+      "answer": "Social account के password reset और alerts email पर आते हैं। Compromised email से attacker दोबारा account takeover कर सकता है।"
+    },
+    {
+      "question": "Account वापस मिलने के बाद क्या जाँचें?",
+      "answer": "Sessions, email/phone, MFA, linked accounts, third-party apps, posts/messages, payment methods और page/admin roles देखें।"
+    },
+    {
+      "question": "Followers को बताना जरूरी है?",
+      "answer": "अगर account से scam messages गए हों तो उन्हें सावधान करें। वे suspicious link न खोलें और आपके नाम से payment request verify करें।"
     }
   ],
-  "conclusion": "Account recovery में email, phone, sessions और connected apps सभी जुड़ते हैं। Official recovery प्रक्रिया अपनाएँ और वापस access मिलने पर बाकी रास्ते भी बंद करें।",
+  "conclusion": "आगे की सुरक्षा के लिए MFA, recovery codes, unique password और login alerts रखें। Account में recovery email current रखें और suspicious third-party “followers/likes” apps को access न दें। Recovery process platform के प्रकार और account status के अनुसार बदल सकता है; official help page में दी गई current instructions ही मानें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Make your account more secure",
-      "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "publisher": "Instagram Help Center",
+      "title": "हैक हुए Instagram account को सुरक्षित और recover करना",
+      "url": "https://srt.facebook.com/help/instagram/149494825257596/"
     },
     {
-      "title": "Secure Our World",
-      "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "publisher": "Instagram Help Center",
+      "title": "Instagram पर two-factor authentication चालू करना",
+      "url": "https://srt.facebook.com/help/instagram/566810106808145/"
+    },
+    {
+      "publisher": "WhatsApp Help Center",
+      "title": "Linked devices देखना और अनजान device हटाना",
+      "url": "https://faq.whatsapp.com/1428782138011916/"
     }
   ],
   "visual": "security",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

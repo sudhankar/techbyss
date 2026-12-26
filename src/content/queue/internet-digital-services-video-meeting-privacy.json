@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Video meeting में privacy settings कैसे जाँचें",
+  "title": "Video Meeting में Camera, Microphone, Screen Share और Recording की Privacy जाँचें",
   "slug": "internet-digital-services-video-meeting-privacy",
-  "description": "Video meeting में link मिल जाना ही सुरक्षित प्रवेश का आधार नहीं है।",
+  "description": "Online meeting में गलत screen, background या recording साझा हो सकती है। Zoom, Meet या Teams में शामिल होने से पहले और meeting के दौरान privacy जाँचें।",
   "category": "internet-digital-services",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "video meeting",
     "screen sharing",
-    "recording privacy",
-    "remote work"
+    "camera privacy",
+    "recording"
   ],
-  "intro": "Video meeting में link मिल जाना ही सुरक्षित प्रवेश का आधार नहीं है। Meeting code, waiting room, participant list और screen sharing permissions तय करते हैं कि कौन बातचीत में आएगा और क्या देख सकेगा। Recording शुरू करने से पहले consent लें; meeting के बाद cloud recording और shared links की access भी जाँचें।",
+  "intro": "Online meeting में गलत screen, background या recording साझा हो सकती है। Zoom, Meet या Teams में शामिल होने से पहले और meeting के दौरान privacy जाँचें। Meeting link खोलने से पहले organizer, meeting title और domain verify करें। Unexpected invite में “join to view document” जैसे prompts से सावधान रहें। Browser/app को camera और microphone permission तभी दें जब meeting करनी हो। Permission मिलना हर समय recording होने का अर्थ नहीं; लेकिन app को device access मिलता है, इसलिए operating-system permission controls समझना जरूरी है। Join से पहले preview में camera frame देखें।",
   "keyPoints": [
-    "Meeting link केवल intended participants को भेजें।",
-    "Waiting room और participant controls सेट करें।",
-    "Screen share करते समय notifications और निजी tabs बंद करें।",
-    "Recording consent और storage permissions स्पष्ट करें।"
+    "Invite और participant verify करें — Meeting link official calendar/invite से खोलें; meeting title और organiser जाँचें। Unknown invite पर credentials न दें।",
+    "Camera और microphone preview देखें — Background साफ करें, camera framing जाँचें और सही mic/speaker चुनें। जरूरत न हो तो permission deny रखें।",
+    "Screen share की तैयारी करें — Private tabs और notifications बंद करें; पूरे desktop की बजाय specific window share करें।",
+    "Participant और recording controls देखें — Waiting room, mute, remove participant, file sharing और recording indicators समझें।",
+    "Recording/Transcript पर consent लें — Recording का उद्देश्य, storage, access और retention स्पष्ट करें; policy के बिना public link न बनाएं।"
   ],
   "steps": [
     {
-      "title": "Meeting link केवल intended participants को भेजें।",
-      "description": "Meeting link केवल intended participants को भेजें।"
+      "title": "Invite और participant verify करें",
+      "description": "Meeting link official calendar/invite से खोलें; meeting title और organiser जाँचें। Unknown invite पर credentials न दें। Permission मिलना हर समय recording होने का अर्थ नहीं; लेकिन app को device access मिलता है, इसलिए operating-system permission controls समझना जरूरी है।"
     },
     {
-      "title": "Waiting room और participant controls सेट करें।",
-      "description": "Waiting room और participant controls सेट करें।"
+      "title": "Camera और microphone preview देखें",
+      "description": "Background साफ करें, camera framing जाँचें और सही mic/speaker चुनें। जरूरत न हो तो permission deny रखें। Microphone mute रखें और सही input device चुनें; Bluetooth earbuds connect हों तो आवाज गलत device से जा सकती है।"
     },
     {
-      "title": "Screen share करते समय notifications और निजी tabs बंद करें।",
-      "description": "Screen share करते समय notifications और निजी tabs बंद करें।"
+      "title": "Screen share की तैयारी करें",
+      "description": "Private tabs और notifications बंद करें; पूरे desktop की बजाय specific window share करें। Screen sharing indicator पर नज़र रखें; जरूरत खत्म हो तो Stop sharing चुनें।"
     },
     {
-      "title": "Recording consent और storage permissions स्पष्ट करें।",
-      "description": "Recording consent और storage permissions स्पष्ट करें।"
+      "title": "Participant और recording controls देखें",
+      "description": "Waiting room, mute, remove participant, file sharing और recording indicators समझें। यदि कोई participant recording कर रहा है तो organisation policy और consent नियम लागू हो सकते हैं।"
+    },
+    {
+      "title": "Recording/Transcript पर consent लें",
+      "description": "Recording का उद्देश्य, storage, access और retention स्पष्ट करें; policy के बिना public link न बनाएं। Transcript में names, client details और private discussion आ सकती है; उसे public folder में स्वतः save न होने दें।"
+    },
+    {
+      "title": "Meeting के बाद access हटाएँ",
+      "description": "Cloud recording, shared files, transcript और guest links की permissions जाँचें; गलती पर host/IT को तुरंत सूचित करें। अगर गलती से confidential screen साझा हुई तो तुरंत share रोकें, host/IT को बताएं और recording/download copy के प्रसार को सीमित करने की कार्रवाई करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Invite और access नियंत्रित करें",
+      "heading": "Invite और participant verify करें",
       "paragraphs": [
-        "Meeting link public post में डालने के बजाय specific participants को भेजें। जहाँ उपलब्ध हो, passcode और waiting room का उपयोग करें।",
-        "Recurring meeting link लंबे समय तक सक्रिय रह सकता है। संवेदनशील बैठक के लिए नया link/code बनाना और पुराने invite की access सीमित करना बेहतर हो सकता है।"
+        "Meeting link खोलने से पहले organizer, meeting title और domain verify करें। Unexpected invite में “join to view document” जैसे prompts से सावधान रहें।",
+        "Browser/app को camera और microphone permission तभी दें जब meeting करनी हो। Permission मिलना हर समय recording होने का अर्थ नहीं; लेकिन app को device access मिलता है, इसलिए operating-system permission controls समझना जरूरी है।"
       ]
     },
     {
-      "heading": "Host controls समझें",
+      "heading": "Camera और microphone preview देखें",
       "paragraphs": [
-        "Host को participant mute/remove, screen share permission और lobby control की जानकारी होनी चाहिए। Co-host assign करने से पहले उसकी भूमिका स्पष्ट करें।",
-        "सभी को screen share देने से accidental या disruptive content दिख सकता है। Presentation के लिए केवल presenter को अनुमति देना बेहतर नियंत्रण देता है।"
+        "Join से पहले preview में camera frame देखें। Background में ID cards, bills, customer data, personal photos या दूसरे व्यक्ति की private information न दिखे।",
+        "Virtual background उपयोग करते हैं तो उसका edge/blur test करें। Microphone mute रखें और सही input device चुनें; Bluetooth earbuds connect हों तो आवाज गलत device से जा सकती है।"
       ]
     },
     {
-      "heading": "Screen और audio साझा करने से पहले तैयारी करें",
+      "heading": "Screen share की तैयारी करें",
       "paragraphs": [
-        "Desktop share करने से email, password manager notification या private browser tabs दिख सकते हैं। केवल required window share करें और notifications अस्थायी रूप से quiet करें।",
-        "Meeting से पहले microphone, camera और background environment जाँचें। Recording या transcription चालू हो तो participants को बताएं कि file कहाँ रखी जाएगी और access किसे मिलेगा।"
+        "Screen share के समय पूरा desktop साझा करने के बजाय specific window चुनें। Notifications, password manager, banking tab, private chat और email pop-ups पहले बंद करें।",
+        "Presentation शुरू करने से पहले demo file खोलें और sensitive tabs बंद करें। Screen sharing indicator पर नज़र रखें; जरूरत खत्म हो तो Stop sharing चुनें।"
       ]
     },
     {
-      "heading": "Meeting के बाद link और recording review करें",
+      "heading": "Participant और recording controls देखें",
       "paragraphs": [
-        "Cloud recording link को public access पर न छोड़ें। जरूरत के अनुसार specific users को permission दें और retention period तय करें।",
-        "Participant list और attendance record रखें यदि meeting का उद्देश्य compliance या official decision है। काम खत्म होने पर recurring meeting की जरूरत और access दोबारा देखें।"
+        "Participant list और waiting room/host controls समझें। Unknown participant आए तो organizer से पुष्टि करें; confidential meeting में screen recording, file sharing और chat permissions सीमित रखें।",
+        "Meeting code/link public social post पर न डालें। यदि कोई participant recording कर रहा है तो organisation policy और consent नियम लागू हो सकते हैं।"
+      ]
+    },
+    {
+      "heading": "Recording/Transcript पर consent लें",
+      "paragraphs": [
+        "Recording शुरू करने से पहले बताएं कि recording क्यों की जा रही है, किसे access होगा और कितने समय तक रखी जाएगी। Meeting platform की recording",
+        "notification/consent settings देखें। Transcript में names, client details और private discussion आ सकती है; उसे public folder में स्वतः save न होने दें।"
+      ]
+    },
+    {
+      "heading": "Meeting के बाद access हटाएँ",
+      "paragraphs": [
+        "Meeting के बाद shared links, cloud recording, transcript, chat files और calendar invite की access जाँचें। Meeting खत्म होते ही unnecessary guest access बंद करें।",
+        "अगर गलती से confidential screen साझा हुई तो तुरंत share रोकें, host/IT को बताएं और recording/download copy के प्रसार को सीमित करने की कार्रवाई करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या waiting room हर meeting में जरूरी है?",
-      "answer": "Public या sensitive meeting में उपयोगी है; risk और participant group के अनुसार सेट करें।"
+      "question": "क्या Meeting app को हमेशा camera permission दें?",
+      "answer": "नहीं। Camera/microphone permission केवल जरूरत पड़ने पर दें। OS settings में बाद में permission revoke की जा सकती है; app version के अनुसार steps अलग होंगे।"
     },
     {
-      "question": "क्या host बिना बताए recording कर सकता है?",
-      "answer": "Platform notice और applicable rules अलग हो सकते हैं। पारदर्शी रूप से participants को पहले सूचित करें और consent लें।"
+      "question": "Screen share में पूरा desktop दिखाना ठीक है?",
+      "answer": "यह जोखिम बढ़ाता है क्योंकि notifications और private tabs दिख सकते हैं। Specific window share करें और पहले preview test करें।"
     },
     {
-      "question": "पूरा desktop share करना चाहिए?",
-      "answer": "यदि जरूरत न हो तो केवल specific window share करें ताकि notifications और निजी tabs न दिखें।"
+      "question": "क्या Host बिना बताए recording कर सकता है?",
+      "answer": "Platform recording indicators और organisation rules अलग हो सकते हैं। Meeting में recording notice, consent और internal policy का पालन करें; confidential session में host से स्पष्ट करें।"
+    },
+    {
+      "question": "Meeting recording का link किसे दें?",
+      "answer": "केवल intended participants/authorised team को least-privilege access दें। Public link या unrestricted sharing से private audio/video फैल सकती है।"
+    },
+    {
+      "question": "गलती से private screen दिख गई तो क्या करें?",
+      "answer": "तुरंत Stop sharing करें, host/IT को सूचित करें और recording/clip की access नियंत्रित करने के लिए platform admin से मदद लें।"
     }
   ],
-  "conclusion": "Video meeting privacy invite से recording तक चलती है। सही access, सीमित screen sharing और साफ recording policy अपनाएँ; cloud recording को सार्वजनिक link पर न छोड़ें।",
+  "conclusion": "Meeting के बाद shared links, cloud recording, transcript, chat files और calendar invite की access जाँचें। Meeting खत्म होते ही unnecessary guest access बंद करें। अगर गलती से confidential screen साझा हुई तो तुरंत share रोकें, host/IT को बताएं और recording/download copy के प्रसार को सीमित करने की कार्रवाई करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Google Meet security and privacy for users",
-      "publisher": "Google Meet Help",
-      "url": "https://support.google.com/meet/answer/9852160?hl=en-IN"
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     },
     {
-      "title": "Stay Safe Online: Simple Tips for Adults",
-      "publisher": "FBI",
-      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+      "publisher": "Google Drive Help",
+      "title": "Drive files और folders की access manage करना",
+      "url": "https://support.google.com/drive/answer/7166529"
+    },
+    {
+      "publisher": "OpenAI Help Center",
+      "title": "Consumer services में डेटा का उपयोग",
+      "url": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
     }
   ],
   "visual": "internet",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

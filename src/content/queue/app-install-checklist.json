@@ -1,104 +1,135 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "ऐप इंस्टॉल करने से पहले भरोसेमंद होने की जाँच कैसे करें",
+  "title": "ऐप इंस्टॉल करने से पहले उसकी सुरक्षा और भरोसेमंद होने की जाँच करें",
   "slug": "app-install-checklist",
-  "description": "फोन में नया ऐप डालने से पहले उसका नाम और icon देख लेना पर्याप्त नहीं है।",
+  "description": "Play Store या App Store पर मौजूद हर ऐप समान भरोसेमंद नहीं होता। Developer, permissions, reviews, privacy और update history जाँचने की व्यावहारिक विधि सीखें।",
   "category": "mobile-apps",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
-    "app installation",
-    "Android safety",
+    "app safety",
     "permissions",
-    "mobile security"
+    "Play Store",
+    "App Store"
   ],
-  "intro": "फोन में नया ऐप डालने से पहले उसका नाम और icon देख लेना पर्याप्त नहीं है। नकली app असली सेवा जैसी branding अपना सकता है, जबकि असली app भी जरूरत से ज्यादा permissions माँग सकता है। Install से पहले developer, update history, privacy disclosures और app का वास्तविक काम जाँचें; किसी message में मिले अनजान APK link से बचें।",
+  "intro": "Play Store या App Store पर मौजूद हर ऐप समान भरोसेमंद नहीं होता। Developer, permissions, reviews, privacy और update history जाँचने की व्यावहारिक विधि सीखें। ऐप खोजते समय सबसे पहले नाम और icon देखकर install न करें। मिलते-जुलते नाम वाला नकली ऐप असली सेवा की नकल कर सकता है। Listing में developer का नाम, official website, support email, update date और app का उद्देश्य पढ़ें। किसी बैंक, सरकारी सेवा या प्रसिद्ध brand का ऐप हो तो उसकी official website से store listing तक पहुँचना अधिक सुरक्षित है। Permissions को ऐप के काम से मिलाएँ।",
   "keyPoints": [
-    "Developer का नाम और official website आपस में मिलाएँ।",
-    "ऐप की permissions उसके घोषित काम के अनुरूप हों।",
-    "नकली download button या APK link से सावधान रहें।",
-    "Install के बाद permissions और background access फिर देखें।"
+    "सही store listing तक जाएँ — App की official website या verified publisher से Play Store/App Store link खोलें। Search result में समान नाम वाले apps को अलग पहचानें।",
+    "Developer और support details पढ़ें — Developer name, domain, contact, update history और app का स्पष्ट purpose देखें। अजीब या गायब details पर install रोकें।",
+    "Permissions को feature से मिलाएँ — Camera, microphone, contacts, location और SMS में से कौन-सी access सचमुच जरूरी है, यह तय करें।",
+    "Privacy और payment terms पढ़ें — Data collection, sharing, in-app purchases, trial और auto-renewal के बारे में listing तथा policy देखें।",
+    "सीमित permission से शुरुआत करें — पहली बार केवल जरूरी permission दें। बाद में किसी feature को उपयोग करते समय app जरूरत बताए तो context समझकर permission दें।"
+  ],
+  "steps": [
+    {
+      "title": "सही store listing तक जाएँ",
+      "description": "App की official website या verified publisher से Play Store/App Store link खोलें। Search result में समान नाम वाले apps को अलग पहचानें। किसी बैंक, सरकारी सेवा या प्रसिद्ध brand का ऐप हो तो उसकी official website से store listing तक पहुँचना अधिक सुरक्षित है।"
+    },
+    {
+      "title": "Developer और support details पढ़ें",
+      "description": "Developer name, domain, contact, update history और app का स्पष्ट purpose देखें। अजीब या गायब details पर install रोकें। जरूरी न लगे तो permission deny करके देखें कि कौन-सा फीचर वास्तव में रुकता है।"
+    },
+    {
+      "title": "Permissions को feature से मिलाएँ",
+      "description": "Camera, microphone, contacts, location और SMS में से कौन-सी access सचमुच जरूरी है, यह तय करें। Rating और download count बदलते रहते हैं और इन्हें developer की विश्वसनीयता का पूर्ण प्रमाण नहीं माना जा सकता।"
+    },
+    {
+      "title": "Privacy और payment terms पढ़ें",
+      "description": "Data collection, sharing, in-app purchases, trial और auto-renewal के बारे में listing तथा policy देखें। App यदि अनावश्यक sideload, unknown profile या accessibility control माँगे तो उसका कारण समझे बिना आगे न बढ़ें।"
+    },
+    {
+      "title": "सीमित permission से शुरुआत करें",
+      "description": "पहली बार केवल जरूरी permission दें। बाद में किसी feature को उपयोग करते समय app जरूरत बताए तो context समझकर permission दें। समस्या दिखे तो permission हटाएँ, account से sign out करें और developer/store के official support को report करें।"
+    },
+    {
+      "title": "कुछ दिन व्यवहार जाँचें",
+      "description": "Battery, data, notifications, unexpected ads और charges पर नजर रखें; समस्या पर permission revoke या app uninstall करें। यदि ऐप ने payment या identity data लिया है तो privacy policy और data deletion request का record रखें।"
+    }
   ],
   "sections": [
     {
-      "heading": "पहचान और स्रोत की पुष्टि करें",
+      "heading": "सही store listing तक जाएँ",
       "paragraphs": [
-        "App store में developer name, publisher website और support contact देखें। बैंक, सरकारी सेवा या लोकप्रिय messaging app के नाम से मिलता-जुलता spelling हो तो उसे असली न मानें।",
-        "Search advertisement या chat message से खुले download page पर सीधे भरोसा न करें। संस्था की official website से app store listing तक जाएँ और link domain जाँचें।"
+        "ऐप खोजते समय सबसे पहले नाम और icon देखकर install न करें। मिलते-जुलते नाम वाला नकली ऐप असली सेवा की नकल कर सकता है। Listing में developer का नाम, official website, support email, update date और app का उद्देश्य पढ़ें।",
+        "किसी बैंक, सरकारी सेवा या प्रसिद्ध brand का ऐप हो तो उसकी official website से store listing तक पहुँचना अधिक सुरक्षित है।"
       ]
     },
     {
-      "heading": "Permissions का कारण समझें",
+      "heading": "Developer और support details पढ़ें",
       "paragraphs": [
-        "Calculator को contacts या microphone की जरूरत क्यों होगी, यह सवाल पूछें। Camera app को camera permission चाहिए, लेकिन हर ऐप को लगातार location access देना जरूरी नहीं।",
-        "Android में Apps और Permissions screen से देखा जा सकता है कि कोई ऐप किन categories का access रखता है। संस्करण और phone brand के अनुसार menu का नाम बदल सकता है।"
+        "Permissions को ऐप के काम से मिलाएँ। Camera app को camera चाहिए, लेकिन साधारण calculator को contacts, SMS और microphone की लगातार access क्यों चाहिए—यह सवाल पूछें। Android पर Settings > Apps > app name > Permissions में अनुमति देखी जा सकती है;",
+        "iPhone पर Settings > Privacy & Security में permission category के अनुसार review करें। जरूरी न लगे तो permission deny करके देखें कि कौन-सा फीचर वास्तव में रुकता है।"
       ]
     },
     {
-      "heading": "Developer और app quality पढ़ें",
+      "heading": "Permissions को feature से मिलाएँ",
       "paragraphs": [
-        "Description, last update, version notes और developer के दूसरे apps देखें। Reviews को अकेला प्रमाण न मानें; अचानक कई समान reviews या generic शिकायतें सावधानी का संकेत हो सकती हैं।",
-        "Privacy section में data collection और sharing के बारे में पढ़ें। यदि ऐप का उद्देश्य अस्पष्ट है या support contact नहीं मिलता, तो उसे install न करना बेहतर है।"
+        "Listing के reviews को अकेले निर्णायक प्रमाण न बनाएं। बहुत छोटे समय में आए एक जैसे reviews, केवल “best app” जैसे वाक्य या support complaint का लगातार अनुत्तरित रहना red flag हो सकता है। Reviews में specific problem पढ़ें:",
+        "unexpected charge, login issue, data loss, intrusive ads या permission misuse। Rating और download count बदलते रहते हैं और इन्हें developer की विश्वसनीयता का पूर्ण प्रमाण नहीं माना जा सकता।"
       ]
     },
     {
-      "heading": "Install के बाद समीक्षा करें",
+      "heading": "Privacy और payment terms पढ़ें",
       "paragraphs": [
-        "पहली बार खुलने पर हर permission बिना पढ़े Allow न करें। जरूरत के अनुसार “only while using” या selected photos जैसे सीमित विकल्प चुनें, जहाँ device यह सुविधा देता हो।",
-        "कुछ दिन उपयोग के बाद देखें कि ऐप background में location, battery या data का असामान्य उपयोग तो नहीं कर रहा। काम खत्म हो तो अनावश्यक access revoke करें।"
+        "Install करने के बाद app पहली बार खुलते ही हर permission Allow न करें। जरूरत पड़ने पर “While using”, “Ask every time” या selected photos जैसी सीमित अनुमति चुनें।",
+        "Account बनाते समय password reuse न करें और जहाँ संभव हो MFA लगाएँ। App यदि अनावश्यक sideload, unknown profile या accessibility control माँगे तो उसका कारण समझे बिना आगे न बढ़ें।"
+      ]
+    },
+    {
+      "heading": "सीमित permission से शुरुआत करें",
+      "paragraphs": [
+        "पहले कुछ दिन app के व्यवहार पर नजर रखें। क्या वह बिना इस्तेमाल के notification भेजता है, battery या mobile data असामान्य रूप से खर्च करता है, बार-बार दूसरे ऐप पर ले जाता है या subscription screen दिखाता है?",
+        "Settings में data usage, battery usage और permissions फिर देखें। समस्या दिखे तो permission हटाएँ, account से sign out करें और developer/store के official support को report करें।"
+      ]
+    },
+    {
+      "heading": "कुछ दिन व्यवहार जाँचें",
+      "paragraphs": [
+        "ऐप हटाने से subscription हमेशा बंद नहीं होती। Android/Google Play या Apple Account में subscriptions अलग से जाँचें और auto-renewal बंद करने की पुष्टि करें।",
+        "App हटाने से पहले जरूरी data export करें और account deletion की प्रक्रिया पढ़ें। यदि ऐप ने payment या identity data लिया है तो privacy policy और data deletion request का record रखें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या Play Store में मौजूद हर ऐप सुरक्षित है?",
-      "answer": "किसी store की screening जोखिम कम कर सकती है, लेकिन शून्य जोखिम की गारंटी नहीं देती। Publisher और permissions फिर भी जाँचें।"
+      "question": "क्या Play Store/App Store का ऐप हमेशा सुरक्षित होता है?",
+      "answer": "Official store risk कम करने में मदद करता है, लेकिन हर ऐप की गुणवत्ता या privacy की गारंटी नहीं देता। Developer, permissions और व्यवहार अलग से जाँचें।"
     },
     {
-      "question": "क्या APK हमेशा खतरनाक होता है?",
-      "answer": "हर APK malware नहीं होता, लेकिन अनजान source से install करने पर verification कठिन होता है। Developer की official site और signature की पुष्टि आवश्यक है।"
+      "question": "कौन-सी permission सबसे संवेदनशील मानी जाए?",
+      "answer": "Location, contacts, microphone, camera, photos, SMS और accessibility access का असर समझें। जरूरत से ज्यादा access माँगे तो app का उद्देश्य दोबारा जाँचें।"
     },
     {
-      "question": "किस permission को सबसे पहले देखें?",
-      "answer": "Contacts, SMS, microphone, camera, location और accessibility जैसे access को ऐप के वास्तविक काम से मिलाएँ।"
+      "question": "क्या reviews देखकर app भरोसेमंद साबित हो जाता है?",
+      "answer": "नहीं। Reviews संकेत देते हैं, प्रमाण नहीं। Specific complaints, developer response, update history और official publisher link साथ देखें।"
+    },
+    {
+      "question": "App uninstall करने से subscription बंद हो जाती है?",
+      "answer": "हमेशा नहीं। Store account के Subscriptions section में auto-renewal अलग से cancel करें और cancellation confirmation सुरक्षित रखें।"
+    },
+    {
+      "question": "App install करने के बाद फोन अजीब व्यवहार करे तो?",
+      "answer": "App की permissions हटाएँ, उसे uninstall करें, security scan करें और यदि login/payment data दिया है तो password तथा account activity जाँचें।"
     }
   ],
-  "conclusion": "App install करने से पहले publisher की पहचान, permissions और privacy disclosures देखें। Download का रास्ता official site या verified store से रखें और installation के बाद access की समीक्षा करना न भूलें।",
+  "conclusion": "ऐप हटाने से subscription हमेशा बंद नहीं होती। Android/Google Play या Apple Account में subscriptions अलग से जाँचें और auto-renewal बंद करने की पुष्टि करें। App हटाने से पहले जरूरी data export करें और account deletion की प्रक्रिया पढ़ें। यदि ऐप ने payment या identity data लिया है तो privacy policy और data deletion request का record रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Understand app privacy and security practices with Google Play Data safety",
-      "publisher": "Google Play Help",
-      "url": "https://support.google.com/googleplay/answer/11416267?hl=en"
+      "publisher": "Google Android Help",
+      "title": "ऐप की permissions बदलना",
+      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
     },
     {
-      "title": "Change app permissions on your Android phone",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/9431959?hl=en"
+      "publisher": "Apple Support",
+      "title": "iPhone पर Location Services नियंत्रित करना",
+      "url": "https://support.apple.com/en-in/102647"
     }
   ],
   "visual": "mobile",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।",
-  "steps": [
-    {
-      "title": "Developer का नाम और official website आपस में मिलाएँ।",
-      "description": "Developer का नाम और official website आपस में मिलाएँ।"
-    },
-    {
-      "title": "ऐप की permissions उसके घोषित काम के अनुरूप हों।",
-      "description": "ऐप की permissions उसके घोषित काम के अनुरूप हों।"
-    },
-    {
-      "title": "नकली download button या APK link से सावधान रहें।",
-      "description": "नकली download button या APK link से सावधान रहें।"
-    },
-    {
-      "title": "Install के बाद permissions और background access फिर देखें।",
-      "description": "Install के बाद permissions और background access फिर देखें।"
-    }
-  ]
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

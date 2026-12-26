@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Online form भरते समय निजी जानकारी की सुरक्षा",
+  "title": "Online Form भरते समय पहचान, दस्तावेज़ और OTP सुरक्षित रखें",
   "slug": "internet-digital-services-online-forms",
-  "description": "Online form में निजी जानकारी देने से पहले domain, privacy notice और जरूरी fields की जाँच करें।",
+  "description": "सरकारी, बैंकिंग और नौकरी के forms में गलत website पर ID, address या OTP देने से नुकसान हो सकता है। Form की authenticity और सुरक्षित submission जाँचें।",
   "category": "internet-digital-services",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "online forms",
-    "data privacy",
     "identity protection",
-    "digital services"
+    "OTP safety",
+    "document upload"
   ],
-  "intro": "Online form में हर field भरना जरूरी नहीं होता। कभी-कभी form आवश्यकता से ज्यादा जानकारी माँगता है, जबकि basic service के लिए केवल नाम और contact पर्याप्त हो सकते हैं। Submit से पहले website domain, privacy notice, required fields और file upload की जरूरत जाँचें; public kiosk या shared device पर session खुला न छोड़ें।",
+  "intro": "सरकारी, बैंकिंग और नौकरी के forms में गलत website पर ID, address या OTP देने से नुकसान हो सकता है। Form की authenticity और सुरक्षित submission जाँचें। Online form भरने से पहले पता करें कि form किस संस्था का है और वह किस काम के लिए जानकारी माँग रही है। URL को अक्षर-दर-अक्षर पढ़ें, HTTPS के साथ सही domain देखें और विज्ञापन या WhatsApp link से सीधे sensitive form न खोलें। सरकारी सेवा हो तो संबंधित विभाग की official website या official portal से form तक जाएँ। Search engine का पहला result official होने की गारंटी नहीं। Form में केवल आवश्यक data दें।",
   "keyPoints": [
-    "Form का official domain और संस्था का नाम verify करें।",
-    "Required और optional fields का फर्क समझें।",
-    "Sensitive document upload से पहले purpose और retention पढ़ें।",
-    "Submit के बाद confirmation और session sign-out करें।"
+    "Official portal से शुरुआत करें — Department/bank की official website या verified app से form खोलें; search ad और forwarded link पर भरोसा न करें।",
+    "Data request का कारण समझें — हर field के लिए देखें कि यह service के लिए जरूरी है या नहीं। अनावश्यक ID/document sharing रोकें।",
+    "Document upload से पहले जाँचें — सही व्यक्ति, सही pages और सही format verify करें। Shared computer पर local file छोड़कर न जाएँ।",
+    "OTP केवल अपने शुरू किए काम में डालें — Caller/agent को OTP न बताएं; official page पर service, amount और purpose पढ़कर ही submit करें।",
+    "Submit summary और receipt सुरक्षित करें — Details proofread करें, application/reference number नोट करें और official portal में status जाँचें।"
   ],
   "steps": [
     {
-      "title": "Form का official domain और संस्था का नाम verify करें।",
-      "description": "Form का official domain और संस्था का नाम verify करें।"
+      "title": "Official portal से शुरुआत करें",
+      "description": "Department/bank की official website या verified app से form खोलें; search ad और forwarded link पर भरोसा न करें। Search engine का पहला result official होने की गारंटी नहीं।"
     },
     {
-      "title": "Required और optional fields का फर्क समझें।",
-      "description": "Required और optional fields का फर्क समझें।"
+      "title": "Data request का कारण समझें",
+      "description": "हर field के लिए देखें कि यह service के लिए जरूरी है या नहीं। अनावश्यक ID/document sharing रोकें। Unknown app या agent को ID document भेजने के बजाय official upload portal इस्तेमाल करें।"
     },
     {
-      "title": "Sensitive document upload से पहले purpose और retention पढ़ें।",
-      "description": "Sensitive document upload से पहले purpose और retention पढ़ें।"
+      "title": "Document upload से पहले जाँचें",
+      "description": "सही व्यक्ति, सही pages और सही format verify करें। Shared computer पर local file छोड़कर न जाएँ। Original document की सुरक्षित copy अलग रखें।"
     },
     {
-      "title": "Submit के बाद confirmation और session sign-out करें।",
-      "description": "Submit के बाद confirmation और session sign-out करें।"
+      "title": "OTP केवल अपने शुरू किए काम में डालें",
+      "description": "Caller/agent को OTP न बताएं; official page पर service, amount और purpose पढ़कर ही submit करें। KYC के नाम पर screen-sharing या remote-access app install करने की माँग red flag है।"
+    },
+    {
+      "title": "Submit summary और receipt सुरक्षित करें",
+      "description": "Details proofread करें, application/reference number नोट करें और official portal में status जाँचें। Payment हुआ हो तो transaction reference और receipt रखें; payment page बंद हो जाए तो दोबारा payment करने से पहले status verify करें।"
+    },
+    {
+      "title": "गलती या fraud पर तुरंत रिपोर्ट करें",
+      "description": "Bank/issuing service के official channel से संपर्क करें, evidence रखें और credentials/payment सुरक्षा के कदम उठाएँ। Phishing page का URL, time और transaction/reference details सुरक्षित रखें और official reporting channel में complaint दें।"
     }
   ],
   "sections": [
     {
-      "heading": "पहले संस्था और उद्देश्य सत्यापित करें",
+      "heading": "Official portal से शुरुआत करें",
       "paragraphs": [
-        "Form किस विभाग, कंपनी या संस्था ने बनाया है, यह landing page से पहचानें। Search ad, forwarded link या shortened URL से खुला form official है, यह मानकर न चलें।",
-        "यदि सरकारी सेवा है तो official government portal से navigation करें। Domain spelling, contact details और form की भाषा को संबंधित संस्था के अन्य official pages से मिलाएँ।"
+        "Online form भरने से पहले पता करें कि form किस संस्था का है और वह किस काम के लिए जानकारी माँग रही है। URL को अक्षर-दर-अक्षर पढ़ें, HTTPS के साथ सही domain देखें और विज्ञापन या WhatsApp link से सीधे sensitive form न खोलें।",
+        "सरकारी सेवा हो तो संबंधित विभाग की official website या official portal से form तक जाएँ। Search engine का पहला result official होने की गारंटी नहीं।"
       ]
     },
     {
-      "heading": "Data minimization अपनाएँ",
+      "heading": "Data request का कारण समझें",
       "paragraphs": [
-        "जो field optional है और सेवा के लिए स्पष्ट रूप से जरूरी नहीं, उसे खाली छोड़ने का विकल्प देखें। Aadhaar/PAN, bank detail या identity document का purpose स्पष्ट होना चाहिए।",
-        "Privacy notice में data controller, use, sharing और retention की जानकारी खोजें। Form submit करने के बाद data कहाँ जाएगा और correction/delete request कैसे होगी, यह जानना उपयोगी है।"
+        "Form में केवल आवश्यक data दें। Aadhaar/PAN, bank account, date of birth, address और document upload का अनुरोध उद्देश्य के अनुसार होना चाहिए।",
+        "कोई संस्था जितना जरूरी है उससे अधिक जानकारी माँगे तो privacy notice और contact details देखें। Unknown app या agent को ID document भेजने के बजाय official upload portal इस्तेमाल करें।"
       ]
     },
     {
-      "heading": "File upload को सुरक्षित करें",
+      "heading": "Document upload से पहले जाँचें",
       "paragraphs": [
-        "Document की सही copy चुनें और अनावश्यक pages/metadata हटाएँ। किसी दूसरे व्यक्ति के document में consent के बिना बदलाव या upload न करें।",
-        "Public computer पर file upload के बाद download/cache folder में local copy रह सकती है। काम पूरा होने पर browser download history और user session को साफ करें।"
+        "Document upload से पहले file नाम, page और content जाँचें। PDF में अनावश्यक pages, hidden metadata या दूसरे व्यक्ति की details न हों।",
+        "Public cyber cafe/shared computer पर file download करके छोड़ना जोखिम है; काम पूरा होने पर sign out करें, local copy हटाएँ और browser download folder check करें। Original document की सुरक्षित copy अलग रखें।"
       ]
     },
     {
-      "heading": "Submission record रखें",
+      "heading": "OTP केवल अपने शुरू किए काम में डालें",
       "paragraphs": [
-        "Submit के बाद reference number, email receipt या confirmation page सुरक्षित करें। Sensitive form का screenshot लेने पर personal details सुरक्षित रखें।",
-        "Duplicate submission से पहले देखें कि पहली request स्वीकार हुई है या नहीं। यदि confirmation नहीं मिला तो official help desk से पूछें, बार-बार data submit न करें।"
+        "OTP, password और PIN की भूमिका समझें। OTP को form भरने वाले व्यक्ति या caller के साथ साझा न करें। OTP केवल उस official page/app में डालें जहाँ आपने स्वयं",
+        "transaction शुरू किया है और displayed service/amount/consent पढ़ लिया है। KYC के नाम पर screen-sharing या remote-access app install करने की माँग red flag है।"
+      ]
+    },
+    {
+      "heading": "Submit summary और receipt सुरक्षित करें",
+      "paragraphs": [
+        "Submit से पहले preview/summary पढ़ें: spelling, mobile number, email, bank details, category और declaration सही हों। Submit के बाद application number/receipt download करें और official portal में status check करें।",
+        "Payment हुआ हो तो transaction reference और receipt रखें; payment page बंद हो जाए तो दोबारा payment करने से पहले status verify करें।"
+      ]
+    },
+    {
+      "heading": "गलती या fraud पर तुरंत रिपोर्ट करें",
+      "paragraphs": [
+        "अगर गलत website पर document/OTP दे दिया तो password/UPI PIN बदलने से लेकर issuing authority और bank को सूचित करने तक कदम data type पर निर्भर होंगे।",
+        "Payment fraud पर तुरंत bank/payment provider से संपर्क करें। Phishing page का URL, time और transaction/reference details सुरक्षित रखें और official reporting channel में complaint दें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या optional field खाली छोड़ सकते हैं?",
-      "answer": "यदि field वास्तव में optional है तो छोड़ सकते हैं; form की instructions पढ़ें।"
+      "question": "क्या HTTPS होने से form असली है?",
+      "answer": "नहीं। Fake websites भी HTTPS उपयोग कर सकती हैं। सही domain, संस्था की official site और form का उद्देश्य verify करना जरूरी है।"
     },
     {
-      "question": "क्या HTTPS सरकारी form की पुष्टि करता है?",
-      "answer": "नहीं। Official domain और agency identity भी verify करें।"
+      "question": "OTP agent को बता सकते हैं?",
+      "answer": "नहीं। OTP किसी caller/agent को न दें। इसे केवल उस official page/app में डालें जिसे आपने स्वयं खोला और जहाँ transaction का विवरण स्पष्ट है।"
     },
     {
-      "question": "क्या submit के बाद form की copy मिलती है?",
-      "answer": "यह संस्था पर निर्भर है। Reference number या confirmation email सुरक्षित रखें।"
+      "question": "Public computer पर form भरना ठीक है?",
+      "answer": "संवेदनशील form के लिए निजी trusted device बेहतर है। Shared computer जरूरी हो तो files न छोड़ें, sign out करें और download/history की सफाई करें।"
+    },
+    {
+      "question": "Submit के बाद receipt क्यों जरूरी है?",
+      "answer": "Application ID, time और payment reference आगे status check, correction और dispute में सहायक होते हैं। Receipt official portal से verify करें।"
+    },
+    {
+      "question": "गलत portal पर ID upload हो जाए तो क्या करें?",
+      "answer": "Issuing authority और संबंधित account provider को सूचित करें, passwords/recovery methods जाँचें और suspected fraud evidence के साथ report करें।"
     }
   ],
-  "conclusion": "Online form भरते समय कम से कम आवश्यक जानकारी साझा करें। संस्था, domain और privacy notice verify करें तथा submit के बाद reference record सुरक्षित रखें।",
+  "conclusion": "अगर गलत website पर document/OTP दे दिया तो password/UPI PIN बदलने से लेकर issuing authority और bank को सूचित करने तक कदम data type पर निर्भर होंगे। Payment fraud पर तुरंत bank/payment provider से संपर्क करें। Phishing page का URL, time और transaction/reference details सुरक्षित रखें और official reporting channel में complaint दें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Protecting Personal Information",
       "publisher": "Federal Trade Commission",
-      "url": "https://consumer.ftc.gov/articles/protecting-personal-information"
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
     },
     {
-      "title": "Secure Our World",
       "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
   "visual": "internet",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

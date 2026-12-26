@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Passkey और password में बुनियादी अंतर",
+  "title": "Passkey क्या है और Password से अलग कैसे काम करती है",
   "slug": "technology-passkeys",
-  "description": "Passkey password की तरह याद रखी जाने वाली secret string नहीं है।",
+  "description": "Passkey में public-key cryptography से login होता है। Device lock, account recovery और दूसरे device पर sign-in के साथ इसे समझें।",
   "category": "technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "passkeys",
+    "passkey",
     "passwordless login",
     "FIDO",
-    "account security"
+    "account recovery"
   ],
-  "intro": "Passkey password की तरह याद रखी जाने वाली secret string नहीं है। यह cryptographic credential का उपयोग करती है, जिसे आम तौर पर device का screen lock या biometric unlock सक्रिय करता है। Phishing-resistant login का लाभ मिल सकता है, लेकिन पुराने devices, shared accounts और recovery की तैयारी फिर भी जरूरी है।",
+  "intro": "Passkey में public-key cryptography से login होता है। Device lock, account recovery और दूसरे device पर sign-in के साथ इसे समझें। Password में user एक secret text service को देता है; phishing site पर वही password डालने का खतरा है। Passkey में service एक public key रखती है और private key user के device/password manager में रहती है। Sign-in के समय device challenge का जवाब private key से देता है; private key website को भेजी नहीं जाती। इससे सही domain की verification और phishing resistance बेहतर हो सकती है। Passkey बनाते समय service account security में “Create passkey” या समान विकल्प दे सकती है।",
   "keyPoints": [
-    "Passkey किस device/account में save होगी, समझें।",
-    "Recovery और दूसरे device से sign-in का रास्ता जाँचें।",
-    "Shared computer पर passkey creation से पहले सावधानी रखें।",
-    "पुराने password और MFA विकल्प को policy के अनुसार संभालें।"
+    "Service support जाँचें — Account Security page में passkey option और supported platform देखें।",
+    "Trusted device पर passkey बनाएँ — Official site/app खोलें, Create passkey चुनें और device lock से confirm करें।",
+    "Sign-in test करें — Sign out के बाद same device पर passkey login करें और सही domain/credential prompt verify करें।",
+    "Recovery method रखें — Alternative sign-in, recovery email/phone और trusted second device की स्थिति जाँचें।",
+    "Device खोने की प्रक्रिया समझें — Account device list, remote lock/wipe और passkey sync provider का recovery flow पढ़ें।"
   ],
   "steps": [
     {
-      "title": "Passkey किस device/account में save होगी, समझें।",
-      "description": "Passkey किस device/account में save होगी, समझें।"
+      "title": "Service support जाँचें",
+      "description": "Account Security page में passkey option और supported platform देखें। इससे सही domain की verification और phishing resistance बेहतर हो सकती है।"
     },
     {
-      "title": "Recovery और दूसरे device से sign-in का रास्ता जाँचें।",
-      "description": "Recovery और दूसरे device से sign-in का रास्ता जाँचें।"
+      "title": "Trusted device पर passkey बनाएँ",
+      "description": "Official site/app खोलें, Create passkey चुनें और device lock से confirm करें। Account बनाने के बाद available recovery methods note करें।"
     },
     {
-      "title": "Shared computer पर passkey creation से पहले सावधानी रखें।",
-      "description": "Shared computer पर passkey creation से पहले सावधानी रखें।"
+      "title": "Sign-in test करें",
+      "description": "Sign out के बाद same device पर passkey login करें और सही domain/credential prompt verify करें। Shared computer पर passkey provider/phone selection सावधानी से करें; QR code या cross-device sign-in flow केवल official login page पर ही शुरू करें।"
     },
     {
-      "title": "पुराने password और MFA विकल्प को policy के अनुसार संभालें।",
-      "description": "पुराने password और MFA विकल्प को policy के अनुसार संभालें।"
+      "title": "Recovery method रखें",
+      "description": "Alternative sign-in, recovery email/phone और trusted second device की स्थिति जाँचें। “Passkey enabled” के बाद भी backup/recovery methods जाँचें।"
+    },
+    {
+      "title": "Device खोने की प्रक्रिया समझें",
+      "description": "Account device list, remote lock/wipe और passkey sync provider का recovery flow पढ़ें। Recovery email/phone current रखें; support scams से सावधान रहें।"
+    },
+    {
+      "title": "पुराने device को remove करें",
+      "description": "Device बेचने/reset करने से पहले account से sign out/remove करें और backup login method verify करें। Public/shared device पर passkey save न करें और पुराने device बेचने से पहले account/device list review करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Passkey का काम समझें",
+      "heading": "Service support जाँचें",
       "paragraphs": [
-        "Login के समय service challenge भेजती है और device private key से response sign करता है; private key सीधे website को नहीं भेजी जाती। User को सामान्यतः fingerprint, face या screen lock से approval देना होता है।",
-        "यह password reuse और fake login page पर password type करने वाले जोखिम को घटा सकता है। फिर भी compromised device या social engineering के हर रूप से सुरक्षा की गारंटी नहीं।"
+        "Password में user एक secret text service को देता है; phishing site पर वही password डालने का खतरा है। Passkey में service एक public key रखती है और private key user के device/password manager में रहती है।",
+        "Sign-in के समय device challenge का जवाब private key से देता है; private key website को भेजी नहीं जाती। इससे सही domain की verification और phishing resistance बेहतर हो सकती है।"
       ]
     },
     {
-      "heading": "Credential कहाँ सुरक्षित है, जानें",
+      "heading": "Trusted device पर passkey बनाएँ",
       "paragraphs": [
-        "कुछ ecosystems passkeys को cloud account के जरिए sync कर सकते हैं, जबकि कुछ device-bound हो सकती हैं। Setup के समय provider और sync behavior पढ़ें।",
-        "यदि phone खो जाए तो दूसरे device से login कैसे होगा? पहले से account recovery, backup key या alternate sign-in method की उपलब्धता समझें।"
+        "Passkey बनाते समय service account security में “Create passkey” या समान विकल्प दे सकती है। Device screen lock, PIN, fingerprint या face recognition से creation confirm हो सकती है।",
+        "Passkey device-bound हो सकती है या trusted ecosystem/password manager के जरिए sync हो सकती है; यह implementation और service पर निर्भर है। Account बनाने के बाद available recovery methods note करें।"
       ]
     },
     {
-      "heading": "Shared और public devices पर सोचें",
+      "heading": "Sign-in test करें",
       "paragraphs": [
-        "Personal passkey को public computer पर create या save करना उचित नहीं हो सकता। Device profile और account ownership का नियंत्रण आपके पास होना चाहिए।",
-        "Work account पर organization policy passkey storage को सीमित कर सकती है। Admin guidance के अनुसार approved device और authenticator इस्तेमाल करें।"
+        "Login में service passkey challenge भेजती है और device local authentication के बाद cryptographic response देता है। User को लंबे password याद रखने की जरूरत नहीं रहती, लेकिन device lock सुरक्षित होना चाहिए।",
+        "Shared computer पर passkey provider/phone selection सावधानी से करें; QR code या cross-device sign-in flow केवल official login page पर ही शुरू करें।"
       ]
     },
     {
-      "heading": "Account security साथ रखें",
+      "heading": "Recovery method रखें",
       "paragraphs": [
-        "Passkey setup के बाद account recovery email, phone और backup methods जाँचें। पुराना password रखना या हटाना service policy पर निर्भर है।",
-        "हर महत्वपूर्ण account में passkey उपलब्ध नहीं हो सकती। जहां न हो वहाँ unique password और MFA रखें; passkey को एकमात्र recovery path न मानें।"
+        "Passkey और MFA का संबंध समझें। Passkey अक्सर phishing-resistant authentication देती है और कुछ deployments में single factor login का विकल्प होती है;",
+        "service extra step भी माँग सकती है। SMS OTP, authenticator code या security key की जरूरत account policy पर निर्भर है। “Passkey enabled” के बाद भी backup/recovery methods जाँचें।"
+      ]
+    },
+    {
+      "heading": "Device खोने की प्रक्रिया समझें",
+      "paragraphs": [
+        "Phone खो जाए, device reset हो या password manager unavailable हो तो passkey recovery कैसे होगी? synced credential दूसरे trusted device पर मिल सकती है, लेकिन platform account और sync access जरूरी हो सकता है।",
+        "कम-से-कम एक alternative sign-in/recovery method रखें और उसे test करें। Recovery email/phone current रखें; support scams से सावधान रहें।"
+      ]
+    },
+    {
+      "heading": "पुराने device को remove करें",
+      "paragraphs": [
+        "Passkey phishing को कम करती है, पर compromised device, malware, unlocked session, weak account recovery या social engineering का पूरा इलाज नहीं।",
+        "Device update, strong screen lock, trusted app store और account alerts रखें। Public/shared device पर passkey save न करें और पुराने device बेचने से पहले account/device list review करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या passkey password से हमेशा सुरक्षित है?",
-      "answer": "यह phishing resistance बढ़ाती है, लेकिन device, account recovery और social engineering के जोखिम बने रहते हैं।"
+      "question": "क्या Passkey password से अधिक सुरक्षित है?",
+      "answer": "Passkey सही domain से cryptographically जुड़ी होती है और phishing के विरुद्ध मजबूत हो सकती है। Device और account recovery फिर भी सुरक्षित रखने होते हैं।"
     },
     {
-      "question": "Phone खो जाए तो passkey खो जाएगी?",
-      "answer": "यह storage/sync method और account recovery पर निर्भर है। पहले alternate sign-in route जानें।"
+      "question": "क्या Passkey के लिए fingerprint जरूरी है?",
+      "answer": "नहीं। Device PIN, screen lock या supported biometric method इस्तेमाल हो सकती है। उपलब्ध तरीका platform/device पर निर्भर है।"
     },
     {
-      "question": "क्या हर website passkey support करती है?",
-      "answer": "नहीं। Service के login settings में availability देखें।"
+      "question": "Phone खो जाए तो passkey कैसे मिलेगी?",
+      "answer": "Sync provider/trusted device और service recovery policy पर निर्भर। Alternative recovery method रखें और device loss process पहले जानें।"
+    },
+    {
+      "question": "क्या Passkey होने पर MFA बंद कर सकते हैं?",
+      "answer": "Service की policy देखें। Passkey strong authentication दे सकती है, लेकिन extra factor/recovery step की जरूरत हर account में अलग है।"
+    },
+    {
+      "question": "क्या Public Computer पर passkey save करनी चाहिए?",
+      "answer": "नहीं। Shared device पर credential save न करें; cross-device sign-in भी official prompt और trusted phone से ही करें।"
     }
   ],
-  "conclusion": "Passkey login को आसान और phishing-resistant बना सकती है, लेकिन setup से पहले credential storage और recovery समझें। Device खोने की स्थिति का रास्ता तैयार रखें।",
+  "conclusion": "Passkey phishing को कम करती है, पर compromised device, malware, unlocked session, weak account recovery या social engineering का पूरा इलाज नहीं। Device update, strong screen lock, trusted app store और account alerts रखें। Public/shared device पर passkey save न करें और पुराने device बेचने से पहले account/device list review करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Passkeys",
       "publisher": "FIDO Alliance",
+      "title": "Passkeys कैसे काम करती हैं",
       "url": "https://fidoalliance.org/passkeys/"
     },
     {
-      "title": "Make your account more secure",
       "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Password Manager शुरू करना",
+      "url": "https://support.google.com/accounts/answer/6208650"
     }
   ],
-  "visual": "network",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "security",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

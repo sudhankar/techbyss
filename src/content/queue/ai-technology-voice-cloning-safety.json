@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "AI voice clone और नकली आवाज से सावधान रहें",
+  "title": "AI voice cloning और नकली आवाज से होने वाली ठगी पहचानें",
   "slug": "ai-technology-voice-cloning-safety",
-  "description": "किसी परिचित व्यक्ति की आवाज़ जैसा छोटा audio सुनकर भरोसा करना अब पर्याप्त नहीं है।",
+  "description": "किसी परिचित की आवाज सुनना अब पहचान का पक्का प्रमाण नहीं। Voice-cloning scam में पैसे, OTP या account access माँगने पर कैसे जाँचें।",
   "category": "ai-technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "voice cloning",
-    "deepfake safety",
-    "fraud prevention",
-    "AI awareness"
+    "AI scam",
+    "social engineering",
+    "fraud prevention"
   ],
-  "intro": "किसी परिचित व्यक्ति की आवाज़ जैसा छोटा audio सुनकर भरोसा करना अब पर्याप्त नहीं है। Voice cloning में सार्वजनिक रिकॉर्डिंग से मिलती-जुलती आवाज़ बनाई जा सकती है; इसलिए “आवाज़ पहचान में आ रही है” को पहचान का प्रमाण न मानें। पैसे भेजने, OTP बताने या account recovery बदलने जैसे अनुरोधों की दूसरे माध्यम से पुष्टि करें।",
+  "intro": "किसी परिचित की आवाज सुनना अब पहचान का पक्का प्रमाण नहीं। Voice-cloning scam में पैसे, OTP या account access माँगने पर कैसे जाँचें। Voice cloning में थोड़े audio sample से किसी व्यक्ति जैसी आवाज तैयार की जा सकती है। फोन कॉल में caller की आवाज परिचित लग सकती है, लेकिन आवाज अकेले identity prove नहीं करती। ठग urgency बनाकर कह सकता है कि वह मुसीबत में है, नया number है या तुरंत पैसे भेजने हैं। असली खतरा तकनीक से अधिक verification की कमी है। परिवार में पहले से एक verification routine तय करें।",
   "keyPoints": [
-    "अचानक urgent payment या secrecy माँगने वाली call पर रुकें।",
-    "पहले से ज्ञात नंबर पर वापस call करके पहचान जाँचें।",
-    "सिर्फ voice sample या caller ID पर भरोसा न करें।",
-    "परिवार में verification phrase या callback नियम तय करें।"
+    "पहले से verification rule तय करें — परिवार के साथ code word या call-back तरीका बनाएं; पैसे/OTP संबंधी अनुरोध पर हमेशा अलग channel से पुष्टि का नियम रखें।",
+    "Caller के दिए number पर भरोसा न करें — Call काटें और saved contact, आधिकारिक bank card या संस्था की verified website से खुद संपर्क करें।",
+    "Urgency और secrecy को warning मानें — “अभी भेजो”, “किसी को मत बताना” या “पुराना नंबर बंद है” जैसे दबाव में निर्णय न लें।",
+    "कभी secret न दें — OTP, UPI PIN, password, screen-sharing code या remote-control app install करने की अनुमति फोन पर न दें।",
+    "Evidence सुरक्षित रखें — Number, समय, transaction ID, message और उपलब्ध recording सुरक्षित रखें; संदिग्ध सामग्री delete करने से पहले details नोट करें।"
   ],
   "steps": [
     {
-      "title": "अचानक urgent payment या secrecy माँगने वाली call पर रुकें।",
-      "description": "अचानक urgent payment या secrecy माँगने वाली call पर रुकें।"
+      "title": "पहले से verification rule तय करें",
+      "description": "परिवार के साथ code word या call-back तरीका बनाएं; पैसे/OTP संबंधी अनुरोध पर हमेशा अलग channel से पुष्टि का नियम रखें। असली खतरा तकनीक से अधिक verification की कमी है।"
     },
     {
-      "title": "पहले से ज्ञात नंबर पर वापस call करके पहचान जाँचें।",
-      "description": "पहले से ज्ञात नंबर पर वापस call करके पहचान जाँचें।"
+      "title": "Caller के दिए number पर भरोसा न करें",
+      "description": "Call काटें और saved contact, आधिकारिक bank card या संस्था की verified website से खुद संपर्क करें। सबसे अच्छा तरीका है कि caller द्वारा दिए number पर वापस call करने के बजाय अपने saved contact या पहले से ज्ञात alternate channel से व्यक्ति की पुष्टि करें।"
     },
     {
-      "title": "सिर्फ voice sample या caller ID पर भरोसा न करें।",
-      "description": "सिर्फ voice sample या caller ID पर भरोसा न करें।"
+      "title": "Urgency और secrecy को warning मानें",
+      "description": "“अभी भेजो”, “किसी को मत बताना” या “पुराना नंबर बंद है” जैसे दबाव में निर्णय न लें। OTP, UPI PIN, password या remote access कभी साझा न करें।"
     },
     {
-      "title": "परिवार में verification phrase या callback नियम तय करें।",
-      "description": "परिवार में verification phrase या callback नियम तय करें।"
+      "title": "कभी secret न दें",
+      "description": "OTP, UPI PIN, password, screen-sharing code या remote-control app install करने की अनुमति फोन पर न दें। ऐसी माँग को अलग channel से confirm किए बिना पूरा न करें।"
+    },
+    {
+      "title": "Evidence सुरक्षित रखें",
+      "description": "Number, समय, transaction ID, message और उपलब्ध recording सुरक्षित रखें; संदिग्ध सामग्री delete करने से पहले details नोट करें। Chat/audio recording, phone number, time और message हटाने से पहले evidence के रूप में सुरक्षित रखें।"
+    },
+    {
+      "title": "तुरंत report करें",
+      "description": "Money transfer हुआ हो तो bank/payment provider के official fraud channel और भारत के cybercrime reporting system से शीघ्र संपर्क करें। Social media पर public audio/video कम साझा करना अतिरिक्त सावधानी हो सकती है, लेकिन इससे voice cloning पूरी तरह रुकने की गारंटी नहीं मिलती।"
     }
   ],
   "sections": [
     {
-      "heading": "अनुरोध के व्यवहार को पहचानें",
+      "heading": "पहले से verification rule तय करें",
       "paragraphs": [
-        "Scam में अक्सर डर, urgency या authority का दबाव बनाया जाता है—जैसे “अभी पैसे भेजो”, “किसी को मत बताना” या “account बंद हो जाएगा”। ऐसी मांग को अलग से verify करें।",
-        "Caller की आवाज़ परिचित हो सकती है, लेकिन फोन नंबर spoof किया जा सकता है और audio बदला जा सकता है। बातचीत में निजी जानकारी पूछकर पहचान सिद्ध करने की कोशिश भी भरोसेमंद नहीं।"
+        "Voice cloning में थोड़े audio sample से किसी व्यक्ति जैसी आवाज तैयार की जा सकती है। फोन कॉल में caller की आवाज परिचित लग सकती है, लेकिन आवाज अकेले identity prove नहीं करती।",
+        "ठग urgency बनाकर कह सकता है कि वह मुसीबत में है, नया number है या तुरंत पैसे भेजने हैं। असली खतरा तकनीक से अधिक verification की कमी है।"
       ]
     },
     {
-      "heading": "दूसरे channel से पुष्टि करें",
+      "heading": "Caller के दिए number पर भरोसा न करें",
       "paragraphs": [
-        "Call काटकर अपने contacts में पहले से सेव नंबर पर वापस फोन करें। यदि व्यक्ति उपलब्ध नहीं है तो किसी अन्य trusted family member या official office से पुष्टि लें।",
-        "Payment के लिए नया UPI ID या bank account दिया जाए तो पुराने verified channel पर पुष्टि किए बिना transfer न करें। केवल caller द्वारा भेजे नंबर या link का इस्तेमाल न करें।"
+        "परिवार में पहले से एक verification routine तय करें। ऐसा निजी सवाल या code word रखें जो public social profile पर न हो, लेकिन इसे अकेला सुरक्षा उपाय न बनाएं।",
+        "सबसे अच्छा तरीका है कि caller द्वारा दिए number पर वापस call करने के बजाय अपने saved contact या पहले से ज्ञात alternate channel से व्यक्ति की पुष्टि करें।"
       ]
     },
     {
-      "heading": "पहले से नियम तय रखें",
+      "heading": "Urgency और secrecy को warning मानें",
       "paragraphs": [
-        "परिवार या team के साथ तय करें कि emergency payment, password reset या remote access की मांग पर callback और दूसरा approval जरूरी होगा। कोई सामान्य verification phrase भी तय कर सकते हैं।",
-        "Social media पर उपलब्ध voice clips, school details और family names जैसी सार्वजनिक जानकारी का अनावश्यक खुलासा कम रखें। इससे impersonation के लिए उपयोगी संदर्भ घटता है।"
+        "अगर कोई आवाज सुनाकर कहे कि वह बैंक, पुलिस, सरकारी विभाग या कंपनी से है, तो call काटकर संस्था की official website/card पर दिए नंबर से संपर्क करें।",
+        "Caller ID spoof हो सकता है; स्क्रीन पर दिखता नाम या नंबर भी पर्याप्त प्रमाण नहीं है। OTP, UPI PIN, password या remote access कभी साझा न करें।"
       ]
     },
     {
-      "heading": "घटना हो जाए तो जल्दी कदम उठाएँ",
+      "heading": "कभी secret न दें",
       "paragraphs": [
-        "संदिग्ध payment request का message, number, time और transaction reference सुरक्षित रखें। बैंक/UPI provider को तुरंत सूचित करें और अपने क्षेत्र की आधिकारिक cybercrime reporting प्रक्रिया अपनाएँ।",
-        "किसी परिचित की आवाज़ वाला छोटा clip मिलने पर उसे social media पर repost न करें। पहले संबंधित व्यक्ति से अलग माध्यम पर बात करें और जरूरत हो तो platform से impersonation report करें; audio की गुणवत्ता पहचान का प्रमाण नहीं होती।"
+        "आवाज के natural लगने पर भी context की जाँच करें: क्या caller असामान्य तरीके से जल्दी कर रहा है, secrecy माँग रहा है, gift",
+        "card/crypto/UPI transfer कह रहा है या किसी नए खाते में रकम भेजने को कह रहा है? ऐसी माँग को अलग channel से confirm किए बिना पूरा न करें।"
+      ]
+    },
+    {
+      "heading": "Evidence सुरक्षित रखें",
+      "paragraphs": [
+        "अगर नकली आवाज से payment हो गया हो तो तुरंत bank/payment app के official fraud channel से संपर्क करें, transaction reference सुरक्षित रखें और भारत में",
+        "cybercrime reporting के official माध्यम का उपयोग करें। Chat/audio recording, phone number, time और message हटाने से पहले evidence के रूप में सुरक्षित रखें।"
+      ]
+    },
+    {
+      "heading": "तुरंत report करें",
+      "paragraphs": [
+        "परिवार और staff को सिर्फ “आवाज पहचानो” प्रशिक्षण न दें। उन्हें verification call-back, delay rule और emergency exception process सिखाएँ।",
+        "Social media पर public audio/video कम साझा करना अतिरिक्त सावधानी हो सकती है, लेकिन इससे voice cloning पूरी तरह रुकने की गारंटी नहीं मिलती।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या voice clone हमेशा पहचानना आसान होता है?",
-      "answer": "नहीं। Audio की गुणवत्ता, भाषा और sample के कारण अंतर पकड़ना कठिन हो सकता है; आवाज़ को अकेला प्रमाण न मानें।"
+      "question": "क्या AI आवाज हमेशा पहचान में आ जाती है?",
+      "answer": "नहीं। कुछ generated voices वास्तविक लग सकती हैं। केवल आवाज, caller ID या familiar phrase से पहचान तय न करें; स्वतंत्र call-back करें।"
     },
     {
-      "question": "किस अनुरोध पर callback अनिवार्य रखें?",
-      "answer": "पैसे भेजने, OTP, password reset, नया payee जोड़ने या account recovery बदलने की हर असामान्य मांग पर।"
+      "question": "परिवार का code word पर्याप्त सुरक्षा है?",
+      "answer": "यह एक अतिरिक्त संकेत है, पूर्ण समाधान नहीं। Code word private रखें, समय-समय पर बदलें और उसके साथ saved number पर call-back भी करें।"
     },
     {
-      "question": "क्या caller ID भरोसेमंद है?",
-      "answer": "Caller ID भी spoof हो सकती है। नंबर को अपने पहले से सुरक्षित contact record से मिलाएँ।"
+      "question": "क्या बैंक फोन पर OTP माँग सकता है?",
+      "answer": "आपको OTP, UPI PIN या password किसी caller को नहीं बताना चाहिए। Call काटकर bank के official channel से संपर्क करें।"
+    },
+    {
+      "question": "नकली आवाज से पैसे चले जाएँ तो क्या करें?",
+      "answer": "Bank/payment provider को तुरंत report करें, transaction ID सुरक्षित रखें और official cybercrime complaint दर्ज करें। Recovery की गारंटी नहीं होती, इसलिए जल्दी कार्रवाई करें।"
+    },
+    {
+      "question": "क्या social media पर voice clips हटाने चाहिए?",
+      "answer": "Public audio footprint कम करना मददगार हो सकता है, लेकिन पूरी रोकथाम नहीं। सबसे प्रभावी बचाव verification protocol और payment delay rule है।"
     }
   ],
-  "conclusion": "किसी की आवाज़ सुनना पहचान की पुष्टि नहीं है। पैसे, login या निजी जानकारी से जुड़े अनुरोध पर अलग channel से पुष्टि करें और जल्दबाजी में कोई कदम न उठाएँ।",
+  "conclusion": "परिवार और staff को सिर्फ “आवाज पहचानो” प्रशिक्षण न दें। उन्हें verification call-back, delay rule और emergency exception process सिखाएँ। Social media पर public audio/video कम साझा करना अतिरिक्त सावधानी हो सकती है, लेकिन इससे voice cloning पूरी तरह रुकने की गारंटी नहीं मिलती। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Fighting back against harmful voice cloning",
-      "publisher": "Federal Trade Commission",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2024/04/fighting-back-against-harmful-voice-cloning"
+      "publisher": "NIST",
+      "title": "AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     },
     {
-      "title": "Stay Safe Online: Simple Tips for Adults",
-      "publisher": "FBI",
-      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
+    },
+    {
+      "publisher": "Federal Trade Commission",
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
     }
   ],
   "visual": "ai",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

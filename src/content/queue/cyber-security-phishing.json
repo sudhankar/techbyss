@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "फिशिंग संदेश पहचानने के व्यावहारिक संकेत",
+  "title": "Phishing Email, SMS और WhatsApp Message पहचानने की व्यावहारिक गाइड",
   "slug": "cyber-security-phishing",
-  "description": "Phishing संदेश अक्सर किसी जानी-पहचानी संस्था की भाषा, logo या डर पैदा करने वाली सूचना का उपयोग करता है।",
+  "description": "फिशिंग संदेश डर, लालच या जल्दी का दबाव बनाकर password, OTP या payment लेने की कोशिश करते हैं। असली संकेत और जाँच के कदम सीखें।",
   "category": "cyber-security",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "phishing",
-    "email security",
-    "scam awareness",
-    "cyber safety"
+    "email scam",
+    "SMS fraud",
+    "QR scam"
   ],
-  "intro": "Phishing संदेश अक्सर किसी जानी-पहचानी संस्था की भाषा, logo या डर पैदा करने वाली सूचना का उपयोग करता है। असली संकेत केवल spelling की गलती नहीं; unexpected attachment, urgent action, बदला हुआ domain और अनचाहा login prompt भी हो सकता है। Link खोलने से पहले संदेश के बाहर जाकर account status जाँचें।",
+  "intro": "फिशिंग संदेश डर, लालच या जल्दी का दबाव बनाकर password, OTP या payment लेने की कोशिश करते हैं। असली संकेत और जाँच के कदम सीखें। Phishing में attacker किसी भरोसेमंद संस्था, delivery company, bank, employer या परिचित की नकल करके link खोलने या file download कराने की कोशिश करता है। संदेश email, SMS, social media DM, QR code या phone call में आ सकता है। भाषा अच्छी होने से वह असली नहीं हो जाता और spelling mistake न होने से भी भरोसा साबित नहीं होता। पहला संकेत context है: क्या आपने इस parcel, invoice, password reset या payment को initiate किया था? “आज ही account बंद होगा”, “refund expire होगा” या “कानूनी कार्रवाई” जैसे दबाव में निर्णय न लें।",
   "keyPoints": [
-    "Sender address और domain की spelling ध्यान से पढ़ें।",
-    "Urgent payment, OTP या password माँगने वाले संदेश पर रुकें।",
-    "Link खोलने के बजाय official app/site से जाँच करें।",
-    "संदिग्ध message report करें और credentials बदलें यदि साझा हो गए हों।"
+    "संदेश का context जाँचें — क्या आपने ऐसा transaction, delivery या password reset माँगा था? Unsolicited urgent message पर तुरंत action न लें।",
+    "Sender और domain पढ़ें — Display name नहीं, full email address और domain देखें; misspelling, extra hyphen और look-alike spelling पहचानें।",
+    "Link अलग से verify करें — Message link न खोलें; official app/bookmark से account खोलकर वही alert देखें। QR code के destination को भी पढ़ें।",
+    "Attachment की पुष्टि करें — Sender से known channel पर पूछें; unknown APK, executable या macro-enabled file न खोलें।",
+    "Credential दे दिया हो तो तुरंत बदलें — Password reset, sessions sign-out, MFA और linked account review करें; payment info exposure पर bank को call करें।"
   ],
   "steps": [
     {
-      "title": "Sender address और domain की spelling ध्यान से पढ़ें।",
-      "description": "Sender address और domain की spelling ध्यान से पढ़ें।"
+      "title": "संदेश का context जाँचें",
+      "description": "क्या आपने ऐसा transaction, delivery या password reset माँगा था? Unsolicited urgent message पर तुरंत action न लें। भाषा अच्छी होने से वह असली नहीं हो जाता और spelling mistake न होने से भी भरोसा साबित नहीं होता।"
     },
     {
-      "title": "Urgent payment, OTP या password माँगने वाले संदेश पर रुकें।",
-      "description": "Urgent payment, OTP या password माँगने वाले संदेश पर रुकें।"
+      "title": "Sender और domain पढ़ें",
+      "description": "Display name नहीं, full email address और domain देखें; misspelling, extra hyphen और look-alike spelling पहचानें। संदेश में आपका नाम होना भी authenticity का प्रमाण नहीं; data breach से basic personal details मिल सकती हैं।"
     },
     {
-      "title": "Link खोलने के बजाय official app/site से जाँच करें।",
-      "description": "Link खोलने के बजाय official app/site से जाँच करें।"
+      "title": "Link अलग से verify करें",
+      "description": "Message link न खोलें; official app/bookmark से account खोलकर वही alert देखें। QR code के destination को भी पढ़ें। Sensitive account के लिए message link की जगह official app या saved bookmark खोलें।"
     },
     {
-      "title": "संदिग्ध message report करें और credentials बदलें यदि साझा हो गए हों।",
-      "description": "संदिग्ध message report करें और credentials बदलें यदि साझा हो गए हों।"
+      "title": "Attachment की पुष्टि करें",
+      "description": "Sender से known channel पर पूछें; unknown APK, executable या macro-enabled file न खोलें। QR code भी link ही है; scan करने के बाद destination पढ़ें।"
+    },
+    {
+      "title": "Credential दे दिया हो तो तुरंत बदलें",
+      "description": "Password reset, sessions sign-out, MFA और linked account review करें; payment info exposure पर bank को call करें। Device में malware का शक हो तो security scan और trusted technical support लें।"
+    },
+    {
+      "title": "Report और evidence रखें",
+      "description": "Report phishing विकल्प/IT security team को सूचना दें; URL, sender और समय सुरक्षित रखें। Evidence के लिए sender, date, URL और screenshot रखें; पर suspicious attachment दोबारा न खोलें।"
     }
   ],
   "sections": [
     {
-      "heading": "संदेश का दबाव पहचानें",
+      "heading": "संदेश का context जाँचें",
       "paragraphs": [
-        "“कुछ मिनट में account बंद होगा”, “parcel रोक दिया गया है” या “आपका refund अटका है” जैसे दावे तुरंत कार्रवाई के लिए उकसाते हैं। पहले ठहरें और सूचना को अलग channel से जाँचें।",
-        "Display name आसानी से बदल सकता है। Sender का पूरा email या phone number देखें और official domain की exact spelling मिलाएँ।"
+        "Phishing में attacker किसी भरोसेमंद संस्था, delivery company, bank, employer या परिचित की नकल करके link खोलने या file download कराने की कोशिश करता है।",
+        "संदेश email, SMS, social media DM, QR code या phone call में आ सकता है। भाषा अच्छी होने से वह असली नहीं हो जाता और spelling mistake न होने से भी भरोसा साबित नहीं होता।"
       ]
     },
     {
-      "heading": "Link और attachment पर सावधानी रखें",
+      "heading": "Sender और domain पढ़ें",
       "paragraphs": [
-        "Shortened URL या button के पीछे असली destination छिपा हो सकता है। Desktop पर hover और phone पर long-press preview मदद कर सकता है, लेकिन अनजान link खोलने की जरूरत नहीं।",
-        "Unexpected invoice, APK, macro-enabled document या password-protected archive न खोलें। यदि काम से संबंधित लगे तो sender को पहले से ज्ञात नंबर पर पूछें।"
+        "पहला संकेत context है: क्या आपने इस parcel, invoice, password reset या payment को initiate किया था? “आज ही account बंद होगा”, “refund expire होगा” या",
+        "“कानूनी कार्रवाई” जैसे दबाव में निर्णय न लें। संदेश में आपका नाम होना भी authenticity का प्रमाण नहीं; data breach से basic personal details मिल सकती हैं।"
       ]
     },
     {
-      "heading": "Official channel से पुष्टि करें",
+      "heading": "Link अलग से verify करें",
       "paragraphs": [
-        "Bank, delivery company या social network की website को खुद खोलें। वही alert account dashboard या official support में भी दिखता है या नहीं, जाँचें।",
-        "Password reset या security review का message मिले तो official app में login करके देखें। Link से खुली page पर credentials डालना avoid करें।"
+        "Link पर hover करके या long-press preview से domain देखें, लेकिन mobile में preview भी गलत समझा जा सकता है। Domain का मुख्य हिस्सा पहचानें—`bank.example.com` और `bank-example.com` अलग हैं।",
+        "Shortened URLs, misspelt domains और login pages पर सावधानी रखें। Sensitive account के लिए message link की जगह official app या saved bookmark खोलें।"
       ]
     },
     {
-      "heading": "गलती हो जाए तो प्रतिक्रिया दें",
+      "heading": "Attachment की पुष्टि करें",
       "paragraphs": [
-        "यदि password दर्ज कर दिया है तो clean/trusted device से password बदलें, sessions sign out करें और MFA जाँचें। Payment details साझा हुए हों तो bank को तुरंत सूचित करें।",
-        "संदेश को provider के report phishing विकल्प से report करें। Office device पर हुआ हो तो IT/security team को बताएँ और original email delete करने से पहले evidence सुरक्षित करें।"
+        "Attachment खुलने से पहले sender और expected file की पुष्टि करें। Unknown macro-enabled document, executable, APK या password-protected archive को बिना पुष्टि न खोलें।",
+        "यदि message colleague के नाम से आया है तो उनके known phone/official chat channel पर अलग से पूछें। QR code भी link ही है; scan करने के बाद destination पढ़ें।"
+      ]
+    },
+    {
+      "heading": "Credential दे दिया हो तो तुरंत बदलें",
+      "paragraphs": [
+        "अगर आपने password दे दिया है तो तुरंत official site से password बदलें, active sessions बंद करें और MFA चालू करें। वही password दूसरी service में भी है तो वहाँ भी बदलें।",
+        "यदि bank details या payment information दी है तो bank को तुरंत सूचित करें। Device में malware का शक हो तो security scan और trusted technical support लें।"
+      ]
+    },
+    {
+      "heading": "Report और evidence रखें",
+      "paragraphs": [
+        "Phishing report करने के लिए mail client का Report phishing/Report spam विकल्प उपयोग करें और sender/domain को organisation की IT/security team तक पहुँचाएँ।",
+        "संदेश को दूसरों को forward करके link फैलाएँ नहीं। Evidence के लिए sender, date, URL और screenshot रखें; पर suspicious attachment दोबारा न खोलें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या grammar mistake ही phishing का संकेत है?",
-      "answer": "नहीं। अच्छी तरह लिखे संदेश भी नकली हो सकते हैं; domain, request और context देखें।"
+      "question": "क्या गलत spelling न हो तो message असली है?",
+      "answer": "नहीं। आधुनिक phishing message भाषा और logo की नकल कर सकते हैं। Sender domain, context और official account activity verify करें।"
     },
     {
-      "question": "क्या link का HTTPS होना काफी है?",
-      "answer": "नहीं। HTTPS connection encrypt करता है, लेकिन website की identity या honesty की गारंटी नहीं देता।"
+      "question": "क्या HTTPS वाला phishing page सुरक्षित है?",
+      "answer": "HTTPS केवल connection encrypt करता है। Fake site भी HTTPS इस्तेमाल कर सकती है; domain spelling और official app से destination verify करें।"
     },
     {
-      "question": "Phishing report कहाँ करें?",
-      "answer": "Email/app में report विकल्प और अपने देश की official cybercrime authority का उपयोग करें।"
+      "question": "QR code से भी phishing हो सकती है?",
+      "answer": "हाँ। QR code hidden link खोल सकता है। Scan के बाद domain पढ़ें और login/payment details डालने से पहले official source verify करें।"
+    },
+    {
+      "question": "गलती से password डाल दिया तो क्या करें?",
+      "answer": "Trusted device से तुरंत password बदलें, sessions revoke करें, MFA चालू करें और same password वाली दूसरी services भी बदलें।"
+    },
+    {
+      "question": "Suspicious email को दूसरों को forward करना चाहिए?",
+      "answer": "नहीं। इससे link/attachment फैल सकता है। Mail client का Report phishing विकल्प या organisation की security team का channel उपयोग करें।"
     }
   ],
-  "conclusion": "Phishing का बचाव सावधानी और स्वतंत्र पुष्टि से होता है। Urgent request पर रुकें, official website खुद खोलें और गलती से जानकारी साझा हो जाए तो account तथा payment provider को तुरंत सूचित करें।",
+  "conclusion": "Phishing report करने के लिए mail client का Report phishing/Report spam विकल्प उपयोग करें और sender/domain को organisation की IT/security team तक पहुँचाएँ। संदेश को दूसरों को forward करके link फैलाएँ नहीं। Evidence के लिए sender, date, URL और screenshot रखें; पर suspicious attachment दोबारा न खोलें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Secure Our World",
       "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
     },
     {
-      "title": "Stay Safe Online: Simple Tips for Adults",
-      "publisher": "FBI",
-      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+      "publisher": "Federal Trade Commission",
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
   "visual": "security",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

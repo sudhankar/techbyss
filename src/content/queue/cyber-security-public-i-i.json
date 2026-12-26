@@ -1,104 +1,135 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Public Wi-Fi इस्तेमाल करते समय सावधानियाँ",
+  "title": "Public Wi-Fi इस्तेमाल करते समय अपनी जानकारी सुरक्षित रखें",
   "slug": "cyber-security-public-i-i",
-  "description": "Public Wi-Fi में जुड़े होना अपने-आप यह नहीं बताता कि नेटवर्क किसका है या उसमें कौन-कौन मौजूद है।",
+  "description": "Airport, hotel और cafe का Wi-Fi सुविधाजनक है, पर नकली hotspot और खुले network से जोखिम बढ़ता है। सुरक्षित जुड़ने और काम चुनने का तरीका सीखें।",
   "category": "cyber-security",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "public Wi-Fi",
-    "network safety",
-    "privacy",
-    "cyber security"
+    "hotspot security",
+    "VPN",
+    "network privacy"
   ],
-  "intro": "Public Wi-Fi में जुड़े होना अपने-आप यह नहीं बताता कि नेटवर्क किसका है या उसमें कौन-कौन मौजूद है। Airport, cafe या hotel में नकली hotspot का नाम असली नेटवर्क जैसा हो सकता है। संवेदनशील काम के लिए mobile data या trusted connection बेहतर है; यदि public network इस्तेमाल करें तो sharing बंद और site identity जाँचें।",
+  "intro": "Airport, hotel और cafe का Wi-Fi सुविधाजनक है, पर नकली hotspot और खुले network से जोखिम बढ़ता है। सुरक्षित जुड़ने और काम चुनने का तरीका सीखें। Public Wi-Fi में सबसे पहले network की असली पहचान करें। नाम “Cafe_Free_WiFi” जैसा दिखना पर्याप्त नहीं; पास के staff से exact SSID पूछें। Attacker वैसा ही नाम रखकर नकली hotspot बना सकता है। Auto-join बंद रखें ताकि phone अनजान network से बिना पूछे न जुड़े। Open Wi-Fi पर आसपास के लोग network से जुड़े हो सकते हैं, लेकिन modern HTTPS बहुत से web traffic को encrypt करता है।",
   "keyPoints": [
-    "Network name staff या official notice से verify करें।",
-    "File/printer sharing और auto-join बंद रखें।",
-    "HTTPS site और सही domain की पुष्टि करें।",
-    "Sensitive banking काम के लिए trusted network चुनें।"
+    "SSID की पुष्टि करें — Cafe/hotel staff से exact network name पूछें; समान नाम वाले multiple hotspots में अनुमान न लगाएँ।",
+    "Auto-join और sharing सीमित करें — Auto-connect बंद करें, File sharing/AirDrop discoverability और printer sharing को जरूरत अनुसार सीमित करें।",
+    "Captive portal ध्यान से पढ़ें — केवल आवश्यक guest access दें; bank login, email password या OTP माँगने वाले portal से disconnect करें।",
+    "Sensitive काम टालें — Banking, tax और account recovery trusted mobile network या सुरक्षित environment में करें।",
+    "Public profile और firewall रखें — Windows में network को Public रखें; firewall और OS updates चालू हों। Shared folders बंद करें।"
   ],
   "steps": [
     {
-      "title": "Network name staff या official notice से verify करें।",
-      "description": "Network name staff या official notice से verify करें।"
+      "title": "SSID की पुष्टि करें",
+      "description": "Cafe/hotel staff से exact network name पूछें; समान नाम वाले multiple hotspots में अनुमान न लगाएँ। Auto-join बंद रखें ताकि phone अनजान network से बिना पूछे न जुड़े।"
     },
     {
-      "title": "File/printer sharing और auto-join बंद रखें।",
-      "description": "File/printer sharing और auto-join बंद रखें।"
+      "title": "Auto-join और sharing सीमित करें",
+      "description": "Auto-connect बंद करें, File sharing/AirDrop discoverability और printer sharing को जरूरत अनुसार सीमित करें। इसलिए sensitive काम के लिए trusted mobile network या known VPN policy अपनाएँ।"
     },
     {
-      "title": "HTTPS site और सही domain की पुष्टि करें।",
-      "description": "HTTPS site और सही domain की पुष्टि करें।"
+      "title": "Captive portal ध्यान से पढ़ें",
+      "description": "केवल आवश्यक guest access दें; bank login, email password या OTP माँगने वाले portal से disconnect करें। यदि portal social login माँगता है, तो उसकी legitimacy और privacy policy पढ़ें; अनावश्यक account linking से बचें।"
     },
     {
-      "title": "Sensitive banking काम के लिए trusted network चुनें।",
-      "description": "Sensitive banking काम के लिए trusted network चुनें।"
+      "title": "Sensitive काम टालें",
+      "description": "Banking, tax और account recovery trusted mobile network या सुरक्षित environment में करें। जरूरी हो तो official app, MFA, device lock और updated OS उपयोग करें; काम पूरा होने पर sign out करें और network forget करें।"
+    },
+    {
+      "title": "Public profile और firewall रखें",
+      "description": "Windows में network को Public रखें; firewall और OS updates चालू हों। Shared folders बंद करें। Device पर open shared folders या local services चल रहे हों तो network exposure बढ़ सकता है।"
+    },
+    {
+      "title": "काम पूरा होने पर disconnect करें",
+      "description": "Sign out करें, network forget करें और अजीब certificate/download prompt पर आगे न बढ़ें। Public Wi-Fi के लिए कोई एक “perfect setting” नहीं; काम की sensitivity, network identity और device hygiene मिलकर जोखिम तय करते हैं।"
     }
   ],
   "sections": [
     {
-      "heading": "सही hotspot चुनें",
+      "heading": "SSID की पुष्टि करें",
       "paragraphs": [
-        "किसी खुले Wi-Fi के नाम से असली संस्था का पता नहीं चलता। Staff से exact SSID पूछें; समान नाम वाले कई networks दिखें तो अनुमान से connect न करें।",
-        "Captive portal में login करना पड़े तो URL और संस्था की branding देखें। Public Wi-Fi password और personal account password कभी एक न रखें।"
+        "Public Wi-Fi में सबसे पहले network की असली पहचान करें। नाम “Cafe_Free_WiFi” जैसा दिखना पर्याप्त नहीं; पास के staff से exact",
+        "SSID पूछें। Attacker वैसा ही नाम रखकर नकली hotspot बना सकता है। Auto-join बंद रखें ताकि phone अनजान network से बिना पूछे न जुड़े।"
       ]
     },
     {
-      "heading": "Device sharing सीमित करें",
+      "heading": "Auto-join और sharing सीमित करें",
       "paragraphs": [
-        "File sharing, AirDrop/nearby sharing और network discovery की जरूरत न हो तो बंद रखें। इससे आसपास के unknown devices के साथ अनावश्यक exposure घटता है।",
-        "Auto-join को केवल trusted networks तक सीमित करें। काम पूरा होने पर network forget करने से फोन भविष्य में उसी नाम वाले नकली hotspot से अपने-आप नहीं जुड़ेगा।"
+        "Open Wi-Fi पर आसपास के लोग network से जुड़े हो सकते हैं, लेकिन modern HTTPS बहुत से web traffic को encrypt करता है। इसका अर्थ यह नहीं कि हर activity पूरी तरह private है:",
+        "network operator connection metadata देख सकता है और fake captive portal credentials चुरा सकता है। इसलिए sensitive काम के लिए trusted mobile network या known VPN policy अपनाएँ।"
       ]
     },
     {
-      "heading": "Sensitive traffic को समझें",
+      "heading": "Captive portal ध्यान से पढ़ें",
       "paragraphs": [
-        "HTTPS encryption आपके device और website के बीच data की सुरक्षा में मदद करता है, लेकिन गलत site पर login करने से नहीं बचाता। Domain spelling और browser warning देखें।",
-        "Banking या admin account के लिए mobile data/विश्वसनीय network चुनें। VPN केवल trusted provider का हो; VPN लगाने से phishing या fake site का खतरा खत्म नहीं होता।"
+        "Join करने के बाद browser में captive portal खुले तो URL और requested information देखें। सामान्य Wi-Fi login के नाम पर bank password, Google",
+        "password या OTP नहीं देना चाहिए। यदि portal social login माँगता है, तो उसकी legitimacy और privacy policy पढ़ें; अनावश्यक account linking से बचें।"
       ]
     },
     {
-      "heading": "काम के बाद साफ-सफाई करें",
+      "heading": "Sensitive काम टालें",
       "paragraphs": [
-        "Public computer पर password save न करें और काम के बाद logout करें। Phone पर file transfer prompt आए तो अनजान device request स्वीकार न करें।",
-        "Hotel या event network में shared printer या local portal का उपयोग करने से पहले जरूरत तय करें। संवेदनशील documents खुले network पर साझा करने से बचें।"
+        "Public network पर banking, tax filing, password reset और admin dashboard जैसे high-impact काम टालना बेहतर है, खासकर अगर device shared या unmanaged हो।",
+        "जरूरी हो तो official app, MFA, device lock और updated OS उपयोग करें; काम पूरा होने पर sign out करें और network forget करें।"
+      ]
+    },
+    {
+      "heading": "Public profile और firewall रखें",
+      "paragraphs": [
+        "File sharing, AirDrop/Nearby Share, printer discovery और remote desktop जैसे local network features public जगह में सीमित रखें।",
+        "Laptop में network profile को Public चुनें और firewall चालू रखें। Device पर open shared folders या local services चल रहे हों तो network exposure बढ़ सकता है।"
+      ]
+    },
+    {
+      "heading": "काम पूरा होने पर disconnect करें",
+      "paragraphs": [
+        "यदि captive portal बार-बार login माँगे, certificate warning आए या unexpected download दिखे तो disconnect करें। अपने phone hotspot का उपयोग करें।",
+        "Public Wi-Fi के लिए कोई एक “perfect setting” नहीं; काम की sensitivity, network identity और device hygiene मिलकर जोखिम तय करते हैं।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या Public Wi-Fi पर banking बिल्कुल असंभव है?",
-      "answer": "तकनीकी रूप से service खुल सकती है, लेकिन जोखिम अधिक है; trusted network या mobile data बेहतर विकल्प है।"
+      "question": "क्या Public Wi-Fi पर HTTPS होने से पूरा जोखिम खत्म हो जाता है?",
+      "answer": "नहीं। HTTPS content encrypt करता है, लेकिन fake portal, phishing, metadata exposure और device sharing settings के जोखिम बने रहते हैं।"
     },
     {
-      "question": "क्या VPN सब कुछ सुरक्षित कर देता है?",
-      "answer": "नहीं। VPN कुछ network traffic को protect कर सकता है, लेकिन fake website और phishing से नहीं बचाता।"
+      "question": "क्या हर Public Wi-Fi पर VPN जरूरी है?",
+      "answer": "VPN कुछ network risks कम कर सकता है, लेकिन provider पर भरोसा और correct configuration जरूरी है। Phishing या fake login page से VPN नहीं बचाता।"
     },
     {
-      "question": "किसी network का नाम सही दिखे तो क्या वह असली है?",
-      "answer": "नहीं। SSID की पुष्टि venue staff या official notice से करें।"
+      "question": "क्या Public Wi-Fi से bank चलाना सुरक्षित है?",
+      "answer": "संवेदनशील banking काम trusted cellular network पर करना बेहतर है। जरूरी होने पर official app, MFA और account alerts उपयोग करें।"
+    },
+    {
+      "question": "Auto-connect क्यों बंद करें?",
+      "answer": "Phone अनजान या नकली SSID से स्वतः जुड़ सकता है। Known network को स्वयं चुनना बेहतर control देता है।"
+    },
+    {
+      "question": "Certificate warning आए तो क्या करें?",
+      "answer": "Warning bypass न करें। Disconnect करके staff या network operator से official access instructions लें; sensitive details दर्ज न करें।"
     }
   ],
-  "conclusion": "Public Wi-Fi को trusted home network जैसा न समझें। सही SSID verify करें, sharing बंद रखें और sensitive login या payment के लिए बेहतर connection चुनें।",
+  "conclusion": "यदि captive portal बार-बार login माँगे, certificate warning आए या unexpected download दिखे तो disconnect करें। अपने phone hotspot का उपयोग करें। Public Wi-Fi के लिए कोई एक “perfect setting” नहीं; काम की sensitivity, network identity और device hygiene मिलकर जोखिम तय करते हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Stay Safe Online: Simple Tips for Adults",
-      "publisher": "FBI",
-      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
     },
     {
-      "title": "Secure Our World",
-      "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "publisher": "Federal Trade Commission",
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
     }
   ],
   "visual": "security",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

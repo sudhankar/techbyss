@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "संदिग्ध login alert मिलने पर क्या करें",
+  "title": "संदिग्ध Login Alert आए तो Account सुरक्षित करने के ये कदम उठाएँ",
   "slug": "cyber-security-login-alert",
-  "description": "Login alert मिलने पर घबराकर email के link पर click करना सबसे खराब पहला कदम हो सकता है।",
+  "description": "अनजान device या location से login alert मिले तो panic में link न खोलें। पहले वास्तविक activity verify करें, sessions revoke करें और recovery details सुरक्षित करें।",
   "category": "cyber-security",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "login alert",
-    "account security",
-    "phishing prevention",
-    "MFA"
+    "account recovery",
+    "MFA",
+    "phishing"
   ],
-  "intro": "Login alert मिलने पर घबराकर email के link पर click करना सबसे खराब पहला कदम हो सकता है। पहले official app या website खुद खोलें और देखें कि activity सचमुच आपके account में दर्ज है या नहीं। Travel, VPN और नए device से location बदल सकती है; इसलिए device, समय और action को साथ देखकर फैसला करें।",
+  "intro": "अनजान device या location से login alert मिले तो panic में link न खोलें। पहले वास्तविक activity verify करें, sessions revoke करें और recovery details सुरक्षित करें। Login alert का मतलब यह हो सकता है कि किसी नए device से sign-in हुआ, किसी पुराने session ने दोबारा authentication किया या service ने unusual activity देखी। Location IP address से अनुमानित होती है, इसलिए शहर गलत हो सकता है। फिर भी अगर time, device और browser आपके उपयोग से मेल नहीं खाते तो इसे गंभीर संकेत मानें। Alert email/SMS के अंदर दिए link पर click करने के बजाय खुद official app या website खोलें।",
   "keyPoints": [
-    "Alert link के बजाय official account page खोलें।",
-    "Device, time और login activity को अपनी गतिविधि से मिलाएँ।",
-    "Unknown session हटाकर password और MFA की समीक्षा करें।",
-    "Recovery email तथा phone को भी सुरक्षित करें।"
+    "Alert verify करें — Email link न खोलें; official app/site स्वयं खोलें और Recent security activity देखें।",
+    "Device और समय मिलाएँ — Device name, browser, time और approximate location अपने travel/VPN/device history से compare करें।",
+    "अनजान session revoke करें — Unknown device sign out करें; अगर all sessions sign out option है तो उसका प्रभाव पढ़ें।",
+    "Unique password बदलें — Trusted clean device से password बदलें और उसी password का दूसरी websites पर उपयोग न करें।",
+    "MFA और recovery check करें — MFA enable करें, recovery email/phone सही करें, backup codes सुरक्षित रखें और linked apps review करें।"
   ],
   "steps": [
     {
-      "title": "Alert link के बजाय official account page खोलें।",
-      "description": "Alert link के बजाय official account page खोलें।"
+      "title": "Alert verify करें",
+      "description": "Email link न खोलें; official app/site स्वयं खोलें और Recent security activity देखें। फिर भी अगर time, device और browser आपके उपयोग से मेल नहीं खाते तो इसे गंभीर संकेत मानें।"
     },
     {
-      "title": "Device, time और login activity को अपनी गतिविधि से मिलाएँ।",
-      "description": "Device, time और login activity को अपनी गतिविधि से मिलाएँ।"
+      "title": "Device और समय मिलाएँ",
+      "description": "Device name, browser, time और approximate location अपने travel/VPN/device history से compare करें। Account में Security, Recent activity, Devices या Where you are logged in जैसा section खोजें।"
     },
     {
-      "title": "Unknown session हटाकर password और MFA की समीक्षा करें।",
-      "description": "Unknown session हटाकर password और MFA की समीक्षा करें।"
+      "title": "अनजान session revoke करें",
+      "description": "Unknown device sign out करें; अगर all sessions sign out option है तो उसका प्रभाव पढ़ें। Password unique रखें ताकि दूसरी site leak होने पर यह account भी न खुले।"
     },
     {
-      "title": "Recovery email तथा phone को भी सुरक्षित करें।",
-      "description": "Recovery email तथा phone को भी सुरक्षित करें।"
+      "title": "Unique password बदलें",
+      "description": "Trusted clean device से password बदलें और उसी password का दूसरी websites पर उपयोग न करें। Password reset email भी सुरक्षित करें क्योंकि वही अन्य accounts की recovery कुंजी हो सकता है।"
+    },
+    {
+      "title": "MFA और recovery check करें",
+      "description": "MFA enable करें, recovery email/phone सही करें, backup codes सुरक्षित रखें और linked apps review करें। Bank/payment account का login involved हो तो provider के official fraud channel से संपर्क करें।"
+    },
+    {
+      "title": "जरूरत पर incident report करें",
+      "description": "Compromised account, financial exposure या unauthorized messages पर provider के official support/fraud route से संपर्क करें। यदि खाते में वापस प्रवेश नहीं हो रहा है तो केवल official recovery portal का पालन करें; paid “account recovery expert” या social media DM scams से बचें।"
     }
   ],
   "sections": [
     {
-      "heading": "Alert की असलियत परखें",
+      "heading": "Alert verify करें",
       "paragraphs": [
-        "Sender address, domain spelling और message tone देखें, पर email header अकेला निर्णायक नहीं। सबसे सुरक्षित तरीका है browser में official site खुद खोलकर security activity देखना।",
-        "किसी message में password, OTP या payment details माँगी जाएँ तो उसे suspicious मानें। Provider के नाम से आया message भी नकली हो सकता है।"
+        "Login alert का मतलब यह हो सकता है कि किसी नए device से sign-in हुआ, किसी पुराने session ने दोबारा authentication किया या service ने unusual activity देखी।",
+        "Location IP address से अनुमानित होती है, इसलिए शहर गलत हो सकता है। फिर भी अगर time, device और browser आपके उपयोग से मेल नहीं खाते तो इसे गंभीर संकेत मानें।"
       ]
     },
     {
-      "heading": "Activity का संदर्भ मिलाएँ",
+      "heading": "Device और समय मिलाएँ",
       "paragraphs": [
-        "Login location अक्सर IP/network के आधार पर अनुमानित होती है। यात्रा, mobile carrier या VPN से शहर अलग दिख सकता है। Device model, time और login method भी देखें।",
-        "यदि आपने उस समय login नहीं किया और device भी अज्ञात है, तो उसे अनधिकृत मानकर आगे कदम उठाएँ। केवल unfamiliar city देखकर panic न करें।"
+        "Alert email/SMS के अंदर दिए link पर click करने के बजाय खुद official app या website खोलें। Browser address में domain spelling देखें;",
+        "“security-check” या “verify-account” जैसे नकली page password चुरा सकते हैं। Account में Security, Recent activity, Devices या Where you are logged in जैसा section खोजें।"
       ]
     },
     {
-      "heading": "Account access वापस नियंत्रित करें",
+      "heading": "अनजान session revoke करें",
       "paragraphs": [
-        "Unknown device/session sign out करें और unique password बदलें। MFA चालू करें या कमजोर SMS-only setup के बदले उपलब्ध अधिक मजबूत विकल्प पर विचार करें।",
-        "Recovery email/phone और backup codes की जाँच करें। Attacker ने recovery method बदल दिया हो तो केवल password बदलना पर्याप्त नहीं होगा।"
+        "पहले देखें कि नया login आपका तो नहीं: नया phone, browser reinstall, VPN, travel या family member की activity? अगर पहचान नहीं पाते तो session का विवरण नोट करके sign out करें।",
+        "Password किसी trusted device से बदलें; public/shared computer पर ऐसा न करें। Password unique रखें ताकि दूसरी site leak होने पर यह account भी न खुले।"
       ]
     },
     {
-      "heading": "दूसरे accounts की सुरक्षा देखें",
+      "heading": "Unique password बदलें",
       "paragraphs": [
-        "यदि किसी unknown session में sign-in हुआ हो तो account activity में उस session की तारीख, device और access type का record लें। Work या school account होने पर organisation के administrator को सूचित करें, ताकि वह central sign-in logs भी जाँच सके।",
-        "Email account विशेष रूप से महत्वपूर्ण है क्योंकि कई services password reset link वहीं भेजती हैं। उसे पहले सुरक्षित करें और suspicious forwarding/filter rules भी देखें।"
+        "MFA चालू करें और recovery email/phone का access सुनिश्चित करें। अगर SMS code के बदले authenticator/passkey उपलब्ध हो तो उसके pros/cons पढ़कर जोड़ें। Backup codes सुरक्षित जगह रखें;",
+        "उन्हें screenshot के रूप में public cloud/photo gallery में न रखें। Password reset email भी सुरक्षित करें क्योंकि वही अन्य accounts की recovery कुंजी हो सकता है।"
+      ]
+    },
+    {
+      "heading": "MFA और recovery check करें",
+      "paragraphs": [
+        "यदि attacker ने email/phone बदला, unknown app access जोड़ा या आपके नाम से messages भेजे हों तो सिर्फ password बदलना काफी नहीं।",
+        "Connected apps revoke करें, account recovery process शुरू करें और contacts को suspicious messages के बारे में बताएं। Bank/payment account का login involved हो तो provider के official fraud channel से संपर्क करें।"
+      ]
+    },
+    {
+      "heading": "जरूरत पर incident report करें",
+      "paragraphs": [
+        "आगे के लिए login notifications चालू रखें, password manager से unique passwords उपयोग करें और हर महीने sessions जाँचें। किसी support agent को OTP या backup code न दें।",
+        "यदि खाते में वापस प्रवेश नहीं हो रहा है तो केवल official recovery portal का पालन करें; paid “account recovery expert” या social media DM scams से बचें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या unfamiliar location का अर्थ hacking है?",
-      "answer": "जरूरी नहीं। IP geolocation गलत हो सकती है; device और login time भी मिलाएँ।"
+      "question": "क्या login alert में दिखी location हमेशा सही होती है?",
+      "answer": "नहीं। IP address और mobile carrier के कारण city approximation गलत हो सकती है। Device और time को भी जाँचें।"
     },
     {
-      "question": "क्या सिर्फ password बदलना काफी है?",
-      "answer": "नहीं। Active sessions, recovery details और connected app access भी जाँचें।"
+      "question": "Alert email में दिए link पर click कर सकते हैं?",
+      "answer": "सुरक्षित तरीका है link न खोलना और official app/site स्वयं खोलना। Phishing page असली logo और layout की नकल कर सकता है।"
     },
     {
-      "question": "पहले कौन-सा account सुरक्षित करें?",
-      "answer": "Recovery email account को प्राथमिकता दें, फिर alert वाला account और उससे जुड़े sensitive services देखें।"
+      "question": "Password बदलने से attacker बाहर हो जाएगा?",
+      "answer": "हर service पुराने sessions automatically बंद नहीं करती। Active sessions revoke करें और third-party access भी जाँचें।"
+    },
+    {
+      "question": "MFA code किसी support agent को बताना चाहिए?",
+      "answer": "नहीं। OTP, authenticator code या backup code किसी व्यक्ति को न बताएं। Official login page में ही स्वयं दर्ज करें।"
+    },
+    {
+      "question": "Account recovery का सुरक्षित तरीका क्या है?",
+      "answer": "Provider का official recovery portal उपयोग करें। Social media DM या पैसे लेकर account वापस दिलाने वाले अनजान लोगों से बचें।"
     }
   ],
-  "conclusion": "Login alert को official account activity में verify करें। अनजान session हटाएँ, unique password और MFA अपनाएँ तथा recovery email को भी सुरक्षित रखें।",
+  "conclusion": "आगे के लिए login notifications चालू रखें, password manager से unique passwords उपयोग करें और हर महीने sessions जाँचें। किसी support agent को OTP या backup code न दें। यदि खाते में वापस प्रवेश नहीं हो रहा है तो केवल official recovery portal का पालन करें; paid “account recovery expert” या social media DM scams से बचें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "See devices with account access",
       "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/3067630?hl=en"
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     },
     {
-      "title": "Secure Our World",
+      "publisher": "Instagram Help Center",
+      "title": "हैक हुए Instagram account को सुरक्षित और recover करना",
+      "url": "https://srt.facebook.com/help/instagram/149494825257596/"
+    },
+    {
       "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
     }
   ],
   "visual": "security",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

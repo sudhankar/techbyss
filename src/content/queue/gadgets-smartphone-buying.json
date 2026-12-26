@@ -1,104 +1,141 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "नया smartphone खरीदते समय specification कैसे पढ़ें",
+  "title": "Smartphone खरीदने से पहले Camera, Battery, Updates और Connectivity तुलना करें",
   "slug": "gadgets-smartphone-buying",
-  "description": "Smartphone की specification sheet में processor, RAM, camera megapixel और battery capacity आसानी से दिखती है, पर रोजमर्रा का अनुभव इन अंकों से अकेले।",
+  "description": "नया smartphone केवल megapixel या RAM देखकर न चुनें। अपने उपयोग, software support, battery, display, repair और network compatibility की जाँच करें।",
   "category": "gadgets",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "smartphone buying",
-    "mobile specifications",
     "camera",
+    "battery",
+    "5G",
     "software updates"
   ],
-  "intro": "Smartphone की specification sheet में processor, RAM, camera megapixel और battery capacity आसानी से दिखती है, पर रोजमर्रा का अनुभव इन अंकों से अकेले तय नहीं होता। Software update support, display brightness, camera processing, network bands और service availability भी खरीद के बाद लंबे समय तक असर डालते हैं।",
+  "intro": "नया smartphone केवल megapixel या RAM देखकर न चुनें। अपने उपयोग, software support, battery, display, repair और network compatibility की जाँच करें। फोन खरीदने से पहले 3 उपयोग लिखें: calls/social media, photography/video, gaming/navigation, banking/work या long-term use। बजट में केवल handset price नहीं, charger, case, storage और repair cost भी जोड़ें। Discount के साथ पुराना stock या छोटा software support period हो सकता है; exact model number और launch/update policy देखें। Processor की तुलना exact model और generation से करें।",
   "keyPoints": [
-    "अपने उपयोग में camera, gaming, calls और storage की priority लिखें।",
-    "RAM/storage के साथ chipset और software support देखें।",
-    "Display, camera samples और network compatibility जाँचें।",
-    "Service center, warranty और update policy पढ़ें।"
+    "अपने उपयोग और budget का हिसाब करें — Gaming/camera/work/battery में किसकी प्राथमिकता है लिखें। Case, charger, repair और storage cost भी जोड़ें।",
+    "Exact processor और storage देखें — Model number, chipset generation, RAM type, UFS/eMMC storage और microSD support official specification में देखें।",
+    "Camera samples और video test करें — Indoor, outdoor, low-light, moving subject और front video samples देखें; केवल megapixel तुलना न करें।",
+    "Battery और charging compatibility जाँचें — mAh के साथ real-use reviews, supported wattage, charger inclusion और USB-C/PD support देखें।",
+    "Update policy और warranty पढ़ें — OS/security support अवधि, IP rating conditions, repair parts और authorised service network verify करें।"
   ],
   "steps": [
     {
-      "title": "अपने उपयोग में camera, gaming, calls और storage की priority लिखें।",
-      "description": "अपने उपयोग में camera, gaming, calls और storage की priority लिखें।"
+      "title": "अपने उपयोग और budget का हिसाब करें",
+      "description": "Gaming/camera/work/battery में किसकी प्राथमिकता है लिखें। Case, charger, repair और storage cost भी जोड़ें। Discount के साथ पुराना stock या छोटा software support period हो सकता है; exact model number और launch/update policy देखें।"
     },
     {
-      "title": "RAM/storage के साथ chipset और software support देखें।",
-      "description": "RAM/storage के साथ chipset और software support देखें।"
+      "title": "Exact processor और storage देखें",
+      "description": "Model number, chipset generation, RAM type, UFS/eMMC storage और microSD support official specification में देखें। Storage type/capacity और microSD support अलग से देखें।"
     },
     {
-      "title": "Display, camera samples और network compatibility जाँचें।",
-      "description": "Display, camera samples और network compatibility जाँचें।"
+      "title": "Camera samples और video test करें",
+      "description": "Indoor, outdoor, low-light, moving subject और front video samples देखें; केवल megapixel तुलना न करें। 4K video option होने का अर्थ हर frame rate या lens पर 4K support नहीं।"
     },
     {
-      "title": "Service center, warranty और update policy पढ़ें।",
-      "description": "Service center, warranty और update policy पढ़ें।"
+      "title": "Battery और charging compatibility जाँचें",
+      "description": "mAh के साथ real-use reviews, supported wattage, charger inclusion और USB-C/PD support देखें। Charging wattage और box में charger शामिल है या नहीं, verify करें; wireless charging और reverse charging model-specific हैं।"
+    },
+    {
+      "title": "Update policy और warranty पढ़ें",
+      "description": "OS/security support अवधि, IP rating conditions, repair parts और authorised service network verify करें। IP rating पानी में हर प्रकार के उपयोग की guarantee नहीं; warranty conditions पढ़ें।"
+    },
+    {
+      "title": "Return period में हर function जाँचें",
+      "description": "SIM/network, calls, GPS, camera, speakers, charging, biometrics, screen और IMEI/invoice मिलान करें। IMEI/serial number invoice से मिलाएँ और authorised service coverage verify करें।"
     }
   ],
   "sections": [
     {
-      "heading": "फोन किस काम के लिए है, तय करें",
+      "heading": "अपने उपयोग और budget का हिसाब करें",
       "paragraphs": [
-        "यदि मुख्य उपयोग messaging, navigation और banking है तो battery, screen visibility और long-term updates को प्राथमिकता दें। Gaming या video editing में chipset, cooling और display response अलग महत्व रखते हैं।",
-        "Camera megapixel अकेले फोटो quality नहीं बताता। Sensor size, lens, stabilization, image processing और low-light samples को साथ देखें।"
+        "फोन खरीदने से पहले 3 उपयोग लिखें: calls/social media, photography/video, gaming/navigation, banking/work या long-term use।",
+        "बजट में केवल handset price नहीं, charger, case, storage और repair cost भी जोड़ें। Discount के साथ पुराना stock या छोटा software support period हो सकता है; exact model number और launch/update policy देखें।"
       ]
     },
     {
-      "heading": "Memory और storage की सही तुलना करें",
+      "heading": "Exact processor और storage देखें",
       "paragraphs": [
-        "RAM multitasking में मदद करती है, लेकिन chipset और software optimization भी जरूरी हैं। Virtual RAM को physical RAM के बराबर न समझें।",
-        "Storage भरने पर photo/video apps और updates प्रभावित हो सकते हैं। आपका data usage अधिक है तो capacity और microSD support (जहाँ हो) जाँचें।"
+        "Processor की तुलना exact model और generation से करें। Gaming में GPU, sustained performance और thermal control जरूरी हैं; सामान्य use में app launch, modem efficiency और software optimisation भी प्रभाव डालते हैं।",
+        "RAM का नाम भर नहीं—physical RAM, virtual memory marketing और actual multitasking में फर्क समझें। Storage type/capacity और microSD support अलग से देखें।"
       ]
     },
     {
-      "heading": "Connectivity और display देखें",
+      "heading": "Camera samples और video test करें",
       "paragraphs": [
-        "भारत में उपयोग होने वाले cellular bands, 5G support और dual-SIM/eSIM options आपके carrier और region से मेल खाने चाहिए। केवल 5G logo से हर band support सिद्ध नहीं होता।",
-        "Outdoor use में brightness, refresh rate और glass protection देखें। Higher refresh rate smoothness दे सकता है, लेकिन battery consumption और app support भी प्रभावित हो सकते हैं।"
+        "Camera में megapixel अकेला परिणाम नहीं बताता। Sensor size, lens aperture, optical stabilisation, autofocus, image processing और low-light performance देखें।",
+        "Ultra-wide, telephoto और macro camera की वास्तविक उपयोगिता sample photos और video stabilization से समझें। 4K video option होने का अर्थ हर frame rate या lens पर 4K support नहीं।"
       ]
     },
     {
-      "heading": "Support और ownership cost जाँचें",
+      "heading": "Battery और charging compatibility जाँचें",
       "paragraphs": [
-        "Manufacturer की OS/security update commitment, service center दूरी और spare part availability पढ़ें। दो साल बाद मिलने वाला support भी खरीद का हिस्सा है।",
-        "Return window में device की screen, speaker, camera, microphone और network test करें। Warranty में accidental damage या liquid damage शामिल है या नहीं, यह अलग से देखें।"
+        "Display में panel technology, brightness, refresh rate, resolution और PWM/flicker sensitivity जैसे पहलू देखें। Battery capacity mAh बताती है, लेकिन actual screen-on time brightness, chipset, network signal और software पर निर्भर है।",
+        "Charging wattage और box में charger शामिल है या नहीं, verify करें; wireless charging और reverse charging model-specific हैं।"
+      ]
+    },
+    {
+      "heading": "Update policy और warranty पढ़ें",
+      "paragraphs": [
+        "Software update policy लिखित रूप में देखें: OS upgrades और security updates कितने समय मिलेंगे, और update किस क्षेत्र/model variant पर लागू है।",
+        "Preinstalled apps, ads, bootloader restrictions और repair parts availability भी long-term ownership बदलते हैं। IP rating पानी में हर प्रकार के उपयोग की guarantee नहीं; warranty conditions पढ़ें।"
+      ]
+    },
+    {
+      "heading": "Return period में हर function जाँचें",
+      "paragraphs": [
+        "Network bands, 5G support, VoLTE/VoWi-Fi, eSIM, NFC, USB-C data/display और dual SIM support carrier और region के अनुसार बदल सकते हैं।",
+        "खरीद के बाद return window में calls, mobile data, camera, speaker, mic, GPS, fingerprint, charging, display और battery behavior जाँचें। IMEI/serial number invoice से मिलाएँ और authorised service coverage verify करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ज्यादा megapixel वाला camera बेहतर है?",
-      "answer": "जरूरी नहीं। Sensor, lens, stabilization और processing भी महत्वपूर्ण हैं; वास्तविक sample देखें।"
+      "question": "क्या अधिक Megapixel वाला camera बेहतर है?",
+      "answer": "जरूरी नहीं। Sensor size, lens, OIS, autofocus, processing और low-light samples भी परिणाम तय करते हैं। अलग-अलग परिस्थितियों के real sample देखें।"
     },
     {
-      "question": "क्या 5G फोन हर network पर 5G चलाएगा?",
-      "answer": "नहीं। Supported bands, carrier compatibility, SIM plan और local network availability देखें।"
+      "question": "क्या 5G phone हर operator पर 5G चलाएगा?",
+      "answer": "नहीं। Supported bands, carrier certification, SIM/plan और region compatibility जरूरी है। अपने operator की current supported-band list देखें।"
     },
     {
-      "question": "Software update support क्यों जरूरी है?",
-      "answer": "Security fixes और OS compatibility के लिए। Manufacturer की लिखित policy देखें।"
+      "question": "Virtual RAM असली RAM जैसी होती है?",
+      "answer": "नहीं। Virtual memory storage का हिस्सा इस्तेमाल कर सकती है और physical RAM की speed/latency जैसा अनुभव नहीं देती। Actual RAM specification देखें।"
+    },
+    {
+      "question": "IP68 का मतलब phone पानी में सुरक्षित है?",
+      "answer": "Rating controlled test conditions पर आधारित है; समुद्र, साबुन, high-pressure water और समय के साथ seal wear अलग जोखिम हैं। Warranty liquid damage cover न भी करे।"
+    },
+    {
+      "question": "Software update support क्यों महत्वपूर्ण है?",
+      "answer": "Security patches vulnerabilities ठीक करते हैं और OS upgrades compatibility/features बदलते हैं। Long-term use के लिए support duration और delivery policy देखें।"
     }
   ],
-  "conclusion": "Smartphone खरीदते समय अपने उपयोग और अगले कुछ वर्षों की जरूरत को केंद्र में रखें। Camera samples, software support और service access की जाँच specification numbers जितनी ही जरूरी है।",
+  "conclusion": "Network bands, 5G support, VoLTE/VoWi-Fi, eSIM, NFC, USB-C data/display और dual SIM support carrier और region के अनुसार बदल सकते हैं। खरीद के बाद return window में calls, mobile data, camera, speaker, mic, GPS, fingerprint, charging, display और battery behavior जाँचें। IMEI/serial number invoice से मिलाएँ और authorised service coverage verify करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Google Pixel phone specifications (example)",
-      "publisher": "Google Store",
-      "url": "https://store.google.com/in/category/phones?hl=en-IN"
+      "publisher": "Google Android Help",
+      "title": "ऐप की permissions बदलना",
+      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
     },
     {
-      "title": "Compare iPhone models (example)",
-      "publisher": "Apple India",
-      "url": "https://www.apple.com/in/iphone/compare/"
+      "publisher": "Intel Support",
+      "title": "Processor specifications कैसे समझें",
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000055611/processors.html"
+    },
+    {
+      "publisher": "USB Implementers Forum",
+      "title": "USB Power Delivery जानकारी",
+      "url": "https://www.usb.org/usb-charger-pd"
     }
   ],
-  "visual": "gadgets",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "phone",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

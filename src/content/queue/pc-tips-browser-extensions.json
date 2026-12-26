@@ -1,104 +1,141 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "PC पर browser extensions की सुरक्षा जाँच",
+  "title": "Chrome और Edge Browser Extensions की Permission और Security जाँचें",
   "slug": "pc-tips-browser-extensions",
-  "description": "Browser extension छोटा tool लग सकता है, लेकिन उसे pages पढ़ने, data बदलने या browsing activity देखने की permission मिल सकती है।",
+  "description": "Browser extension आपके tabs, browsing data और page content तक पहुँच सकती है। Installed extensions की publisher, permission और जरूरत की जाँच करें।",
   "category": "pc-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "browser extensions",
-    "Chrome security",
+    "browser extension",
+    "Chrome",
+    "Edge",
     "permissions",
-    "PC privacy"
+    "privacy"
   ],
-  "intro": "Browser extension छोटा tool लग सकता है, लेकिन उसे pages पढ़ने, data बदलने या browsing activity देखने की permission मिल सकती है। Install करने से पहले publisher, requested permissions, recent updates और privacy policy जाँचें। जिन extensions का उपयोग महीनों से नहीं हुआ, उन्हें हटाने से attack surface और browser clutter दोनों घटते हैं।",
+  "intro": "Browser extension आपके tabs, browsing data और page content तक पहुँच सकती है। Installed extensions की publisher, permission और जरूरत की जाँच करें। Extension browser में नया feature जोड़ सकती है—password manager, translator, ad blocker या coupon helper. लेकिन उसे कौन-सी permission मिली है यह समझना जरूरी है। “Read and change all your data on websites you visit” जैसी permission व्यापक हो सकती है। Extension के feature के लिए यह सचमुच जरूरी है या नहीं देखें। Chrome में address bar के पास Extensions puzzle icon से Manage extensions खोलें; Edge में Extensions > Manage extensions. Installed list में name, publisher, version और site access देखें।",
   "keyPoints": [
-    "Extension को official browser store से लें।",
-    "Permission text को extension के काम से मिलाएँ।",
-    "Publisher और update history देखें।",
-    "Unused extensions और connected account sync की समीक्षा करें।"
+    "Installed extension list खोलें — Chrome/Edge Manage extensions page में सभी installed items, publisher और last update देखें।",
+    "Permission wording पढ़ें — All websites, tabs, downloads और clipboard जैसी permissions का scope समझें।",
+    "Publisher और privacy policy verify करें — Official store listing, support URL, update history और data collection policy जाँचें।",
+    "Site access सीमित करें — On click या selected sites चुनें जहाँ feature को global access की जरूरत नहीं। Incognito access default बंद रखें।",
+    "Unneeded extension Disable/Remove करें — पहले disable करके browser behavior जाँचें; जरूरत न हो तो remove करें। Unknown download links से alternative install न करें।"
   ],
   "steps": [
     {
-      "title": "Extension को official browser store से लें।",
-      "description": "Extension को official browser store से लें।"
+      "title": "Installed extension list खोलें",
+      "description": "Chrome/Edge Manage extensions page में सभी installed items, publisher और last update देखें। Extension के feature के लिए यह सचमुच जरूरी है या नहीं देखें।"
     },
     {
-      "title": "Permission text को extension के काम से मिलाएँ।",
-      "description": "Permission text को extension के काम से मिलाएँ।"
+      "title": "Permission wording पढ़ें",
+      "description": "All websites, tabs, downloads और clipboard जैसी permissions का scope समझें। Menu names version के अनुसार बदल सकते हैं।"
     },
     {
-      "title": "Publisher और update history देखें।",
-      "description": "Publisher और update history देखें।"
+      "title": "Publisher और privacy policy verify करें",
+      "description": "Official store listing, support URL, update history और data collection policy जाँचें। “Free” extension का business model समझना जरूरी है, खासकर जब वह browsing activity पढ़ सकती हो।"
     },
     {
-      "title": "Unused extensions और connected account sync की समीक्षा करें।",
-      "description": "Unused extensions और connected account sync की समीक्षा करें।"
+      "title": "Site access सीमित करें",
+      "description": "On click या selected sites चुनें जहाँ feature को global access की जरूरत नहीं। Incognito access default बंद रखें। Work profile में organisation policy के अनुसार approved extensions ही रखें।"
+    },
+    {
+      "title": "Unneeded extension Disable/Remove करें",
+      "description": "पहले disable करके browser behavior जाँचें; जरूरत न हो तो remove करें। Unknown download links से alternative install न करें। Suspicious sign-in, password theft या redirects दिखें तो clean device से passwords बदलें और MFA जाँचें।"
+    },
+    {
+      "title": "Suspicious behavior पर account review करें",
+      "description": "Redirect/login alert दिखे तो clean device से password बदलें, sessions revoke करें और MFA verify करें। Corporate device पर security team को report करें; policies bypass न करें।"
     }
   ],
   "sections": [
     {
-      "heading": "Extension की जरूरत तय करें",
+      "heading": "Installed extension list खोलें",
       "paragraphs": [
-        "किस feature के लिए extension चाहिए, यह पहले लिखें। यदि browser में built-in विकल्प मौजूद है तो अलग extension देने की जरूरत नहीं हो सकती।",
-        "एक ही काम करने वाली कई extensions साथ रखने से conflicts और duplicate access बढ़ते हैं। कम extension रखना review और updates को आसान बनाता है।"
+        "Extension browser में नया feature जोड़ सकती है—password manager, translator, ad blocker या coupon helper. लेकिन उसे कौन-सी permission मिली है यह समझना जरूरी है।",
+        "“Read and change all your data on websites you visit” जैसी permission व्यापक हो सकती है। Extension के feature के लिए यह सचमुच जरूरी है या नहीं देखें।"
       ]
     },
     {
-      "heading": "Permission पढ़ें",
+      "heading": "Permission wording पढ़ें",
       "paragraphs": [
-        "“Read and change all your data on websites” जैसी permission व्यापक है। Password manager या page translator को किसी specific access की जरूरत हो सकती है, लेकिन कारण स्पष्ट होना चाहिए।",
-        "Extension के description और privacy policy में data handling देखें। Permission का उद्देश्य न समझ आए तो install रोकें या कम access वाला विकल्प खोजें।"
+        "Chrome में address bar के पास Extensions puzzle icon से Manage extensions खोलें; Edge में Extensions > Manage extensions. Installed list में name, publisher, version और site access देखें।",
+        "Unknown publisher, duplicate extension, लंबे समय से update न हुई extension या अचानक नई permission माँगने वाली extension की जाँच करें। Menu names version के अनुसार बदल सकते हैं।"
       ]
     },
     {
-      "heading": "Publisher और maintenance की जाँच करें",
+      "heading": "Publisher और privacy policy verify करें",
       "paragraphs": [
-        "Developer name, website, support contact और last update देखें। लंबे समय से update न हुई extension नए browser version के साथ incompatible या unmaintained हो सकती है।",
-        "Review count को अकेला भरोसा न मानें। अचानक permission expansion या ownership change जैसे संकेतों पर release notes पढ़ें।"
+        "Chrome Web Store/Microsoft Edge Add-ons page पर developer/publisher, privacy disclosure, last update, reviews और support website देखें। Reviews fake या outdated हो सकते हैं; उन्हें अकेला प्रमाण न मानें।",
+        "Extension की privacy policy में data collection, analytics, sale/sharing और retention पढ़ें। “Free” extension का business model समझना जरूरी है, खासकर जब वह browsing activity पढ़ सकती हो।"
       ]
     },
     {
-      "heading": "जाँच और सफाई करें",
+      "heading": "Site access सीमित करें",
       "paragraphs": [
-        "Browser extensions page में installed items की सूची खोलें। जिनका उपयोग नहीं है उन्हें remove करें; केवल disable करने से extension पूरी तरह सूची से नहीं हटती।",
-        "Browser sync चालू है तो extension दूसरे devices पर भी install हो सकती है। Work profile और personal profile की सूची अलग-अलग देखें।"
+        "Site access setting में “On all sites”, “On click” या selected sites जैसे options हो सकते हैं। जिस extension को हर website की जरूरत नहीं, उसे केवल जरूरी sites पर permission दें या click पर चलाएँ।",
+        "Private/incognito access default से बंद रखना बेहतर है; enable करने से पहले कारण समझें। Work profile में organisation policy के अनुसार approved extensions ही रखें।"
+      ]
+    },
+    {
+      "heading": "Unneeded extension Disable/Remove करें",
+      "paragraphs": [
+        "यदि extension संदिग्ध लगे तो उसे Disable करें, फिर जरूरत न हो तो Remove करें। Browser restart करें और account sessions/passwords की समीक्षा करें यदि extension को व्यापक page access मिला था।",
+        "केवल extension हटाने से पहले से exfiltrated data वापस नहीं आता। Suspicious sign-in, password theft या redirects दिखें तो clean device से passwords बदलें और MFA जाँचें।"
+      ]
+    },
+    {
+      "heading": "Suspicious behavior पर account review करें",
+      "paragraphs": [
+        "Extensions कम रखें और समय-समय पर review करें। Browser update के बाद permission prompt आए तो उसे पढ़ें। Developer का ownership बदल सकता है या extension update से behavior बदल सकता है।",
+        "जरूरी extension का विकल्प खोजें, लेकिन पुराने extension को केवल habit से न रखें। Corporate device पर security team को report करें; policies bypass न करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या store की हर extension सुरक्षित है?",
-      "answer": "Store review जोखिम कम कर सकता है, लेकिन permission और publisher जाँच फिर भी जरूरी है।"
+      "question": "क्या Extension की permission बदल सकती है?",
+      "answer": "हाँ। Updates के बाद नई permissions माँगी जा सकती हैं। Prompt पढ़ें और feature के लिए scope जरूरी न हो तो update/extension रोकें।"
     },
     {
-      "question": "Read all website data permission खतरनाक है?",
-      "answer": "यह व्यापक access है। Extension का काम यदि ऐसा access नहीं माँगता तो install न करें।"
+      "question": "सिर्फ Chrome Web Store में होना safe होने का प्रमाण है?",
+      "answer": "नहीं। Store review मदद करता है, पर malicious/changed extension का risk शून्य नहीं। Publisher, permission, update और privacy policy जाँचें।"
     },
     {
-      "question": "Extension हटाने से उसका data भी मिटता है?",
-      "answer": "Browser data और provider account data अलग हो सकते हैं। Extension की privacy/deletion policy देखें।"
+      "question": "क्या “Read all websites” permission हमेशा गलत है?",
+      "answer": "कुछ extensions को feature के लिए जरूरत हो सकती है, लेकिन यह broad access है। कारण समझें और संभव हो तो site-specific/click permission दें।"
+    },
+    {
+      "question": "Extension remove करने से चोरी हुआ data वापस आता है?",
+      "answer": "नहीं। Removal आगे access रोक सकता है, लेकिन पहले भेजा data वापस नहीं लाता। Password/session compromise की जाँच करें।"
+    },
+    {
+      "question": "Work PC पर extension install कर सकते हैं?",
+      "answer": "Organisation policy और approved software list देखें। Security controls bypass करके extension install न करें।"
     }
   ],
-  "conclusion": "Extension को छोटा app समझकर बिना पढ़े install न करें। Permission, publisher और update history जाँचें तथा अनुपयोगी extensions हटा दें।",
+  "conclusion": "Extensions कम रखें और समय-समय पर review करें। Browser update के बाद permission prompt आए तो उसे पढ़ें। Developer का ownership बदल सकता है या extension update से behavior बदल सकता है। जरूरी extension का विकल्प खोजें, लेकिन पुराने extension को केवल habit से न रखें। Corporate device पर security team को report करें; policies bypass न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Install and manage extensions",
-      "publisher": "Google Chrome Help",
-      "url": "https://support.google.com/chrome/answer/2664769?hl=en"
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
     },
     {
-      "title": "Make your account more secure",
+      "publisher": "Federal Trade Commission",
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+    },
+    {
       "publisher": "Google Account Help",
-      "url": "https://support.google.com/accounts/answer/46526?hl=en"
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
   "visual": "pc",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

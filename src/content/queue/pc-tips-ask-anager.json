@@ -1,104 +1,146 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "PC धीमा हो तो Task Manager में क्या देखें",
+  "title": "Windows Task Manager से धीमे PC का कारण पहचानें",
   "slug": "pc-tips-ask-anager",
-  "description": "PC धीमा होने पर Task Manager में सबसे पहले यह देखें कि समस्या किस समय होती है।",
+  "description": "PC धीमा हो तो अनुमान से cleaner install न करें। Task Manager में CPU, Memory, Disk, Startup और process की वास्तविक स्थिति पढ़ना सीखें।",
   "category": "pc-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "Task Manager",
-    "Windows performance",
-    "startup apps",
-    "PC troubleshooting"
+    "CPU",
+    "RAM",
+    "Disk usage",
+    "Windows troubleshooting"
   ],
-  "intro": "PC धीमा होने पर Task Manager में सबसे पहले यह देखें कि समस्या किस समय होती है। CPU, Memory, Disk और Startup apps के संकेत अलग-अलग कारण बताते हैं। किसी process को देखकर तुरंत End Task न करें; पहले उसका नाम, publisher और उस समय चल रहे काम को समझें।",
+  "intro": "PC धीमा हो तो अनुमान से cleaner install न करें। Task Manager में CPU, Memory, Disk, Startup और process की वास्तविक स्थिति पढ़ना सीखें। Task Manager Windows का built-in diagnostic view है, लेकिन किसी process को देखकर तुरंत End Task करना सही नहीं। Ctrl+Shift+Esc से खोलें; compact view हो तो More details चुनें। Processes tab में CPU, Memory, Disk और Network columns देखें। एक बार का spike सामान्य हो सकता है—कुछ मिनट के अंतर पर कई observations लेकर pattern पहचानें। CPU percentage बताता है कि processor कितना busy है।",
   "keyPoints": [
-    "CPU, Memory और Disk usage को एक साथ देखें।",
-    "Process का नाम और publisher verify करें।",
-    "Startup impact वाले non-essential apps की समीक्षा करें।",
-    "एक बदलाव के बाद performance दोबारा मापें।"
+    "Task Manager खोलें — Ctrl+Shift+Esc दबाएँ और जरूरत हो तो More details चुनें। Processes tab को 1–2 मिनट observe करें।",
+    "CPU column sort करें — High CPU process का नाम, publisher और repeat activity नोट करें। Windows core process को force stop न करें।",
+    "Memory usage देखें — Memory पर sort करें; unused apps/tabs बंद करें और available memory के साथ overall behavior देखें।",
+    "Disk activity पहचानें — Disk पर sort करें; update, sync और scan complete होने दें। 100% देखकर तुरंत drive बदलने का निर्णय न लें।",
+    "Startup apps review करें — Startup tab में nonessential apps का purpose समझें; केवल जरूरत न होने पर disable करें।"
   ],
   "steps": [
     {
-      "title": "CPU, Memory और Disk usage को एक साथ देखें।",
-      "description": "CPU, Memory और Disk usage को एक साथ देखें।"
+      "title": "Task Manager खोलें",
+      "description": "Ctrl+Shift+Esc दबाएँ और जरूरत हो तो More details चुनें। Processes tab को 1–2 मिनट observe करें। एक बार का spike सामान्य हो सकता है—कुछ मिनट के अंतर पर कई observations लेकर pattern पहचानें।"
     },
     {
-      "title": "Process का नाम और publisher verify करें।",
-      "description": "Process का नाम और publisher verify करें।"
+      "title": "CPU column sort करें",
+      "description": "High CPU process का नाम, publisher और repeat activity नोट करें। Windows core process को force stop न करें। Windows process जैसे System/Service Host को बिना समझे बंद न करें; इससे system instability हो सकती है।"
     },
     {
-      "title": "Startup impact वाले non-essential apps की समीक्षा करें।",
-      "description": "Startup impact वाले non-essential apps की समीक्षा करें।"
+      "title": "Memory usage देखें",
+      "description": "Memory पर sort करें; unused apps/tabs बंद करें और available memory के साथ overall behavior देखें। “Memory compression” या cached memory को देखकर panic न करें; Available memory और overall performance भी देखें।"
     },
     {
-      "title": "एक बदलाव के बाद performance दोबारा मापें।",
-      "description": "एक बदलाव के बाद performance दोबारा मापें।"
+      "title": "Disk activity पहचानें",
+      "description": "Disk पर sort करें; update, sync और scan complete होने दें। 100% देखकर तुरंत drive बदलने का निर्णय न लें। कौन-सा process disk use कर रहा है देखें, update/sync पूरा होने दें और storage health को अलग tool/diagnostic से जाँचें।"
+    },
+    {
+      "title": "Startup apps review करें",
+      "description": "Startup tab में nonessential apps का purpose समझें; केवल जरूरत न होने पर disable करें। Background apps बंद करने से notifications या sync पर असर हो सकता है।"
+    },
+    {
+      "title": "दूसरी वजहें जाँचें",
+      "description": "Storage free space, Windows Update, malware scan और heat देखें; work-managed PC पर IT policy follow करें। Work PC हो तो IT admin policy के खिलाफ services disable न करें।"
     }
   ],
   "sections": [
     {
-      "heading": "समस्या के समय monitor खोलें",
+      "heading": "Task Manager खोलें",
       "paragraphs": [
-        "Ctrl+Shift+Esc से Task Manager खोलें और Processes/Performance view देखें। Idle desktop और heavy app चलने के समय readings अलग हो सकती हैं।",
-        "CPU लगातार high हो तो active process या update चल रहा हो सकता है। Memory pressure में कई apps खुली हों तो tab और background workload देखें। Disk 100% दिखने पर storage health और ongoing scan भी जाँचें।"
+        "Task Manager Windows का built-in diagnostic view है, लेकिन किसी process को देखकर तुरंत End Task करना सही नहीं। Ctrl+Shift+Esc से खोलें; compact view हो तो More details चुनें।",
+        "Processes tab में CPU, Memory, Disk और Network columns देखें। एक बार का spike सामान्य हो सकता है—कुछ मिनट के अंतर पर कई observations लेकर pattern पहचानें।"
       ]
     },
     {
-      "heading": "Process पहचानें",
+      "heading": "CPU column sort करें",
       "paragraphs": [
-        "Process name पर right-click करके file location या properties देखें, जहाँ उपलब्ध हो। Windows system process को केवल नाम अजीब लगने से बंद न करें।",
-        "Unknown process का publisher और digital signature जाँचें। Resource usage अचानक बढ़ा हो तो antivirus scan करें और official support information देखें।"
+        "CPU percentage बताता है कि processor कितना busy है। Browser tabs, video calls, updates या antivirus scan इसे बढ़ा सकते हैं। यदि कोई unknown process लगातार high CPU ले रहा है तो उसका exact name और file location जाँचें;",
+        "Search the web/Properties से publisher पहचानें। Windows process जैसे System/Service Host को बिना समझे बंद न करें; इससे system instability हो सकती है।"
       ]
     },
     {
-      "heading": "Startup apps छाँटें",
+      "heading": "Memory usage देखें",
       "paragraphs": [
-        "Startup apps sign-in के साथ शुरू होते हैं; chat, cloud sync और update helpers इनमें दिख सकते हैं। जरूरी security software को बंद करने से पहले उसका काम समझें।",
-        "High impact label का अर्थ startup delay में योगदान है, malware होने का प्रमाण नहीं। गैरजरूरी app को disable करने के बाद boot time और usage फिर देखें।"
+        "Memory column RAM usage दिखाती है। Memory लगातार 90–100% पर रहे तो कई apps/tabs, large spreadsheets या background services कारण हो सकते हैं।",
+        "Processes को Memory पर sort करें, unused app बंद करें और browser tabs की संख्या घटाएँ। “Memory compression” या cached memory को देखकर panic न करें; Available memory और overall performance भी देखें।"
       ]
     },
     {
-      "heading": "Evidence के साथ troubleshooting करें",
+      "heading": "Disk activity पहचानें",
       "paragraphs": [
-        "PC slow होने का समय, recently installed software और update history नोट करें। इससे समस्या दोहराने और कारण पहचानने में मदद मिलेगी।",
-        "अगर system crash, disk errors या overheating भी हो रहे हों तो केवल Task Manager पर निर्भर न रहें। Manufacturer diagnostics और qualified technician की मदद लें।"
+        "Disk column active disk time का संकेत देता है; 100% disk usage का अर्थ हमेशा SSD/HDD खराब होना नहीं। Windows Update, Search indexing, cloud sync और antivirus",
+        "scan temporary disk activity कर सकते हैं। कौन-सा process disk use कर रहा है देखें, update/sync पूरा होने दें और storage health को अलग tool/diagnostic से जाँचें।"
+      ]
+    },
+    {
+      "heading": "Startup apps review करें",
+      "paragraphs": [
+        "Performance tab में CPU model, RAM, disk type और Wi-Fi/Ethernet activity का overview मिलता है। Startup apps tab में boot-time impact दिख सकता है।",
+        "रोज जरूरी app को disable न करें; केवल unfamiliar/updater/auto-launch app का purpose समझकर change करें। Background apps बंद करने से notifications या sync पर असर हो सकता है।"
+      ]
+    },
+    {
+      "heading": "दूसरी वजहें जाँचें",
+      "paragraphs": [
+        "अगर Task Manager में कोई स्पष्ट कारण नहीं दिखता, तो malware scan, disk space, Windows updates और thermal throttling जाँचें। Laptop overheating होने पर CPU speed घट सकती है।",
+        "Unknown process हटाने से पहले System Restore/backup और publisher check करें। Work PC हो तो IT admin policy के खिलाफ services disable न करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या सबसे ज्यादा CPU लेने वाला process बंद कर दें?",
-      "answer": "नहीं। पहले उसका काम और publisher पहचानें; system task बंद करने से instability हो सकती है।"
+      "question": "क्या High CPU process हमेशा virus होता है?",
+      "answer": "नहीं। Browser, update, video call और antivirus scan सामान्य कारण हो सकते हैं। Process path, publisher और behavior जाँचें।"
     },
     {
-      "question": "Startup impact High का मतलब virus है?",
-      "answer": "नहीं। यह boot पर प्रभाव बताता है, सुरक्षा निर्णय नहीं।"
+      "question": "Memory 90% दिखे तो क्या RAM खराब है?",
+      "answer": "नहीं। कई apps memory ले सकती हैं। Available memory, committed memory और actual slowdown देखें; unused apps बंद करके compare करें।"
     },
     {
-      "question": "Task Manager से PC का हर कारण पता चलता है?",
-      "answer": "नहीं। Hardware health, malware, driver और network समस्याओं के लिए अलग जाँच चाहिए।"
+      "question": "Disk 100% usage क्या बताता है?",
+      "answer": "Drive busy है, पर कारण update/indexing/sync भी हो सकता है। Process name और duration जाँचें; drive health अलग जाँचें।"
+    },
+    {
+      "question": "System process End Task कर सकते हैं?",
+      "answer": "बिना समझे नहीं। कुछ services Windows के core हिस्से हैं; उन्हें बंद करने से crash, network या update problems हो सकती हैं।"
+    },
+    {
+      "question": "Task Manager से PC ठीक न हो तो?",
+      "answer": "Storage, startup apps, malware, overheating और OS updates जाँचें। Hardware diagnostic/IT support की मदद लें।"
     }
   ],
-  "conclusion": "Task Manager को diagnosis की शुरुआत मानें। Resource pattern और process identity समझें, startup entries सावधानी से बदलें और हर बदलाव के बाद परिणाम दर्ज करें।",
+  "conclusion": "अगर Task Manager में कोई स्पष्ट कारण नहीं दिखता, तो malware scan, disk space, Windows updates और thermal throttling जाँचें। Laptop overheating होने पर CPU speed घट सकती है। Unknown process हटाने से पहले System Restore/backup और publisher check करें। Work PC हो तो IT admin policy के खिलाफ services disable न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Troubleshoot processes by using Task Manager",
-      "publisher": "Microsoft Learn",
-      "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/support-tools/support-tools-task-manager"
+      "publisher": "Microsoft Support",
+      "title": "Windows के system configuration tools और Task Manager",
+      "url": "https://support.microsoft.com/en-us/windows/experience/system-configuration-tools-in-windows"
     },
     {
-      "title": "HP PCs - Improving PC performance (Windows)",
-      "publisher": "HP Support",
-      "url": "https://support.hp.com/us-en/document/ish_1997135-1444257-16"
+      "publisher": "Microsoft Support",
+      "title": "Windows startup applications नियंत्रित करना",
+      "url": "https://support.microsoft.com/en-us/windows/experience/startup-boot/configure-startup-applications-in-windows"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Windows में Storage settings समझना",
+      "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/storage-settings-in-windows"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Windows Update के सामान्य सवाल और उपाय",
+      "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq"
     }
   ],
   "visual": "pc",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है। स्रोतों में platform/standard-specific निर्देश हैं; पाठक अपने device model और वर्तमान version से मिलान करें।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

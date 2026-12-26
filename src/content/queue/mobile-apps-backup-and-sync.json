@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "ऐप का backup और sync विकल्प चुनने से पहले जाँचें",
+  "title": "ऐप का Backup और Sync चालू करने से पहले पूरी बात समझें",
   "slug": "mobile-apps-backup-and-sync",
-  "description": "किसी ऐप में “Backup” या “Sync” लिखा हो तो दोनों का काम एक जैसा नहीं मानना चाहिए।",
+  "description": "Backup और Sync एक चीज नहीं हैं। एक data की अलग copy रख सकता है, दूसरा बदलाव को कई devices पर पहुँचा सकता है। अंतर समझकर सेट करें।",
   "category": "mobile-apps",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "app backup",
-    "cloud sync",
-    "data recovery",
-    "mobile apps"
+    "mobile backup",
+    "sync",
+    "Google account",
+    "data recovery"
   ],
-  "intro": "किसी ऐप में “Backup” या “Sync” लिखा हो तो दोनों का काम एक जैसा नहीं मानना चाहिए। Sync कई devices पर एक ही data दिखा सकता है; backup का उद्देश्य पिछली copy से data वापस पाने में मदद करना है। कुछ apps में delete किया गया item सभी synced devices से हट सकता है, इसलिए पहले यह समझें कि data कहाँ रहता है।",
+  "intro": "Backup और Sync एक चीज नहीं हैं। एक data की अलग copy रख सकता है, दूसरा बदलाव को कई devices पर पहुँचा सकता है। अंतर समझकर सेट करें। Backup का उद्देश्य खोई या खराब हुई जानकारी की दूसरी copy देना है; Sync का उद्देश्य एक ही account के devices पर data को समान रखना है। यदि synced folder से file delete की जाए तो deletion दूसरे device तक पहुँच सकता है। इसलिए sync को independent backup समझना खतरनाक है। महत्वपूर्ण files की अलग offline या versioned copy रखें। किसी app में backup setting चालू करने से पहले पता करें कि कौन-सा data शामिल है: messages, media, settings, app data, contacts या केवल selected folders।",
   "keyPoints": [
-    "कौन-सा data sync और कौन-सा backup होता है, अलग सूची बनाएँ।",
-    "Backup account और storage limit जाँचें।",
-    "Restore का तरीका और supported file types देखें।",
-    "पुरानी copy मिटाने से पहले test restore करें।"
+    "Backup और Sync का अंतर लिखें — कौन-सी setting copy बनाती है और कौन-सी devices में बदलाव मिलाती है, यह सेवा की help में पढ़ें।",
+    "सही account और storage चुनें — Profile icon से account पहचानें; cloud quota और local phone space दोनों देखें।",
+    "Included data की सूची पढ़ें — Photos, messages, contacts, app data और settings सभी शामिल हैं या नहीं—अलग-अलग पुष्टि करें।",
+    "Backup status पूरा होने दें — Last backup date/time देखें और failed या paused item की सूची खोलें। सिर्फ toggle On होना पर्याप्त नहीं।",
+    "छोटी restore test करें — महत्वपूर्ण data हटाए बिना test file को दूसरे device पर खोलें या official restore preview देखें।"
   ],
   "steps": [
     {
-      "title": "कौन-सा data sync और कौन-सा backup होता है, अलग सूची बनाएँ।",
-      "description": "कौन-सा data sync और कौन-सा backup होता है, अलग सूची बनाएँ।"
+      "title": "Backup और Sync का अंतर लिखें",
+      "description": "कौन-सी setting copy बनाती है और कौन-सी devices में बदलाव मिलाती है, यह सेवा की help में पढ़ें। महत्वपूर्ण files की अलग offline या versioned copy रखें।"
     },
     {
-      "title": "Backup account और storage limit जाँचें।",
-      "description": "Backup account और storage limit जाँचें।"
+      "title": "सही account और storage चुनें",
+      "description": "Profile icon से account पहचानें; cloud quota और local phone space दोनों देखें। Photos service का backup अलग है और phone backup से अलग status दिखा सकता है।"
     },
     {
-      "title": "Restore का तरीका और supported file types देखें।",
-      "description": "Restore का तरीका और supported file types देखें।"
+      "title": "Included data की सूची पढ़ें",
+      "description": "Photos, messages, contacts, app data और settings सभी शामिल हैं या नहीं—अलग-अलग पुष्टि करें। बड़े video backup में data allowance और battery usage पर असर पड़ सकता है।"
     },
     {
-      "title": "पुरानी copy मिटाने से पहले test restore करें।",
-      "description": "पुरानी copy मिटाने से पहले test restore करें।"
+      "title": "Backup status पूरा होने दें",
+      "description": "Last backup date/time देखें और failed या paused item की सूची खोलें। सिर्फ toggle On होना पर्याप्त नहीं। कुछ apps अपनी internal backup प्रक्रिया रखते हैं; messaging app में encrypted backup, passphrase या cloud-account linkage अलग सेट करना पड़ सकता है।"
+    },
+    {
+      "title": "छोटी restore test करें",
+      "description": "महत्वपूर्ण data हटाए बिना test file को दूसरे device पर खोलें या official restore preview देखें। Sync में deletion propagation की जाँच भी test file से करें।"
+    },
+    {
+      "title": "Reset से पहले checklist पूरी करें",
+      "description": "Authenticator, chat backup, documents और photos की copy verify करने के बाद ही old phone erase करें। एक अतिरिक्त external drive या trusted storage में महत्वपूर्ण records की independent copy रखें।"
     }
   ],
   "sections": [
     {
-      "heading": "Sync और backup का अंतर जानें",
+      "heading": "Backup और Sync का अंतर लिखें",
       "paragraphs": [
-        "अगर contacts दो phones पर sync हैं तो नए phone में बदलाव दूसरे पर भी दिख सकता है। Backup में समय-समय पर अलग copy बन सकती है, जो गलती के बाद restore के काम आती है।",
-        "किसी app में दोनों शब्द साथ दिखें तो उसकी help page पढ़ें। यह मानकर न चलें कि sync चालू है तो पुराने version भी सुरक्षित हैं।"
+        "Backup का उद्देश्य खोई या खराब हुई जानकारी की दूसरी copy देना है; Sync का उद्देश्य एक ही account के devices पर data को समान रखना है।",
+        "यदि synced folder से file delete की जाए तो deletion दूसरे device तक पहुँच सकता है। इसलिए sync को independent backup समझना खतरनाक है। महत्वपूर्ण files की अलग offline या versioned copy रखें।"
       ]
     },
     {
-      "heading": "Account और storage देखें",
+      "heading": "सही account और storage चुनें",
       "paragraphs": [
-        "Backup किस Google, Apple या app account में जा रहा है, यह verify करें। गलत account से जुड़ा backup नया phone setup करते समय दिखाई नहीं देगा।",
-        "Cloud storage quota पूरा होने पर backup रुक सकता है या photos जैसी बड़ी files शामिल नहीं होंगी। Last successful backup का समय और selected data categories देखें।"
+        "किसी app में backup setting चालू करने से पहले पता करें कि कौन-सा data शामिल है: messages, media, settings, app data, contacts या केवल selected folders।",
+        "Android system backup हर app का पूरा internal data नहीं बचाता; app developer के नियम अलग हो सकते हैं। Photos service का backup अलग है और phone backup से अलग status दिखा सकता है।"
       ]
     },
     {
-      "heading": "Restore की तैयारी रखें",
+      "heading": "Included data की सूची पढ़ें",
       "paragraphs": [
-        "Backup का लाभ तभी है जब उसे वापस पढ़ा जा सके। उपलब्ध हो तो test restore, file export या secondary device पर sample file खोलकर देखें।",
-        "कुछ apps encrypted backup के लिए अलग password या recovery key माँगते हैं। उस key को backup के साथ उसी जगह न रखें; सुरक्षित alternate location चुनें।"
+        "पहले सही account चुनें। एक phone में दो Google/Apple accounts हों तो photos गलत account में जा सकते हैं। Backup status में “Complete” या “Last backup” का",
+        "समय देखें, cloud storage बची है या नहीं जाँचें और Wi-Fi/mobile data setting समझें। बड़े video backup में data allowance और battery usage पर असर पड़ सकता है।"
       ]
     },
     {
-      "heading": "Delete और conflict से बचें",
+      "heading": "Backup status पूरा होने दें",
       "paragraphs": [
-        "दो devices पर एक ही note या document edit करते समय latest version और conflict copy अलग नाम से बन सकती है। दोनों copies खोलकर सही सामग्री मिलाएँ; किसी एक को चुनने से पहले जरूरी हिस्से merge करें।",
-        "फोन बेचने या account बदलने से पहले backup पूरा होने की पुष्टि करें। पुराने device को reset तब करें जब नए device पर जरूरी data खोलकर देख लिया हो।"
+        "किसी नए device पर restore करने से पहले backup date और contents जाँचें। केवल “Backup on” दिखना यह प्रमाण नहीं कि सभी photos, app files और chats सुरक्षित हैं।",
+        "कुछ apps अपनी internal backup प्रक्रिया रखते हैं; messaging app में encrypted backup, passphrase या cloud-account linkage अलग सेट करना पड़ सकता है।"
+      ]
+    },
+    {
+      "heading": "छोटी restore test करें",
+      "paragraphs": [
+        "एक practical test करें: गैर-महत्वपूर्ण photo या document चुनें, backup completion देखें, दूसरे device/browser से उसे खोलें और restore instructions पढ़ें।",
+        "फिर source file को delete न करें जब तक आपने restore का तरीका verify न किया हो। Sync में deletion propagation की जाँच भी test file से करें।"
+      ]
+    },
+    {
+      "heading": "Reset से पहले checklist पूरी करें",
+      "paragraphs": [
+        "Backup की नियमित समीक्षा करें। पुराना phone reset करने से पहले नए device पर contacts, photos, files, authenticator access और messaging history अलग-अलग जाँचें।",
+        "Cloud storage full हो, account locked हो या network error आए तो backup रुक सकता है। एक अतिरिक्त external drive या trusted storage में महत्वपूर्ण records की independent copy रखें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या sync ही backup है?",
-      "answer": "नहीं। Sync बदलाव और deletion भी devices के बीच पहुँचा सकता है; backup में अलग recovery copy हो सकती है।"
+      "question": "क्या Sync अपने-आप Backup भी है?",
+      "answer": "नहीं। Sync deletion और edits भी दूसरे devices तक पहुँचा सकता है। Backup के लिए अलग copy, version history या offline drive रखें।"
     },
     {
-      "question": "Backup पूरा हुआ कैसे जानें?",
-      "answer": "Last successful time, selected items, account और error message देखें; संभव हो तो restore test करें।"
+      "question": "Phone backup चालू है लेकिन photos नहीं दिख रहीं, क्यों?",
+      "answer": "Photos app में signed-in account, backup status, storage quota और selected folders अलग जाँचें। System backup और photo backup अलग हो सकते हैं।"
     },
     {
-      "question": "क्या cloud copy के साथ दूसरी copy चाहिए?",
-      "answer": "महत्वपूर्ण files की अलग offline या अलग provider पर copy रखना बेहतर सुरक्षा देता है।"
+      "question": "क्या सभी apps का data restore हो जाता है?",
+      "answer": "नहीं। कुछ apps data export नहीं देते या login के बाद server से data लाते हैं। App developer की current backup policy पढ़ें।"
+    },
+    {
+      "question": "Backup सफल है कैसे पहचानें?",
+      "answer": "Last completed time, item count/status और दूसरे device पर file access जाँचें। केवल “Backup enabled” संदेश को पूर्ण प्रमाण न मानें।"
+    },
+    {
+      "question": "कितनी बार backup लेना चाहिए?",
+      "answer": "जिस data में बदलाव अधिक होता है उसके लिए automatic/regular backup रखें और बड़े बदलाव, phone migration या reset से पहले manual status जाँचें।"
     }
   ],
-  "conclusion": "Sync सुविधा और continuity देता है, जबकि backup recovery के लिए है। दोनों की सीमा समझें, सही account चुनें और device reset करने से पहले वास्तविक restore test करें।",
+  "conclusion": "Backup की नियमित समीक्षा करें। पुराना phone reset करने से पहले नए device पर contacts, photos, files, authenticator access और messaging history अलग-अलग जाँचें। Cloud storage full हो, account locked हो या network error आए तो backup रुक सकता है। एक अतिरिक्त external drive या trusted storage में महत्वपूर्ण records की independent copy रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Back up or restore data on your Android device",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/2819582?hl=en-IN"
+      "publisher": "Google Android Help",
+      "title": "Android device का backup और restore",
+      "url": "https://support.google.com/android/answer/2819582"
     },
     {
-      "title": "How to transfer and back up data using Smart Switch",
-      "publisher": "Samsung India Support",
-      "url": "https://www.samsung.com/in/support/mobile-devices/how-to-transfer-and-backup-data-using-smart-switch-on-a-galaxy-phone/"
+      "publisher": "Google Photos Help",
+      "title": "Photos और videos के backup की स्थिति जाँचना",
+      "url": "https://support.google.com/photos/answer/6174018"
+    },
+    {
+      "publisher": "Apple Support",
+      "title": "iPhone का backup लेना",
+      "url": "https://support.apple.com/en-in/guide/iphone/iph3ecf67d29/27/ios/27"
     }
   ],
-  "visual": "apps",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "mobile",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

@@ -1,104 +1,145 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "फोन बदलने से पहले डेटा ट्रांसफर की तैयारी",
+  "title": "नया Phone लेने से पहले Contacts, Photos, Chats और Authenticator Transfer करें",
   "slug": "mobile-tips-phone-migration",
-  "description": "नया फोन लेते समय photos और contacts transfer करना आसान दिखता है, लेकिन authenticator, banking apps, chat backups और eSIM जैसी चीजें अलग प्रक्रिया।",
+  "description": "पुराने phone से नए Android या iPhone में data ले जाते समय केवल photos नहीं, chats, banking access और authenticator recovery भी सुरक्षित रूप से transfer करें।",
   "category": "mobile-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "phone migration",
+    "Android to iPhone",
     "data transfer",
-    "eSIM",
-    "mobile backup"
+    "authenticator"
   ],
-  "intro": "नया फोन लेते समय photos और contacts transfer करना आसान दिखता है, लेकिन authenticator, banking apps, chat backups और eSIM जैसी चीजें अलग प्रक्रिया माँग सकती हैं। पुराना फोन तभी मिटाएँ जब नए device पर जरूरी data खुल जाए और account में फिर से login करने का रास्ता आपके पास हो।",
+  "intro": "पुराने phone से नए Android या iPhone में data ले जाते समय केवल photos नहीं, chats, banking access और authenticator recovery भी सुरक्षित रूप से transfer करें। Phone migration शुरू करने से पहले दोनों devices का model/OS, available storage, Wi-Fi, battery और cable compatibility जाँचें। नया phone पुराने phone से कम storage वाला हो तो सभी photos/apps एक साथ transfer नहीं हो पाएँगे। पुराने phone को wipe न करें; जब तक नया device सही तरह चलने लगे और जरूरी data verify न हो, पुराना सुरक्षित रखें। Contacts किस account में हैं—Google, Apple, SIM या local phone—पहले पहचानें।",
   "keyPoints": [
-    "Contacts, photos, messages और documents की सूची बनाएँ।",
-    "Authenticator तथा banking apps के नए-device steps पढ़ें।",
-    "eSIM और messaging backup की प्रक्रिया carrier/app से जाँचें।",
-    "पुराने phone को reset करने से पहले सब कुछ verify करें।"
+    "दोनों phones तैयार करें — Battery charge, Wi-Fi, storage, OS update और cable/adapter जाँचें; पुराने phone का backup करें।",
+    "Contacts और Photos का source पहचानें — Google/iCloud/SIM/local contacts और cloud/local photos अलग करें; sample data export/open करें।",
+    "Official migration method चुनें — Device setup wizard या official Apple/Google migration tool उपयोग करें; supported data categories पढ़ें।",
+    "Authenticator और Banking transfer करें — Authenticator codes/backup keys और bank/UPI device reactivation की प्रक्रिया अलग से पूरी करें।",
+    "Chats और media restore verify करें — WhatsApp backup date, phone number और cloud account मिलाएँ; new phone पर chat/media open करके देखें।"
   ],
   "steps": [
     {
-      "title": "Contacts, photos, messages और documents की सूची बनाएँ।",
-      "description": "Contacts, photos, messages और documents की सूची बनाएँ।"
+      "title": "दोनों phones तैयार करें",
+      "description": "Battery charge, Wi-Fi, storage, OS update और cable/adapter जाँचें; पुराने phone का backup करें। पुराने phone को wipe न करें; जब तक नया device सही तरह चलने लगे और जरूरी data verify न हो, पुराना सुरक्षित रखें।"
     },
     {
-      "title": "Authenticator तथा banking apps के नए-device steps पढ़ें।",
-      "description": "Authenticator तथा banking apps के नए-device steps पढ़ें।"
+      "title": "Contacts और Photos का source पहचानें",
+      "description": "Google/iCloud/SIM/local contacts और cloud/local photos अलग करें; sample data export/open करें। Album sharing, edits और metadata नए phone पर अलग तरह दिख सकते हैं; कुछ sample files दोनों devices पर verify करें।"
     },
     {
-      "title": "eSIM और messaging backup की प्रक्रिया carrier/app से जाँचें।",
-      "description": "eSIM और messaging backup की प्रक्रिया carrier/app से जाँचें।"
+      "title": "Official migration method चुनें",
+      "description": "Device setup wizard या official Apple/Google migration tool उपयोग करें; supported data categories पढ़ें। WhatsApp chat, eSIM, banking apps और authenticator के लिए अलग transfer steps हो सकते हैं।"
     },
     {
-      "title": "पुराने phone को reset करने से पहले सब कुछ verify करें।",
-      "description": "पुराने phone को reset करने से पहले सब कुछ verify करें।"
+      "title": "Authenticator और Banking transfer करें",
+      "description": "Authenticator codes/backup keys और bank/UPI device reactivation की प्रक्रिया अलग से पूरी करें। Banking/UPI apps device binding माँग सकती हैं; SIM/number verification और bank-specific reactivation process समझें।"
+    },
+    {
+      "title": "Chats और media restore verify करें",
+      "description": "WhatsApp backup date, phone number और cloud account मिलाएँ; new phone पर chat/media open करके देखें। End-to-end encrypted backup का password/key भूलने पर restore सीमित हो सकता है।"
+    },
+    {
+      "title": "सभी services test करके ही पुराना reset करें",
+      "description": "Calls, SMS, data, apps, photos, contacts, eSIM और MFA test करें; उसके बाद पुराने phone को reset करें। दोनों phones के IMEI/serial और purchase invoice सुरक्षित रखें।"
     }
   ],
   "sections": [
     {
-      "heading": "पहले data inventory बनाएँ",
+      "heading": "दोनों phones तैयार करें",
       "paragraphs": [
-        "Gallery, downloads, voice recordings, contacts, calendar और notes के अलावा app-specific folders भी देखें। जो data cloud sync में नहीं है उसे अलग export करना पड़ सकता है।",
-        "किस account में data है, email address लिख लें। कई बार नए phone में दूसरी profile sign in होने से पुराने photos या contacts missing दिखाई देते हैं।"
+        "Phone migration शुरू करने से पहले दोनों devices का model/OS, available storage, Wi-Fi, battery और cable compatibility जाँचें।",
+        "नया phone पुराने phone से कम storage वाला हो तो सभी photos/apps एक साथ transfer नहीं हो पाएँगे। पुराने phone को wipe न करें; जब तक नया device सही तरह चलने लगे और जरूरी data verify न हो, पुराना सुरक्षित रखें।"
       ]
     },
     {
-      "heading": "Account access सुरक्षित रखें",
+      "heading": "Contacts और Photos का source पहचानें",
       "paragraphs": [
-        "Authenticator app के transfer/export विकल्प देखें और backup codes सुरक्षित रखें। Banking app या payment wallet नए device पर device binding दोबारा कर सकता है।",
-        "यदि पुराने phone पर OTP या recovery notification आती है तो migration पूरा होने तक उसे सक्रिय रखें। SIM transfer और device activation की timing carrier से जाँचें।"
+        "Contacts किस account में हैं—Google, Apple, SIM या local phone—पहले पहचानें। Duplicate contact और missing fields की जाँच के लिए contacts web account खोलें या export file बनाएं।",
+        "Photos में cloud backup और local-only media अलग करें। Album sharing, edits और metadata नए phone पर अलग तरह दिख सकते हैं; कुछ sample files दोनों devices पर verify करें।"
       ]
     },
     {
-      "heading": "Transfer के बाद sample जाँचें",
+      "heading": "Official migration method चुनें",
       "paragraphs": [
-        "नए phone में कुछ पुराने और नए photos, contacts तथा documents खोलें। Messaging history की date range और attachments भी देखें।",
-        "कुछ transfer tools app data के हर हिस्से को copy नहीं करते। ऐसे apps की official migration instructions अपनाएँ और login credentials पहले से उपलब्ध रखें।"
+        "Android-to-Android transfer में setup wizard, cable/Wi-Fi transfer और Google backup options उपलब्ध हो सकते हैं। iPhone-to-iPhone में Quick Start/iCloud/Finder backup का रास्ता हो सकता है।",
+        "Android से iPhone या reverse में official migration app की supported data categories और limitations देखें। WhatsApp chat, eSIM, banking apps और authenticator के लिए अलग transfer steps हो सकते हैं।"
       ]
     },
     {
-      "heading": "पुराने phone को अंतिम चरण में reset करें",
+      "heading": "Authenticator और Banking transfer करें",
       "paragraphs": [
-        "नए device पर calls, SMS, internet, authenticator और महत्वपूर्ण apps काम कर रहे हों तभी पुराना phone sign out/reset करें।",
-        "Work profile, eSIM, memory card और activation lock का अलग ध्यान रखें। पुराना device बेचने या देने से पहले previous account linkage हटाने की पुष्टि करें।"
+        "Authenticator apps में cloud sync या account transfer का तरीका अलग है। पुराने device को हटाने से पहले नए device में codes generate होकर सही service पर काम कर रहे हैं, test करें।",
+        "Recovery codes/backup keys सुरक्षित रखें। Banking/UPI apps device binding माँग सकती हैं; SIM/number verification और bank-specific reactivation process समझें।"
+      ]
+    },
+    {
+      "heading": "Chats और media restore verify करें",
+      "paragraphs": [
+        "WhatsApp/other messaging apps में backup date, account number और cloud account match करें। New device पर restore prompt आने पर सही backup चुनें;",
+        "old phone की chats न हटाएँ। Media download के लिए storage और Wi-Fi पर्याप्त रखें। End-to-end encrypted backup का password/key भूलने पर restore सीमित हो सकता है।"
+      ]
+    },
+    {
+      "heading": "सभी services test करके ही पुराना reset करें",
+      "paragraphs": [
+        "नए phone पर calls, SMS, mobile data, contacts, photos, chats, email, banking, biometrics, GPS, Bluetooth और notifications test करें। eSIM transfer पूरा हुआ है या नहीं carrier app से देखें।",
+        "नया phone verified होने के बाद ही पुराने पर account sign-out, factory reset और device removal करें। दोनों phones के IMEI/serial और purchase invoice सुरक्षित रखें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या cable transfer हर app का data ले जाता है?",
-      "answer": "नहीं। App-specific data और authentication अलग से migrate करना पड़ सकता है।"
+      "question": "क्या सभी Apps और Data नए phone में आ जाते हैं?",
+      "answer": "नहीं। App compatibility, OS, region और security policy के कारण कुछ apps/data transfer नहीं होते। Banking tokens, authenticator और downloads की अलग तैयारी करें।"
     },
     {
-      "question": "Authenticator का क्या करें?",
-      "answer": "उसकी official transfer प्रक्रिया और recovery codes का उपयोग करें; पुराने phone को पहले reset न करें।"
+      "question": "पुराना phone कब reset करना चाहिए?",
+      "answer": "नए phone पर contacts, photos, chats, banking, MFA, calls और eSIM verify होने के बाद। जल्दबाजी में old phone wipe न करें।"
     },
     {
-      "question": "पुराना phone कब reset करना सुरक्षित है?",
-      "answer": "जब नए phone पर जरूरी files खुलें, accounts login हों और communication/2FA काम कर रहे हों।"
+      "question": "Authenticator app transfer भूल गए तो?",
+      "answer": "Service के recovery codes या account recovery process का उपयोग करें। पुराने device पर access हो तो पहले transfer पूरा करें; codes किसी को न दें।"
+    },
+    {
+      "question": "Cross-platform migration में क्या छूट सकता है?",
+      "answer": "App data, messages, call history, purchases, media metadata या settings पूरी तरह transfer न हों। Official migration tool की supported list देखें।"
+    },
+    {
+      "question": "eSIM कैसे transfer होगी?",
+      "answer": "Carrier, phone model और region के अनुसार प्रक्रिया अलग है। Carrier के official transfer/QR flow का उपयोग करें; पुरानी profile हटाने से पहले नई service verify करें।"
     }
   ],
-  "conclusion": "फोन बदलने में सफलता सिर्फ photos transfer होने से तय नहीं होती। Accounts, 2FA, eSIM और app data की पुष्टि करें; उसके बाद ही पुराने device को reset करें।",
+  "conclusion": "नए phone पर calls, SMS, mobile data, contacts, photos, chats, email, banking, biometrics, GPS, Bluetooth और notifications test करें। eSIM transfer पूरा हुआ है या नहीं carrier app से देखें। नया phone verified होने के बाद ही पुराने पर account sign-out, factory reset और device removal करें। दोनों phones के IMEI/serial और purchase invoice सुरक्षित रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Copy apps and data from an Android to a new Android device",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/13761358?hl=en-IN"
+      "publisher": "Google Android Help",
+      "title": "Android device का backup और restore",
+      "url": "https://support.google.com/android/answer/2819582"
     },
     {
-      "title": "How to transfer and back up data using Smart Switch",
-      "publisher": "Samsung India Support",
-      "url": "https://www.samsung.com/in/support/mobile-devices/how-to-transfer-and-backup-data-using-smart-switch-on-a-galaxy-phone/"
+      "publisher": "Apple Support",
+      "title": "iPhone का backup लेना",
+      "url": "https://support.apple.com/en-in/guide/iphone/iph3ecf67d29/27/ios/27"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
+    },
+    {
+      "publisher": "Apple Support",
+      "title": "iPhone बेचने या देने से पहले तैयारी",
+      "url": "https://support.apple.com/en-in/109511"
     }
   ],
   "visual": "mobile",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

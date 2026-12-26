@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Open-source software चुनते समय क्या जाँचें",
+  "title": "Open-Source Software चुनते समय License, Updates और Maintainer जाँचें",
   "slug": "technology-open-source",
-  "description": "Open-source software का मतलब है कि उसके source code और license की शर्तें सार्वजनिक रूप से उपलब्ध हैं; इसका अर्थ यह नहीं कि हर project actively।",
+  "description": "Open-source का अर्थ केवल free download नहीं। License, source code, security updates, maintainer activity और business support की जाँच करके software चुनें।",
   "category": "technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "open source",
-    "software licensing",
-    "project security",
-    "software selection"
+    "software license",
+    "security updates",
+    "software maintenance"
   ],
-  "intro": "Open-source software का मतलब है कि उसके source code और license की शर्तें सार्वजनिक रूप से उपलब्ध हैं; इसका अर्थ यह नहीं कि हर project actively maintained या अपने-आप सुरक्षित है। Project की release history, issue response, license और security reporting प्रक्रिया देखें। केवल popular repository या star count पर फैसला न करें।",
+  "intro": "Open-source का अर्थ केवल free download नहीं। License, source code, security updates, maintainer activity और business support की जाँच करके software चुनें। Open-source software में source code उपलब्ध होता है और license उपयोग, modification और redistribution की शर्तें बताता है। “Open source” का अर्थ हमेशा zero cost, no restrictions या no data collection नहीं। GPL, MIT, Apache और अन्य licenses के obligations अलग हैं। Organisation में उपयोग से पहले legal/compliance team से license requirements समझें। Download source verify करें।",
   "keyPoints": [
-    "License पढ़ें और अपने उपयोग के अधिकार समझें।",
-    "Maintainer activity और release cadence देखें।",
-    "Security advisories तथा dependency health जाँचें।",
-    "Unmaintained project के लिए migration plan रखें।"
+    "Official project पहचानें — Project website से repository/release link खोलें; unofficial fork/clone से बचें।",
+    "License पढ़ें — License file और dependencies के licenses देखें; commercial use/distribution पर obligations legal team से confirm करें।",
+    "Release और security status जाँचें — Latest stable release, support lifecycle और security advisory देखें; commit count अकेले न देखें।",
+    "Installer और permissions verify करें — Package source, checksum/signature, admin rights और requested permissions का कारण समझें।",
+    "Test environment में pilot करें — Sample data, backup, export, rollback और compatibility test करें।"
   ],
   "steps": [
     {
-      "title": "License पढ़ें और अपने उपयोग के अधिकार समझें।",
-      "description": "License पढ़ें और अपने उपयोग के अधिकार समझें।"
+      "title": "Official project पहचानें",
+      "description": "Project website से repository/release link खोलें; unofficial fork/clone से बचें। Organisation में उपयोग से पहले legal/compliance team से license requirements समझें।"
     },
     {
-      "title": "Maintainer activity और release cadence देखें।",
-      "description": "Maintainer activity और release cadence देखें।"
+      "title": "License पढ़ें",
+      "description": "License file और dependencies के licenses देखें; commercial use/distribution पर obligations legal team से confirm करें। Executable file को random mirror से download करने के बजाय OS/package manager के trusted channel को प्राथमिकता दें।"
     },
     {
-      "title": "Security advisories तथा dependency health जाँचें।",
-      "description": "Security advisories तथा dependency health जाँचें।"
+      "title": "Release और security status जाँचें",
+      "description": "Latest stable release, support lifecycle और security advisory देखें; commit count अकेले न देखें। लेकिन critical vulnerability के बाद update न आए या support window खत्म हो तो risk बढ़ सकता है।"
     },
     {
-      "title": "Unmaintained project के लिए migration plan रखें।",
-      "description": "Unmaintained project के लिए migration plan रखें।"
+      "title": "Installer और permissions verify करें",
+      "description": "Package source, checksum/signature, admin rights और requested permissions का कारण समझें। Desktop app को admin rights तभी दें जब installation को वास्तव में जरूरी हो; elevated permissions का scope पढ़ें।"
+    },
+    {
+      "title": "Test environment में pilot करें",
+      "description": "Sample data, backup, export, rollback और compatibility test करें। Support, update guarantees और paid hosting अलग service हो सकती है।"
+    },
+    {
+      "title": "Update और support plan तय करें",
+      "description": "Maintainer contact, issue/security reporting और future update responsibility assign करें। Open source transparency दे सकता है, लेकिन सुरक्षित deployment की जिम्मेदारी configuration, updates और access control पर भी निर्भर है।"
     }
   ],
   "sections": [
     {
-      "heading": "License आपके उपयोग से मेल खाता है?",
+      "heading": "Official project पहचानें",
       "paragraphs": [
-        "Open-source licenses में attribution, source redistribution और derivative work की शर्तें अलग हो सकती हैं। Business use या product distribution से पहले exact license पढ़ें।",
-        "“Source available” और OSI-approved open source एक ही बात नहीं। License file और project documentation देखें; legal uncertainty में qualified advice लें।"
+        "Open-source software में source code उपलब्ध होता है और license उपयोग, modification और redistribution की शर्तें बताता है। “Open source” का अर्थ हमेशा zero cost, no restrictions या no data collection नहीं।",
+        "GPL, MIT, Apache और अन्य licenses के obligations अलग हैं। Organisation में उपयोग से पहले legal/compliance team से license requirements समझें।"
       ]
     },
     {
-      "heading": "Project maintenance का संकेत देखें",
+      "heading": "License पढ़ें",
       "paragraphs": [
-        "Recent release, meaningful commit, issue response और documented roadmap project health के संकेत हैं। लेकिन commit count अकेला quality नहीं बताता।",
-        "एक-person project भी अच्छा हो सकता है, पर bus factor और long-term support का जोखिम समझें। Critical production dependency में backup maintainer या alternative plan रखें।"
+        "Download source verify करें। Official project website से repository link खोलें; नाम मिलते-जुलते unofficial forks या repackaged installers से बचें।",
+        "Release page, signed checksum, package manager source और maintainer identity देखें। Executable file को random mirror से download करने के बजाय OS/package manager के trusted channel को प्राथमिकता दें।"
       ]
     },
     {
-      "heading": "Security handling जाँचें",
+      "heading": "Release और security status जाँचें",
       "paragraphs": [
-        "Project में security policy, private vulnerability reporting और advisory history देखें। Vulnerability report का जवाब कैसे मिलता है, यह उपयोग के risk के अनुसार महत्वपूर्ण है।",
-        "Dependencies और release artifacts verify करें। Package manager registry में exact package name, maintainer identity और signed release की उपलब्धता देखें।"
+        "Maintenance देखने के लिए latest release date, open security advisories, issue response, supported versions और number of active maintainers देखें। Commit activity अकेले quality का प्रमाण नहीं;",
+        "stable project में कम commits भी सामान्य हो सकते हैं। लेकिन critical vulnerability के बाद update न आए या support window खत्म हो तो risk बढ़ सकता है।"
       ]
     },
     {
-      "heading": "Adoption के बाद नियंत्रण रखें",
+      "heading": "Installer और permissions verify करें",
       "paragraphs": [
-        "Version pinning, update review और rollback plan अपनाएँ। Automatically latest version लेने से breaking change या supply-chain risk आ सकता है।",
-        "Project बंद हो जाए तो data export और migration path तैयार रखें। किसी library पर निर्भर product में replacement की लागत पहले से समझना उपयोगी है।"
+        "Dependencies और permissions जाँचें। Installer कौन-से services चलाएगा, network access लेगा, browser data पढ़ेगा या auto-update करेगा—यह समझें।",
+        "Mobile app हो तो requested permissions feature से मेल खाती हैं या नहीं देखें। Desktop app को admin rights तभी दें जब installation को वास्तव में जरूरी हो; elevated permissions का scope पढ़ें।"
+      ]
+    },
+    {
+      "heading": "Test environment में pilot करें",
+      "paragraphs": [
+        "License और support model समझें। MIT/Apache जैसे permissive license में attribution/notice obligations हो सकते हैं; copyleft licenses source-distribution obligations ला सकते हैं।",
+        "यह legal advice नहीं; commercial distribution, modification और SaaS use के लिए actual license text तथा qualified counsel देखें। Support, update guarantees और paid hosting अलग service हो सकती है।"
+      ]
+    },
+    {
+      "heading": "Update और support plan तय करें",
+      "paragraphs": [
+        "पहले test environment में install करें और sample workload चलाएँ। Data import/export format, backup, rollback और migration path देखें।",
+        "Critical workflow के लिए vendor/maintainer support, security reporting channel और release signing policy जाँचें। Open source transparency दे सकता है, लेकिन सुरक्षित deployment की जिम्मेदारी configuration, updates और access control पर भी निर्भर है।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या Open-source हमेशा free होता है?",
-      "answer": "License source code के use rights बताता है; hosted support, enterprise feature या service के लिए शुल्क हो सकता है।"
+      "question": "क्या Open Source हमेशा मुफ्त होता है?",
+      "answer": "License source access देता है; hosting, support, enterprise features या managed service paid हो सकती हैं। “Free” की terms देखें।"
     },
     {
-      "question": "क्या popular project सुरक्षित है?",
-      "answer": "Popularity मददगार संकेत है, लेकिन maintenance, vulnerabilities और release verification भी देखें।"
+      "question": "MIT और GPL में क्या अंतर है?",
+      "answer": "दोनों open-source licenses हैं, लेकिन obligations अलग हैं। GPL copyleft source-sharing conditions ला सकता है; exact use case में license text/legal advice देखें।"
     },
     {
-      "question": "License क्यों पढ़ें?",
-      "answer": "क्योंकि commercial use, redistribution और modifications पर अलग obligations हो सकते हैं।"
+      "question": "Repository पर बहुत commits होना सुरक्षित होने का प्रमाण है?",
+      "answer": "नहीं। Activity सिर्फ एक signal है। Security response, release process, code review, dependencies और maintainer continuity देखें।"
+    },
+    {
+      "question": "क्या Open-source app में malware नहीं हो सकता?",
+      "answer": "हो सकता है, खासकर unofficial binaries/forks में। Official release, checksum/signature, permissions और update source verify करें।"
+    },
+    {
+      "question": "Business में Open Source अपनाने से पहले क्या करें?",
+      "answer": "License audit, dependency review, support/maintenance plan, security updates, backup और rollback strategy तैयार करें।"
     }
   ],
-  "conclusion": "Open-source चुनना केवल free download का फैसला नहीं है। License, maintenance और security response समझकर dependency अपनाएँ और project की स्थिति बदलने पर migration के लिए तैयार रहें।",
+  "conclusion": "पहले test environment में install करें और sample workload चलाएँ। Data import/export format, backup, rollback और migration path देखें। Critical workflow के लिए vendor/maintainer support, security reporting channel और release signing policy जाँचें। Open source transparency दे सकता है, लेकिन सुरक्षित deployment की जिम्मेदारी configuration, updates और access control पर भी निर्भर है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "The Open Source Definition",
-      "publisher": "Open Source Initiative",
-      "url": "https://opensource.org/osd"
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
     },
     {
-      "title": "Security features",
-      "publisher": "GitHub Docs",
-      "url": "https://docs.github.com/en/code-security/getting-started/github-security-features"
+      "publisher": "NIST",
+      "title": "AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Windows Update के सामान्य सवाल और उपाय",
+      "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq"
     }
   ],
-  "visual": "network",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "software",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

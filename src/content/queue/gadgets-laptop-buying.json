@@ -1,104 +1,146 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Laptop खरीदने से पहले अपनी जरूरत तय करें",
+  "title": "Laptop खरीदने से पहले Processor, RAM, SSD और Display की तुलना करें",
   "slug": "gadgets-laptop-buying",
-  "description": "Laptop चुनने से पहले उस काम की सूची बनाएं जिसके लिए उसे इस्तेमाल करेंगे।",
+  "description": "Laptop चुनते समय केवल processor का नाम या discount न देखें। अपने काम, software, RAM, storage, screen, ports और upgrade विकल्पों के आधार पर सही model चुनें।",
   "category": "gadgets",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "laptop buying",
     "processor",
-    "RAM and SSD",
-    "gadget guide"
+    "RAM",
+    "SSD",
+    "display"
   ],
-  "intro": "Laptop चुनने से पहले उस काम की सूची बनाएं जिसके लिए उसे इस्तेमाल करेंगे। Browsing, office documents और online classes की जरूरत video editing, 3D work या gaming से अलग है। Processor का नाम अकेले पूरी performance नहीं बताता; RAM, storage, screen, battery, keyboard, ports और service support को साथ देखें।",
+  "intro": "Laptop चुनते समय केवल processor का नाम या discount न देखें। अपने काम, software, RAM, storage, screen, ports और upgrade विकल्पों के आधार पर सही model चुनें। Laptop खरीदने से पहले अपना मुख्य काम लिखें: browsing/classes, office documents, coding, photo/video editing, 3D work या gaming। हर काम की जरूरत अलग होती है। केवल “i5” या “Ryzen 5” देखकर निर्णय न लें; processor generation, exact model number, power limit और cooling भी प्रदर्शन बदलते हैं। एक ही नाम की series में low-power और high-performance variants हो सकते हैं। Processor compare करते समय full model string पढ़ें और manufacturer की official specifications में cores, threads, base/boost behavior, integrated graphics और supported memory देखें।",
   "keyPoints": [
-    "अपने software और workload की न्यूनतम requirements लिखें।",
-    "RAM और storage को upgradeability के साथ तुलना करें।",
-    "Screen, keyboard, webcam और ports को प्रत्यक्ष देखें।",
-    "Warranty, service access और battery replacement policy पढ़ें।"
+    "अपना workload लिखें — 5–6 मुख्य apps और काम लिखें। Editing, coding या gaming के software की official minimum/recommended hardware requirements देखें।",
+    "Exact Processor model verify करें — पूरा CPU model code लें और manufacturer spec sheet में generation, core/thread, graphics और power class देखें।",
+    "RAM और upgrade की जाँच करें — Installed RAM, free slot, soldered memory और maximum capacity पूछें। Workload के अनुसार capacity तय करें।",
+    "SSD और storage expansion देखें — Capacity, NVMe/SATA, second slot और replaceability जाँचें। अपनी file growth के लिए पर्याप्त जगह रखें।",
+    "Display और ports प्रत्यक्ष जाँचें — Resolution, brightness, color, keyboard, hinge, webcam और USB-C/HDMI capabilities का exact specification देखें।"
   ],
   "steps": [
     {
-      "title": "अपने software और workload की न्यूनतम requirements लिखें।",
-      "description": "अपने software और workload की न्यूनतम requirements लिखें।"
+      "title": "अपना workload लिखें",
+      "description": "5–6 मुख्य apps और काम लिखें। Editing, coding या gaming के software की official minimum/recommended hardware requirements देखें। एक ही नाम की series में low-power और high-performance variants हो सकते हैं।"
     },
     {
-      "title": "RAM और storage को upgradeability के साथ तुलना करें।",
-      "description": "RAM और storage को upgradeability के साथ तुलना करें।"
+      "title": "Exact Processor model verify करें",
+      "description": "पूरा CPU model code लें और manufacturer spec sheet में generation, core/thread, graphics और power class देखें। Thin laptop तेज burst दे सकता है, लेकिन लंबे render में thermal limits के कारण गति घट सकती है।"
     },
     {
-      "title": "Screen, keyboard, webcam और ports को प्रत्यक्ष देखें।",
-      "description": "Screen, keyboard, webcam और ports को प्रत्यक्ष देखें।"
+      "title": "RAM और upgrade की जाँच करें",
+      "description": "Installed RAM, free slot, soldered memory और maximum capacity पूछें। Workload के अनुसार capacity तय करें। RAM soldered है या slot उपलब्ध है, यह खरीदने से पहले service manual/spec sheet में जाँचें।"
     },
     {
-      "title": "Warranty, service access और battery replacement policy पढ़ें।",
-      "description": "Warranty, service access और battery replacement policy पढ़ें।"
+      "title": "SSD और storage expansion देखें",
+      "description": "Capacity, NVMe/SATA, second slot और replaceability जाँचें। अपनी file growth के लिए पर्याप्त जगह रखें। SSD replaceable है या soldered, यह भी देखें।"
+    },
+    {
+      "title": "Display और ports प्रत्यक्ष जाँचें",
+      "description": "Resolution, brightness, color, keyboard, hinge, webcam और USB-C/HDMI capabilities का exact specification देखें। Webcam, keyboard layout, touchpad, hinge, fan noise और weight रोजमर्रा के अनुभव को उतना ही प्रभावित करते हैं।"
+    },
+    {
+      "title": "SKU, warranty और return test करें",
+      "description": "Exact model number, charger, warranty terms और service availability verify करें; return period में hardware tests करें। Return window में keyboard, dead pixels, battery report, Wi-Fi, webcam और sleep/wake test करें; invoice और serial number सुरक्षित रखें।"
     }
   ],
   "sections": [
     {
-      "heading": "काम के आधार पर configuration चुनें",
+      "heading": "अपना workload लिखें",
       "paragraphs": [
-        "Browser tabs और office apps में memory का असर दिखता है, जबकि heavy editing या gaming में CPU/GPU और cooling की भूमिका बढ़ती है। अपने इस्तेमाल के उदाहरण से requirement तय करें।",
-        "यदि आप केवल documents और video calls करते हैं तो सबसे महँगा processor जरूरी नहीं। लेकिन कई साल उपयोग करना है तो RAM और storage की पर्याप्त गुंजाइश रखें।"
+        "Laptop खरीदने से पहले अपना मुख्य काम लिखें: browsing/classes, office documents, coding, photo/video editing, 3D work या gaming। हर काम की जरूरत अलग होती है। केवल “i5” या “Ryzen 5” देखकर निर्णय न लें;",
+        "processor generation, exact model number, power limit और cooling भी प्रदर्शन बदलते हैं। एक ही नाम की series में low-power और high-performance variants हो सकते हैं।"
       ]
     },
     {
-      "heading": "Specifications में छिपे फर्क पढ़ें",
+      "heading": "Exact Processor model verify करें",
       "paragraphs": [
-        "एक ही processor family में generation, power limit और core configuration अलग हो सकते हैं। Exact model number और manufacturer specification देखें; सिर्फ “i5” या “Ryzen 5” label से फैसला न करें।",
-        "SSD capacity, memory type और upgrade slots जाँचें। कुछ thin laptops में RAM soldered होती है और बाद में upgrade नहीं की जा सकती। खरीदने से पहले service manual देखें।"
+        "Processor compare करते समय full model string पढ़ें और manufacturer की official specifications में cores, threads, base/boost behavior, integrated graphics और supported memory देखें। Benchmark उपयोगी संकेत है, लेकिन एक synthetic score सभी काम नहीं बताता।",
+        "आपके software का recommended hardware, sustained performance और heat/noise reviews देखें। Thin laptop तेज burst दे सकता है, लेकिन लंबे render में thermal limits के कारण गति घट सकती है।"
       ]
     },
     {
-      "heading": "Screen और रोजमर्रा का अनुभव जाँचें",
+      "heading": "RAM और upgrade की जाँच करें",
       "paragraphs": [
-        "Display size, resolution, brightness, color coverage और refresh rate अलग जरूरतें पूरी करते हैं। बाहरी monitor उपयोग करेंगे तो HDMI/USB-C ports और supported display output देखें।",
-        "Keyboard travel, touchpad, webcam, speaker और hinge की physical जाँच करें। ये रोज उपयोग होने वाले हिस्से हैं, लेकिन online spec sheet अक्सर इनका वास्तविक अनुभव नहीं बता सकती।"
+        "RAM capacity और upgradeability बहुत महत्वपूर्ण हैं। 8 GB basic browsing के लिए भी कई tabs/apps के साथ जल्दी भर सकती है; 16 GB कई सामान्य users के लिए बेहतर starting point है, जबकि editing/virtual machines के लिए अधिक memory चाहिए हो सकती है।",
+        "यह fixed recommendation नहीं—आपके software की requirements देखें। RAM soldered है या slot उपलब्ध है, यह खरीदने से पहले service manual/spec sheet में जाँचें।"
       ]
     },
     {
-      "heading": "Ownership cost और support समझें",
+      "heading": "SSD और storage expansion देखें",
       "paragraphs": [
-        "Laptop के साथ charger wattage, USB-C dock, external display adapter और जरूरत पड़ने पर storage upgrade की लागत जोड़ें। यदि device रोज बाहर ले जाना है तो compatible lightweight charger और accidental-damage cover की शर्तें भी पढ़ें।",
-        "Service center की उपलब्धता, spare parts और battery replacement policy देखें। एक अच्छे configuration का लाभ कम हो सकता है यदि repair महँगा या कठिन हो।"
+        "SSD capacity चुनते समय Windows/system, apps, projects, photos और future files का अनुमान लगाएँ। 256 GB सस्ता लग सकता है, लेकिन updates और media files के बाद जगह कम पड़ सकती है।",
+        "512 GB या 1 TB के विकल्पों की कीमत की तुलना करें। NVMe/PCIe generation और वास्तविक workload में अंतर समझें; सिर्फ “Gen 4” label रोजमर्रा के काम में स्वतः दोगुनी गति नहीं देता। SSD replaceable है या soldered, यह भी देखें।"
+      ]
+    },
+    {
+      "heading": "Display और ports प्रत्यक्ष जाँचें",
+      "paragraphs": [
+        "Display को दुकान में केवल wallpaper देखकर न चुनें। Resolution, panel type, brightness (nits), color coverage, refresh rate, aspect ratio और glare देखें। Indoor office में brightness और text sharpness अहम हो सकती है;",
+        "photo work में color accuracy; gaming में refresh/response। Webcam, keyboard layout, touchpad, hinge, fan noise और weight रोजमर्रा के अनुभव को उतना ही प्रभावित करते हैं।"
+      ]
+    },
+    {
+      "heading": "SKU, warranty और return test करें",
+      "paragraphs": [
+        "Ports, Wi-Fi, battery, charger, warranty और after-sales service की जाँच करें। USB-C port का होना charging, display output या fast data transfer की guarantee नहीं—port specification पढ़ें।",
+        "Model number का exact SKU और included charger verify करें। Return window में keyboard, dead pixels, battery report, Wi-Fi, webcam और sleep/wake test करें; invoice और serial number सुरक्षित रखें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या ज्यादा RAM हमेशा बेहतर है?",
-      "answer": "जरूरत और upgradeability पर निर्भर है। आपका workload memory intensive हो तो पर्याप्त RAM लें, वरना अन्य घटक अधिक महत्वपूर्ण हो सकते हैं।"
+      "question": "क्या Core i5 लिखा हो तो laptop अच्छा है?",
+      "answer": "नहीं। Processor generation और exact model number जरूरी हैं। अलग generation/power class के i5 में performance बहुत अलग हो सकती है। Manufacturer specification और अपने software requirement compare करें।"
     },
     {
-      "question": "SSD और HDD में क्या चुनें?",
-      "answer": "सामान्य laptop system drive के लिए SSD तेज response देती है; बड़ी archival storage के लिए external drive अलग विकल्प हो सकती है।"
+      "question": "8 GB RAM पर्याप्त है?",
+      "answer": "Basic use में चल सकती है, लेकिन कई browser tabs, office apps और calls साथ चलाने पर जल्दी भर सकती है। 16 GB कई users के लिए बेहतर headroom देता है; software requirement और upgrade option देखें।"
     },
     {
-      "question": "कौन-सा processor नाम देखें?",
-      "answer": "Exact model number, generation, power class और benchmark context देखें; केवल series label पर्याप्त नहीं है।"
+      "question": "SSD में कौन-सी capacity चुनें?",
+      "answer": "OS, applications और future files का अनुमान लगाएँ। 256 GB जल्दी सीमित हो सकता है; 512 GB/1 TB की कीमत और upgradeability तुलना करें।"
+    },
+    {
+      "question": "USB-C port से laptop charge होगा?",
+      "answer": "जरूरी नहीं। USB-C connector data, display या power में से अलग capabilities दे सकता है। Laptop और charger दोनों की USB Power Delivery support जाँचें।"
+    },
+    {
+      "question": "Laptop खरीदते समय return window में क्या test करें?",
+      "answer": "Keyboard, touchpad, display pixels, webcam, microphone, Wi-Fi, ports, battery behavior, sleep/wake और charger test करें। Exact SKU और invoice सुरक्षित रखें।"
     }
   ],
-  "conclusion": "Laptop का चुनाव marketing badge से नहीं, अपने workload और पूरे ownership cost से करें। Configuration, screen, ports और service support को एक साथ जाँचने पर कम पछतावा होगा।",
+  "conclusion": "Ports, Wi-Fi, battery, charger, warranty और after-sales service की जाँच करें। USB-C port का होना charging, display output या fast data transfer की guarantee नहीं—port specification पढ़ें। Model number का exact SKU और included charger verify करें। Return window में keyboard, dead pixels, battery report, Wi-Fi, webcam और sleep/wake test करें; invoice और serial number सुरक्षित रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Intel processors",
-      "publisher": "Intel",
-      "url": "https://www.intel.com/content/www/us/en/products/details/processors.html"
+      "publisher": "Intel Support",
+      "title": "Processor specifications कैसे समझें",
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000055611/processors.html"
     },
     {
-      "title": "Windows 11 specifications and system requirements",
-      "publisher": "Microsoft",
-      "url": "https://www.microsoft.com/en-us/windows/windows-11-specifications"
+      "publisher": "USB Implementers Forum",
+      "title": "USB Type-C cable और connector specification",
+      "url": "https://www.usb.org/usb-type-cr-cable-and-connector-specification"
+    },
+    {
+      "publisher": "USB Implementers Forum",
+      "title": "USB Power Delivery जानकारी",
+      "url": "https://www.usb.org/usb-charger-pd"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Windows laptop battery की देखभाल और report",
+      "url": "https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows"
     }
   ],
-  "visual": "gadgets",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "laptop",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "QR code खोलने से पहले सुरक्षित जाँच",
+  "title": "QR Code Scan करने से पहले Link और Payment Details सुरक्षित रूप से जाँचें",
   "slug": "technology-safety",
-  "description": "QR code में destination address छिपा रहता है, इसलिए उसे scan करने से पहले यह नहीं दिखता कि वह सही website खोलेगा या नहीं।",
+  "description": "QR code के पीछे असली URL छिपा हो सकता है। Wi-Fi, payment और login QR कोड इस्तेमाल करते समय destination और amount verify करें।",
   "category": "technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "QR safety",
-    "online payments",
+    "QR code safety",
+    "UPI",
     "phishing",
-    "mobile security"
+    "payment security"
   ],
-  "intro": "QR code में destination address छिपा रहता है, इसलिए उसे scan करने से पहले यह नहीं दिखता कि वह सही website खोलेगा या नहीं। Restaurant menu और payment poster पर लगाया गया बदला हुआ QR भी गलत page पर ले जा सकता है। Scan के बाद URL और payee details पढ़ें; login या payment को बिना जाँचे approve न करें।",
+  "intro": "QR code के पीछे असली URL छिपा हो सकता है। Wi-Fi, payment और login QR कोड इस्तेमाल करते समय destination और amount verify करें। QR code एक machine-readable pattern है; यह website URL, contact, Wi-Fi credentials, payment details या दूसरे text को encode कर सकता है। Camera scan करने पर preview में destination दिखना चाहिए। Code को scan करना और link खोलना अलग actions हैं—पहले preview पढ़ें, फिर domain verify करें। Unknown poster या sticker पर original QR के ऊपर नया sticker लगाया जा सकता है। Login QR में attacker fake page पर login कराने की कोशिश कर सकता है।",
   "keyPoints": [
-    "QR code किसने लगाया है, आसपास का संदर्भ देखें।",
-    "Scan के बाद destination domain पढ़ें।",
-    "Payment में payee name और amount verify करें।",
-    "Unknown app install या profile download के prompt पर रुकें।"
+    "Scan से पहले code का स्रोत देखें — Poster/sticker, merchant और QR placement verify करें; tampered sticker पर scan न करें।",
+    "Camera preview में URL पढ़ें — Domain spelling, shortener, HTTPS और expected institution match करें; credentials preview से पहले न डालें।",
+    "Payment screen पर beneficiary जाँचें — UPI ID/name/merchant और amount verify करें। Collect request या PIN prompt को समझे बिना approve न करें।",
+    "Wi-Fi QR को private रखें — Home network credentials public न करें; guest network और password rotation का उपयोग करें।",
+    "अनजान app/download से बचें — QR scanner को जरूरत से अधिक permissions न दें; built-in camera preview उपयोग करें।"
   ],
   "steps": [
     {
-      "title": "QR code किसने लगाया है, आसपास का संदर्भ देखें।",
-      "description": "QR code किसने लगाया है, आसपास का संदर्भ देखें।"
+      "title": "Scan से पहले code का स्रोत देखें",
+      "description": "Poster/sticker, merchant और QR placement verify करें; tampered sticker पर scan न करें। Unknown poster या sticker पर original QR के ऊपर नया sticker लगाया जा सकता है।"
     },
     {
-      "title": "Scan के बाद destination domain पढ़ें।",
-      "description": "Scan के बाद destination domain पढ़ें।"
+      "title": "Camera preview में URL पढ़ें",
+      "description": "Domain spelling, shortener, HTTPS और expected institution match करें; credentials preview से पहले न डालें। QR scan के बाद unexpected app/extension download prompt आए तो बंद करें।"
     },
     {
-      "title": "Payment में payee name और amount verify करें।",
-      "description": "Payment में payee name और amount verify करें।"
+      "title": "Payment screen पर beneficiary जाँचें",
+      "description": "UPI ID/name/merchant और amount verify करें। Collect request या PIN prompt को समझे बिना approve न करें। Refund या prize के नाम पर PIN/OTP माँगना scam warning है।"
     },
     {
-      "title": "Unknown app install या profile download के prompt पर रुकें।",
-      "description": "Unknown app install या profile download के prompt पर रुकें।"
+      "title": "Wi-Fi QR को private रखें",
+      "description": "Home network credentials public न करें; guest network और password rotation का उपयोग करें। QR image public social post में डालने से पहले सोचें कि कौन-सी credentials उसमें encode हैं।"
+    },
+    {
+      "title": "अनजान app/download से बचें",
+      "description": "QR scanner को जरूरत से अधिक permissions न दें; built-in camera preview उपयोग करें। Scanner app को contacts/location permission की जरूरत है या नहीं देखें; built-in camera काफी हो सकता है।"
+    },
+    {
+      "title": "गलती पर account/payment secure करें",
+      "description": "Password बदलें, sessions revoke करें और payment fraud पर bank/provider को तुरंत report करें। QR code को केवल image के आधार पर भरोसेमंद न मानें; destination और transaction details ही असली जाँच हैं।"
     }
   ],
   "sections": [
     {
-      "heading": "QR के स्रोत की जाँच करें",
+      "heading": "Scan से पहले code का स्रोत देखें",
       "paragraphs": [
-        "Printed poster, sticker या public wall पर QR किसी ने बदलकर चिपकाया हो सकता है। Staff या official signage से confirm करें कि code उसी service का है।",
-        "Personal payment QR को social media image से न मानें। Recipient का नाम और account handle अलग से verify करें।"
+        "QR code एक machine-readable pattern है; यह website URL, contact, Wi-Fi credentials, payment details या दूसरे text को encode कर सकता है। Camera scan करने पर preview में destination दिखना चाहिए।",
+        "Code को scan करना और link खोलना अलग actions हैं—पहले preview पढ़ें, फिर domain verify करें। Unknown poster या sticker पर original QR के ऊपर नया sticker लगाया जा सकता है।"
       ]
     },
     {
-      "heading": "Destination खोलने से पहले पढ़ें",
+      "heading": "Camera preview में URL पढ़ें",
       "paragraphs": [
-        "Phone camera अक्सर URL preview देता है। Domain की spelling और unexpected redirect देखें; shortened URL हो तो सीधे खोलने से पहले उसका source पूछें।",
-        "QR से खुली page पर password, card details या OTP डालने से पहले official domain verify करें। HTTPS lock अकेले website की legitimacy साबित नहीं करता।"
+        "Login QR में attacker fake page पर login कराने की कोशिश कर सकता है। Bank, social account या email login के लिए QR तभी scan करें जब आपने official app/site में खुद login flow शुरू किया हो।",
+        "Browser address bar में final domain पढ़ें; shortener या misspelled domain पर credentials न डालें। QR scan के बाद unexpected app/extension download prompt आए तो बंद करें।"
       ]
     },
     {
-      "heading": "Payment flow को दोबारा जाँचें",
+      "heading": "Payment screen पर beneficiary जाँचें",
       "paragraphs": [
-        "UPI app में QR scan के बाद payee name और amount दिखे तो transfer से पहले दोनों पढ़ें। किसी अज्ञात व्यक्ति द्वारा भेजे “receive money” flow पर PIN माँगा जाए तो रुकें।",
-        "Payment screenshot या success animation को bank record न मानें। App transaction history और bank alert में status मिलाएँ।"
+        "Payment QR में recipient name, UPI ID/merchant और amount जाँचें। Scan करने से पैसा अपने-आप नहीं कटना चाहिए; payment approve करने से पहले app में displayed beneficiary और amount पढ़ें।",
+        "पैसे पाने के लिए UPI PIN डालने की जरूरत नहीं होती—PIN payment authorize करता है। Refund या prize के नाम पर PIN/OTP माँगना scam warning है।"
       ]
     },
     {
-      "heading": "Device prompts से सावधान रहें",
+      "heading": "Wi-Fi QR को private रखें",
       "paragraphs": [
-        "QR code से APK download, device profile install या accessibility permission माँगी जा सकती है। सामान्य menu/payment के लिए ऐसी मांग असामान्य हो सकती है।",
-        "यदि app install करना जरूरी बताया जाए तो store listing official site से खोलें। Unknown configuration profile या remote access app को install न करें।"
+        "Wi-Fi QR code network name और password share कर सकता है। इसे public जगह पर लगाने से अनजान लोग network access पा सकते हैं।",
+        "Home Wi-Fi QR केवल trusted guests को दें, guest network उपयोग करें और जरूरत पड़ने पर password बदलें। QR image public social post में डालने से पहले सोचें कि कौन-सी credentials उसमें encode हैं।"
+      ]
+    },
+    {
+      "heading": "अनजान app/download से बचें",
+      "paragraphs": [
+        "Physical QR की स्थिति देखें: sticker ऊपर चिपका हो, print quality संदिग्ध हो या destination संस्था से मेल न खाए तो scan न करें।",
+        "Restaurant/parking/payment poster पर staff से official code की पुष्टि करें। Scanner app को contacts/location permission की जरूरत है या नहीं देखें; built-in camera काफी हो सकता है।"
+      ]
+    },
+    {
+      "heading": "गलती पर account/payment secure करें",
+      "paragraphs": [
+        "गलत QR link पर password डाल दिया हो तो trusted device से password बदलें, sessions revoke करें और MFA review करें। Payment fraud हुआ हो तो bank/payment provider से तुरंत contact करें और transaction ID सुरक्षित रखें।",
+        "Screenshot/URL/time evidence रखें। QR code को केवल image के आधार पर भरोसेमंद न मानें; destination और transaction details ही असली जाँच हैं।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या हर QR code खतरनाक है?",
-      "answer": "नहीं। खतरा destination और source में है; scan के बाद URL पढ़ें।"
+      "question": "क्या QR scan करते ही पैसा कट सकता है?",
+      "answer": "सामान्य payment flow में app में recipient/amount की पुष्टि और user authorisation चाहिए। Approval/PIN prompt ध्यान से पढ़ें; PIN पैसा भेजने की अनुमति देता है।"
     },
     {
-      "question": "QR से खुली payment website पर क्या जाँचें?",
-      "answer": "Official domain की spelling और page का उद्देश्य देखें। केवल HTTPS दिखना इस बात का प्रमाण नहीं कि page असली merchant का है।"
+      "question": "क्या HTTPS वाला QR link safe है?",
+      "answer": "नहीं। Scam websites भी HTTPS certificate ले सकती हैं। Correct domain और merchant/institution verify करें।"
     },
     {
-      "question": "QR code से APK download हो तो?",
-      "answer": "Developer की official website और store listing independently verify करें; unknown APK install न करें।"
+      "question": "क्या पैसा पाने के लिए UPI PIN डालना होता है?",
+      "answer": "नहीं। PIN payment authorize करता है। Refund/receive के नाम पर PIN/OTP माँगना red flag है।"
+    },
+    {
+      "question": "क्या Restaurant का QR code बदल दिया जा सकता है?",
+      "answer": "हाँ, original print पर दूसरा sticker चिपकाया जा सकता है। Staff/official payment channel से code की पुष्टि करें।"
+    },
+    {
+      "question": "QR link पर password दे दिया तो क्या करें?",
+      "answer": "Trusted device से password बदलें, same password वाले accounts बदलें, sessions revoke करें और MFA/alerts जाँचें।"
     }
   ],
-  "conclusion": "QR code को shortcut समझें, प्रमाण नहीं। Source, destination और payment details की जाँच के बाद ही आगे बढ़ें; अनजान install prompt पर रुकें।",
+  "conclusion": "गलत QR link पर password डाल दिया हो तो trusted device से password बदलें, sessions revoke करें और MFA review करें। Payment fraud हुआ हो तो bank/payment provider से तुरंत contact करें और transaction ID सुरक्षित रखें। Screenshot/URL/time evidence रखें। QR code को केवल image के आधार पर भरोसेमंद न मानें; destination और transaction details ही असली जाँच हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Scammers hide harmful links in QR codes to steal your information",
       "publisher": "Federal Trade Commission",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information"
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
     },
     {
-      "title": "UPI Frequently Asked Questions",
-      "publisher": "NPCI",
-      "url": "https://www.npci.org.in/what-we-do/upi/faqs"
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
     }
   ],
-  "visual": "network",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "security",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

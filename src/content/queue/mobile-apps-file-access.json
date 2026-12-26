@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "ऐप में file और photo access सुरक्षित रखें",
+  "title": "मोबाइल ऐप को Photos और Files की access सीमित कैसे रखें",
   "slug": "mobile-apps-file-access",
-  "description": "Photo या file picker के माध्यम से किसी ऐप को केवल चुनी हुई तस्वीर देना, पूरी gallery का access देने से अलग है।",
+  "description": "हर ऐप को पूरी gallery या सभी files दिखाना जरूरी नहीं। Android और iPhone में selected access, permission review और सुरक्षित sharing का उपयोग सीखें।",
   "category": "mobile-apps",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "file permissions",
     "photo privacy",
-    "Android files",
-    "sharing safety"
+    "Android",
+    "iPhone"
   ],
-  "intro": "Photo या file picker के माध्यम से किसी ऐप को केवल चुनी हुई तस्वीर देना, पूरी gallery का access देने से अलग है। ऐप का काम पूरा होने के बाद यह भी देखें कि उसे storage permission अभी चाहिए या नहीं। Shared document, exported file और temporary download में भी निजी जानकारी छूट सकती है।",
+  "intro": "हर ऐप को पूरी gallery या सभी files दिखाना जरूरी नहीं। Android और iPhone में selected access, permission review और सुरक्षित sharing का उपयोग सीखें। जब कोई ऐप photo upload करने को कहता है तो उसे पूरी gallery की access देना हमेशा जरूरी नहीं। आधुनिक Android और iOS में कुछ स्थितियों में selected photos या file-picker से केवल चुनी हुई सामग्री दी जा सकती है। इससे ऐप को बाकी निजी तस्वीरें, scanned documents और screenshots देखने की जरूरत नहीं पड़ती। उपलब्ध विकल्प OS version और app implementation पर निर्भर करते हैं। Permission की तीन बात अलग हैं: photo picker से एक बार file चुनना, app को selected photos की access देना और पूरी photo library की access देना।",
   "keyPoints": [
-    "जहाँ संभव हो selected photos/files का access दें।",
-    "File share करते समय recipient और link permission देखें।",
-    "Sensitive document की copy और metadata जाँचें।",
-    "काम पूरा होने पर पुरानी permissions revoke करें।"
+    "App की जरूरत समझें — क्या उसे केवल एक photo/file चाहिए या बार-बार library access चाहिए—काम के आधार पर निर्णय लें।",
+    "System permission page खोलें — Android में Settings > Apps > app > Permissions; iPhone में Settings > Privacy & Security से relevant permission खोलें।",
+    "Limited access चुनें — जहाँ उपलब्ध हो Selected photos, Ask every time या file picker चुनें; पूरी library access केवल वास्तविक जरूरत पर दें।",
+    "Upload से पहले file जाँचें — ID, address, financial document और metadata वाली file गलती से attach न हो, इसका preview देखें।",
+    "पुरानी permissions review करें — Permission manager में app-wise और permission-wise सूची देखकर अनावश्यक access हटा दें।"
   ],
   "steps": [
     {
-      "title": "जहाँ संभव हो selected photos/files का access दें।",
-      "description": "जहाँ संभव हो selected photos/files का access दें।"
+      "title": "App की जरूरत समझें",
+      "description": "क्या उसे केवल एक photo/file चाहिए या बार-बार library access चाहिए—काम के आधार पर निर्णय लें। उपलब्ध विकल्प OS version और app implementation पर निर्भर करते हैं।"
     },
     {
-      "title": "File share करते समय recipient और link permission देखें।",
-      "description": "File share करते समय recipient और link permission देखें।"
+      "title": "System permission page खोलें",
+      "description": "Android में Settings > Apps > app > Permissions; iPhone में Settings > Privacy & Security से relevant permission खोलें। Files access भी photo access जैसा नहीं; app-specific storage, shared media और broad file access अलग permission scopes हो सकते हैं।"
     },
     {
-      "title": "Sensitive document की copy और metadata जाँचें।",
-      "description": "Sensitive document की copy और metadata जाँचें।"
+      "title": "Limited access चुनें",
+      "description": "जहाँ उपलब्ध हो Selected photos, Ask every time या file picker चुनें; पूरी library access केवल वास्तविक जरूरत पर दें। Menu names version अनुसार बदलें; यदि केवल selected access चाहिए तो उपलब्ध limited choice चुनें।"
     },
     {
-      "title": "काम पूरा होने पर पुरानी permissions revoke करें।",
-      "description": "काम पूरा होने पर पुरानी permissions revoke करें।"
+      "title": "Upload से पहले file जाँचें",
+      "description": "ID, address, financial document और metadata वाली file गलती से attach न हो, इसका preview देखें। यदि service को temporary upload चाहिए तो काम पूरा होने पर in-app copy हटाने और cloud retention की policy पढ़ने का तरीका जानें।"
+    },
+    {
+      "title": "पुरानी permissions review करें",
+      "description": "Permission manager में app-wise और permission-wise सूची देखकर अनावश्यक access हटा दें। कुछ ऐप access हटाने पर पहले से upload की गई copy server पर रख सकते हैं; device permission बंद करना remote data deletion नहीं है।"
+    },
+    {
+      "title": "Remote copy अलग से हटाएँ",
+      "description": "Device permission revoke करने के बाद app/cloud account में uploaded files या sharing links की भी जाँच करें। App के login या sync features पर असर पड़ सकता है, इसलिए access बदलने के बाद जरूरी feature test करें।"
     }
   ],
   "sections": [
     {
-      "heading": "जरूरत के हिसाब से access दें",
+      "heading": "App की जरूरत समझें",
       "paragraphs": [
-        "Photo editor को जिस तस्वीर पर काम करना है वही चुनें; यदि ऐप selected photos का विकल्प देता है तो पूरी gallery की permission न दें। इससे पुराने personal images अनावश्यक रूप से उपलब्ध नहीं होते।",
-        "Android और iOS के permission controls में विकल्प version के अनुसार बदल सकते हैं। ऐप के काम के लिए जितना access जरूरी है, उससे अधिक अनुमति देने की वजह पूछें।"
+        "जब कोई ऐप photo upload करने को कहता है तो उसे पूरी gallery की access देना हमेशा जरूरी नहीं। आधुनिक Android और iOS में कुछ स्थितियों में selected photos या file-picker से केवल चुनी हुई सामग्री दी जा सकती है।",
+        "इससे ऐप को बाकी निजी तस्वीरें, scanned documents और screenshots देखने की जरूरत नहीं पड़ती। उपलब्ध विकल्प OS version और app implementation पर निर्भर करते हैं।"
       ]
     },
     {
-      "heading": "File भेजने से पहले उसकी सामग्री देखें",
+      "heading": "System permission page खोलें",
       "paragraphs": [
-        "PDF में comments, author name और hidden layers हो सकते हैं; spreadsheet में hidden sheets या पुराने data tabs रह सकते हैं। Share से पहले document properties और visible pages जाँचें।",
-        "किसी cloud link को “anyone with link” बनाने से अनजान व्यक्ति भी उसे खोल सकता है। अधिक सुरक्षित स्थिति में specific email addresses को view-only access दें।"
+        "Permission की तीन बात अलग हैं: photo picker से एक बार file चुनना, app को selected photos की access देना और पूरी photo library की access देना।",
+        "तीसरे विकल्प में app को अधिक सामग्री दिख सकती है। Files access भी photo access जैसा नहीं; app-specific storage, shared media और broad file access अलग permission scopes हो सकते हैं।"
       ]
     },
     {
-      "heading": "Temporary और shared copies पर ध्यान दें",
+      "heading": "Limited access चुनें",
       "paragraphs": [
-        "Messaging app से भेजी गई photo device gallery में duplicate रह सकती है। Download folder, chat media और app cache में sensitive copies का ध्यान रखें।",
-        "किसी third-party app को file access दिया हो तो settings में उसकी permission दोबारा देखें। जरूरत खत्म होने पर access हटाएँ और connected cloud account की sharing list जाँचें।"
+        "Android पर Settings > Apps > app name > Permissions खोलें; Photos and videos, Files, Music and audio या संबंधित permission देखें।",
+        "iPhone पर Settings > Privacy & Security में Photos या Files access से संबंधित विकल्प उपलब्ध हो सकते हैं। Menu names version अनुसार बदलें; यदि केवल selected access चाहिए तो उपलब्ध limited choice चुनें।"
       ]
     },
     {
-      "heading": "Access हटाने के बाद परिणाम देखें",
+      "heading": "Upload से पहले file जाँचें",
       "paragraphs": [
-        "Permission revoke करने से ऐप का कुछ feature बंद हो सकता है, लेकिन पहले upload हुई copy provider के server पर बनी रह सकती है। Deletion के लिए app की policy अलग से पढ़ें।",
-        "अगर आपने गलत व्यक्ति के साथ link साझा किया है तो link access बंद करें, recipient permissions हटाएँ और जहाँ संभव हो access log देखें।"
+        "किसी document scanner या messaging app को files भेजते समय सही file चुनें और filename/metadata भी देखें। पासपोर्ट, bank statement या ID की अनावश्यक copy upload न करें।",
+        "यदि service को temporary upload चाहिए तो काम पूरा होने पर in-app copy हटाने और cloud retention की policy पढ़ने का तरीका जानें।"
+      ]
+    },
+    {
+      "heading": "पुरानी permissions review करें",
+      "paragraphs": [
+        "Permission manager में उन apps की सूची देखें जिन्हें photos/files का व्यापक access मिला है। जिनका उपयोग कम है या जिनका उद्देश्य इस access से मेल नहीं खाता, उनकी permission revoke करें।",
+        "कुछ ऐप access हटाने पर पहले से upload की गई copy server पर रख सकते हैं; device permission बंद करना remote data deletion नहीं है।"
+      ]
+    },
+    {
+      "heading": "Remote copy अलग से हटाएँ",
+      "paragraphs": [
+        "गलती से पूरी gallery access दे दी हो तो permission बदलें, app की privacy settings में uploaded items जाँचें और जरूरत हो तो provider",
+        "से deletion request करें। App के login या sync features पर असर पड़ सकता है, इसलिए access बदलने के बाद जरूरी feature test करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या selected photo access सभी apps में उपलब्ध है?",
-      "answer": "नहीं। यह सुविधा operating system और app integration पर निर्भर करती है। Permission screen में उपलब्ध विकल्प देखें।"
+      "question": "क्या selected photos access हमेशा उपलब्ध होती है?",
+      "answer": "नहीं। विकल्प Android/iOS version और app support पर निर्भर करता है। अगर picker उपलब्ध है तो पूरी library access देने से पहले उसे आजमाएँ।"
     },
     {
-      "question": "File link public हो गया हो तो क्या करें?",
-      "answer": "General access को restricted करें, अनचाहे recipients हटाएँ और नई link जरूरत पड़ने पर बनाएँ।"
+      "question": "Permission हटाने से पहले upload की गई photos हटती हैं?",
+      "answer": "जरूरी नहीं। Permission केवल device access बदलती है; service पर पहले upload हुई copy अलग से delete करनी पड़ सकती है।"
     },
     {
-      "question": "Permission हटाने से uploaded file मिट जाती है?",
-      "answer": "जरूरी नहीं। पहले भेजी गई copy के लिए app की data deletion policy देखें।"
+      "question": "Files access और Photos access में क्या फर्क है?",
+      "answer": "Photos permission image/video library के लिए होती है, जबकि Files access documents और storage locations तक पहुँच दे सकती है। Exact scope platform पर निर्भर करता है।"
+    },
+    {
+      "question": "किसी app को full gallery कब दें?",
+      "answer": "केवल तब जब app का मुख्य काम और feature वास्तव में broad library access माँगता हो और आप developer/service पर भरोसा करते हों।"
+    },
+    {
+      "question": "गलती से निजी file upload हो जाए तो क्या करें?",
+      "answer": "Share link revoke करें, service में file delete करें, recipient access जाँचें और जरूरत पर provider की data deletion प्रक्रिया अपनाएँ।"
     }
   ],
-  "conclusion": "File access को ऐप के काम तक सीमित रखें। चयनित फाइलें साझा करें, cloud link की permission जाँचें और काम पूरा होने पर पुराने access तथा copies की समीक्षा करें।",
+  "conclusion": "गलती से पूरी gallery access दे दी हो तो permission बदलें, app की privacy settings में uploaded items जाँचें और जरूरत हो तो provider से deletion request करें। App के login या sync features पर असर पड़ सकता है, इसलिए access बदलने के बाद जरूरी feature test करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Change app permissions on your Android phone",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/9431959?hl=en"
+      "publisher": "Google Android Help",
+      "title": "ऐप की permissions बदलना",
+      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
     },
     {
-      "title": "Manage apps and app permissions on your Galaxy phone",
-      "publisher": "Samsung Support",
-      "url": "https://www.samsung.com/us/support/answer/ANS10001912/"
+      "publisher": "Apple Support",
+      "title": "iPhone पर Location Services नियंत्रित करना",
+      "url": "https://support.apple.com/en-in/102647"
+    },
+    {
+      "publisher": "Google Drive Help",
+      "title": "Drive files और folders की access manage करना",
+      "url": "https://support.google.com/drive/answer/7166529"
     }
   ],
-  "visual": "apps",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "mobile",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

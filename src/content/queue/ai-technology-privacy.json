@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "काम में AI का उपयोग करते समय privacy कैसे बचाएँ",
+  "title": "काम में AI इस्तेमाल करते समय निजी और कारोबारी डेटा कैसे बचाएँ",
   "slug": "ai-technology-privacy",
-  "description": "AI chatbot में किसी फाइल को paste या upload करना आसान है, लेकिन उस सामग्री में ग्राहक का नाम, contract, source code या निजी विवरण हो सकते हैं।",
+  "description": "AI chatbot में document, email या code डालने से पहले समझें कि कौन-सा डेटा साझा हो रहा है, उसे कौन देख सकता है और उसे कैसे हटाएँ।",
   "category": "ai-technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
     "AI privacy",
     "data protection",
-    "chatbot safety",
-    "digital privacy"
+    "redaction",
+    "workplace security"
   ],
-  "intro": "AI chatbot में किसी फाइल को paste या upload करना आसान है, लेकिन उस सामग्री में ग्राहक का नाम, contract, source code या निजी विवरण हो सकते हैं। अलग-अलग सेवाओं में chat history, retention, model improvement और enterprise controls की शर्तें अलग होती हैं। इसलिए इस्तेमाल से पहले यह तय करें कि कौन-सा डेटा साझा करना सुरक्षित है और किसे हटाकर या anonymize करके देना चाहिए।",
+  "intro": "AI chatbot में document, email या code डालने से पहले समझें कि कौन-सा डेटा साझा हो रहा है, उसे कौन देख सकता है और उसे कैसे हटाएँ। AI सेवा को दिया गया text, file, image या voice prompt संवेदनशील जानकारी रख सकता है। इसमें नाम, address, invoice, customer record, password reset link, company source code और contract शामिल हो सकते हैं। हर AI product की data handling, retention और training setting अलग हो सकती है; एक service की policy दूसरी पर लागू न मानें। किसी काम के लिए पूरा document upload करने से पहले देखें कि AI को वास्तव में कौन-सा अंश चाहिए।",
   "keyPoints": [
-    "Prompt में password, API key, customer data या पहचान-सूचक जानकारी न डालें।",
-    "सेवा की retention, training और deletion policy पढ़ें।",
-    "काम के लिए स्वीकृत account और admin controls का उपयोग करें।",
-    "Upload से पहले document properties और hidden data भी देखें।"
+    "Data classification करें — पहले तय करें कि सामग्री public, internal, confidential या highly sensitive है। कंपनी की policy से बाहर का data consumer chatbot में न डालें।",
+    "न्यूनतम जरूरी सामग्री दें — पूरा file भेजने के बजाय relevant excerpt दें। नाम, phone, email, ID, account number और secrets को placeholder से बदलें।",
+    "Service और workspace जाँचें — Personal, business और API plans की privacy terms अलग हो सकती हैं; सही account और organization-approved tool चुनें।",
+    "Data controls पढ़ें — Chat history, model improvement, temporary mode, connected apps और retention settings देखें; setting बदलने के बाद confirmation जाँचें।",
+    "Output की दोबारा समीक्षा करें — Generated answer में मूल document का confidential हिस्सा लौट आया हो सकता है। Share करने से पहले names, numbers और quotations जाँचें।"
   ],
   "steps": [
     {
-      "title": "Prompt में password, API key, customer data या पहचान-सूचक जानकारी न डालें।",
-      "description": "Prompt में password, API key, customer data या पहचान-सूचक जानकारी न डालें।"
+      "title": "Data classification करें",
+      "description": "पहले तय करें कि सामग्री public, internal, confidential या highly sensitive है। कंपनी की policy से बाहर का data consumer chatbot में न डालें। हर AI product की data handling, retention और training setting अलग हो सकती है; एक service की policy दूसरी पर लागू न मानें।"
     },
     {
-      "title": "सेवा की retention, training और deletion policy पढ़ें।",
-      "description": "सेवा की retention, training और deletion policy पढ़ें।"
+      "title": "न्यूनतम जरूरी सामग्री दें",
+      "description": "पूरा file भेजने के बजाय relevant excerpt दें। नाम, phone, email, ID, account number और secrets को placeholder से बदलें। “Anonymous” करने के बाद भी rare job title, date या location से व्यक्ति की पहचान निकल सकती है।"
     },
     {
-      "title": "काम के लिए स्वीकृत account और admin controls का उपयोग करें।",
-      "description": "काम के लिए स्वीकृत account और admin controls का उपयोग करें।"
+      "title": "Service और workspace जाँचें",
+      "description": "Personal, business और API plans की privacy terms अलग हो सकती हैं; सही account और organization-approved tool चुनें। Work account में organization की policy लागू हो सकती है; personal toggle से company policy override नहीं होती।"
     },
     {
-      "title": "Upload से पहले document properties और hidden data भी देखें।",
-      "description": "Upload से पहले document properties और hidden data भी देखें।"
+      "title": "Data controls पढ़ें",
+      "description": "Chat history, model improvement, temporary mode, connected apps और retention settings देखें; setting बदलने के बाद confirmation जाँचें। Prompt में यह स्पष्ट लिखें कि output में personal data दोबारा न दिखाया जाए, फिर returned answer में भी जाँच करें।"
+    },
+    {
+      "title": "Output की दोबारा समीक्षा करें",
+      "description": "Generated answer में मूल document का confidential हिस्सा लौट आया हो सकता है। Share करने से पहले names, numbers और quotations जाँचें। डेटा हटाने का विकल्प मौजूद हो तो उसका scope और retention period पढ़ें; “delete” का अर्थ हर backup से तुरंत मिटना जरूरी नहीं।"
+    },
+    {
+      "title": "Exposure पर प्रतिक्रिया दें",
+      "description": "Password/API key उजागर हो तो rotate करें, admin/security team को सूचित करें और provider के official data request path का पालन करें। आगे के लिए approved tool और redaction checklist अपनाएँ।"
     }
   ],
   "sections": [
     {
-      "heading": "डेटा की श्रेणी पहचानें",
+      "heading": "Data classification करें",
       "paragraphs": [
-        "सामग्री को public, internal, confidential और regulated जैसे स्तरों में बाँटें। सार्वजनिक FAQ और आंतरिक ग्राहक रिकॉर्ड का जोखिम एक जैसा नहीं है।",
-        "किसी file में केवल दिखाई देने वाला text नहीं होता; comments, tracked changes, metadata, spreadsheet hidden sheets और embedded attachments भी संवेदनशील जानकारी रख सकते हैं।"
+        "AI सेवा को दिया गया text, file, image या voice prompt संवेदनशील जानकारी रख सकता है। इसमें नाम, address, invoice, customer record, password reset link, company source code और contract शामिल हो सकते हैं।",
+        "हर AI product की data handling, retention और training setting अलग हो सकती है; एक service की policy दूसरी पर लागू न मानें।"
       ]
     },
     {
-      "heading": "सेवा की policy पढ़ें",
+      "heading": "न्यूनतम जरूरी सामग्री दें",
       "paragraphs": [
-        "देखें कि prompts कितने समय तक रखे जा सकते हैं, कौन उन्हें access कर सकता है और model improvement के लिए उपयोग की अनुमति क्या है। “Delete chat” और सभी backups से तत्काल deletion एक ही बात नहीं है।",
-        "Free personal account, paid personal plan और organization-managed workspace के नियम अलग हो सकते हैं। जिस plan का उपयोग कर रहे हैं उसी की वर्तमान policy और admin settings पढ़ें।"
+        "किसी काम के लिए पूरा document upload करने से पहले देखें कि AI को वास्तव में कौन-सा अंश चाहिए। नाम, फोन, account number, signature, patient/customer details",
+        "और internal identifiers हटा दें या dummy values से बदलें। “Anonymous” करने के बाद भी rare job title, date या location से व्यक्ति की पहचान निकल सकती है।"
       ]
     },
     {
-      "heading": "सुरक्षित विकल्प अपनाएँ",
+      "heading": "Service और workspace जाँचें",
       "paragraphs": [
-        "यदि काम के लिए वास्तविक पहचान जरूरी नहीं, तो नाम, email, account ID और customer number हटाकर dummy example दें। Code sample में keys और production URLs की जगह fake values रखें।",
-        "कर्मचारी हों तो organization की AI usage policy का पालन करें। अनुमति न हो तो confidential document को personal chatbot में paste करने के बजाय approved internal process अपनाएँ।"
+        "Personal account, enterprise workspace और API service में data controls अलग हो सकते हैं। Settings में Data Controls, chat history, model improvement, temporary/private",
+        "mode, retention और connected apps का विवरण पढ़ें। Work account में organization की policy लागू हो सकती है; personal toggle से company policy override नहीं होती।"
       ]
     },
     {
-      "heading": "Sharing के बाद भी नियंत्रण रखें",
+      "heading": "Data controls पढ़ें",
       "paragraphs": [
-        "Shared chat links, uploaded files और connected apps की सूची समय-समय पर देखें। काम पूरा होने पर उपलब्ध delete/revoke विकल्प अपनाएँ और audit record रखें।",
-        "यदि संवेदनशील जानकारी गलती से साझा हो जाए तो account या workspace administrator को बताएँ। जरूरत के अनुसार exposed API keys rotate करें और affected users को organization policy के अनुसार सूचना दें।"
+        "अगर AI से spreadsheet या PDF का analysis कराना हो तो पहले duplicate file बनाएं और केवल जरूरी columns दें। Sensitive sheets के hidden rows, comments, metadata,",
+        "embedded links और file names भी जाँचें। Prompt में यह स्पष्ट लिखें कि output में personal data दोबारा न दिखाया जाए, फिर returned answer में भी जाँच करें।"
+      ]
+    },
+    {
+      "heading": "Output की दोबारा समीक्षा करें",
+      "paragraphs": [
+        "AI-generated summary को दूसरे लोगों के साथ share करने से पहले देखें कि उसमें original data का कोई अंश, customer name या confidential figure बचा तो नहीं।",
+        "Public sharing link, plugin/connector access और shared workspace permissions भी जाँचें। डेटा हटाने का विकल्प मौजूद हो तो उसका scope और retention period पढ़ें; “delete” का अर्थ हर backup से तुरंत मिटना जरूरी नहीं।"
+      ]
+    },
+    {
+      "heading": "Exposure पर प्रतिक्रिया दें",
+      "paragraphs": [
+        "यदि गलती से secret या निजी data साझा हो गया है तो केवल chat delete कर देना पर्याप्त न समझें। API key या password उजागर हुआ हो तो उसे rotate करें, संबंधित",
+        "organization के security contact को बताएं और provider की privacy/data deletion प्रक्रिया देखें। आगे के लिए approved tool और redaction checklist अपनाएँ।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या AI सेवा हर prompt को public कर देती है?",
-      "answer": "ऐसा सामान्य नियम नहीं है। फिर भी retention, access और training की शर्तें provider और plan के अनुसार बदलती हैं; policy पढ़ना जरूरी है।"
+      "question": "क्या AI chatbot में document upload करना सुरक्षित है?",
+      "answer": "यह service, account type और document की sensitivity पर निर्भर करता है। पहले organization policy और provider के data controls पढ़ें; केवल आवश्यक, redacted अंश साझा करें।"
     },
     {
-      "question": "क्या document से नाम हटाना पर्याप्त है?",
-      "answer": "हर बार नहीं। पहचान अन्य विवरणों, file metadata या hidden tabs से भी हो सकती है।"
+      "question": "Temporary chat होने से क्या data कभी store नहीं होगा?",
+      "answer": "नाम और retention rules service के अनुसार बदल सकते हैं। Temporary mode की current policy पढ़ें; उसे zero-retention guarantee न मानें।"
     },
     {
-      "question": "क्या chat delete करने से सभी copies हट जाती हैं?",
-      "answer": "यह provider की retention policy पर निर्भर करता है। deletion प्रक्रिया और exceptions को policy में देखें।"
+      "question": "क्या नाम हटाने से data पूरी तरह anonymous हो जाता है?",
+      "answer": "नहीं। Dates, location, rare role, transaction values या surrounding context से व्यक्ति पहचाना जा सकता है। कई identifiers हटाकर ही साझा करें।"
+    },
+    {
+      "question": "गलती से API key prompt में चली जाए तो क्या करें?",
+      "answer": "उसे exposed मानें, provider console में revoke/rotate करें, affected logs जाँचें और organization की incident procedure अपनाएँ। केवल prompt delete करने पर भरोसा न करें।"
+    },
+    {
+      "question": "कंपनी का कौन-सा tool उपयोग करना चाहिए?",
+      "answer": "अपने IT या security team द्वारा स्वीकृत workspace/tool का उपयोग करें। व्यक्तिगत account में company files डालने से policy और access-control समस्या हो सकती है।"
     }
   ],
-  "conclusion": "AI की सुविधा तभी उपयोगी है जब साझा किया गया डेटा उस सेवा के लिए स्वीकृत हो। न्यूनतम जानकारी दें, पहचान हटाएँ और अपने account की वास्तविक privacy policy पढ़कर ही दस्तावेज़ upload करें।",
+  "conclusion": "यदि गलती से secret या निजी data साझा हो गया है तो केवल chat delete कर देना पर्याप्त न समझें। API key या password उजागर हुआ हो तो उसे rotate करें, संबंधित organization के security contact को बताएं और provider की privacy/data deletion प्रक्रिया देखें। आगे के लिए approved tool और redaction checklist अपनाएँ। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "AI Risk Management Framework",
-      "publisher": "NIST",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT में Data Controls समझना",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
     },
     {
-      "title": "Top 10 for Large Language Model Applications",
-      "publisher": "OWASP",
-      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+      "publisher": "OpenAI Help Center",
+      "title": "Consumer services में डेटा का उपयोग",
+      "url": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
+    },
+    {
+      "publisher": "NIST",
+      "title": "AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
   ],
   "visual": "ai",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

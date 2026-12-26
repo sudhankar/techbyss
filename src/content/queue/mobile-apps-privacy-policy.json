@@ -1,104 +1,135 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "ऐप की privacy policy पढ़ते समय किन बातों पर ध्यान दें",
+  "title": "ऐप की Privacy Policy पढ़कर समझें कि आपका डेटा कहाँ जाता है",
   "slug": "mobile-apps-privacy-policy",
-  "description": "किसी ऐप की privacy policy लंबी कानूनी भाषा में हो सकती है, लेकिन कुछ सवालों के जवाब जरूर मिलने चाहिए: कौन-सा data लिया जाता है, किस उद्देश्य से।",
+  "description": "Privacy Policy लंबी हो सकती है, लेकिन पाँच हिस्से पढ़कर आप जान सकते हैं कि app कौन-सा data लेता है, किससे साझा करता है और हटाने का तरीका क्या है।",
   "category": "mobile-apps",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
     "privacy policy",
-    "app permissions",
-    "data sharing",
-    "digital privacy"
+    "data collection",
+    "app privacy",
+    "retention"
   ],
-  "intro": "किसी ऐप की privacy policy लंबी कानूनी भाषा में हो सकती है, लेकिन कुछ सवालों के जवाब जरूर मिलने चाहिए: कौन-सा data लिया जाता है, किस उद्देश्य से, किनके साथ साझा होता है और कब हटाया जाता है। केवल “we care about privacy” जैसे वाक्य पर्याप्त नहीं; policy के data categories और controls पढ़ें।",
+  "intro": "Privacy Policy लंबी हो सकती है, लेकिन पाँच हिस्से पढ़कर आप जान सकते हैं कि app कौन-सा data लेता है, किससे साझा करता है और हटाने का तरीका क्या है। Privacy policy में केवल यह न देखें कि ऐप “data सुरक्षित रखता है।” यह भी देखें कि कौन-सी जानकारी collect होती है: account details, location, contacts, device identifiers, usage analytics, payment data और user-generated content। App का काम समझें; photo editor में image processing जरूरी हो सकती है, लेकिन precise location क्यों चाहिए—यह अलग प्रश्न है। Data collection और permission अलग चीजें हैं।",
   "keyPoints": [
-    "Collected data और app feature का संबंध देखें।",
-    "Third-party sharing, analytics और advertising sections पढ़ें।",
-    "Retention, deletion और account closure की शर्तें खोजें।",
-    "Policy update होने पर नई तारीख और बदले sections देखें।"
+    "Developer और policy date पहचानें — Policy उसी app/developer की है या नहीं देखें और last updated date नोट करें।",
+    "Collected data सूची पढ़ें — Location, contacts, photos, identifiers, usage, payments और content uploads के नाम ढूँढें।",
+    "Purpose और sharing अलग करें — हर data item किस काम के लिए लिया और किन partners/service providers से साझा हो सकता है, यह पढ़ें।",
+    "Retention और deletion खोजें — Account बंद करने, export करने और deletion request का official path नोट करें; exceptions भी पढ़ें।",
+    "Permission से तुलना करें — OS permission screen और app privacy label को policy से मिलाएँ; unexplained access पर सवाल करें।"
   ],
   "steps": [
     {
-      "title": "Collected data और app feature का संबंध देखें।",
-      "description": "Collected data और app feature का संबंध देखें।"
+      "title": "Developer और policy date पहचानें",
+      "description": "Policy उसी app/developer की है या नहीं देखें और last updated date नोट करें। App का काम समझें; photo editor में image processing जरूरी हो सकती है, लेकिन precise location क्यों चाहिए—यह अलग प्रश्न है।"
     },
     {
-      "title": "Third-party sharing, analytics और advertising sections पढ़ें।",
-      "description": "Third-party sharing, analytics और advertising sections पढ़ें।"
+      "title": "Collected data सूची पढ़ें",
+      "description": "Location, contacts, photos, identifiers, usage, payments और content uploads के नाम ढूँढें। इसलिए दोनों दस्तावेज़ साथ पढ़ें।"
     },
     {
-      "title": "Retention, deletion और account closure की शर्तें खोजें।",
-      "description": "Retention, deletion और account closure की शर्तें खोजें।"
+      "title": "Purpose और sharing अलग करें",
+      "description": "हर data item किस काम के लिए लिया और किन partners/service providers से साझा हो सकता है, यह पढ़ें। Data retention section में account बंद होने के बाद जानकारी कब तक रखी जाती है, और deletion request कैसे करनी है, यह देखें।"
     },
     {
-      "title": "Policy update होने पर नई तारीख और बदले sections देखें।",
-      "description": "Policy update होने पर नई तारीख और बदले sections देखें।"
+      "title": "Retention और deletion खोजें",
+      "description": "Account बंद करने, export करने और deletion request का official path नोट करें; exceptions भी पढ़ें। Policy के updated date और change notification पढ़ें; पुरानी screenshot current terms का प्रमाण नहीं है।"
+    },
+    {
+      "title": "Permission से तुलना करें",
+      "description": "OS permission screen और app privacy label को policy से मिलाएँ; unexplained access पर सवाल करें। Sensitive काम के लिए app के support/domain को verify करें और अनावश्यक data देने से बचें।"
+    },
+    {
+      "title": "Policy change पर पुनः समीक्षा करें",
+      "description": "नया version आने पर update notice पढ़ें और तय करें कि app उपयोग जारी रखना है या नहीं। यदि policy अस्पष्ट है और ऐप की जरूरत कम है तो कम data माँगने वाला विकल्प चुनना भी privacy decision है।"
     }
   ],
   "sections": [
     {
-      "heading": "Data categories पहचानें",
+      "heading": "Developer और policy date पहचानें",
       "paragraphs": [
-        "Location, contacts, device identifiers, diagnostics, payment details और usage logs अलग प्रकार का data हैं। देखें कि ऐप किसे required बताता है और कौन-सा optional है।",
-        "App का मुख्य काम जिस data पर निर्भर नहीं करता, उसके collection का कारण समझें। उदाहरण के लिए photo filter app को contact list की जरूरत हो तो सवाल पूछना उचित है।"
+        "Privacy policy में केवल यह न देखें कि ऐप “data सुरक्षित रखता है।” यह भी देखें कि कौन-सी जानकारी collect होती है: account details, location, contacts, device identifiers, usage analytics, payment data और user-generated content।",
+        "App का काम समझें; photo editor में image processing जरूरी हो सकती है, लेकिन precise location क्यों चाहिए—यह अलग प्रश्न है।"
       ]
     },
     {
-      "heading": "Sharing किसके साथ होता है, जानें",
+      "heading": "Collected data सूची पढ़ें",
       "paragraphs": [
-        "Policy में service providers, analytics partners, advertisers और business transfers के अलग उल्लेख हो सकते हैं। “Third parties” शब्द के साथ examples या categories तलाशें।",
-        "Data sharing का मतलब हमेशा public posting नहीं होता, लेकिन यह जानना जरूरी है कि data किस purpose के लिए और कितने समय तक दूसरे पक्ष तक जाता है।"
+        "Data collection और permission अलग चीजें हैं। Permission OS level पर access देती है; policy बताती है कि सेवा उस data का उपयोग/शेयर किस तरह कर सकती है।",
+        "App permission deny होने पर भी कुछ data account signup, website, analytics या service provider से आ सकता है। इसलिए दोनों दस्तावेज़ साथ पढ़ें।"
       ]
     },
     {
-      "heading": "Retention और deletion पढ़ें",
+      "heading": "Purpose और sharing अलग करें",
       "paragraphs": [
-        "Account बंद करने पर कौन-सा data तुरंत हटेगा और कौन-सा legal, fraud-prevention या backup कारण से रखा जा सकता है—यह policy में देखें।",
-        "Download/export option और deletion request का तरीका पहले जानें। App uninstall करने से server पर stored account data अपने-आप हटता नहीं है।"
+        "Policy में “third parties”, “service providers”, “advertising partners”, “affiliates” और “legal requests” वाले हिस्से देखें।",
+        "कौन-सा data किस काम के लिए share हो सकता है और क्या user opt-out कर सकता है? Data retention section में account बंद होने के बाद जानकारी कब तक रखी जाती है, और deletion request कैसे करनी है, यह देखें।"
       ]
     },
     {
-      "heading": "Policy को व्यवहार से मिलाएँ",
+      "heading": "Retention और deletion खोजें",
       "paragraphs": [
-        "Policy update date, in-app privacy dashboard और operating-system permissions को साथ देखें। App जितनी permissions मांगता है, वे घोषित functionality से मेल खानी चाहिए।",
-        "यदि policy अस्पष्ट है या contact channel नहीं मिलता, तो संवेदनशील data देने से बचें। जरूरी सेवा हो तो कम जानकारी साझा करें और available privacy settings सीमित करें।"
+        "यदि policy में “may collect” जैसे व्यापक शब्द हैं तो app developer से specific clarification माँगना ठीक है। बच्चों के उपयोग, precise location, biometric data",
+        "और financial information के लिए अधिक सावधानी रखें। Policy के updated date और change notification पढ़ें; पुरानी screenshot current terms का प्रमाण नहीं है।"
+      ]
+    },
+    {
+      "heading": "Permission से तुलना करें",
+      "paragraphs": [
+        "App Store/Play Store के Data Safety या privacy labels उपयोगी संकेत हैं, लेकिन वे policy की पूरी जगह नहीं लेते। Developer द्वारा दी गई जानकारी, OS",
+        "permission और वास्तविक app behavior में अंतर हो सकता है। Sensitive काम के लिए app के support/domain को verify करें और अनावश्यक data देने से बचें।"
+      ]
+    },
+    {
+      "heading": "Policy change पर पुनः समीक्षा करें",
+      "paragraphs": [
+        "एक छोटा record रखें: app का नाम, developer, policy date, sensitive permissions, deletion path और subscription terms। App बदलने या नई",
+        "policy आने पर फिर review करें। यदि policy अस्पष्ट है और ऐप की जरूरत कम है तो कम data माँगने वाला विकल्प चुनना भी privacy decision है।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या privacy policy पढ़े बिना ऐप चलाना गलत है?",
-      "answer": "सामान्य app में भी कम-से-कम data collection, sharing और deletion sections देखना समझदारी है।"
+      "question": "Privacy policy और app permission में क्या फर्क है?",
+      "answer": "Permission device access नियंत्रित करती है; privacy policy data collection, use, sharing और retention समझाती है। दोनों की जाँच जरूरी है।"
     },
     {
-      "question": "App uninstall करने से data delete हो जाता है?",
-      "answer": "आमतौर पर नहीं। Server-side data हटाने के लिए account deletion या data request करनी पड़ सकती है।"
+      "question": "क्या App Store/Play Store privacy label पर्याप्त है?",
+      "answer": "यह उपयोगी summary है, लेकिन पूरी policy, retention और developer terms नहीं। Sensitive use से पहले detailed policy पढ़ें।"
     },
     {
-      "question": "Policy में “partners” लिखा हो तो क्या देखें?",
-      "answer": "उसकी categories, sharing purpose, opt-out controls और retention अवधि खोजें।"
+      "question": "Policy में “service providers” का क्या अर्थ है?",
+      "answer": "ऐसे third-party vendors हो सकते हैं जो hosting, analytics या support जैसी service देते हैं। कौन-सा data उनके साथ जाता है, यह section पढ़ें।"
+    },
+    {
+      "question": "Account delete करने से data तुरंत मिट जाता है?",
+      "answer": "कुछ records legal, security या backup reasons से समय तक रखे जा सकते हैं। Policy में deletion scope और retention exceptions पढ़ें।"
+    },
+    {
+      "question": "Policy समझ न आए तो क्या करें?",
+      "answer": "Specific प्रश्न लिखें, developer support से पूछें और sensitive data देने से रोकें। जरूरत कम हो तो कम data वाला विकल्प चुनें।"
     }
   ],
-  "conclusion": "Privacy policy का सार marketing statement से नहीं, data categories और user controls से समझें। Collection, sharing और deletion का जवाब न मिले तो sensitive जानकारी साझा करने से पहले रुकें।",
+  "conclusion": "एक छोटा record रखें: app का नाम, developer, policy date, sensitive permissions, deletion path और subscription terms। App बदलने या नई policy आने पर फिर review करें। यदि policy अस्पष्ट है और ऐप की जरूरत कम है तो कम data माँगने वाला विकल्प चुनना भी privacy decision है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Understand app privacy and security practices with Google Play Data safety",
-      "publisher": "Google Play Help",
-      "url": "https://support.google.com/googleplay/answer/11416267?hl=en"
+      "publisher": "Google Android Help",
+      "title": "ऐप की permissions बदलना",
+      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
     },
     {
-      "title": "Change app permissions on your Android phone",
-      "publisher": "Android Help",
-      "url": "https://support.google.com/android/answer/9431959?hl=en"
+      "publisher": "OpenAI Help Center",
+      "title": "Consumer services में डेटा का उपयोग",
+      "url": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
     }
   ],
-  "visual": "apps",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "mobile",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

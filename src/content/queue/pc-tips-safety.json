@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "कंप्यूटर में अज्ञात USB लगाने से पहले सावधानी",
+  "title": "Unknown USB Drive लगाने से पहले Malware और Data Theft का जोखिम समझें",
   "slug": "pc-tips-safety",
-  "description": "Unknown USB drive दिखने में सामान्य storage device लग सकती है, लेकिन उसमें malicious files, misleading shortcuts या unsafe hardware हो सकता है।",
+  "description": "किसी अनजान USB drive में malware, malicious shortcut या keyboard-emulation device हो सकता है। Office और घर के PC को सुरक्षित रखने के कदम सीखें।",
   "category": "pc-tips",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "USB safety",
+    "USB security",
+    "malware",
     "removable media",
-    "malware prevention",
-    "PC security"
+    "Windows safety"
   ],
-  "intro": "Unknown USB drive दिखने में सामान्य storage device लग सकती है, लेकिन उसमें malicious files, misleading shortcuts या unsafe hardware हो सकता है। Office computer पर organization की removable-media policy मानें। घर में भी अनजान pendrive को सीधे मुख्य PC में लगाकर files न खोलें; source verify करें और security software updated रखें।",
+  "intro": "किसी अनजान USB drive में malware, malicious shortcut या keyboard-emulation device हो सकता है। Office और घर के PC को सुरक्षित रखने के कदम सीखें। USB drive केवल file storage नहीं; connected device firmware/interface के माध्यम से keyboard, network adapter या दूसरे प्रकार का device बनकर भी दिख सकता है। इसलिए “यह सिर्फ pendrive है” मानना सुरक्षित नहीं। Unknown USB मिलने पर उसे curiosity में अपने personal या office PC में न लगाएँ। Organisation की security team या lost-and-found process को दें। अगर source trusted है तो भी USB file को खोलने से पहले publisher/owner और expected content verify करें।",
   "keyPoints": [
-    "USB drive का owner और source verify करें।",
-    "AutoPlay और unknown shortcuts/files से सावधान रहें।",
-    "Office device पर IT policy के बिना media न लगाएँ।",
-    "Sensitive data transfer के बाद drive को सुरक्षित रखें।"
+    "USB का source verify करें — अज्ञात/मिली हुई drive को न लगाएँ। Owner या organisation security process से पुष्टि करें।",
+    "Trusted device policy जाँचें — Office PC पर approved encrypted storage और removable-device rules follow करें।",
+    "File extensions और AutoPlay देखें — Windows में extensions visible रखें; unknown `.exe`, script, shortcut या unexpected installer न खोलें।",
+    "Alternative transfer चुनें — Approved cloud share/portal से files लें; sender और filename को अलग channel से verify करें।",
+    "Accidental connection पर प्रतिक्रिया दें — Installer न चलाएँ, drive eject करें, alert/IT process follow करें और system scan करें।"
   ],
   "steps": [
     {
-      "title": "USB drive का owner और source verify करें।",
-      "description": "USB drive का owner और source verify करें।"
+      "title": "USB का source verify करें",
+      "description": "अज्ञात/मिली हुई drive को न लगाएँ। Owner या organisation security process से पुष्टि करें। Organisation की security team या lost-and-found process को दें।"
     },
     {
-      "title": "AutoPlay और unknown shortcuts/files से सावधान रहें।",
-      "description": "AutoPlay और unknown shortcuts/files से सावधान रहें।"
+      "title": "Trusted device policy जाँचें",
+      "description": "Office PC पर approved encrypted storage और removable-device rules follow करें। Shortcut files और unexpected script/installer पर विशेष सावधानी रखें।"
     },
     {
-      "title": "Office device पर IT policy के बिना media न लगाएँ।",
-      "description": "Office device पर IT policy के बिना media न लगाएँ।"
+      "title": "File extensions और AutoPlay देखें",
+      "description": "Windows में extensions visible रखें; unknown `.exe`, script, shortcut या unexpected installer न खोलें। Sensitive data की copy USB में रखने से पहले encryption, access control और retention policy समझें; lost drive से data expose हो सकता है।"
     },
     {
-      "title": "Sensitive data transfer के बाद drive को सुरक्षित रखें।",
-      "description": "Sensitive data transfer के बाद drive को सुरक्षित रखें।"
+      "title": "Alternative transfer चुनें",
+      "description": "Approved cloud share/portal से files लें; sender और filename को अलग channel से verify करें। यदि file executable है तो digital signature/publisher और official download source verify करें; signature होना भी absolute safety proof नहीं।"
+    },
+    {
+      "title": "Accidental connection पर प्रतिक्रिया दें",
+      "description": "Installer न चलाएँ, drive eject करें, alert/IT process follow करें और system scan करें। Antivirus scan और system status verify करें; credentials दर्ज किए हों तो clean device से password बदलें और sessions revoke करें।"
+    },
+    {
+      "title": "Credentials exposed हों तो secure करें",
+      "description": "Clean device से password बदलें, sessions revoke करें और MFA/account alerts जाँचें। Device provenance और approved source सबसे महत्वपूर्ण हैं।"
     }
   ],
   "sections": [
     {
-      "heading": "Source पूछें",
+      "heading": "USB का source verify करें",
       "paragraphs": [
-        "किसी parking lot, event या अनजान व्यक्ति से मिली USB को उपयोग में न लें। Drive का label या brand उसकी अंदरूनी सामग्री के सुरक्षित होने का प्रमाण नहीं है।",
-        "यदि file किसी colleague ने भेजी है तो known communication channel से पूछें कि drive उसी ने दी है। Unexpected USB मिलने पर organization security team को दें।"
+        "USB drive केवल file storage नहीं; connected device firmware/interface के माध्यम से keyboard, network adapter या दूसरे प्रकार का device बनकर भी दिख सकता है।",
+        "इसलिए “यह सिर्फ pendrive है” मानना सुरक्षित नहीं। Unknown USB मिलने पर उसे curiosity में अपने personal या office PC में न लगाएँ। Organisation की security team या lost-and-found process को दें।"
       ]
     },
     {
-      "heading": "AutoRun और file extensions पर ध्यान दें",
+      "heading": "Trusted device policy जाँचें",
       "paragraphs": [
-        "Windows file extensions छिपा सकता है, जिससे shortcut या executable file document जैसी दिख सकती है। Known file type और actual extension पढ़ें।",
-        "Unknown shortcut, script या executable को खोलने से बचें। यदि device की contents देखना जरूरी हो तो organization-approved scanning process अपनाएँ।"
+        "अगर source trusted है तो भी USB file को खोलने से पहले publisher/owner और expected content verify करें। AutoPlay/AutoRun settings, antivirus real-time protection और OS updates चालू रखें।",
+        "Windows File Explorer में file extensions दिखाएँ ताकि `invoice.pdf.exe` जैसे deceptive names पहचान सकें। Shortcut files और unexpected script/installer पर विशेष सावधानी रखें।"
       ]
     },
     {
-      "heading": "Sensitive environment की policy मानें",
+      "heading": "File extensions और AutoPlay देखें",
       "paragraphs": [
-        "Workplace, lab और public systems में removable storage पर अलग नियम हो सकते हैं। Personal USB लगाने से data leakage या malware का जोखिम बढ़ सकता है।",
-        "किसी company laptop में USB control लगा हो तो उसे bypass न करें। IT team से approved media या secure file-transfer method लें।"
+        "Office में external storage policy हो सकती है: approved encrypted drive, endpoint protection, device control या data-loss prevention. Personal pendrive को company PC पर लगाना data policy का उल्लंघन कर सकता है।",
+        "Sensitive data की copy USB में रखने से पहले encryption, access control और retention policy समझें; lost drive से data expose हो सकता है।"
       ]
     },
     {
-      "heading": "Transfer के बाद drive सुरक्षित रखें",
+      "heading": "Alternative transfer चुनें",
       "paragraphs": [
-        "Important files की copy verify करें और sensitive data को unencrypted removable drive पर न छोड़ें। Work use में approved encryption solution का पालन करें।",
-        "Drive को सुरक्षित जगह रखें और गलत device में लगने से बचाएँ। खो जाने पर उसमें मौजूद data और organization policy के अनुसार report करें।"
+        "File transfer के लिए trusted cloud link या organisation-approved portal उपयोग करना कई बार बेहतर है। Sender से file का expected name/type अलग channel से confirm करें।",
+        "Email से आया “USB repair tool” या driver package न चलाएँ। यदि file executable है तो digital signature/publisher और official download source verify करें; signature होना भी absolute safety proof नहीं।"
+      ]
+    },
+    {
+      "heading": "Accidental connection पर प्रतिक्रिया दें",
+      "paragraphs": [
+        "अगर गलती से unknown USB लगा दी है तो suspicious window/installer पर click न करें। USB eject करें; अगर malware alert आए तो security tool की guidance follow करें।",
+        "Organisation PC हो तो IT team को तुरंत बताएं। Antivirus scan और system status verify करें; credentials दर्ज किए हों तो clean device से password बदलें और sessions revoke करें।"
+      ]
+    },
+    {
+      "heading": "Credentials exposed हों तो secure करें",
+      "paragraphs": [
+        "USB drive को दूसरे device में इस्तेमाल करने से पहले scan करें और केवल जरूरी files copy करें। Important data का backup रखें।",
+        "किसी unknown USB को “format करके safe” मानना सही नहीं, क्योंकि malicious hardware behavior या firmware risk format से नहीं हटता। Device provenance और approved source सबसे महत्वपूर्ण हैं।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या antivirus scan हर USB को सुरक्षित बना देता है?",
-      "answer": "नहीं। Scan मदद करता है, लेकिन unknown hardware और zero-day risk खत्म नहीं करता।"
+      "question": "क्या USB को Format करने से वह safe हो जाती है?",
+      "answer": "नहीं। Format सामान्य files मिटा सकता है, लेकिन malicious hardware/firmware behavior नहीं। Unknown source की drive का उपयोग ही न करें।"
     },
     {
-      "question": "क्या USB मिलने पर उसे format कर दें?",
-      "answer": "यदि source अज्ञात है तो उसे अपने PC में लगाना ही जोखिमपूर्ण हो सकता है। Organization को report करें।"
+      "question": "AutoPlay बंद होने से पूरा जोखिम खत्म है?",
+      "answer": "नहीं। यह automatic launch के कुछ जोखिम घटाता है, लेकिन user द्वारा खोली गई files या malicious hardware को नहीं रोकता।"
     },
     {
-      "question": "क्या office PC पर personal USB लगाना ठीक है?",
-      "answer": "पहले workplace IT policy देखें; कई environments में removable media प्रतिबंधित होता है।"
+      "question": "क्या Antivirus हर USB खतरा पकड़ लेता है?",
+      "answer": "नहीं। Detection perfect नहीं। Source verification, updated OS, device control और सावधान file handling भी जरूरी हैं।"
+    },
+    {
+      "question": "Office PC पर personal USB लगा सकते हैं?",
+      "answer": "Organisation policy पर निर्भर है। Data loss/malware risk के कारण कई workplaces removable media प्रतिबंधित करते हैं।"
+    },
+    {
+      "question": "गलती से unknown USB लगा दी तो क्या करें?",
+      "answer": "कुछ execute न करें, drive eject करें, alert पर कार्रवाई करें और office device हो तो IT/security team को बताएँ। Credentials दिए हों तो clean device से account secure करें।"
     }
   ],
-  "conclusion": "USB drive का उपयोग तभी करें जब उसका source विश्वसनीय हो और transfer की अनुमति हो। Unknown media को सीधे मुख्य PC में न लगाएँ और office policy का पालन करें।",
+  "conclusion": "USB drive को दूसरे device में इस्तेमाल करने से पहले scan करें और केवल जरूरी files copy करें। Important data का backup रखें। किसी unknown USB को “format करके safe” मानना सही नहीं, क्योंकि malicious hardware behavior या firmware risk format से नहीं हटता। Device provenance और approved source सबसे महत्वपूर्ण हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Stay Safe Online: Simple Tips for Adults",
-      "publisher": "FBI",
-      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
     },
     {
-      "title": "Secure Our World",
-      "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "publisher": "Federal Trade Commission",
+      "title": "Online scams और phishing से बचाव",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Windows Update के सामान्य सवाल और उपाय",
+      "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq"
     }
   ],
   "visual": "pc",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

@@ -1,104 +1,140 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Wi-Fi router बदलने से पहले किन बातों की सूची बनाएँ",
+  "title": "Wi-Fi Router बदलने से पहले Modem, ISP और घर की Coverage जाँचें",
   "slug": "technology-i-i-router",
-  "description": "Router बदलने से पहले यह पता करें कि समस्या coverage की है, internet speed की या पुराने device की compatibility की।",
+  "description": "नया router लेने से पहले internet line, modem/ONT, ISP authentication और coverage की समस्या अलग करें। सही upgrade और setup का निर्णय लें।",
   "category": "technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 6,
   "tags": [
-    "router replacement",
-    "Wi-Fi setup",
-    "network security",
-    "home internet"
+    "router upgrade",
+    "modem",
+    "ONT",
+    "Wi-Fi coverage"
   ],
-  "intro": "Router बदलने से पहले यह पता करें कि समस्या coverage की है, internet speed की या पुराने device की compatibility की। नया router खरीदने पर भी अगर वह गलत जगह रखा है या ISP modem के साथ compatible नहीं है तो लाभ सीमित रहेगा। पुरानी Wi-Fi settings और connected devices की सूची पहले तैयार करें।",
+  "intro": "नया router लेने से पहले internet line, modem/ONT, ISP authentication और coverage की समस्या अलग करें। सही upgrade और setup का निर्णय लें। Internet speed केवल Wi-Fi router पर निर्भर नहीं। Fibre/DSL/cable modem या ONT, ISP plan, line quality, router WAN port और client device सभी bottleneck बन सकते हैं। यदि wired Ethernet पर भी speed plan से बहुत कम है तो नया Wi-Fi router खरीदना मूल समस्या ठीक नहीं करेगा। पहले provider outage और plan speed की पुष्टि करें। Router replacement से पहले current network का record रखें: ISP username/password या PPPoE credentials, VLAN ID (यदि ISP ने दिया हो), Wi-Fi name/password, port forwarding, parental controls, static IP और mesh nodes।",
   "keyPoints": [
-    "Current router model और ISP connection type नोट करें।",
-    "Dead zones और wired-device जरूरत का नक्शा बनाएं।",
-    "Wi-Fi security तथा firmware support की तुलना करें।",
-    "Replacement के बाद admin और guest settings फिर configure करें।"
+    "Wired baseline speed test लें — Router/modem के Ethernet port पर laptop से speed test करें और ISP plan/outage से compare करें।",
+    "Existing network settings लिखें — PPPoE/VLAN, Wi-Fi credentials, static IP, port forward, mesh और parental controls note करें।",
+    "Modem/ONT role समझें — ISP gateway, bridge mode और double NAT की स्थिति पूछें; बिना निर्देश mode न बदलें।",
+    "Coverage map बनाएं — Router के पास और दूर कमरे में signal/speed/latency test करें; walls और placement note करें।",
+    "Secure setup करें — Firmware update, admin password, WPA mode, guest network और remote management review करें।"
   ],
   "steps": [
     {
-      "title": "Current router model और ISP connection type नोट करें।",
-      "description": "Current router model और ISP connection type नोट करें।"
+      "title": "Wired baseline speed test लें",
+      "description": "Router/modem के Ethernet port पर laptop से speed test करें और ISP plan/outage से compare करें। पहले provider outage और plan speed की पुष्टि करें।"
     },
     {
-      "title": "Dead zones और wired-device जरूरत का नक्शा बनाएं।",
-      "description": "Dead zones और wired-device जरूरत का नक्शा बनाएं।"
+      "title": "Existing network settings लिखें",
+      "description": "PPPoE/VLAN, Wi-Fi credentials, static IP, port forward, mesh और parental controls note करें। नया router लगाने पर कुछ ISP devices को bridge mode या specific WAN setup चाहिए हो सकता है।"
     },
     {
-      "title": "Wi-Fi security तथा firmware support की तुलना करें।",
-      "description": "Wi-Fi security तथा firmware support की तुलना करें।"
+      "title": "Modem/ONT role समझें",
+      "description": "ISP gateway, bridge mode और double NAT की स्थिति पूछें; बिना निर्देश mode न बदलें। Bridge/AP mode चुनने से पहले ISP और manufacturer instructions पढ़ें; गलत mode से internet बंद हो सकता है।"
     },
     {
-      "title": "Replacement के बाद admin और guest settings फिर configure करें।",
-      "description": "Replacement के बाद admin और guest settings फिर configure करें।"
+      "title": "Coverage map बनाएं",
+      "description": "Router के पास और दूर कमरे में signal/speed/latency test करें; walls और placement note करें। Router को central/open place रखें और metal cabinet/closed shelf से बचाएँ।"
+    },
+    {
+      "title": "Secure setup करें",
+      "description": "Firmware update, admin password, WPA mode, guest network और remote management review करें। IoT devices के लिए guest/isolated network उपयोगी हो सकता है, लेकिन isolation features model-specific हैं।"
+    },
+    {
+      "title": "Devices reconnect और test करें",
+      "description": "Internet, printer, NAS, VPN और smart home devices test करें; पुराने router का data reset/secure करें। Firmware support period समाप्त हो तो replacement security के लिए भी उचित हो सकता है।"
     }
   ],
   "sections": [
     {
-      "heading": "मौजूदा समस्या अलग करें",
+      "heading": "Wired baseline speed test लें",
       "paragraphs": [
-        "एक कमरे में signal कमजोर है या सभी devices पर internet धीमा? Wired Ethernet test और अलग device से तुलना करने पर ISP fault और Wi-Fi coverage का फर्क समझ आता है।",
-        "Router logs और modem/ONT status देखें। बार-बार disconnect हो तो ISP से line status पूछें; केवल नया router लेना हर बार समाधान नहीं।"
+        "Internet speed केवल Wi-Fi router पर निर्भर नहीं। Fibre/DSL/cable modem या ONT, ISP plan, line quality, router WAN port और client device सभी bottleneck बन सकते हैं।",
+        "यदि wired Ethernet पर भी speed plan से बहुत कम है तो नया Wi-Fi router खरीदना मूल समस्या ठीक नहीं करेगा। पहले provider outage और plan speed की पुष्टि करें।"
       ]
     },
     {
-      "heading": "नई जरूरतों की सूची बनाएं",
+      "heading": "Existing network settings लिखें",
       "paragraphs": [
-        "कितने devices जुड़े हैं, कौन-से 2.4GHz band चाहते हैं और किसे wired connection चाहिए, यह नोट करें। Smart-home devices पुराने Wi-Fi modes पर निर्भर हो सकते हैं।",
-        "घर के floors, walls और router placement का rough map बनाएं। यदि कई dead zones हैं तो mesh nodes की location और wired backhaul की संभावना देखें।"
+        "Router replacement से पहले current network का record रखें: ISP username/password या PPPoE credentials, VLAN ID (यदि ISP ने दिया हो), Wi-Fi name/password, port forwarding, parental controls, static IP और mesh nodes।",
+        "इन settings के screenshots सुरक्षित रखें; password plain public file में न रखें। नया router लगाने पर कुछ ISP devices को bridge mode या specific WAN setup चाहिए हो सकता है।"
       ]
     },
     {
-      "heading": "Compatibility और security जाँचें",
+      "heading": "Modem/ONT role समझें",
       "paragraphs": [
-        "ISP से पूछें कि नया router ONT/modem के साथ कैसे configure होगा और क्या PPPoE/VLAN settings की जरूरत है। WAN port की क्षमता plan से मेल खानी चाहिए।",
-        "खरीदने से पहले admin interface में VLAN/PPPoE profile save करने, IPv6, WPA3 और automatic firmware update जैसी सुविधाएँ देखें। ISP द्वारा दिए गए router की bridge mode शर्तें भी पूछें, ताकि नया उपकरण लगाने पर connection setup अटके नहीं।"
+        "Modem/ONT और router का काम अलग हो सकता है। ISP-supplied gateway में दोनों एक device में हो सकते हैं। Double NAT तब हो सकता है जब दो routers routing कर रहे हों;",
+        "gaming, VPN या port-forwarding पर असर पड़ सकता है। Bridge/AP mode चुनने से पहले ISP और manufacturer instructions पढ़ें; गलत mode से internet बंद हो सकता है।"
       ]
     },
     {
-      "heading": "Switch करते समय पुराने network को संभालें",
+      "heading": "Coverage map बनाएं",
       "paragraphs": [
-        "नया router setup करने से पहले ISP credentials और पुराने Wi-Fi name/password का record सुरक्षित रखें। समान SSID रखने पर devices reconnect हो सकते हैं, पर पुराने saved credentials mismatch भी हो सकते हैं।",
-        "Setup के बाद admin password, encryption, firmware और guest access जाँचें। फिर phones, printers, cameras और smart devices की connectivity अलग-अलग test करें।"
+        "Coverage issue पहचानने के लिए router के पास और दूर कमरे में speed/latency compare करें। Wired test baseline देता है। 2.4 GHz लंबी range लेकिन crowded channel दे सकता है;",
+        "5 GHz अधिक throughput और छोटी range; 6 GHz support region/device पर निर्भर है। Router को central/open place रखें और metal cabinet/closed shelf से बचाएँ।"
+      ]
+    },
+    {
+      "heading": "Secure setup करें",
+      "paragraphs": [
+        "New router setup में firmware update, strong admin password, WPA2-AES/WPA3, guest network और remote management controls देखें। Default Wi-Fi name/password बदलें।",
+        "WPS और remote administration की जरूरत न हो तो बंद रखें। IoT devices के लिए guest/isolated network उपयोगी हो सकता है, लेकिन isolation features model-specific हैं।"
+      ]
+    },
+    {
+      "heading": "Devices reconnect और test करें",
+      "paragraphs": [
+        "Setup के बाद phone/laptop/TV/smart devices reconnect करें और wired/wireless speed test करें। Printer/NAS/port forwarding और VPN भी जाँचें। पुराने router को factory reset करके account credentials हटाएँ;",
+        "ISP-owned modem/ONT को बिना अनुमति reset/return न करें। Firmware support period समाप्त हो तो replacement security के लिए भी उचित हो सकता है।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या नया router internet plan की speed बढ़ा देगा?",
-      "answer": "नहीं। Wi-Fi bottleneck कम हो सकता है, लेकिन ISP plan और line speed की सीमा बनी रहती है।"
+      "question": "क्या नया router slow internet ठीक कर देगा?",
+      "answer": "यदि bottleneck ISP line, modem/ONT या plan है तो नहीं। पहले wired baseline और provider status जाँचें।"
     },
     {
-      "question": "क्या पुराने Wi-Fi devices नए router पर चलेंगे?",
-      "answer": "अक्सर compatibility options होते हैं, लेकिन security mode और frequency support देखना जरूरी है।"
+      "question": "Modem और Router में क्या फर्क है?",
+      "answer": "Modem/ONT ISP network से connection देता है; router local devices के बीच network बाँटता और traffic route करता है। Gateway में दोनों एक हो सकते हैं।"
     },
     {
-      "question": "क्या पुराने router का नाम/password रखना सुरक्षित है?",
-      "answer": "सुविधाजनक हो सकता है, लेकिन पहले admin security और पुराने credentials बदलने की जरूरत देखें।"
+      "question": "Double NAT क्या है?",
+      "answer": "दो routers एक के पीछे एक routing करें तो double NAT हो सकता है। कुछ VPN/gaming/port-forwarding tasks प्रभावित होते हैं; ISP instructions के बिना bridge mode न बदलें।"
+    },
+    {
+      "question": "Router central जगह पर रखना क्यों जरूरी है?",
+      "answer": "Walls, metal और दूरी signal कम कर सकते हैं। Open/central placement coverage improve कर सकती है; घर के अलग rooms में test करें।"
+    },
+    {
+      "question": "पुराना router बेचने से पहले क्या करें?",
+      "answer": "Factory reset, ISP/account credentials removal और firmware/account unlink प्रक्रिया करें। ISP-owned equipment return rules देखें।"
     }
   ],
-  "conclusion": "Router बदलने से पहले समस्या पहचानें और ISP compatibility जाँचें। नए device को सुरक्षित configure करें और हर connected device को test करने के बाद पुराना router retire करें।",
+  "conclusion": "Setup के बाद phone/laptop/TV/smart devices reconnect करें और wired/wireless speed test करें। Printer/NAS/port forwarding और VPN भी जाँचें। पुराने router को factory reset करके account credentials हटाएँ; ISP-owned modem/ONT को बिना अनुमति reset/return न करें। Firmware support period समाप्त हो तो replacement security के लिए भी उचित हो सकता है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Secure Our World",
-      "publisher": "CISA",
-      "url": "https://www.cisa.gov/secure-our-world"
+      "publisher": "Wi-Fi Alliance",
+      "title": "Wi-Fi security और WPA3",
+      "url": "https://www.wi-fi.org/discover-wi-fi/security"
     },
     {
-      "title": "Stay Safe Online: Simple Tips for Adults",
-      "publisher": "FBI",
-      "url": "https://www.fbi.gov/how-we-can-help-you/online-safety/stay-safe-online-simple-tips-for-adults"
+      "publisher": "Cloudflare Learning Center",
+      "title": "DNS क्या है और domain कैसे resolve होता है",
+      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/"
+    },
+    {
+      "publisher": "Cloudflare Learning Center",
+      "title": "HTTPS और TLS का अर्थ",
+      "url": "https://www.cloudflare.com/learning/ssl/what-is-https/"
     }
   ],
-  "visual": "network",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "visual": "router",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

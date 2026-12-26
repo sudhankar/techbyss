@@ -1,104 +1,135 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "AI-generated तस्वीरों की सीमाएँ कैसे समझें",
+  "title": "AI से बनी तस्वीरों को पहचानें, जाँचें और जिम्मेदारी से इस्तेमाल करें",
   "slug": "ai-technology-images",
-  "description": "AI से बनी तस्वीर असली फोटो जैसी दिख सकती है, लेकिन केवल दृश्य देखकर यह तय करना कठिन है कि उसे किसने, कब और कैसे बनाया।",
+  "description": "AI-generated image में वास्तविक और काल्पनिक तत्व मिल सकते हैं। इस गाइड में तस्वीर की जाँच, disclosure, privacy और उपयोग-अधिकार समझाए गए हैं।",
   "category": "ai-technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 8,
   "tags": [
-    "AI images",
-    "deepfake awareness",
-    "image verification",
-    "digital literacy"
+    "AI image",
+    "image authenticity",
+    "content credentials",
+    "digital media"
   ],
-  "intro": "AI से बनी तस्वीर असली फोटो जैसी दिख सकती है, लेकिन केवल दृश्य देखकर यह तय करना कठिन है कि उसे किसने, कब और कैसे बनाया। उलटी खोज, मूल upload और उपलब्ध provenance जानकारी मदद कर सकती है, पर कोई एक तरीका हर तस्वीर की सच्चाई साबित नहीं करता। किसी व्यक्ति, घटना या समाचार से जुड़ी तस्वीर साझा करने से पहले संदर्भ की जाँच करें।",
+  "intro": "AI-generated image में वास्तविक और काल्पनिक तत्व मिल सकते हैं। इस गाइड में तस्वीर की जाँच, disclosure, privacy और उपयोग-अधिकार समझाए गए हैं। AI image generator text prompt से नई तस्वीर बना सकता है, लेकिन तस्वीर में दिख रही चीज का वास्तविक दुनिया में होना जरूरी नहीं। उंगलियों, लिखे हुए शब्द, reflections, लोगो, shadow और background में ऐसी गलतियाँ हो सकती हैं जिन्हें पहली नजर में पकड़ना कठिन है। इसलिए सुंदर दिखना या high resolution होना authenticity का प्रमाण नहीं है। तस्वीर का उपयोग तय करने से पहले पूछें कि उसे किस उद्देश्य से इस्तेमाल करेंगे: निजी artwork, विज्ञापन, समाचार, product listing या किसी वास्तविक व्यक्ति की तस्वीर के रूप में।",
   "keyPoints": [
-    "तस्वीर के साथ उसका मूल स्रोत और पहली उपलब्ध तारीख खोजें।",
-    "चेहरे, हाथ, लिखावट और पृष्ठभूमि को संकेत मानें, निर्णायक प्रमाण नहीं।",
-    "Content credentials मौजूद हों तो उनका अर्थ और सीमा पढ़ें।",
-    "गंभीर दावे के लिए अलग स्वतंत्र स्रोत से पुष्टि करें।"
+    "उद्देश्य पहले तय करें — तस्वीर artwork है, illustration है या वास्तविक घटना का प्रमाण दिखाना चाहती है—यह पहले तय करें। News या product evidence में generated image न रखें।",
+    "Prompt में पहचान की सावधानी रखें — किसी असली व्यक्ति का चेहरा, private detail या protected logo उपयोग करने से पहले अनुमति और tool की terms जाँचें।",
+    "Output को zoom करके जाँचें — हाथ, चेहरे, लिखावट, shadow, mirror और background में असंगति ढूँढें; छोटी crop भी context बदल सकती है।",
+    "Metadata और provenance देखें — उपलब्ध Content Credentials या metadata सुरक्षित रखें। Metadata न मिले तो उसे authenticity का प्रमाण या खंडन न मानें।",
+    "साफ disclosure जोड़ें — जहाँ पाठक को वास्तविक photo समझने का खतरा हो वहाँ “AI से निर्मित चित्र” लिखें, विशेषकर news और विज्ञापन में।"
   ],
   "steps": [
     {
-      "title": "तस्वीर के साथ उसका मूल स्रोत और पहली उपलब्ध तारीख खोजें।",
-      "description": "तस्वीर के साथ उसका मूल स्रोत और पहली उपलब्ध तारीख खोजें।"
+      "title": "उद्देश्य पहले तय करें",
+      "description": "तस्वीर artwork है, illustration है या वास्तविक घटना का प्रमाण दिखाना चाहती है—यह पहले तय करें। News या product evidence में generated image न रखें। इसलिए सुंदर दिखना या high resolution होना authenticity का प्रमाण नहीं है।"
     },
     {
-      "title": "चेहरे, हाथ, लिखावट और पृष्ठभूमि को संकेत मानें, निर्णायक प्रमाण नहीं।",
-      "description": "चेहरे, हाथ, लिखावट और पृष्ठभूमि को संकेत मानें, निर्णायक प्रमाण नहीं।"
+      "title": "Prompt में पहचान की सावधानी रखें",
+      "description": "किसी असली व्यक्ति का चेहरा, private detail या protected logo उपयोग करने से पहले अनुमति और tool की terms जाँचें। किसी वास्तविक व्यक्ति की नकली तस्वीर बनाना, बिना अनुमति चेहरा उपयोग करना या किसी घटना का झूठा दृश्य बनाना नुकसान पहुँचा सकता है।"
     },
     {
-      "title": "Content credentials मौजूद हों तो उनका अर्थ और सीमा पढ़ें।",
-      "description": "Content credentials मौजूद हों तो उनका अर्थ और सीमा पढ़ें।"
+      "title": "Output को zoom करके जाँचें",
+      "description": "हाथ, चेहरे, लिखावट, shadow, mirror और background में असंगति ढूँढें; छोटी crop भी context बदल सकती है। जिस image tool का उपयोग किया है उसकी current terms और commercial-use नियम पढ़ें; अलग services के नियम एक जैसे नहीं होते।"
     },
     {
-      "title": "गंभीर दावे के लिए अलग स्वतंत्र स्रोत से पुष्टि करें।",
-      "description": "गंभीर दावे के लिए अलग स्वतंत्र स्रोत से पुष्टि करें।"
+      "title": "Metadata और provenance देखें",
+      "description": "उपलब्ध Content Credentials या metadata सुरक्षित रखें। Metadata न मिले तो उसे authenticity का प्रमाण या खंडन न मानें। Reverse image search या provenance metadata मदद कर सकता है, लेकिन हर AI image में metadata मौजूद नहीं होता और metadata का न होना भी नकली होने का प्रमाण नहीं है।"
+    },
+    {
+      "title": "साफ disclosure जोड़ें",
+      "description": "जहाँ पाठक को वास्तविक photo समझने का खतरा हो वहाँ “AI से निर्मित चित्र” लिखें, विशेषकर news और विज्ञापन में। Product की वास्तविक shape, port, label या size दिखाना जरूरी हो तो AI image को प्रमाण के रूप में न इस्तेमाल करें; original product photo या official diagram दें।"
+    },
+    {
+      "title": "Licence और consent रिकॉर्ड रखें",
+      "description": "Tool terms, prompt, output date और permission का रिकॉर्ड रखें ताकि बाद में उपयोग का अधिकार समझा जा सके। अगर कोई व्यक्ति तस्वीर हटाने का अनुरोध करे या अधिकार पर विवाद हो तो publication रोककर licence/consent की समीक्षा करें।"
     }
   ],
   "sections": [
     {
-      "heading": "तस्वीर का संदर्भ जुटाएँ",
+      "heading": "उद्देश्य पहले तय करें",
       "paragraphs": [
-        "जिस post या message में तस्वीर मिली है, उसका URL, account और publication date सुरक्षित रखें। वही तस्वीर पुराने संदर्भ में भी इस्तेमाल हुई हो सकती है।",
-        "Caption में कही गई जगह, समय और व्यक्ति की पहचान को अलग-अलग जाँचें। एक असली तस्वीर को गलत घटना से जोड़ देना भी misinformation है।"
+        "AI image generator text prompt से नई तस्वीर बना सकता है, लेकिन तस्वीर में दिख रही चीज का वास्तविक दुनिया में होना जरूरी नहीं।",
+        "उंगलियों, लिखे हुए शब्द, reflections, लोगो, shadow और background में ऐसी गलतियाँ हो सकती हैं जिन्हें पहली नजर में पकड़ना कठिन है। इसलिए सुंदर दिखना या high resolution होना authenticity का प्रमाण नहीं है।"
       ]
     },
     {
-      "heading": "दृश्य संकेतों को सावधानी से पढ़ें",
+      "heading": "Prompt में पहचान की सावधानी रखें",
       "paragraphs": [
-        "असंगत परछाईं, गलत अक्षर, असामान्य उँगलियाँ या दोहराए pattern संदेह पैदा कर सकते हैं। लेकिन नए image models ऐसी खामियाँ कम कर सकते हैं, और असली camera photo भी compression से बिगड़ती है।",
-        "Reverse image search से समान या पुरानी तस्वीर मिल सकती है। परिणाम न मिलने का अर्थ यह नहीं कि तस्वीर नई या असली है; search index में हर image मौजूद नहीं होती।"
+        "तस्वीर का उपयोग तय करने से पहले पूछें कि उसे किस उद्देश्य से इस्तेमाल करेंगे: निजी artwork, विज्ञापन, समाचार, product listing या किसी वास्तविक व्यक्ति की तस्वीर के रूप में।",
+        "जोखिम उद्देश्य के साथ बदलता है। किसी वास्तविक व्यक्ति की नकली तस्वीर बनाना, बिना अनुमति चेहरा उपयोग करना या किसी घटना का झूठा दृश्य बनाना नुकसान पहुँचा सकता है।"
       ]
     },
     {
-      "heading": "Provenance और metadata समझें",
+      "heading": "Output को zoom करके जाँचें",
       "paragraphs": [
-        "कुछ files में creation history या Content Credentials जैसे cryptographic provenance records हो सकते हैं। वे बताएँगे कि किस प्रक्रिया की जानकारी दर्ज है, यदि record मौजूद और intact है।",
-        "Metadata हट सकता है और हर platform उसे सुरक्षित नहीं रखता। Credentials न दिखने से तस्वीर fake साबित नहीं होती; मौजूद record भी तस्वीर में दिखी घटना को अपने-आप सच नहीं बनाता।"
+        "तस्वीर बनाते समय prompt में व्यक्ति की पहचान, brand logo, copyrighted character या निजी जानकारी शामिल करने से पहले अधिकार और अनुमति समझें।",
+        "किसी वास्तविक व्यक्ति की likeness पर आधारित चित्र के लिए सहमति लें। जिस image tool का उपयोग किया है उसकी current terms और commercial-use नियम पढ़ें; अलग services के नियम एक जैसे नहीं होते।"
       ]
     },
     {
-      "heading": "शेयर करने से पहले पुष्टि करें",
+      "heading": "Metadata और provenance देखें",
       "paragraphs": [
-        "यदि तस्वीर किसी दुर्घटना, सार्वजनिक व्यक्ति या हिंसक घटना से जुड़ी है, तो विश्वसनीय समाचार संस्थानों और संबंधित संस्था के आधिकारिक बयान खोजें। जल्दबाजी में caption सहित forward न करें।",
-        "किसी निजी व्यक्ति की synthetic तस्वीर को बिना सहमति उसकी पहचान के साथ पोस्ट न करें। यदि तस्वीर किसी व्यक्ति को नुकसान पहुँचा सकती है, तो उसे दोबारा upload या forward करने के बजाय platform पर report करें और मूल पोस्ट का संदर्भ सुरक्षित रखें।"
+        "तस्वीर मिलने के बाद उसे zoom करके कई हिस्सों में देखें। हाथ, दाँत, कान, चश्मा, text, clock, प्रतिबिंब और वस्तुओं की सीमाएँ जाँचें।",
+        "Reverse image search या provenance metadata मदद कर सकता है, लेकिन हर AI image में metadata मौजूद नहीं होता और metadata का न होना भी नकली होने का प्रमाण नहीं है।"
+      ]
+    },
+    {
+      "heading": "साफ disclosure जोड़ें",
+      "paragraphs": [
+        "किसी तस्वीर को “असली फोटो” बताकर प्रकाशित न करें जब वह AI-generated या heavily altered हो। समाचार, शिक्षा और product information में disclosure दें।",
+        "Product की वास्तविक shape, port, label या size दिखाना जरूरी हो तो AI image को प्रमाण के रूप में न इस्तेमाल करें; original product photo या official diagram दें।"
+      ]
+    },
+    {
+      "heading": "Licence और consent रिकॉर्ड रखें",
+      "paragraphs": [
+        "एक सुरक्षित workflow रखें: prompt और tool का नाम नोट करें, output की जाँच करें, source/provenance जानकारी बचाएँ और final image के साथ",
+        "disclosure तैयार करें। अगर कोई व्यक्ति तस्वीर हटाने का अनुरोध करे या अधिकार पर विवाद हो तो publication रोककर licence/consent की समीक्षा करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या AI image detector पक्का बता सकता है?",
-      "answer": "नहीं। Detector गलत positive और गलत negative दे सकता है। परिणाम को एक संकेत समझें, निर्णायक फैसला नहीं।"
+      "question": "क्या AI image को असली फोटो की तरह इस्तेमाल कर सकते हैं?",
+      "answer": "ऐसा करना पाठक को भ्रमित कर सकता है। समाचार, product proof, सरकारी सूचना या किसी वास्तविक घटना के संदर्भ में साफ disclosure दें और प्रमाण के लिए वास्तविक स्रोत उपयोग करें।"
     },
     {
-      "question": "तस्वीर में Content Credentials न हों तो?",
-      "answer": "इससे तस्वीर के असली या नकली होने का निष्कर्ष नहीं निकलता। मूल स्रोत और स्वतंत्र पुष्टि खोजें।"
+      "question": "क्या हर AI image में Content Credentials होंगे?",
+      "answer": "नहीं। अलग tools और export process में metadata बदल सकता है या हट सकता है। Metadata की मौजूदगी भी तस्वीर के हर दृश्य विवरण को सत्यापित नहीं करती।"
     },
     {
-      "question": "किसी खबर की तस्वीर कब साझा करें?",
-      "answer": "जब स्रोत, तारीख, स्थान और संदर्भ विश्वसनीय स्वतंत्र प्रमाण से मेल खाते हों।"
+      "question": "क्या AI image का commercial उपयोग हमेशा अनुमति-प्राप्त है?",
+      "answer": "नहीं। Tool की terms, input image के अधिकार, trademark और स्थानीय कानून मायने रखते हैं। किसी व्यक्ति की likeness के लिए सहमति भी जरूरी हो सकती है।"
+    },
+    {
+      "question": "किस तरह की गलती सबसे पहले जाँचें?",
+      "answer": "हाथ, text, logos, reflections, shadows और object geometry देखें। फिर source, prompt और image context को अलग से verify करें।"
+    },
+    {
+      "question": "किसी दूसरे व्यक्ति की photo से AI image बनाना ठीक है?",
+      "answer": "बिना अनुमति किसी की पहचान/चेहरा उपयोग करना privacy और reputational harm पैदा कर सकता है। पहले consent लें और tool की policy पढ़ें।"
     }
   ],
-  "conclusion": "तस्वीर को अकेले प्रमाण न मानें। उसका मूल स्रोत, संदर्भ, उपलब्ध provenance और स्वतंत्र पुष्टि साथ देखकर ही दावा करें; संदेह बचा हो तो उसे स्पष्ट करें या साझा न करें।",
+  "conclusion": "एक सुरक्षित workflow रखें: prompt और tool का नाम नोट करें, output की जाँच करें, source/provenance जानकारी बचाएँ और final image के साथ disclosure तैयार करें। अगर कोई व्यक्ति तस्वीर हटाने का अनुरोध करे या अधिकार पर विवाद हो तो publication रोककर licence/consent की समीक्षा करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "AI Risk Management Framework",
       "publisher": "NIST",
+      "title": "AI Risk Management Framework",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     },
     {
-      "title": "Top 10 for Large Language Model Applications",
-      "publisher": "OWASP",
-      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+      "publisher": "OpenAI Help Center",
+      "title": "Consumer services में डेटा का उपयोग",
+      "url": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
     }
   ],
   "visual": "ai",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

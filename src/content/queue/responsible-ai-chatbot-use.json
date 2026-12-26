@@ -1,104 +1,135 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "AI चैटबॉट से बेहतर और जिम्मेदार परिणाम पाने का तरीका",
+  "title": "AI Chatbot की सीमाएँ समझें: कब जवाब पर भरोसा नहीं करना चाहिए",
   "slug": "responsible-ai-chatbot-use",
-  "description": "AI chatbot को उपयोगी सहायक बनाने के लिए उससे काम का मसौदा, विकल्प या व्याख्या माँगें—लेकिन निजी निर्णय और सत्यापन अपने पास रखें।",
+  "description": "AI हर सवाल का सही जवाब नहीं जानता। इस गाइड में uncertainty, hallucination, context limit और human review की जरूरत को उदाहरणों से समझें।",
   "category": "ai-technology",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
+    "AI limitations",
+    "hallucination",
     "responsible AI",
-    "chatbot safety",
-    "privacy",
-    "AI literacy"
+    "human review"
   ],
-  "intro": "AI chatbot को उपयोगी सहायक बनाने के लिए उससे काम का मसौदा, विकल्प या व्याख्या माँगें—लेकिन निजी निर्णय और सत्यापन अपने पास रखें। प्रश्न में संदर्भ और सीमा साफ रखें, संवेदनशील डेटा न दें, और महत्वपूर्ण उत्तर को मूल स्रोत से मिलाएँ। शिक्षा, नौकरी, खरीदारी या स्वास्थ्य जैसे फैसलों में chatbot की भाषा को विशेषज्ञ सलाह या प्रमाण न समझें।",
+  "intro": "AI हर सवाल का सही जवाब नहीं जानता। इस गाइड में uncertainty, hallucination, context limit और human review की जरूरत को उदाहरणों से समझें। AI chatbot उपयोगकर्ता के prompt के आधार पर संभावित उत्तर बनाता है; यह किसी इंसान की तरह हर तथ्य को अनुभव से “जानता” नहीं। इसलिए वह अधूरी जानकारी को पूरा करके बोल सकता है। इसे hallucination कहते हैं। इसका मतलब हर उत्तर गलत नहीं, बल्कि यह कि उत्तर को प्रमाण के बिना अंतिम सत्य मानना सुरक्षित नहीं। चार संकेतों पर विशेष ध्यान दें: बहुत सटीक दिखता लेकिन source रहित number, nonexistent citation, पुराने product menu का वर्तमान निर्देश, और ऐसा उत्तर जो आपकी धारणा से सहमत होने के लिए विरोधी प्रमाण अनदेखा कर दे।",
   "keyPoints": [
-    "काम के उद्देश्य और पाठक को पहले स्पष्ट करें।",
-    "किसी व्यक्ति की पहचान, पासवर्ड या गोपनीय दस्तावेज़ prompt में न डालें।",
-    "तथ्य, राय और अनुमान को अलग-अलग दिखाने को कहें।",
-    "जवाब को मूल स्रोत और अपने संदर्भ से जाँचें।"
+    "गलती की कीमत तय करें — काम को low, medium या high impact में बाँटें। High-impact निर्णय में AI को अकेला authority न बनने दें।",
+    "Assumptions पूछें — Model से बताने को कहें कि उसने कौन-सी बात मानी है और कौन-सी जानकारी उसके पास नहीं है।",
+    "Source और तारीख जाँचें — किसी भी number, policy या product feature के लिए current primary source खोलें।",
+    "उत्तर को तीन हिस्सों में बाँटें — पुष्ट तथ्य, व्याख्या और अज्ञात जानकारी अलग करवाएँ; unverified अनुमान को अलग label दें।",
+    "महत्वपूर्ण output की human review करें — Legal, finance, medical, security या production code में qualified reviewer से पुष्टि लें।"
+  ],
+  "steps": [
+    {
+      "title": "गलती की कीमत तय करें",
+      "description": "काम को low, medium या high impact में बाँटें। High-impact निर्णय में AI को अकेला authority न बनने दें। इसका मतलब हर उत्तर गलत नहीं, बल्कि यह कि उत्तर को प्रमाण के बिना अंतिम सत्य मानना सुरक्षित नहीं।"
+    },
+    {
+      "title": "Assumptions पूछें",
+      "description": "Model से बताने को कहें कि उसने कौन-सी बात मानी है और कौन-सी जानकारी उसके पास नहीं है। Model की confidence शैली को probability या सत्यता का माप न समझें।"
+    },
+    {
+      "title": "Source और तारीख जाँचें",
+      "description": "किसी भी number, policy या product feature के लिए current primary source खोलें। जोखिम अधिक हो तो AI को सहायक तक सीमित रखें और qualified person से पुष्टि लें।"
+    },
+    {
+      "title": "उत्तर को तीन हिस्सों में बाँटें",
+      "description": "पुष्ट तथ्य, व्याख्या और अज्ञात जानकारी अलग करवाएँ; unverified अनुमान को अलग label दें। अगर model बिना स्रोत के दावा कर रहा है तो उसे नया दावा बनाने के बजाय official documentation खोजने/खोलने का चरण अपनाएँ।"
+    },
+    {
+      "title": "महत्वपूर्ण output की human review करें",
+      "description": "Legal, finance, medical, security या production code में qualified reviewer से पुष्टि लें। Model से बनाया गया checklist भी वास्तविक process की जगह नहीं लेता।"
+    },
+    {
+      "title": "रोकने का नियम रखें",
+      "description": "Contradiction, fake references, data exposure या समझ न आने वाली सलाह मिलने पर कार्य रोकें और official help लें। अच्छी AI literacy का अर्थ AI का अधिक उपयोग नहीं, सही समय पर उस पर निर्भर न रहना भी है।"
+    }
   ],
   "sections": [
     {
-      "heading": "किस काम के लिए उपयोग करना है तय करें",
+      "heading": "गलती की कीमत तय करें",
       "paragraphs": [
-        "Chatbot को brainstorming, draft structure या भाषा सुधार जैसे सहायक काम दें। Hiring, loan approval, employee evaluation या किसी व्यक्ति की पात्रता तय करने जैसे असरदार फैसले बिना मानवीय समीक्षा के उससे न करवाएँ। पहले तय करें कि अंतिम निर्णय की जवाबदेही किसकी होगी।",
-        "एक समय में एक स्पष्ट काम दें। “भारत में नए smartphone की पूरी जानकारी” की जगह अपना budget, उपयोग, जरूरी feature और जिन बातों की पुष्टि चाहिए उन्हें लिखें।"
+        "AI chatbot उपयोगकर्ता के prompt के आधार पर संभावित उत्तर बनाता है; यह किसी इंसान की तरह हर तथ्य को अनुभव से “जानता” नहीं। इसलिए वह अधूरी जानकारी को पूरा करके बोल सकता है।",
+        "इसे hallucination कहते हैं। इसका मतलब हर उत्तर गलत नहीं, बल्कि यह कि उत्तर को प्रमाण के बिना अंतिम सत्य मानना सुरक्षित नहीं।"
       ]
     },
     {
-      "heading": "Prompt में निजी डेटा सीमित रखें",
+      "heading": "Assumptions पूछें",
       "paragraphs": [
-        "किसी ग्राहक का नाम, फोन, पता, account number, password, API key या confidential business file साझा न करें। वास्तविक उदाहरण समझाना हो तो काल्पनिक नाम और बदले हुए आँकड़े इस्तेमाल करें।",
-        "जिस सेवा का उपयोग कर रहे हैं उसकी data retention, training, sharing और deletion policy देखें। संगठन का काम हो तो केवल स्वीकृत account और policy का पालन करें।"
+        "चार संकेतों पर विशेष ध्यान दें: बहुत सटीक दिखता लेकिन source रहित number, nonexistent citation, पुराने product menu का वर्तमान निर्देश, और",
+        "ऐसा उत्तर जो आपकी धारणा से सहमत होने के लिए विरोधी प्रमाण अनदेखा कर दे। Model की confidence शैली को probability या सत्यता का माप न समझें।"
       ]
     },
     {
-      "heading": "उत्तर की विश्वसनीयता परखें",
+      "heading": "Source और तारीख जाँचें",
       "paragraphs": [
-        "AI output में पक्षपात, छूटा हुआ संदर्भ और आत्मविश्वास से कही गई गलत बात हो सकती है। अलग-अलग उदाहरण देकर जाँचें कि जवाब समान परिस्थिति में निष्पक्ष है या किसी समूह के बारे में अनुचित धारणा दोहराता है।",
-        "Chatbot द्वारा दिए गए link को सीधे प्रमाण न मानें। link खोलें, publisher जाँचें और देखें कि पेज वास्तव में उसी दावे को support करता है। स्रोत न मिले तो दावे को हटाएँ या अनिश्चित लिखें।"
+        "AI को काम देने से पहले तय करें कि गलती की कीमत कितनी होगी। Brainstorming में मामूली गलती चल सकती है; legal filing, financial transfer, medical treatment,",
+        "security incident या production code में गलती गंभीर नुकसान कर सकती है। जोखिम अधिक हो तो AI को सहायक तक सीमित रखें और qualified person से पुष्टि लें।"
       ]
     },
     {
-      "heading": "मानवीय निर्णय और जिम्मेदारी रखें",
+      "heading": "उत्तर को तीन हिस्सों में बाँटें",
       "paragraphs": [
-        "AI generated text को बिना पढ़े email, report, public post या code में paste न करें। तथ्य, copyright, tone, bias और निजी जानकारी की जाँच करें।",
-        "स्कूल, नौकरी या ग्राहक कार्य में AI के उपयोग के नियम अलग हो सकते हैं। जमा करने या प्रकाशित करने से पहले संबंधित संस्था की policy पढ़ें और जहां आवश्यक हो AI सहायता का खुलासा करें।"
+        "जटिल सवाल में model से पहले assumptions और missing information पूछें। फिर उत्तर को “पुष्ट तथ्य”, “संभावित व्याख्या” और “अज्ञात” में",
+        "बाँटने को कहें। अगर model बिना स्रोत के दावा कर रहा है तो उसे नया दावा बनाने के बजाय official documentation खोजने/खोलने का चरण अपनाएँ।"
+      ]
+    },
+    {
+      "heading": "महत्वपूर्ण output की human review करें",
+      "paragraphs": [
+        "लंबे document या बातचीत में model कुछ पुरानी बातें भूल सकता है या context से बाहर की detail जोड़ सकता है। इसलिए महत्वपूर्ण constraints हर नए",
+        "task में संक्षेप में दोहराएँ और final output को source document से मिलाएँ। Model से बनाया गया checklist भी वास्तविक process की जगह नहीं लेता।"
+      ]
+    },
+    {
+      "heading": "रोकने का नियम रखें",
+      "paragraphs": [
+        "AI का उपयोग तब रोकें जब वह बार-बार contradictory उत्तर दे, reference न दे पाए, निजी data माँगे या आप उसकी सलाह को समझे बिना लागू करने जा रहे हों।",
+        "ऐसी स्थिति में मूल दस्तावेज़, support team या विशेषज्ञ तक जाएँ। अच्छी AI literacy का अर्थ AI का अधिक उपयोग नहीं, सही समय पर उस पर निर्भर न रहना भी है।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या chatbot का उत्तर हमेशा सही होता है?",
-      "answer": "नहीं। वह गलत तथ्य, पुरानी जानकारी या संदर्भ से बाहर निष्कर्ष दे सकता है। महत्वपूर्ण बातों को मूल स्रोत से जाँचें।"
+      "question": "Hallucination क्या है?",
+      "answer": "जब chatbot विश्वसनीय भाषा में गलत या गढ़ी हुई जानकारी देता है, उसे hallucination कहते हैं। यह नाम, तारीख, citation और product feature में हो सकता है।"
     },
     {
-      "question": "क्या मैं निजी document upload कर सकता हूँ?",
-      "answer": "पहले सेवा की privacy और retention policy देखें। गोपनीय या पहचान बताने वाली जानकारी हटाएँ और संगठन की अनुमति के बिना internal files साझा न करें।"
+      "question": "क्या model अपनी गलती पहचान सकता है?",
+      "answer": "कभी-कभी, लेकिन उसका self-check भी उसी model की दूसरी प्रतिक्रिया है। महत्वपूर्ण तथ्यों के लिए independent source या human reviewer चाहिए।"
     },
     {
-      "question": "क्या chatbot विशेषज्ञ की जगह ले सकता है?",
-      "answer": "सामान्य जानकारी और तैयारी में मदद कर सकता है, पर गंभीर स्वास्थ्य, कानूनी, वित्तीय या सुरक्षा निर्णय में संबंधित योग्य व्यक्ति और आधिकारिक निर्देश जरूरी हैं।"
+      "question": "किस काम में AI पर निर्भर नहीं रहना चाहिए?",
+      "answer": "High-impact legal, medical, financial, safety और security निर्णय में AI अकेला निर्णयकर्ता नहीं होना चाहिए। वह जानकारी समझाने में सहायक हो सकता है।"
+    },
+    {
+      "question": "लंबी बातचीत में गलतियाँ क्यों बढ़ सकती हैं?",
+      "answer": "Context limit, पुरानी जानकारी और नए prompt के बीच mismatch से details छूट सकती हैं। महत्वपूर्ण constraints दोहराएँ और final answer verify करें।"
+    },
+    {
+      "question": "AI की सलाह कब रोक दें?",
+      "answer": "जब source न मिले, जवाब विरोधाभासी हो, संवेदनशील data माँगा जाए या आप प्रक्रिया समझे बिना action करने जा रहे हों।"
     }
   ],
-  "conclusion": "Chatbot से विचार और प्रारंभिक मदद लें, लेकिन प्रमाण, गोपनीयता और अंतिम निर्णय की जिम्मेदारी अपने पास रखें। स्पष्ट prompt, न्यूनतम डेटा और स्रोत-जाँच जिम्मेदार उपयोग की बुनियाद हैं।",
+  "conclusion": "AI का उपयोग तब रोकें जब वह बार-बार contradictory उत्तर दे, reference न दे पाए, निजी data माँगे या आप उसकी सलाह को समझे बिना लागू करने जा रहे हों। ऐसी स्थिति में मूल दस्तावेज़, support team या विशेषज्ञ तक जाएँ। अच्छी AI literacy का अर्थ AI का अधिक उपयोग नहीं, सही समय पर उस पर निर्भर न रहना भी है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "AI Risk Management Framework",
       "publisher": "NIST",
+      "title": "AI Risk Management Framework",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     },
     {
-      "title": "Top 10 for Large Language Model Applications",
-      "publisher": "OWASP",
-      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+      "publisher": "OpenAI Help Center",
+      "title": "Consumer services में डेटा का उपयोग",
+      "url": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
     }
   ],
   "visual": "ai",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।",
-  "steps": [
-    {
-      "title": "काम के उद्देश्य और पाठक को पहले स्पष्ट करें।",
-      "description": "काम के उद्देश्य और पाठक को पहले स्पष्ट करें।"
-    },
-    {
-      "title": "किसी व्यक्ति की पहचान, पासवर्ड या गोपनीय दस्तावेज़ prompt में न डालें।",
-      "description": "किसी व्यक्ति की पहचान, पासवर्ड या गोपनीय दस्तावेज़ prompt में न डालें।"
-    },
-    {
-      "title": "तथ्य, राय और अनुमान को अलग-अलग दिखाने को कहें।",
-      "description": "तथ्य, राय और अनुमान को अलग-अलग दिखाने को कहें।"
-    },
-    {
-      "title": "जवाब को मूल स्रोत और अपने संदर्भ से जाँचें।",
-      "description": "जवाब को मूल स्रोत और अपने संदर्भ से जाँचें।"
-    }
-  ]
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }

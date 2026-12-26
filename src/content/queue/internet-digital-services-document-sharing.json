@@ -1,104 +1,141 @@
 {
-  "queueStatus": "approved",
-  "editorialReview": {
-    "reviewedBy": "TechBySS automated content audit",
-    "note": "इस स्टॉक लेख की सामान्य टेम्पलेट सामग्री हटाकर विषय-विशेष हिंदी व्याख्या, अलग उदाहरण, व्यावहारिक जाँच और संबंधित प्राथमिक/आधिकारिक संदर्भ जोड़े गए हैं। यह मानव विशेषज्ञ समीक्षा का दावा नहीं है; उत्पाद-विशिष्ट steps और उपलब्धता बदल सकती है।"
-  },
-  "title": "Digital documents साझा करने से पहले permissions जाँचें",
+  "title": "Google Drive में File Share करते समय Viewer, Commenter और Editor का सही उपयोग",
   "slug": "internet-digital-services-document-sharing",
-  "description": "Cloud document share करते समय सबसे अहम सवाल यह है कि सामने वाला क्या कर सकता है।",
+  "description": "Document भेजते समय गलत permission से निजी file public हो सकती है या जरूरी बदलाव खो सकते हैं। Google Drive sharing settings को उदाहरण सहित समझें।",
   "category": "internet-digital-services",
-  "pubDate": "2026-12-24T00:00:00.000Z",
+  "pubDate": "2026-12-26T00:00:00.000Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 4,
+  "readingTime": 7,
   "tags": [
-    "document sharing",
     "Google Drive",
-    "file permissions",
-    "cloud collaboration"
+    "file sharing",
+    "Viewer",
+    "Editor",
+    "privacy"
   ],
-  "intro": "Cloud document share करते समय सबसे अहम सवाल यह है कि सामने वाला क्या कर सकता है। Viewer, Commenter और Editor की permissions अलग हैं; “Anyone with the link” चुनने पर link आगे भेजा जा सकता है। File भेजने से पहले recipient, role, inherited folder access और link की expiry जाँचें।",
+  "intro": "Document भेजते समय गलत permission से निजी file public हो सकती है या जरूरी बदलाव खो सकते हैं। Google Drive sharing settings को उदाहरण सहित समझें। Drive sharing में तीन सामान्य roles का असर अलग है। Viewer file पढ़ सकता है, Commenter feedback दे सकता है और Editor content बदल सकता है तथा कुछ मामलों में दूसरे लोगों को share कर सकता है। Role केवल नाम से न चुनें—काम किसे करना है, क्या उसे download/copy की जरूरत है और क्या उसे दूसरों को invite करना चाहिए, यह तय करें। किसी file या folder पर Share खोलकर पहले General access देखें।",
   "keyPoints": [
-    "Recipient email और access role दोबारा पढ़ें।",
-    "Restricted link को default रखें जहाँ संभव हो।",
-    "Folder inheritance और Editor अधिकार समझें।",
-    "Project खत्म होने पर access revoke करें।"
+    "Share से पहले file साफ करें — Personal IDs, hidden sheets, comments और unnecessary metadata हटाएँ; सही final copy चुनें।",
+    "General access Restricted रखें — Share dialog में Restricted चुनें; anyone-with-link permission केवल आवश्यक और approved content के लिए दें।",
+    "Role काम के अनुसार चुनें — Read-only के लिए Viewer, feedback के लिए Commenter और वास्तविक co-editing के लिए Editor दें।",
+    "Recipient address जाँचें — Email spelling और domain verify करें। Similar contact name के आधार पर share न करें।",
+    "Folder inheritance जाँचें — Parent folder किसे visible है देखें; केवल एक document share करना हो तो whole folder access न दें।"
   ],
   "steps": [
     {
-      "title": "Recipient email और access role दोबारा पढ़ें।",
-      "description": "Recipient email और access role दोबारा पढ़ें।"
+      "title": "Share से पहले file साफ करें",
+      "description": "Personal IDs, hidden sheets, comments और unnecessary metadata हटाएँ; सही final copy चुनें। Role केवल नाम से न चुनें—काम किसे करना है, क्या उसे download/copy की जरूरत है और क्या उसे दूसरों को invite करना चाहिए, यह तय करें।"
     },
     {
-      "title": "Restricted link को default रखें जहाँ संभव हो।",
-      "description": "Restricted link को default रखें जहाँ संभव हो।"
+      "title": "General access Restricted रखें",
+      "description": "Share dialog में Restricted चुनें; anyone-with-link permission केवल आवश्यक और approved content के लिए दें। Public link बनाने से पहले data minimisation करें और file में अनावश्यक personal information हटाएँ।"
     },
     {
-      "title": "Folder inheritance और Editor अधिकार समझें।",
-      "description": "Folder inheritance और Editor अधिकार समझें।"
+      "title": "Role काम के अनुसार चुनें",
+      "description": "Read-only के लिए Viewer, feedback के लिए Commenter और वास्तविक co-editing के लिए Editor दें। यदि recipient के पास Google account नहीं है तो current service policy के अनुसार visitor access/verification विकल्प हो सकते हैं; उसे बिना जाँचे public link न बनाएं।"
     },
     {
-      "title": "Project खत्म होने पर access revoke करें।",
-      "description": "Project खत्म होने पर access revoke करें।"
+      "title": "Recipient address जाँचें",
+      "description": "Email spelling और domain verify करें। Similar contact name के आधार पर share न करें। Parent folder inherited access की समीक्षा करें और sensitive subfolder को अलग location/permission में रखने पर विचार करें।"
+    },
+    {
+      "title": "Folder inheritance जाँचें",
+      "description": "Parent folder किसे visible है देखें; केवल एक document share करना हो तो whole folder access न दें। Screenshot या external copy पूरी तरह रोकी नहीं जा सकती।"
+    },
+    {
+      "title": "काम खत्म होने पर access हटाएँ",
+      "description": "Collaborator remove करें, general link Restricted करें और version history में unexpected edits की जाँच करें। संवेदनशील file के लिए sharing review की तारीख तय करें।"
     }
   ],
   "sections": [
     {
-      "heading": "भूमिका के अनुसार permission दें",
+      "heading": "Share से पहले file साफ करें",
       "paragraphs": [
-        "केवल पढ़ना है तो Viewer, सुझाव देना है तो Commenter और content बदलना है तो Editor access दें। Editor file delete, move या share भी कर सकता है; यह केवल text edit नहीं।",
-        "सभी लोगों को Editor देने से accidental edits और uncontrolled sharing का जोखिम बढ़ता है। जरूरत के अनुसार अलग copies या comments वाला workflow चुनें।"
+        "Drive sharing में तीन सामान्य roles का असर अलग है। Viewer file पढ़ सकता है, Commenter feedback दे सकता है और Editor content बदल सकता है तथा कुछ मामलों में दूसरे लोगों को share कर सकता है।",
+        "Role केवल नाम से न चुनें—काम किसे करना है, क्या उसे download/copy की जरूरत है और क्या उसे दूसरों को invite करना चाहिए, यह तय करें।"
       ]
     },
     {
-      "heading": "Link sharing की सीमा तय करें",
+      "heading": "General access Restricted रखें",
       "paragraphs": [
-        "Restricted sharing में केवल चुने accounts access करते हैं। Anyone-with-link में link पाने वाला व्यक्ति file खोल सकता है, इसलिए इसे public material तक सीमित रखें।",
-        "Link को WhatsApp group या public website में डालने से पहले सोचें कि उसमें phone numbers, invoices या internal notes तो नहीं। Link आगे forward हो सकता है।"
+        "किसी file या folder पर Share खोलकर पहले General access देखें। “Restricted” का मतलब केवल explicitly added लोग access पाएँगे। “Anyone with the link” व्यापक access देता है; link आगे भेजा जा सकता है।",
+        "संवेदनशील salary sheet, ID proof या invoice के लिए Restricted रखना बेहतर है। Public link बनाने से पहले data minimisation करें और file में अनावश्यक personal information हटाएँ।"
       ]
     },
     {
-      "heading": "Folder inheritance देखें",
+      "heading": "Role काम के अनुसार चुनें",
       "paragraphs": [
-        "Shared folder के अंदर की files अक्सर parent folder की permissions inherit करती हैं। एक file की access कम करने से पहले parent folder share settings देखें।",
-        "यदि document को ज्यादा restrictive रखना है तो उसे limited-access folder में रखना बेहतर हो सकता है। Shared drives और personal drives में rules अलग हो सकते हैं।"
+        "People with access सूची में email address ध्यान से देखें। Similar names या spelling में छोटी गलती से file गलत व्यक्ति को जा सकती है। Company domain पर share करते समय organisation policy लागू हो सकती है।",
+        "यदि recipient के पास Google account नहीं है तो current service policy के अनुसार visitor access/verification विकल्प हो सकते हैं; उसे बिना जाँचे public link न बनाएं।"
       ]
     },
     {
-      "heading": "Access lifecycle बनाएँ",
+      "heading": "Recipient address जाँचें",
       "paragraphs": [
-        "Temporary project के लिए access देने पर end date या review reminder रखें। काम पूरा होने पर recipient list से पुराने members हटाएँ।",
-        "Organization account में external sharing policy admin द्वारा सीमित हो सकती है। संवेदनशील file में audit/activity panel से देखें कि कौन-से collaborators जुड़े हैं।"
+        "Folder share करते समय अंदर मौजूद सभी files पर access का असर समझें। किसी बड़े parent folder को Editor देने से child files भी accessible हो सकती हैं।",
+        "यदि सिर्फ एक document पर काम कराना है तो उसी file को share करें। Parent folder inherited access की समीक्षा करें और sensitive subfolder को अलग location/permission में रखने पर विचार करें।"
+      ]
+    },
+    {
+      "heading": "Folder inheritance जाँचें",
+      "paragraphs": [
+        "Editor access देते समय version history उपयोगी है, लेकिन इसे backup न समझें। Important document से पहले copy बनाएं या version name दें।",
+        "Download, print और copy सीमित करने के controls हर account/role/file type में उपलब्ध नहीं हो सकते; UI में option न दिखे तो assume न करें कि content copy नहीं हो सकता। Screenshot या external copy पूरी तरह रोकी नहीं जा सकती।"
+      ]
+    },
+    {
+      "heading": "काम खत्म होने पर access हटाएँ",
+      "paragraphs": [
+        "काम पूरा होने पर Share > People with access में जाकर temporary collaborators हटाएँ और general access वापस Restricted करें। यदि link public हो चुका है तो केवल recipient हटाना पर्याप्त नहीं;",
+        "General access भी बदलें। Activity/versions देखें और accidental edit हुआ हो तो version history से restore करें। संवेदनशील file के लिए sharing review की तारीख तय करें।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "Viewer और Commenter में क्या फर्क है?",
-      "answer": "Viewer पढ़ सकता है; Commenter टिप्पणियाँ/सुझाव दे सकता है; Editor सामग्री और sharing बदल सकता है।"
+      "question": "Viewer और Commenter में क्या अंतर है?",
+      "answer": "Viewer file पढ़ता है; Commenter feedback/comments जोड़ सकता है, लेकिन सामान्यतः content edit नहीं करता। उपलब्ध actions file type और owner settings पर निर्भर हैं।"
     },
     {
-      "question": "Anyone with link सुरक्षित है?",
-      "answer": "यह सुविधाजनक है, लेकिन link आगे भेजा जा सकता है। निजी दस्तावेज़ के लिए specific recipients चुनें।"
+      "question": "Anyone with the link चुनना कब ठीक है?",
+      "answer": "केवल ऐसी सामग्री के लिए जिसे link पाने वाला कोई भी व्यक्ति देख सकता है और organisation policy अनुमति देती है। निजी दस्तावेज़ों पर Restricted रखें।"
     },
     {
-      "question": "Folder permission हटाने से क्या असर होगा?",
-      "answer": "उस folder के inherited access वाले files भी प्रभावित हो सकते हैं। पहले hierarchy देखें।"
+      "question": "Folder share करने से क्या सभी files खुल जाती हैं?",
+      "answer": "Folder permissions कई child files पर लागू हो सकती हैं। Parent folder और inherited access जाँचें; जरूरत हो तो केवल specific file share करें।"
+    },
+    {
+      "question": "क्या Download रोकने से screenshot भी रुकता है?",
+      "answer": "नहीं। Download/print/copy restrictions कुछ actions सीमित कर सकते हैं, लेकिन recipient screenshot या दूसरी device से capture कर सकता है। इसे पूर्ण DRM न समझें।"
+    },
+    {
+      "question": "गलत व्यक्ति को file share हो गई तो क्या करें?",
+      "answer": "Share dialog में उस व्यक्ति का access हटाएँ, General access Restricted करें, file contents/activity देखें और संवेदनशील जानकारी हो तो organisation/privacy response follow करें।"
     }
   ],
-  "conclusion": "Document sharing में minimum access का नियम अपनाएँ। Role, recipient, public link और folder inheritance देखकर share करें; काम खत्म होने पर access वापस लेना भी प्रक्रिया का हिस्सा है।",
+  "conclusion": "काम पूरा होने पर Share > People with access में जाकर temporary collaborators हटाएँ और general access वापस Restricted करें। यदि link public हो चुका है तो केवल recipient हटाना पर्याप्त नहीं; General access भी बदलें। Activity/versions देखें और accidental edit हुआ हो तो version history से restore करें। संवेदनशील file के लिए sharing review की तारीख तय करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
-      "title": "Share files from Google Drive",
       "publisher": "Google Drive Help",
-      "url": "https://support.google.com/drive/answer/2494822?hl=en"
+      "title": "Drive files और folders की access manage करना",
+      "url": "https://support.google.com/drive/answer/7166529"
     },
     {
-      "title": "Share files and folders in Microsoft OneDrive",
-      "publisher": "Microsoft Support",
-      "url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive"
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account का डेटा डाउनलोड करना",
+      "url": "https://support.google.com/accounts/answer/3024190"
     }
   ],
   "visual": "internet",
-  "editorialNote": "विषय-विशेष मौलिक हिंदी मार्गदर्शिका। स्रोतों को तथ्य/तकनीकी संदर्भ के लिए दिया गया है; लेख की भाषा स्वतंत्र रूप से लिखी गई है।"
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है।",
+  "queueStatus": "approved",
+  "editorialReview": {
+    "reviewedBy": "Automated source, depth and structure preflight",
+    "note": "विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  }
 }
