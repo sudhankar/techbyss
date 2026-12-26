@@ -74,8 +74,47 @@
       }
     ]
   },
-  "queueCategoryCursor": 6,
+  "queueCategoryCursor": 0,
   "queueSourceCursors": {
-    "mobile-tips": 1
+    "mobile-tips": 1,
+    "pc-tips": 1
+  },
+  "queueSourceUrls": [
+    "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility",
+    "https://blogs.windows.com/windowsexperience/2026/11/17/windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai",
+    "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work",
+    "https://blog.cloudflare.com/internet-traffic-2026-us-election",
+    "https://blog.cloudflare.com/introducing-cloud-workload-security",
+    "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules",
+    "https://blog.mozilla.org/en/mozilla/internet-policy/uk-cma-browser-choice-screens",
+    "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you",
+    "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting",
+    "https://blog.cloudflare.com/terms-and-privacy-policy-update",
+    "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+    "https://blog.cloudflare.com/new-security-audit-skill",
+    "https://blog.cloudflare.com/programmable-flow-protection-ga",
+    "https://blog.cloudflare.com/consent-aware-rum-zaraz",
+    "https://openai.com/index/enterprise-ai-in-2027",
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://blog.cloudflare.com/radar-2026-year-in-review",
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+    "https://www.notebookcheck.net/Lenovo-Legion-Pro-5i-2026-with-RTX-5070-12-GB-24-GB-DDR5-RAM-gets-510-discount-for-limited-time.1483509.0.html",
+    "https://www.howtogeek.com/powershell-commands-revealed-things-didnt-know-windows-11",
+    "https://www.makeuseof.com/unpatched-router-security-flaws"
+  ],
+  "queueRefillStats": {
+    "date": "2026-12-26",
+    "generatedCount": 1
+  },
+  "queueRefill": {
+    "date": "2026-12-26",
+    "lastGeneratedAt": "2026-12-26T10:33:45.421Z",
+    "lastCategory": "pc-tips",
+    "lastTitle": "Windows 11 में छिपी जानकारियों को बाहर निकालने वाले 5 पावरशेल कमांड और राउटर सुरक्षा की जरूरी बातें",
+    "attempts": 2
   }
 }
