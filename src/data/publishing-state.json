@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-27T10:40:34.368Z",
-  "lastRunDate": "2026-12-27",
-  "categoryCursor": 1,
+  "lastPublishedAt": "2026-12-27T20:00:59.382Z",
+  "lastRunDate": "2026-12-28",
+  "categoryCursor": 2,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -53,28 +53,21 @@
     "mobile-apps-app-guides": 9
   },
   "dailyStats": {
-    "date": "2026-12-27",
-    "publishedCount": 2,
+    "date": "2026-12-28",
+    "publishedCount": 1,
     "publishedCategories": [
-      "ai-technology",
-      "mobile-apps"
+      "mobile-tips"
     ],
     "queuePublished": [
       {
-        "file": "ai-technology-coding.json",
-        "slug": "ai-technology-coding",
-        "category": "ai-technology",
-        "publishedAt": "2026-12-26T19:42:09.076Z"
-      },
-      {
-        "file": "app-install-checklist.json",
-        "slug": "app-install-checklist",
-        "category": "mobile-apps",
-        "publishedAt": "2026-12-27T10:40:34.368Z"
+        "file": "mobile-tips-battery-usage.json",
+        "slug": "mobile-tips-battery-usage",
+        "category": "mobile-tips",
+        "publishedAt": "2026-12-27T20:00:59.382Z"
       }
     ]
   },
-  "queueCategoryCursor": 0,
+  "queueCategoryCursor": 2,
   "queueSourceCursors": {
     "mobile-tips": 1,
     "pc-tips": 1,
