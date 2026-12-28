@@ -1,3 +1,4 @@
+import { validateEditorialCoherence } from './editorial-quality.mjs';
 export const QUEUE_CATEGORIES = [
   'mobile-apps', 'mobile-tips', 'pc-tips', 'technology',
   'cyber-security', 'gadgets', 'internet-digital-services', 'ai-technology',
@@ -17,6 +18,7 @@ function validSourceList(sources, appGuideMode = false) {
 
 export function validateQueuedArticle(article) {
   const errors = [];
+  errors.push(...validateEditorialCoherence(article));
   for (const [field, minimum] of Object.entries(TEXT_MINIMUMS)) {
     if (typeof article?.[field] !== 'string' || article[field].trim().length < minimum) errors.push(`${field} अधूरा है (कम-से-कम ${minimum} अक्षर जरूरी)।`);
   }

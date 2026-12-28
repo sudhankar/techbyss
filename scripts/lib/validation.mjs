@@ -1,3 +1,4 @@
+import { validateEditorialCoherence } from './editorial-quality.mjs';
 
 const BRAND_REPLACEMENTS = [
   [/टेक\s*बिस|टेकबिस|TechBySS|Tech By SS/giu, 'TechBySS'],
@@ -104,6 +105,7 @@ function countArticleWords(article) {
 export function validateGeneratedArticle(article, { category, sources, publishedTitleKeys = [] }) {
   const errors = [];
   if (!article || typeof article !== 'object') return ['AI उत्तर खाली या गलत प्रारूप में है।'];
+  errors.push(...validateEditorialCoherence(article));
   if (article.publishable === false) return [String(article.reason || 'AI ने उपलब्ध स्रोतों को इस श्रेणी के लिए अनुपयुक्त बताया।').slice(0, 500)];
   if (article.publishable !== true) errors.push('AI ने publishable=true नहीं लौटाया।');
   if (typeof article.title !== 'string' || article.title.trim().length < 18 || article.title.length > 150) errors.push('शीर्षक की लंबाई सही नहीं है।');
