@@ -13,7 +13,7 @@
     "forwarding rules",
     "account recovery"
   ],
-  "intro": "Email account दूसरे accounts की recovery key जैसा है। Password, sign-in sessions, forwarding rules, recovery details और phishing से इसे सुरक्षित करना सीखें। Email account अक्सर bank, shopping, social media और work accounts के password reset link प्राप्त करता है। इसलिए email पर कब्जा होने से attacker कई दूसरे accounts तक पहुँच सकता है। सुरक्षा की शुरुआत unique password और MFA से करें, लेकिन यहीं न रुकें: recovery phone, alternate email, active sessions, forwarding और connected apps भी account access का हिस्सा हैं। पहले Google Account या अपने email provider की official Security page खोलें।",
+  "intro": "Email account दूसरे accounts की recovery key जैसा है। Password, sign-in sessions, forwarding rules, recovery details और phishing से इसे सुरक्षित करना सीखें। इस लेख में Official Security page खोलें और Recent sessions देखें पर क्रम से चर्चा है। व्यावहारिक शुरुआत Official Security page खोलें से करें और परिणाम जाँचें। इसके बाद Unique password और MFA सेट करें के बारे में भी जानें। साथ ही, सही परिणाम की पहचान भी करें। इस जाँच को समय-समय पर दोहराएँ और बदलाव का record रखें।",
   "keyPoints": [
     "Official Security page खोलें — Provider की app/site में खुद sign in करें; email में आए suspicious link से security settings न खोलें।",
     "Recent sessions देखें — Active devices, login time, browser और security alerts अपने उपयोग से मिलाएँ; unfamiliar session हटाएँ।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Official Security page खोलें",
-      "description": "Provider की app/site में खुद sign in करें; email में आए suspicious link से security settings न खोलें। सुरक्षा की शुरुआत unique password और MFA से करें, लेकिन यहीं न रुकें: recovery phone, alternate email, active sessions, forwarding और connected apps भी account access का हिस्सा हैं।"
+      "description": "Provider की app/site में खुद sign in करें; email में आए suspicious link से security settings न खोलें। इस चरण में 'Official Security page खोलें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Recent sessions देखें",
-      "description": "Active devices, login time, browser और security alerts अपने उपयोग से मिलाएँ; unfamiliar session हटाएँ। Unknown session को sign out करें।"
+      "description": "Active devices, login time, browser और security alerts अपने उपयोग से मिलाएँ; unfamiliar session हटाएँ। इस चरण में 'Recent sessions देखें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Unique password और MFA सेट करें",
-      "description": "Password manager से अलग password बनाएं; passkey/security key/authenticator options और recovery codes तैयार रखें। Backup codes को सुरक्षित स्थान पर रखें, inbox में खुले attachment की तरह नहीं।"
+      "description": "Password manager से अलग password बनाएं; passkey/security key/authenticator options और recovery codes तैयार रखें। इस चरण में 'Unique password और MFA सेट करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Forwarding और Rules जाँचें",
-      "description": "Gmail में Forwarding/Filters और Outlook में Mail Rules देखें; unknown address/action हटाएँ। Outlook में Mail > Rules भी अलग से जाँचें।"
+      "description": "Gmail में Forwarding/Filters और Outlook में Mail Rules देखें; unknown address/action हटाएँ। इस चरण में 'Forwarding और Rules जाँचें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Phishing को report करें",
-      "description": "Full sender address और domain देखें, unexpected link/attachment न खोलें और official Report phishing option उपयोग करें। OTP, password या recovery code किसी caller/agent को न दें।"
+      "description": "Full sender address और domain देखें, unexpected link/attachment न खोलें और official Report phishing option उपयोग करें। इस चरण में 'Phishing को report करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Compromise पर recovery करें",
-      "description": "Trusted device से password बदलें, sessions revoke करें, connected apps हटाएँ और provider/bank/IT को report करें। Financial नुकसान या organisation account compromise पर provider/bank/IT team को तुरंत report करें।"
+      "description": "Trusted device से password बदलें, sessions revoke करें, connected apps हटाएँ और provider/bank/IT को report करें। इस चरण में 'Compromise पर recovery करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "Trusted device से password बदलें, sessions revoke करें, MFA/recovery settings की समीक्षा करें और financial account प्रभावित हो तो provider/bank को तुरंत सूचना दें।"
     }
   ],
-  "conclusion": "Connected apps, app passwords और delegated access की review करें। केवल उन्हीं applications को permission रखें जिनका उपयोग करते हैं। यदि password/OTP संदिग्ध website पर डाल दिया है तो trusted clean device से password बदलें, sessions revoke करें, MFA reset/backup codes जाँचें और उसी password के reuse वाले accounts भी बदलें। Financial नुकसान या organisation account compromise पर provider/bank/IT team को तुरंत report करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Official Security page खोलें। इसके बाद Recent sessions देखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना पुष्टि कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Account Help",
