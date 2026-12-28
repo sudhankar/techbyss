@@ -1,118 +1,118 @@
 {
-  "title": "ऐप इंस्टॉल करने से पहले उसकी सुरक्षा और भरोसेमंद होने की जाँच करें",
+  "title": "Android और iPhone में App Permissions कैसे जाँचें और बदलें",
   "slug": "app-install-checklist",
-  "description": "Play Store या App Store पर मौजूद हर ऐप समान भरोसेमंद नहीं होता। Developer, permissions, reviews, privacy और update history जाँचने की व्यावहारिक विधि सीखें।",
+  "description": "किसी app को Camera, Microphone या Location की access देने से पहले जरूरत समझें। Android और iPhone में permissions देखने, सीमित करने और हटाने के तरीके जानें।",
   "category": "mobile-apps",
   "pubDate": "2026-12-27T10:40:34.368Z",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 7,
+  "readingTime": 8,
   "tags": [
     "app safety",
     "permissions",
     "Play Store",
     "App Store"
   ],
-  "intro": "Play Store या App Store पर मौजूद हर ऐप समान भरोसेमंद नहीं होता। Developer, permissions, reviews, privacy और update history जाँचने की व्यावहारिक विधि सीखें। ऐप खोजते समय सबसे पहले नाम और icon देखकर install न करें। मिलते-जुलते नाम वाला नकली ऐप असली सेवा की नकल कर सकता है। Listing में developer का नाम, official website, support email, update date और app का उद्देश्य पढ़ें। किसी बैंक, सरकारी सेवा या प्रसिद्ध brand का ऐप हो तो उसकी official website से store listing तक पहुँचना अधिक सुरक्षित है। Permissions को ऐप के काम से मिलाएँ।",
+  "intro": "किसी app को Camera, Microphone या Location की access देने से पहले जरूरत समझें। Android और iPhone में permissions देखने, सीमित करने और हटाने के तरीके जानें। किसी app को install करते समय या पहली बार खोलते समय Camera, Microphone, Contacts और Location जैसी permissions माँगी जा सकती हैं। इस लेख में Permission माँगने का कारण कैसे समझें और Android में app की access कहाँ देखें पर क्रम से चर्चा है। व्यावहारिक शुरुआत पहले तय करें app को क्या काम करना है से करें और परिणाम जाँचें।",
   "keyPoints": [
-    "सही store listing तक जाएँ — App की official website या verified publisher से Play Store/App Store link खोलें। Search result में समान नाम वाले apps को अलग पहचानें।",
-    "Developer और support details पढ़ें — Developer name, domain, contact, update history और app का स्पष्ट purpose देखें। अजीब या गायब details पर install रोकें।",
-    "Permissions को feature से मिलाएँ — Camera, microphone, contacts, location और SMS में से कौन-सी access सचमुच जरूरी है, यह तय करें।",
-    "Privacy और payment terms पढ़ें — Data collection, sharing, in-app purchases, trial और auto-renewal के बारे में listing तथा policy देखें।",
-    "सीमित permission से शुरुआत करें — पहली बार केवल जरूरी permission दें। बाद में किसी feature को उपयोग करते समय app जरूरत बताए तो context समझकर permission दें।"
+    "Permission का फैसला app के असली काम के आधार पर करें; केवल prompt देखकर Allow न दबाएँ।",
+    "Android में Settings के Apps या Privacy/Permission Manager हिस्से से app की access देखी जा सकती है।",
+    "iPhone में Settings > Privacy & Security में permission category और app access जाँचें।",
+    "Location जैसी permission में उपलब्ध हो तो केवल उपयोग के समय या सीमित विकल्प चुनें।",
+    "Permission हटाने के बाद app का संबंधित feature चलाकर देखें; जरूरी सुविधा बंद हो तो कारण समझकर ही access वापस दें।"
   ],
   "steps": [
     {
-      "title": "सही store listing तक जाएँ",
-      "description": "App की official website या verified publisher से Play Store/App Store link खोलें। Search result में समान नाम वाले apps को अलग पहचानें। किसी बैंक, सरकारी सेवा या प्रसिद्ध brand का ऐप हो तो उसकी official website से store listing तक पहुँचना अधिक सुरक्षित है।"
+      "title": "पहले तय करें app को क्या काम करना है",
+      "description": "जिस feature का उपयोग करना है, उसी से जुड़ी permission पर विचार करें। उदाहरण के लिए video call में camera और microphone की जरूरत हो सकती है, जबकि साधारण notes app को लगातार location access देने का स्पष्ट कारण नहीं दिखता। यह शुरुआती जाँच है, अंतिम सुरक्षा प्रमाण नहीं।"
     },
     {
-      "title": "Developer और support details पढ़ें",
-      "description": "Developer name, domain, contact, update history और app का स्पष्ट purpose देखें। अजीब या गायब details पर install रोकें। जरूरी न लगे तो permission deny करके देखें कि कौन-सा फीचर वास्तव में रुकता है।"
+      "title": "Android में app की permissions खोलें",
+      "description": "Android फोन में Settings खोलें और Apps या Applications में संबंधित app चुनें। फिर Permissions पर जाएँ। कुछ फोन में Privacy के अंदर Permission manager मिलता है, जहाँ Camera, Microphone या Location जैसी category चुनकर उन apps की सूची देख सकते हैं जिन्हें access मिली है।"
     },
     {
-      "title": "Permissions को feature से मिलाएँ",
-      "description": "Camera, microphone, contacts, location और SMS में से कौन-सी access सचमुच जरूरी है, यह तय करें। Rating और download count बदलते रहते हैं और इन्हें developer की विश्वसनीयता का पूर्ण प्रमाण नहीं माना जा सकता।"
+      "title": "हर permission का मौजूदा विकल्प जाँचें",
+      "description": "App के Permissions पेज पर देखें कि कौन-सी access Allowed है और कौन-सी Not allowed। Location जैसी permission के लिए Android version के अनुसार केवल app इस्तेमाल करते समय, हर बार पूछने या अनुमति न देने जैसे विकल्प दिख सकते हैं। जो विकल्प आपके फोन में उपलब्ध हो, उसका अर्थ पढ़कर चुनें।"
     },
     {
-      "title": "Privacy और payment terms पढ़ें",
-      "description": "Data collection, sharing, in-app purchases, trial और auto-renewal के बारे में listing तथा policy देखें। App यदि अनावश्यक sideload, unknown profile या accessibility control माँगे तो उसका कारण समझे बिना आगे न बढ़ें।"
+      "title": "iPhone में Privacy & Security खोलें",
+      "description": "iPhone पर Settings > Privacy & Security में जाएँ और Location Services, Camera, Microphone या Photos जैसी category खोलें। संबंधित सूची में app चुनकर देखें कि उसे किस स्तर की access दी गई है। Location के लिए उपलब्ध विकल्प app और iOS version के अनुसार अलग हो सकते हैं।"
     },
     {
-      "title": "सीमित permission से शुरुआत करें",
-      "description": "पहली बार केवल जरूरी permission दें। बाद में किसी feature को उपयोग करते समय app जरूरत बताए तो context समझकर permission दें। समस्या दिखे तो permission हटाएँ, account से sign out करें और developer/store के official support को report करें।"
+      "title": "अनावश्यक access सीमित करें और feature जाँचें",
+      "description": "जिस permission की जरूरत नहीं है उसे बंद करें या उपलब्ध सीमित विकल्प चुनें। फिर app खोलकर वही feature चलाएँ जिसके लिए access माँगी गई थी। यदि feature काम न करे तो app के काम और permission के संबंध को दोबारा समझें; बिना कारण सभी permissions वापस चालू न करें।"
     },
     {
-      "title": "कुछ दिन व्यवहार जाँचें",
-      "description": "Battery, data, notifications, unexpected ads और charges पर नजर रखें; समस्या पर permission revoke या app uninstall करें। यदि ऐप ने payment या identity data लिया है तो privacy policy और data deletion request का record रखें।"
+      "title": "समय-समय पर दोबारा समीक्षा करें",
+      "description": "App update, नया feature या फोन बदलने के बाद permissions फिर देख लें। खासकर Location, Camera और Microphone की access पर ध्यान दें। अगर app किसी अनुमति के बिना भी ठीक चलता है तो उसे बंद ही रहने दें; अगर जरूरी सुविधा रुकती है तो केवल उसी आवश्यक access पर विचार करें।"
     }
   ],
   "sections": [
     {
-      "heading": "सही store listing तक जाएँ",
+      "heading": "Permission माँगने का कारण कैसे समझें",
       "paragraphs": [
-        "ऐप खोजते समय सबसे पहले नाम और icon देखकर install न करें। मिलते-जुलते नाम वाला नकली ऐप असली सेवा की नकल कर सकता है। Listing में developer का नाम, official website, support email, update date और app का उद्देश्य पढ़ें।",
-        "किसी बैंक, सरकारी सेवा या प्रसिद्ध brand का ऐप हो तो उसकी official website से store listing तक पहुँचना अधिक सुरक्षित है।"
+        "Permission का अर्थ है कि फोन का operating system किसी app को किसी खास तरह के data या hardware तक पहुँचने की इजाजत दे रहा है। Location से जगह का पता चल सकता है, Camera से तस्वीर या video लिया जा सकता है और Microphone से आवाज रिकॉर्ड हो सकती है। इसलिए हर prompt को एक जैसा नहीं मानना चाहिए। पहले यह देखें कि आप app में कौन-सा काम कर रहे हैं और क्या वह काम इस access के बिना संभव है।",
+        "एक ही permission अलग-अलग apps में अलग वजह से उपयोग हो सकती है। Maps app को रास्ता बताने के लिए location चाहिए, जबकि QR scanner को scan करते समय camera चाहिए। इसके उलट, किसी साधारण calculator या offline text reader के लिए इन permissions का कारण तुरंत स्पष्ट नहीं होता। संदेह होने पर access देने से पहले app की सुविधा और उसकी आधिकारिक help जानकारी पढ़ें।"
       ]
     },
     {
-      "heading": "Developer और support details पढ़ें",
+      "heading": "Android में app की access कहाँ देखें",
       "paragraphs": [
-        "Permissions को ऐप के काम से मिलाएँ। Camera app को camera चाहिए, लेकिन साधारण calculator को contacts, SMS और microphone की लगातार access क्यों चाहिए—यह सवाल पूछें। Android पर Settings > Apps > app name > Permissions में अनुमति देखी जा सकती है;",
-        "iPhone पर Settings > Privacy & Security में permission category के अनुसार review करें। जरूरी न लगे तो permission deny करके देखें कि कौन-सा फीचर वास्तव में रुकता है।"
+        "Android में किसी एक app की access जाँचने का सामान्य रास्ता Settings खोलकर Apps या Applications में app चुनना और फिर Permissions खोलना है। यहाँ अलग-अलग permissions के सामने उनकी मौजूदा स्थिति दिखती है। फोन बनाने वाली कंपनी के interface के कारण menu का नाम या क्रम बदल सकता है; Settings में 'Permissions' खोजने से संबंधित पेज जल्दी मिल सकता है।",
+        "दूसरा तरीका Permission manager है। Settings के Privacy हिस्से में उपलब्ध इस विकल्प से Camera, Microphone, Location या Contacts जैसी category चुनकर उन apps को देखा जा सकता है जिन्हें उस access की अनुमति मिली है। यह सूची तब उपयोगी है जब आप किसी एक app के बजाय पूरे फोन में यह जाँचना चाहते हैं कि कौन-कौन से apps संवेदनशील permission इस्तेमाल कर सकते हैं।"
       ]
     },
     {
-      "heading": "Permissions को feature से मिलाएँ",
+      "heading": "iPhone में Privacy & Security से अनुमति जाँचें",
       "paragraphs": [
-        "Listing के reviews को अकेले निर्णायक प्रमाण न बनाएं। बहुत छोटे समय में आए एक जैसे reviews, केवल “best app” जैसे वाक्य या support complaint का लगातार अनुत्तरित रहना red flag हो सकता है। Reviews में specific problem पढ़ें:",
-        "unexpected charge, login issue, data loss, intrusive ads या permission misuse। Rating और download count बदलते रहते हैं और इन्हें developer की विश्वसनीयता का पूर्ण प्रमाण नहीं माना जा सकता।"
+        "iPhone में Settings खोलकर Privacy & Security पर जाएँ। यहाँ Location Services और Camera या Microphone जैसी permission categories के माध्यम से app access देखी जा सकती है। किसी category को खोलने पर उन apps की सूची मिलती है जिन्होंने उस सुविधा का उपयोग माँगा है। संबंधित app की setting खोलकर उपलब्ध विकल्पों में से अपनी जरूरत के अनुसार चुनाव करें।",
+        "Location Services में किसी app की access बदलते समय यह समझें कि location किस काम के लिए चाहिए। Navigation के दौरान location उपयोग करने वाले app और कभी-कभार किसी जगह का पता लगाने वाले app की जरूरत एक जैसी नहीं होती। iOS version और app के अनुसार विकल्प बदल सकते हैं, इसलिए जो विकल्प स्क्रीन पर दिखाई दे रहा है उसी के विवरण को पढ़कर निर्णय लें।"
       ]
     },
     {
-      "heading": "Privacy और payment terms पढ़ें",
+      "heading": "Location, Camera और Microphone में क्या फर्क है",
       "paragraphs": [
-        "Install करने के बाद app पहली बार खुलते ही हर permission Allow न करें। जरूरत पड़ने पर “While using”, “Ask every time” या selected photos जैसी सीमित अनुमति चुनें।",
-        "Account बनाते समय password reuse न करें और जहाँ संभव हो MFA लगाएँ। App यदि अनावश्यक sideload, unknown profile या accessibility control माँगे तो उसका कारण समझे बिना आगे न बढ़ें।"
+        "Location permission से app को आपके डिवाइस की जगह से जुड़ी जानकारी मिल सकती है। Maps, cab या weather जैसे app में यह सुविधा किसी काम की हो सकती है, लेकिन हर app को लगातार location देने की जरूरत नहीं होती। यदि फोन सीमित access का विकल्प देता है तो app के वास्तविक उपयोग के हिसाब से उसे चुनें। सटीक location और सामान्य location के बीच विकल्प दिखे तो app के काम के अनुसार ही निर्णय लें।",
+        "Camera और Microphone का उपयोग तस्वीर, video या आवाज से जुड़े काम में होता है। Video meeting में दोनों की जरूरत हो सकती है, लेकिन केवल लेख पढ़ने वाले app को इनकी जरूरत क्यों है—यह पूछना उचित है। Contacts और Photos जैसी permissions भी निजी जानकारी तक पहुँच दे सकती हैं। किसी अनुमति को बंद करने से app का संबंधित feature रुक सकता है; इसका मतलब यह नहीं कि फोन का बाकी हिस्सा खराब हो गया है।"
       ]
     },
     {
-      "heading": "सीमित permission से शुरुआत करें",
+      "heading": "Permission बदलने के बाद परिणाम कैसे जाँचें",
       "paragraphs": [
-        "पहले कुछ दिन app के व्यवहार पर नजर रखें। क्या वह बिना इस्तेमाल के notification भेजता है, battery या mobile data असामान्य रूप से खर्च करता है, बार-बार दूसरे ऐप पर ले जाता है या subscription screen दिखाता है?",
-        "Settings में data usage, battery usage और permissions फिर देखें। समस्या दिखे तो permission हटाएँ, account से sign out करें और developer/store के official support को report करें।"
+        "Permission बंद करने के बाद app को खोलकर वही काम दोहराएँ जिसके लिए वह access माँग रहा था। उदाहरण के लिए Camera access बंद करने के बाद camera आधारित scan feature चलाएँ। अगर app स्पष्ट संदेश दिखाता है कि camera की अनुमति चाहिए, तो अब आपको पता है कि उस सुविधा के लिए access जरूरी है। जरूरत पड़ने पर permission वापस देने से पहले यह तय करें कि आप उस feature का उपयोग करना चाहते भी हैं या नहीं।",
+        "कभी-कभी app permission बदलने के तुरंत बाद पुरानी स्थिति दिखा सकता है। App बंद करके दोबारा खोलें और Settings में जाकर permission की स्थिति फिर जाँचें। किसी समस्या को ठीक करने के लिए सभी permissions एक साथ चालू करना अच्छा परीक्षण नहीं है—इससे यह पता नहीं चलेगा कि कौन-सी access वास्तव में जरूरी थी। एक समय में एक बदलाव करें और उसका असर देखें।"
       ]
     },
     {
-      "heading": "कुछ दिन व्यवहार जाँचें",
+      "heading": "कब access वापस दें और कब बंद रखें",
       "paragraphs": [
-        "ऐप हटाने से subscription हमेशा बंद नहीं होती। Android/Google Play या Apple Account में subscriptions अलग से जाँचें और auto-renewal बंद करने की पुष्टि करें।",
-        "App हटाने से पहले जरूरी data export करें और account deletion की प्रक्रिया पढ़ें। यदि ऐप ने payment या identity data लिया है तो privacy policy और data deletion request का record रखें।"
+        "यदि कोई जरूरी feature permission के बिना काम नहीं करता और app का उद्देश्य उस access को उचित बनाता है, तो केवल उसी permission को उपलब्ध सीमित विकल्प के साथ देने पर विचार करें। उदाहरण के लिए video call शुरू करते समय camera और microphone की अनुमति देना उस काम से जुड़ा निर्णय है। लेकिन app का मुख्य काम पूरा करने के बाद भी यदि वह असंबंधित access माँगता रहे तो उसे देने की जल्दबाजी न करें।",
+        "Permissions की समीक्षा समय-समय पर करें—विशेषकर तब जब app का उपयोग बदल जाए या आप उसे लंबे समय से न खोल रहे हों। Permission बंद करने से पहले यह भी समझें कि उससे जुड़ा feature प्रभावित होगा। किसी app की permissions नियंत्रित करना उपयोगी सुरक्षा कदम है, लेकिन यह अकेले app की विश्वसनीयता, उसके data handling या पूरे फोन की सुरक्षा की गारंटी नहीं देता।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "क्या Play Store/App Store का ऐप हमेशा सुरक्षित होता है?",
-      "answer": "Official store risk कम करने में मदद करता है, लेकिन हर ऐप की गुणवत्ता या privacy की गारंटी नहीं देता। Developer, permissions और व्यवहार अलग से जाँचें।"
+      "question": "क्या हर permission को हमेशा बंद रखना चाहिए?",
+      "answer": "नहीं। कुछ सुविधाओं को काम करने के लिए permission जरूरी होती है। जिस feature का उपयोग कर रहे हैं, उससे जुड़ी access दें और जहाँ फोन सीमित विकल्प देता है वहाँ जरूरत से अधिक access न चुनें।"
     },
     {
-      "question": "कौन-सी permission सबसे संवेदनशील मानी जाए?",
-      "answer": "Location, contacts, microphone, camera, photos, SMS और accessibility access का असर समझें। जरूरत से ज्यादा access माँगे तो app का उद्देश्य दोबारा जाँचें।"
+      "question": "Android में Permission Manager नहीं दिखे तो क्या करें?",
+      "answer": "फोन के Settings में Apps या Applications खोलकर app चुनें और Permissions देखें। Menu का नाम निर्माता और Android version के अनुसार बदल सकता है; Settings के search box में Permissions लिखकर भी खोज सकते हैं।"
     },
     {
-      "question": "क्या reviews देखकर app भरोसेमंद साबित हो जाता है?",
-      "answer": "नहीं। Reviews संकेत देते हैं, प्रमाण नहीं। Specific complaints, developer response, update history और official publisher link साथ देखें।"
+      "question": "iPhone में किसी app की Location access कैसे बदलें?",
+      "answer": "Settings > Privacy & Security > Location Services खोलें और सूची में app चुनें। वहाँ उपलब्ध विकल्प पढ़ें; विकल्प iOS version और app के अनुसार अलग हो सकते हैं।"
     },
     {
-      "question": "App uninstall करने से subscription बंद हो जाती है?",
-      "answer": "हमेशा नहीं। Store account के Subscriptions section में auto-renewal अलग से cancel करें और cancellation confirmation सुरक्षित रखें।"
+      "question": "Permission बंद करने से app खराब हो सकता है?",
+      "answer": "उस permission पर निर्भर feature काम करना बंद कर सकता है, लेकिन हर सुविधा प्रभावित नहीं होती। बदलाव के बाद संबंधित feature जाँचें और जरूरत स्पष्ट होने पर ही आवश्यक access वापस दें।"
     },
     {
-      "question": "App install करने के बाद फोन अजीब व्यवहार करे तो?",
-      "answer": "App की permissions हटाएँ, उसे uninstall करें, security scan करें और यदि login/payment data दिया है तो password तथा account activity जाँचें।"
+      "question": "क्या permissions जाँच लेने से app पूरी तरह सुरक्षित साबित होता है?",
+      "answer": "नहीं। Permissions केवल यह नियंत्रित करती हैं कि app को फोन की कुछ सुविधाओं या data तक कौन-सी access मिले। इससे app की developer विश्वसनीयता, privacy policy या server पर data के उपयोग की पूरी जाँच नहीं होती।"
     }
   ],
-  "conclusion": "ऐप हटाने से subscription हमेशा बंद नहीं होती। Android/Google Play या Apple Account में subscriptions अलग से जाँचें और auto-renewal बंद करने की पुष्टि करें। App हटाने से पहले जरूरी data export करें और account deletion की प्रक्रिया पढ़ें। यदि ऐप ने payment या identity data लिया है तो privacy policy और data deletion request का record रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "आज अपने फोन में उन apps की permissions जाँचें जिनका उपयोग आप नियमित रूप से करते हैं। पहले Location, Camera और Microphone जैसी access देखें, फिर हर app के काम से उनका संबंध समझें। अनावश्यक access बंद करने के बाद app का जरूरी feature चलाकर परिणाम जाँचें। याद रखें कि permission कम करना उपयोगकर्ता के नियंत्रण का एक हिस्सा है—app की privacy policy, developer और account सुरक्षा को समझना भी जरूरी है।",
   "sources": [
     {
       "publisher": "Google Android Help",
@@ -126,5 +126,5 @@
     }
   ],
   "visual": "mobile",
-  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है। यह मूल, evergreen मार्गदर्शिका है; इसे किसी एक बाहरी लेख का अनुवाद या पुनर्लेखन बनाकर तैयार नहीं किया गया। विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  "editorialNote": "इस लेख का दायरा Android और iPhone में app permissions देखना और बदलना है। Android तथा Apple के आधिकारिक support pages से menu/process संबंधी जानकारी ली गई है। OS version और device manufacturer के अनुसार menu labels बदल सकते हैं। लेख hands-on test या app review का दावा नहीं करता।"
 }
