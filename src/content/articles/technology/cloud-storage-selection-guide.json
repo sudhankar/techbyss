@@ -13,7 +13,7 @@
     "restore",
     "data export"
   ],
-  "intro": "Cloud Drive में फाइल upload हो जाना backup की पूरी पुष्टि नहीं। Folder sync, version history, sharing और restore को सही तरह जाँचना सीखें। Cloud drive में file दिखना, उसका दूसरे device पर sync होना और पुराना version सुरक्षित रहना तीन अलग बातें हैं। Sync current files को devices में मिलाता है; version history कुछ services में पुराने बदलाव वापस लाने देती है; independent backup अलग copy रखता है। किसी जरूरी project या family photo को केवल एक synced folder में रखने से deletion या account lock की स्थिति में परेशानी हो सकती है। पहले तय करें कि कौन-सी files cloud में जानी चाहिए।",
+  "intro": "Cloud Drive में फाइल upload हो जाना backup की पूरी पुष्टि नहीं। Folder sync, version history, sharing और restore को सही तरह जाँचना सीखें। Sync current files को devices में मिलाता है; version history कुछ services में पुराने बदलाव वापस लाने देती है; independent backup अलग copy रखता है। इस लेख में Cloud में क्या रखना है तय करें और Folder sharing Restricted रखें पर क्रम से चर्चा है। व्यावहारिक शुरुआत Cloud में क्या रखना है तय करें से करें और परिणाम जाँचें।",
   "keyPoints": [
     "Cloud में क्या रखना है तय करें — Documents, photos, projects और shared files को अलग categories में रखें; unnecessary temporary files sync न करें।",
     "Folder sharing Restricted रखें — Sensitive folder पर Share settings में access list देखें और only-needed people को role दें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Cloud में क्या रखना है तय करें",
-      "description": "Documents, photos, projects और shared files को अलग categories में रखें; unnecessary temporary files sync न करें। किसी जरूरी project या family photo को केवल एक synced folder में रखने से deletion या account lock की स्थिति में परेशानी हो सकती है।"
+      "description": "Documents, photos, projects और shared files को अलग categories में रखें; unnecessary temporary files sync न करें। इस चरण में 'Cloud में क्या रखना है तय करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Folder sharing Restricted रखें",
-      "description": "Sensitive folder पर Share settings में access list देखें और only-needed people को role दें। Folder hierarchy साफ रखें ताकि restore के समय सही copy पहचान सकें।"
+      "description": "Sensitive folder पर Share settings में access list देखें और only-needed people को role दें। इस चरण में 'Folder sharing Restricted रखें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Sync status दूसरे device से verify करें",
-      "description": "Upload पूरा होने दें; browser या दूसरे device से sample file खोलें और current version देखें। Large files के लिए upload complete होने दें और upload error/retry notification देखें।"
+      "description": "Upload पूरा होने दें; browser या दूसरे device से sample file खोलें और current version देखें। इस चरण में 'Sync status दूसरे device से verify करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Version History में पुराने version देखें",
-      "description": "Overwrite के बाद edits रोकें; date/owner देखकर version copy download या restore करें। Restore करने पर current file बदल सकती है, इसलिए संभव हो तो पुराने version की copy अलग download करें।"
+      "description": "Overwrite के बाद edits रोकें; date/owner देखकर version copy download या restore करें। इस चरण में 'Version History में पुराने version देखें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Trash और ownership जाँचें",
-      "description": "Deleted file किसकी थी, Trash retention क्या है और shared drive admin कौन है—यह verify करें। Important documents की external copy रखना इसीलिए उपयोगी है।"
+      "description": "Deleted file किसकी थी, Trash retention क्या है और shared drive admin कौन है—यह verify करें। इस चरण में 'Trash और ownership जाँचें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Export और offline backup test करें",
-      "description": "Account export खोलें, sample file restore करें और external drive/दूसरे account में copy सुरक्षित रखें। Cloud provider की sync को एकमात्र backup न मानें; periodic offline copy और restore test से ही पता चलता है कि disaster के समय data सच में वापस मिल सकता है।"
+      "description": "Account export खोलें, sample file restore करें और external drive/दूसरे account में copy सुरक्षित रखें। इस चरण में 'Export और offline backup test करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "Export archive खोलें, folder structure, comments/permissions और sample files verify करें; नए account में access और offline copy रखें।"
     }
   ],
-  "conclusion": "Account बंद होने, password भूलने या provider बदलने की स्थिति के लिए data export और recovery details तैयार रखें। Export archive का sample खोलें, दूसरे account में upload करके file access test करें और sharing permissions फिर से सेट करें। Cloud provider की sync को एकमात्र backup न मानें; periodic offline copy और restore test से ही पता चलता है कि disaster के समय data सच में वापस मिल सकता है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Cloud में क्या रखना है तय करें। इसके बाद Folder sharing Restricted रखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना पुष्टि कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Account Help",
