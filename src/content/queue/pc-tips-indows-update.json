@@ -12,7 +12,7 @@
     "drivers",
     "backup"
   ],
-  "intro": "Windows update security और bug fixes ला सकता है, लेकिन update से पहले storage, backup, power और recovery options जाँचना समस्या कम करता है। Windows Update में security updates, feature updates, driver updates और optional updates अलग हो सकते हैं। Security patch को अनावश्यक रूप से लंबे समय रोकना जोखिम है, लेकिन feature update से पहले compatibility और backup जाँचना समझदारी है। Settings > Windows Update में update type, restart requirement और available notes पढ़ें। Work-managed PC पर IT schedule/policy follow करें। Update से पहले C: drive में पर्याप्त free space रखें और important documents का backup लें।",
+  "intro": "Windows update security और bug fixes ला सकता है, लेकिन update से पहले storage, backup, power और recovery options जाँचना समस्या कम करता है। इस लेख में Update का प्रकार पहचानें और Backup और free space सुनिश्चित करें पर क्रम से चर्चा है। इस लेख में Update notes और driver compatibility जाँचें और Official compatibility notes देखें पर क्रम से चर्चा है। इस लेख में Update और restart पूरा होने दें और Post-update test करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Update का प्रकार पहचानें — Windows Update में security, feature, driver और optional update अलग देखें; release notes पढ़ें।",
     "Backup और free space सुनिश्चित करें — Documents का independent backup लें, restore path verify करें और C: drive में headroom रखें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Update का प्रकार पहचानें",
-      "description": "Windows Update में security, feature, driver और optional update अलग देखें; release notes पढ़ें। Work-managed PC पर IT schedule/policy follow करें।"
+      "description": "Windows Update में security, feature, driver और optional update अलग देखें; release notes पढ़ें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Backup और free space सुनिश्चित करें",
-      "description": "Documents का independent backup लें, restore path verify करें और C: drive में headroom रखें। BitLocker enabled है तो recovery key का सुरक्षित access सुनिश्चित करें, क्योंकि कुछ firmware/update operations में recovery prompt आ सकता है।"
+      "description": "Documents का independent backup लें, restore path verify करें और C: drive में headroom रखें। इस चरण में 'Backup और free space सुनिश्चित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Laptop power और recovery key तैयार रखें",
-      "description": "Charger जोड़ें, BitLocker recovery key की सुरक्षित access सुनिश्चित करें और important devices backup रखें। Driver को random driver updater site से download न करें; Windows Update, PC manufacturer या hardware manufacturer का official source उपयोग करें।"
+      "description": "Charger जोड़ें, BitLocker recovery key की सुरक्षित access सुनिश्चित करें और important devices backup रखें। इस चरण में 'Laptop power और recovery key तैयार रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Official compatibility notes देखें",
-      "description": "PC maker और app vendor की support page से driver/VPN/printer compatibility verify करें। केवल “Up to date” text देखकर सभी peripherals काम कर रहे हैं ऐसा न मानें।"
+      "description": "PC maker और app vendor की support page से driver/VPN/printer compatibility verify करें। इस चरण में 'Official compatibility notes देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Update और restart पूरा होने दें",
-      "description": "Progress के बीच force shutdown न करें; कई restart संभव हैं। Update process पूरा होने तक power रखें। Restore point/system recovery available हो तो उसका purpose समझें; personal file backup अलग होना चाहिए।"
+      "description": "Progress के बीच force shutdown न करें; कई restart संभव हैं। Update process पूरा होने तक power रखें। इस चरण में 'Update और restart पूरा होने दें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Post-update test करें",
-      "description": "Wi-Fi, audio, camera, printer, VPN और core apps test करें; failure code और update history सुरक्षित रखें। इसलिए major update से पहले backup तथा BitLocker key जैसी recovery तैयारी अनिवार्य रखें।"
+      "description": "Wi-Fi, audio, camera, printer, VPN और core apps test करें; failure code और update history सुरक्षित रखें। इस चरण में 'Post-update test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "heading": "Laptop power और recovery key तैयार रखें",
+      "heading": "Update notes और driver compatibility जाँचें",
       "paragraphs": [
         "Update notes में known issues, hardware compatibility और app requirements देखें। पुराने printer, VPN, antivirus, accounting software या specialised driver वाले PC में vendor support page जाँचें।",
         "Driver को random driver updater site से download न करें; Windows Update, PC manufacturer या hardware manufacturer का official source उपयोग करें।"
@@ -112,7 +112,7 @@
       "answer": "Windows Update या PC/hardware manufacturer की official support site से। Third-party driver updater sites से बचें।"
     }
   ],
-  "conclusion": "कुछ updates uninstall किए जा सकते हैं, लेकिन security update हटाने से device vulnerable हो सकता है। समस्या reproduce करें, vendor driver/update notes पढ़ें और support से संपर्क करें। Feature update के बाद rollback window सीमित हो सकती है। इसलिए major update से पहले backup तथा BitLocker key जैसी recovery तैयारी अनिवार्य रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Update का प्रकार पहचानें। इसके बाद Backup और free space सुनिश्चित करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Microsoft Support",

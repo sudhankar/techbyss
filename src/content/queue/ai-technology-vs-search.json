@@ -12,7 +12,7 @@
     "digital literacy",
     "source checking"
   ],
-  "intro": "Search engine स्रोत ढूँढने में और AI chatbot जानकारी समझाने/रूपांतरित करने में मदद करता है। सही tool चुनने और दोनों साथ इस्तेमाल करने का तरीका जानें। Search engine आम तौर पर web pages, documents और दूसरे indexed resources की सूची देता है। उपयोगकर्ता कई स्रोत खोलकर लेखक, तारीख और संदर्भ जाँच सकता है। AI chatbot संवाद के रूप में उत्तर तैयार करता है, सारांश बनाता है या विकल्प समझाता है; लेकिन उसके उत्तर में source link न भी हो सकता है। दोनों की भूमिका अलग है। जब सवाल का जवाब किसी current price, official form, policy, local opening time या हालिया update पर निर्भर हो, तो सीधे primary source खोजें।",
+  "intro": "Search engine स्रोत ढूँढने में और AI chatbot जानकारी समझाने/रूपांतरित करने में मदद करता है। सही tool चुनने और दोनों साथ इस्तेमाल करने का तरीका जानें। इस लेख में सवाल का प्रकार पहचानें और Search से primary source खोजें पर क्रम से चर्चा है। इस लेख में AI को केवल relevant source text दें और AI के उत्तर को official source से मिलाएँ पर क्रम से चर्चा है। इस लेख में दूसरे स्रोत से cross-check करें और अंतिम निर्णय सही authority से लें पर क्रम से चर्चा है।",
   "keyPoints": [
     "सवाल का प्रकार पहचानें — Current fact चाहिए, original source चाहिए या कठिन सामग्री समझनी है—पहले यह तय करें। इससे गलत tool चुनने की संभावना घटती है।",
     "Search से मूल स्रोत खोलें — Official domain, publication date और relevant page देखें। विज्ञापन या copied summary को original authority न मानें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "सवाल का प्रकार पहचानें",
-      "description": "Current fact चाहिए, original source चाहिए या कठिन सामग्री समझनी है—पहले यह तय करें। इससे गलत tool चुनने की संभावना घटती है। दोनों की भूमिका अलग है।"
+      "description": "Current fact चाहिए, original source चाहिए या कठिन सामग्री समझनी है—पहले यह तय करें। इससे गलत tool चुनने की संभावना घटती है।"
     },
     {
       "title": "Search से मूल स्रोत खोलें",
-      "description": "Official domain, publication date और relevant page देखें। विज्ञापन या copied summary को original authority न मानें। जब लंबा document समझना, शब्द सरल करना, outline बनाना या कई विकल्पों के pros/cons व्यवस्थित करना हो तो AI मदद कर सकता है।"
+      "description": "Official domain, publication date और relevant page देखें। विज्ञापन या copied summary को original authority न मानें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "AI को सीमित source दें",
-      "description": "जरूरी paragraph/document देकर कहें कि केवल उसी से उत्तर दे और unsupported जानकारी को “दस्तावेज़ में नहीं” बताए। AI से पूछें कि कौन-सी जानकारी document में नहीं है; खाली जगह पर अनुमान स्वीकार न करें।"
+      "description": "जरूरी paragraph/document देकर कहें कि केवल उसी से उत्तर दे और unsupported जानकारी को “दस्तावेज़ में नहीं” बताए। इस चरण में 'AI को सीमित source दें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "उत्तर को source से मिलाएँ",
-      "description": "Summary में कोई नया number, date या rule जुड़ा हो तो original page पर वापस जाँचें। AI उस page पर दिए terms का अर्थ समझा सकता है, लेकिन payment amount की अंतिम पुष्टि official portal से ही करें।"
+      "description": "Summary में कोई नया number, date या rule जुड़ा हो तो original page पर वापस जाँचें। इस चरण में 'उत्तर को source से मिलाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "दूसरे स्रोत से cross-check करें",
-      "description": "High-impact या विवादित claim के लिए दूसरी स्वतंत्र authority देखें; दोनों स्रोतों की तारीख और scope तुलना करें। केवल पहले result या chatbot के confident उत्तर पर निर्णय करना दोनों मामलों में गलती है।"
+      "description": "High-impact या विवादित claim के लिए दूसरी स्वतंत्र authority देखें; दोनों स्रोतों की तारीख और scope तुलना करें। इस चरण में 'दूसरे स्रोत से cross-check करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "अंतिम निर्णय सही authority से लें",
-      "description": "AI या search को professional review का विकल्प न मानें; form, payment, security और legal action official channel से करें। संवेदनशील निर्णय, legal/medical/financial विषय और security incident में qualified authority का रास्ता अपनाएँ।"
+      "description": "AI या search को professional review का विकल्प न मानें; form, payment, security और legal action official channel से करें। इस चरण में 'अंतिम निर्णय सही authority से लें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -55,21 +55,21 @@
       ]
     },
     {
-      "heading": "Search से मूल स्रोत खोलें",
+      "heading": "Search से primary source खोजें",
       "paragraphs": [
         "जब सवाल का जवाब किसी current price, official form, policy, local opening time या हालिया update पर निर्भर हो, तो सीधे primary source खोजें।",
         "Search result में date, domain और source authority देखें। जब लंबा document समझना, शब्द सरल करना, outline बनाना या कई विकल्पों के pros/cons व्यवस्थित करना हो तो AI मदद कर सकता है।"
       ]
     },
     {
-      "heading": "AI को सीमित source दें",
+      "heading": "AI को केवल relevant source text दें",
       "paragraphs": [
         "दोनों को जोड़ने का अच्छा तरीका है: पहले search से official source खोजें, फिर उसी source का relevant text AI को दें और कहें कि केवल दिए गए text के आधार पर समझाए।",
         "उसके बाद summary को source के साथ line-by-line मिलाएँ। AI से पूछें कि कौन-सी जानकारी document में नहीं है; खाली जगह पर अनुमान स्वीकार न करें।"
       ]
     },
     {
-      "heading": "उत्तर को source से मिलाएँ",
+      "heading": "AI के उत्तर को official source से मिलाएँ",
       "paragraphs": [
         "उदाहरण के लिए “पासपोर्ट की फीस कितनी है?” का उत्तर समय और applicant category से बदल सकता है। Search से सरकारी portal खोलें, सही category",
         "चुनें और current fee देखें। AI उस page पर दिए terms का अर्थ समझा सकता है, लेकिन payment amount की अंतिम पुष्टि official portal से ही करें।"
@@ -112,7 +112,7 @@
       "answer": "पहले authoritative page खोजें, फिर उसी सामग्री को AI से सरल भाषा में समझें और अंतिम जवाब को source से verify करें।"
     }
   ],
-  "conclusion": "एक सरल नियम याद रखें: “कहाँ लिखा है?” के लिए source खोजें; “इसका मतलब क्या है?” के लिए AI से explanation लें; “क्या यह सही है?” के लिए primary evidence जाँचें। संवेदनशील निर्णय, legal/medical/financial विषय और security incident में qualified authority का रास्ता अपनाएँ। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "” के लिए primary evidence जाँचें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: सवाल का प्रकार पहचानें। इसके बाद Search से मूल स्रोत खोलें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "NIST",

@@ -12,7 +12,7 @@
     "iCloud",
     "restore test"
   ],
-  "intro": "Backup button दबाना पर्याप्त नहीं। Android और iPhone में photos, contacts, chats और app data की सही copy बनी है या नहीं, यह verify करें। Backup का अर्थ अलग-अलग services में अलग हो सकता है। Android device backup settings, Google Photos, WhatsApp chat backup और app-specific cloud copy अलग processes हो सकते हैं। iPhone में iCloud Backup, iCloud Photos और computer backup भी अलग हैं। “Backup on” देखकर यह न मानें कि सभी photos, messages और downloads सुरक्षित हो चुके हैं। पहले data inventory बनाएं: contacts, photos/videos, SMS, chats, downloads, notes, authenticator, call logs और app files।",
+  "intro": "Backup button दबाना पर्याप्त नहीं। Android और iPhone में photos, contacts, chats और app data की सही copy बनी है या नहीं, यह verify करें। इस लेख में क्या-क्या बचाना है लिखें और Backup से पहले data inventory बनाएँ पर क्रम से चर्चा है। इस लेख में Last successful time देखें और Storage और network समस्या ठीक करें पर क्रम से चर्चा है। इस लेख में Sample restore/access test करें और Device बदलने से ठीक पहले फिर backup करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "क्या-क्या बचाना है लिखें — Photos, contacts, chats, messages, files, notes और authenticator recovery अलग-अलग सूचीबद्ध करें।",
     "हर category का backup तरीका पहचानें — Android/Google, iCloud, Photos और chat app backups के अलग controls समझें; सब एक toggle में नहीं होते।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "क्या-क्या बचाना है लिखें",
-      "description": "Photos, contacts, chats, messages, files, notes और authenticator recovery अलग-अलग सूचीबद्ध करें। “Backup on” देखकर यह न मानें कि सभी photos, messages और downloads सुरक्षित हो चुके हैं।"
+      "description": "Photos, contacts, chats, messages, files, notes और authenticator recovery अलग-अलग सूचीबद्ध करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "हर category का backup तरीका पहचानें",
-      "description": "Android/Google, iCloud, Photos और chat app backups के अलग controls समझें; सब एक toggle में नहीं होते। एक ही category कई account से sync हो तो duplicates का जोखिम समझें।"
+      "description": "Android/Google, iCloud, Photos और chat app backups के अलग controls समझें; सब एक toggle में नहीं होते। इस चरण में 'हर category का backup तरीका पहचानें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Last successful time देखें",
-      "description": "Backup dashboard में तारीख/समय और selected categories जाँचें; pending/error status को complete न मानें। Phone को Wi-Fi और power पर रखकर backup पूरा होने दें; app बंद करने से पहले status refresh करें।"
+      "description": "Backup dashboard में तारीख/समय और selected categories जाँचें; pending/error status को complete न मानें। इस चरण में 'Last successful time देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Storage और network समस्या ठीक करें",
-      "description": "Cloud quota, Wi-Fi-only, battery saver और account sign-in जाँचें। Upload पूरा होने दें। Computer पर encrypted backup कुछ additional data categories रख सकता है; password खोने पर restore कठिन होगा।"
+      "description": "Cloud quota, Wi-Fi-only, battery saver और account sign-in जाँचें। Upload पूरा होने दें। इस चरण में 'Storage और network समस्या ठीक करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Sample restore/access test करें",
-      "description": "दूसरे device से photos, contacts या file खोलें; chat app backup date जाँचें। पूरे phone को reset न करें। Sync और backup में फर्क याद रखें: sync में delete भी दूसरे devices तक जा सकता है।"
+      "description": "दूसरे device से photos, contacts या file खोलें; chat app backup date जाँचें। पूरे phone को reset न करें। इस चरण में 'Sample restore/access test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Device बदलने से ठीक पहले फिर backup करें",
-      "description": "Latest backup timestamp verify करें, account recovery details रखें और पुराना phone सुरक्षित रखें जब तक नया phone सही काम न करे। नियमित backup schedule तय करें और phone बदलने से पहले अंतिम successful backup timestamp दोबारा verify करें।"
+      "description": "Latest backup timestamp verify करें, account recovery details रखें और पुराना phone सुरक्षित रखें जब तक नया phone सही काम न करे।"
     }
   ],
   "sections": [
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "heading": "हर category का backup तरीका पहचानें",
+      "heading": "Backup से पहले data inventory बनाएँ",
       "paragraphs": [
         "पहले data inventory बनाएं: contacts, photos/videos, SMS, chats, downloads, notes, authenticator, call logs और app files। इनमें से कौन cloud से sync है और कौन केवल phone पर है, यह पहचानें।",
         "Contacts account में synced हैं या SIM/local storage में—यह भी देखें। एक ही category कई account से sync हो तो duplicates का जोखिम समझें।"
@@ -112,7 +112,7 @@
       "answer": "नहीं। Spare device पर sample restore/import test पर्याप्त हो सकता है। Full reset test data loss का जोखिम बढ़ाता है।"
     }
   ],
-  "conclusion": "Backup fail हो तो cloud storage space, network, account password, device date/time और app permissions देखें। बड़े video/photo collection को Wi-Fi पर upload करें और duplicate files हटाने से पहले separate copy लें। Recovery email/phone तथा backup encryption password सुरक्षित रखें। नियमित backup schedule तय करें और phone बदलने से पहले अंतिम successful backup timestamp दोबारा verify करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: क्या-क्या बचाना है लिखें। इसके बाद हर category का backup तरीका पहचानें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

@@ -12,7 +12,7 @@
     "Android",
     "iPhone"
   ],
-  "intro": "हर ऐप को पूरी gallery या सभी files दिखाना जरूरी नहीं। Android और iPhone में selected access, permission review और सुरक्षित sharing का उपयोग सीखें। जब कोई ऐप photo upload करने को कहता है तो उसे पूरी gallery की access देना हमेशा जरूरी नहीं। आधुनिक Android और iOS में कुछ स्थितियों में selected photos या file-picker से केवल चुनी हुई सामग्री दी जा सकती है। इससे ऐप को बाकी निजी तस्वीरें, scanned documents और screenshots देखने की जरूरत नहीं पड़ती। उपलब्ध विकल्प OS version और app implementation पर निर्भर करते हैं। Permission की तीन बात अलग हैं: photo picker से एक बार file चुनना, app को selected photos की access देना और पूरी photo library की access देना।",
+  "intro": "हर ऐप को पूरी gallery या सभी files दिखाना जरूरी नहीं। Android और iPhone में selected access, permission review और सुरक्षित sharing का उपयोग सीखें। इस लेख में App की जरूरत समझें और System permission page खोलें पर क्रम से चर्चा है। इस लेख में Limited access चुनें और Upload से पहले file जाँचें पर क्रम से चर्चा है। इस लेख में Photos और files की app access जाँचें और Remote copy अलग से हटाएँ पर क्रम से चर्चा है।",
   "keyPoints": [
     "App की जरूरत समझें — क्या उसे केवल एक photo/file चाहिए या बार-बार library access चाहिए—काम के आधार पर निर्णय लें।",
     "System permission page खोलें — Android में Settings > Apps > app > Permissions; iPhone में Settings > Privacy & Security से relevant permission खोलें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "App की जरूरत समझें",
-      "description": "क्या उसे केवल एक photo/file चाहिए या बार-बार library access चाहिए—काम के आधार पर निर्णय लें। उपलब्ध विकल्प OS version और app implementation पर निर्भर करते हैं।"
+      "description": "क्या उसे केवल एक photo/file चाहिए या बार-बार library access चाहिए—काम के आधार पर निर्णय लें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "System permission page खोलें",
-      "description": "Android में Settings > Apps > app > Permissions; iPhone में Settings > Privacy & Security से relevant permission खोलें। Files access भी photo access जैसा नहीं; app-specific storage, shared media और broad file access अलग permission scopes हो सकते हैं।"
+      "description": "Android में Settings > Apps > app > Permissions; iPhone में Settings > Privacy & Security से relevant permission खोलें। इस चरण में 'System permission page खोलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Limited access चुनें",
-      "description": "जहाँ उपलब्ध हो Selected photos, Ask every time या file picker चुनें; पूरी library access केवल वास्तविक जरूरत पर दें। Menu names version अनुसार बदलें; यदि केवल selected access चाहिए तो उपलब्ध limited choice चुनें।"
+      "description": "जहाँ उपलब्ध हो Selected photos, Ask every time या file picker चुनें; पूरी library access केवल वास्तविक जरूरत पर दें। इस चरण में 'Limited access चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Upload से पहले file जाँचें",
-      "description": "ID, address, financial document और metadata वाली file गलती से attach न हो, इसका preview देखें। यदि service को temporary upload चाहिए तो काम पूरा होने पर in-app copy हटाने और cloud retention की policy पढ़ने का तरीका जानें।"
+      "description": "ID, address, financial document और metadata वाली file गलती से attach न हो, इसका preview देखें। इस चरण में 'Upload से पहले file जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "पुरानी permissions review करें",
-      "description": "Permission manager में app-wise और permission-wise सूची देखकर अनावश्यक access हटा दें। कुछ ऐप access हटाने पर पहले से upload की गई copy server पर रख सकते हैं; device permission बंद करना remote data deletion नहीं है।"
+      "description": "Permission manager में app-wise और permission-wise सूची देखकर अनावश्यक access हटा दें। इस चरण में 'पुरानी permissions review करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Remote copy अलग से हटाएँ",
-      "description": "Device permission revoke करने के बाद app/cloud account में uploaded files या sharing links की भी जाँच करें। App के login या sync features पर असर पड़ सकता है, इसलिए access बदलने के बाद जरूरी feature test करें।"
+      "description": "Device permission revoke करने के बाद app/cloud account में uploaded files या sharing links की भी जाँच करें। इस चरण में 'Remote copy अलग से हटाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "heading": "पुरानी permissions review करें",
+      "heading": "Photos और files की app access जाँचें",
       "paragraphs": [
         "Permission manager में उन apps की सूची देखें जिन्हें photos/files का व्यापक access मिला है। जिनका उपयोग कम है या जिनका उद्देश्य इस access से मेल नहीं खाता, उनकी permission revoke करें।",
         "कुछ ऐप access हटाने पर पहले से upload की गई copy server पर रख सकते हैं; device permission बंद करना remote data deletion नहीं है।"
@@ -112,7 +112,7 @@
       "answer": "Share link revoke करें, service में file delete करें, recipient access जाँचें और जरूरत पर provider की data deletion प्रक्रिया अपनाएँ।"
     }
   ],
-  "conclusion": "गलती से पूरी gallery access दे दी हो तो permission बदलें, app की privacy settings में uploaded items जाँचें और जरूरत हो तो provider से deletion request करें। App के login या sync features पर असर पड़ सकता है, इसलिए access बदलने के बाद जरूरी feature test करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "गलती से पूरी gallery access दे दी हो तो permission बदलें, app की privacy settings में uploaded items जाँचें और जरूरत हो तो provider से deletion request करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "Google Android Help",

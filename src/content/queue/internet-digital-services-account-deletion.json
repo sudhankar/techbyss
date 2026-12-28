@@ -12,7 +12,7 @@
     "subscription",
     "digital privacy"
   ],
-  "intro": "Account delete करने से photos, purchases, messages और दूसरे apps का login प्रभावित हो सकता है। स्थायी deletion से पहले यह पूरी checklist अपनाएँ। Account delete करना app uninstall करने या subscription cancel करने से अलग है। App हटाने पर server पर आपका account और data बना रह सकता है; subscription cancel करने से renewal बंद हो सकता है, पर account नहीं मिटता। Permanent deletion में profile, files, messages या purchase history खो सकती है। इसलिए पहले यह तय करें कि उद्देश्य सिर्फ notifications रोकना है, paid plan बंद करना है या identity/data हटाना है। जिस service को बंद करना है उसकी official account page खोलें और “Delete account”, “Deactivate” तथा “Close subscription” का अर्थ पढ़ें।",
+  "intro": "Account delete करने से photos, purchases, messages और दूसरे apps का login प्रभावित हो सकता है। स्थायी deletion से पहले यह पूरी checklist अपनाएँ। इस लेख में Deletion का उद्देश्य तय करें और Official deletion policy पढ़ें पर क्रम से चर्चा है। इस लेख में अपना data export करें और Linked logins बदलें पर क्रम से चर्चा है। इस लेख में Subscription और payments बंद करें और Deletion confirmation सुरक्षित रखें पर क्रम से चर्चा है। व्यावहारिक रूप से Deletion का उद्देश्य तय करें और Official deletion policy पढ़ें के चरण अपनाएँ और परिणाम जाँचें।",
   "keyPoints": [
     "Deletion का उद्देश्य तय करें — क्या notifications बंद करनी हैं, subscription रोकना है या account permanently हटाना है? App uninstall और account deletion को एक न समझें।",
     "Official deletion policy पढ़ें — Service की official account/help page में deactivation, deletion, grace period और recovery समय देखें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Deletion का उद्देश्य तय करें",
-      "description": "क्या notifications बंद करनी हैं, subscription रोकना है या account permanently हटाना है? App uninstall और account deletion को एक न समझें। इसलिए पहले यह तय करें कि उद्देश्य सिर्फ notifications रोकना है, paid plan बंद करना है या identity/data हटाना है।"
+      "description": "क्या notifications बंद करनी हैं, subscription रोकना है या account permanently हटाना है। App uninstall और account deletion को एक न समझें।"
     },
     {
       "title": "Official deletion policy पढ़ें",
-      "description": "Service की official account/help page में deactivation, deletion, grace period और recovery समय देखें। Third-party blog से deletion link खोलने के बजाय service की official website/app में खुद sign in करें।"
+      "description": "Service की official account/help page में deactivation, deletion, grace period और recovery समय देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "अपना data export करें",
-      "description": "Photos, documents, contacts और invoices export करें। Download खोलकर sample files जाँचें और दूसरी सुरक्षित copy रखें। “Export requested” का मतलब export तैयार होना नहीं है; completion notification और file integrity जाँचें।"
+      "description": "Photos, documents, contacts और invoices export करें। Download खोलकर sample files जाँचें और दूसरी सुरक्षित copy रखें। इस चरण में 'अपना data export करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Linked logins बदलें",
-      "description": "दूसरे apps में sign-in email/password या recovery method जोड़ें और नया login test करें। Shared folders/business ownership transfer करें। Business ownership या shared files का access पहले transfer करें।"
+      "description": "दूसरे apps में sign-in email/password या recovery method जोड़ें और नया login test करें। Shared folders/business ownership transfer करें।"
     },
     {
       "title": "Subscription और payments बंद करें",
-      "description": "सही billing provider में auto-renewal cancel करें; confirmation और next renewal status verify करें। Pending refund/dispute न छोड़ें। केवल card हटाना cancellation की गारंटी नहीं है।"
+      "description": "सही billing provider में auto-renewal cancel करें; confirmation और next renewal status verify करें। Pending refund/dispute न छोड़ें।"
     },
     {
       "title": "Deletion confirmation सुरक्षित रखें",
-      "description": "Official deletion process पूरा करें, confirmation ID/date रखें और service द्वारा दी गई grace period में जरूरत पड़ने पर recovery action समझें। Account deletion irreversible हो सकता है; अंतिम confirmation तभी दें जब export, alternate access और billing सब verify हों।"
+      "description": "Official deletion process पूरा करें, confirmation ID/date रखें और service द्वारा दी गई grace period में जरूरत पड़ने पर recovery action समझें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "हाँ, यदि वह उसी account identity पर निर्भर है। पहले उन services में alternative login method जोड़ें और अलग से test करें।"
     }
   ],
-  "conclusion": "अंत में sign-in sessions, connected apps, recovery email/phone और public profile data की review करें। Deletion request का confirmation number, date और service की policy सुरक्षित रखें। अगर data legal, tax, warranty या business record के रूप में जरूरी है तो deletion से पहले retention requirement समझें। Account deletion irreversible हो सकता है; अंतिम confirmation तभी दें जब export, alternate access और billing सब verify हों। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Deletion का उद्देश्य तय करें। इसके बाद Official deletion policy पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Account Help",

@@ -12,7 +12,7 @@
     "security updates",
     "software maintenance"
   ],
-  "intro": "Open-source का अर्थ केवल free download नहीं। License, source code, security updates, maintainer activity और business support की जाँच करके software चुनें। Open-source software में source code उपलब्ध होता है और license उपयोग, modification और redistribution की शर्तें बताता है। “Open source” का अर्थ हमेशा zero cost, no restrictions या no data collection नहीं। GPL, MIT, Apache और अन्य licenses के obligations अलग हैं। Organisation में उपयोग से पहले legal/compliance team से license requirements समझें। Download source verify करें।",
+  "intro": "Open-source का अर्थ केवल free download नहीं। License, source code, security updates, maintainer activity और business support की जाँच करके software चुनें। इस लेख में Official project पहचानें और License पढ़ें पर क्रम से चर्चा है। इस लेख में Release और security status जाँचें और Installer और permissions verify करें पर क्रम से चर्चा है। इस लेख में Test environment में pilot करें और Update और support plan तय करें पर क्रम से चर्चा है। व्यावहारिक रूप से Official project पहचानें और License पढ़ें के चरण अपनाएँ और परिणाम जाँचें।",
   "keyPoints": [
     "Official project पहचानें — Project website से repository/release link खोलें; unofficial fork/clone से बचें।",
     "License पढ़ें — License file और dependencies के licenses देखें; commercial use/distribution पर obligations legal team से confirm करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Official project पहचानें",
-      "description": "Project website से repository/release link खोलें; unofficial fork/clone से बचें। Organisation में उपयोग से पहले legal/compliance team से license requirements समझें।"
+      "description": "Project website से repository/release link खोलें; unofficial fork/clone से बचें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "License पढ़ें",
-      "description": "License file और dependencies के licenses देखें; commercial use/distribution पर obligations legal team से confirm करें। Executable file को random mirror से download करने के बजाय OS/package manager के trusted channel को प्राथमिकता दें।"
+      "description": "License file और dependencies के licenses देखें; commercial use/distribution पर obligations legal team से confirm करें। इस चरण में 'License पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Release और security status जाँचें",
-      "description": "Latest stable release, support lifecycle और security advisory देखें; commit count अकेले न देखें। लेकिन critical vulnerability के बाद update न आए या support window खत्म हो तो risk बढ़ सकता है।"
+      "description": "Latest stable release, support lifecycle और security advisory देखें; commit count अकेले न देखें। इस चरण में 'Release और security status जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Installer और permissions verify करें",
-      "description": "Package source, checksum/signature, admin rights और requested permissions का कारण समझें। Desktop app को admin rights तभी दें जब installation को वास्तव में जरूरी हो; elevated permissions का scope पढ़ें।"
+      "description": "Package source, checksum/signature, admin rights और requested permissions का कारण समझें। इस चरण में 'Installer और permissions verify करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Test environment में pilot करें",
-      "description": "Sample data, backup, export, rollback और compatibility test करें। Support, update guarantees और paid hosting अलग service हो सकती है।"
+      "description": "Sample data, backup, export, rollback और compatibility test करें। इस चरण में 'Test environment में pilot करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Update और support plan तय करें",
-      "description": "Maintainer contact, issue/security reporting और future update responsibility assign करें। Open source transparency दे सकता है, लेकिन सुरक्षित deployment की जिम्मेदारी configuration, updates और access control पर भी निर्भर है।"
+      "description": "Maintainer contact, issue/security reporting और future update responsibility assign करें। इस चरण में 'Update और support plan तय करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "License audit, dependency review, support/maintenance plan, security updates, backup और rollback strategy तैयार करें।"
     }
   ],
-  "conclusion": "पहले test environment में install करें और sample workload चलाएँ। Data import/export format, backup, rollback और migration path देखें। Critical workflow के लिए vendor/maintainer support, security reporting channel और release signing policy जाँचें। Open source transparency दे सकता है, लेकिन सुरक्षित deployment की जिम्मेदारी configuration, updates और access control पर भी निर्भर है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Official project पहचानें। इसके बाद License पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "CISA",

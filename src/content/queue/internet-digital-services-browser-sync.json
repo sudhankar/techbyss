@@ -12,7 +12,7 @@
     "password sync",
     "privacy"
   ],
-  "intro": "Chrome या दूसरे browser में sync से bookmarks और passwords devices पर मिल सकते हैं, लेकिन गलत account या shared computer पर privacy जोखिम भी बनता है। Browser sync का अर्थ है कि bookmarks, history, open tabs, saved passwords, addresses और settings जैसी चुनी गई जानकारी आपके account से जुड़े devices के बीच उपलब्ध हो सकती है। हर browser और version में sync होने वाले data type अलग हैं। Sync backup का पूरा विकल्प नहीं: account बंद हो, data delete हो या sync error आए तो जरूरी जानकारी खो सकती है। Sync चालू करने से पहले देखिए कि browser में कौन-सा account signed in है।",
+  "intro": "Chrome या दूसरे browser में sync से bookmarks और passwords devices पर मिल सकते हैं, लेकिन गलत account या shared computer पर privacy जोखिम भी बनता है। इस लेख में सही Browser Profile चुनें और कौन-सा data sync होगा तय करें पर क्रम से चर्चा है। इस लेख में Device को सुरक्षित करें और Encryption विकल्प समझें पर क्रम से चर्चा है। इस लेख में अनावश्यक device हटाएँ और Bookmarks और passwords का backup रखें पर क्रम से चर्चा है।",
   "keyPoints": [
     "सही Browser Profile चुनें — Profile icon खोलें और account email देखें। Shared computer में अपना निजी account जोड़ने के बजाय अलग local/guest profile पर विचार करें।",
     "कौन-सा data sync होगा तय करें — Sync settings में bookmarks, history, passwords और open tabs अलग-अलग देखें। “Sync everything” तभी चुनें जब सभी items उस device पर रखने हों।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "सही Browser Profile चुनें",
-      "description": "Profile icon खोलें और account email देखें। Shared computer में अपना निजी account जोड़ने के बजाय अलग local/guest profile पर विचार करें। Sync backup का पूरा विकल्प नहीं: account बंद हो, data delete हो या sync error आए तो जरूरी जानकारी खो सकती है।"
+      "description": "Profile icon खोलें और account email देखें। Shared computer में अपना निजी account जोड़ने के बजाय अलग local/guest profile पर विचार करें।"
     },
     {
       "title": "कौन-सा data sync होगा तय करें",
-      "description": "Sync settings में bookmarks, history, passwords और open tabs अलग-अलग देखें। “Sync everything” तभी चुनें जब सभी items उस device पर रखने हों। Guest mode या अलग profile shared device पर accidental sync रोकने में मदद कर सकता है।"
+      "description": "Sync settings में bookmarks, history, passwords और open tabs अलग-अलग देखें। “Sync everything” तभी चुनें जब सभी items उस device पर रखने हों।"
     },
     {
       "title": "Device को सुरक्षित करें",
-      "description": "Strong screen lock, OS updates और account MFA चालू रखें। Unlocked shared device पर passwords sync न करें। Password sync से पहले Google Account की security, screen lock और device access सुरक्षित रखें।"
+      "description": "Strong screen lock, OS updates और account MFA चालू रखें। Unlocked shared device पर passwords sync न करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Encryption विकल्प समझें",
-      "description": "Passphrase या enhanced encryption चुना हो तो recovery requirements पढ़ें और passphrase को सुरक्षित password manager में रखें। Passphrase को password manager में सुरक्षित रखें; उसे उसी browser में अकेला store न करें।"
+      "description": "Passphrase या enhanced encryption चुना हो तो recovery requirements पढ़ें और passphrase को सुरक्षित password manager में रखें।"
     },
     {
       "title": "अनावश्यक device हटाएँ",
-      "description": "Google Account या browser device list में पुराने/unknown sessions देखें और sign out/revoke करें। Password बदलने पर भी पुराने sessions को अलग से sign out करना पड़ सकता है।"
+      "description": "Google Account या browser device list में पुराने/unknown sessions देखें और sign out/revoke करें। इस चरण में 'अनावश्यक device हटाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Bookmarks और passwords का backup रखें",
-      "description": "जरूरी bookmarks export करें और password manager की recovery प्रक्रिया समझें; browser sync को एकमात्र backup न मानें। महत्वपूर्ण bookmarks export करें, password manager backup रखें और regular backup को sync से अलग रखें।"
+      "description": "जरूरी bookmarks export करें और password manager की recovery प्रक्रिया समझें; browser sync को एकमात्र backup न मानें। इस चरण में 'Bookmarks और passwords का backup रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "पहले सही profile/account verify करें, केवल आवश्यक sync categories चालू करें, फिर bookmarks/passwords और recovery access जाँचें। पुराने device से sign out करें।"
     }
   ],
-  "conclusion": "अगर bookmark गलती से delete हो गया या कई devices पर गलत बदलाव sync हो गया, तो तुरंत sync बंद करने से पहले browser की current support instructions पढ़ें। कुछ services में undo/recovery विकल्प सीमित समय के लिए होते हैं। महत्वपूर्ण bookmarks export करें, password manager backup रखें और regular backup को sync से अलग रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: सही Browser Profile चुनें। इसके बाद कौन-सा data sync होगा तय करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Account Help",

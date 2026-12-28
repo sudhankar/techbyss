@@ -12,7 +12,7 @@
     "account security",
     "MFA"
   ],
-  "intro": "अनजान device से खुला session account takeover का संकेत हो सकता है। Login alerts, trusted devices और session logout को क्रम से जाँचें। Active session का अर्थ है कि कोई device या browser पहले से आपके account में signed in है। Password बदलने पर भी कुछ services पुराने sessions को तुरंत समाप्त नहीं करतीं। इसलिए account security में password, 2-step verification, recovery details और active sessions को एक साथ देखना चाहिए। Login alert हमेशा breach का प्रमाण नहीं होता: नया phone, browser update, VPN या location database का गलत अनुमान alert पैदा कर सकता है।",
+  "intro": "अनजान device से खुला session account takeover का संकेत हो सकता है। Login alerts, trusted devices और session logout को क्रम से जाँचें। Password बदलने पर भी कुछ services पुराने sessions को तुरंत समाप्त नहीं करतीं। इस लेख में Alert का link न खोलें और Device list समझें पर क्रम से चर्चा है। इस लेख में Unknown session हटाएँ और Password और MFA सुरक्षित करें पर क्रम से चर्चा है। इस लेख में Recovery email व third-party access जाँचें और Alert और sessions की नियमित समीक्षा करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Alert का link न खोलें — अपने official app या manually typed official website से Security/Devices page खोलें।",
     "Device list समझें — नाम, browser, approximate location और last active time की तुलना अपने उपयोग से करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Alert का link न खोलें",
-      "description": "अपने official app या manually typed official website से Security/Devices page खोलें। इसलिए account security में password, 2-step verification, recovery details और active sessions को एक साथ देखना चाहिए।"
+      "description": "अपने official app या manually typed official website से Security/Devices page खोलें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Device list समझें",
-      "description": "नाम, browser, approximate location और last active time की तुलना अपने उपयोग से करें। Alert में दिए link पर sign-in करने से बेहतर है official app खोलना।"
+      "description": "नाम, browser, approximate location और last active time की तुलना अपने उपयोग से करें। इस चरण में 'Device list समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Unknown session हटाएँ",
-      "description": "पहले विवरण सुरक्षित करें, फिर sign out/revoke करें; “log out all devices” विकल्प हो तो उसका असर समझें। Shared PC या cyber café से sign in हो तो काम के बाद logout करें।"
+      "description": "पहले विवरण सुरक्षित करें, फिर sign out/revoke करें; “log out all devices” विकल्प हो तो उसका असर समझें। इस चरण में 'Unknown session हटाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Password और MFA सुरक्षित करें",
-      "description": "Clean trusted device से unique password बदलें, MFA लगाएँ और backup codes सुरक्षित रखें। अगर attacker recovery channel बदल चुका है तो normal password reset से पहले provider की official recovery flow अपनाएँ।"
+      "description": "Clean trusted device से unique password बदलें, MFA लगाएँ और backup codes सुरक्षित रखें। इस चरण में 'Password और MFA सुरक्षित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Recovery email व third-party access जाँचें",
-      "description": "Recovery details, linked accounts और unknown applications revoke करें; email account की सुरक्षा भी देखें। यदि session वापस दिखे तो account पर malware, compromised email या shared password का शक करें और clean device से recovery शुरू करें।"
+      "description": "Recovery details, linked accounts और unknown applications revoke करें; email account की सुरक्षा भी देखें। इस चरण में 'Recovery email व third-party access जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Alert और sessions की नियमित समीक्षा करें",
-      "description": "Login notifications चालू रखें और महीने में एक बार device/session list जाँचें। किसी भी व्यक्ति को OTP, backup code या login approval prompt न भेजें—भले वह support staff होने का दावा करे।"
+      "description": "Login notifications चालू रखें और महीने में एक बार device/session list जाँचें। इस चरण में 'Alert और sessions की नियमित समीक्षा करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Third-party app access, malware, shared passwords और compromised recovery email जाँचें; official account recovery और provider support अपनाएँ।"
     }
   ],
-  "conclusion": "Login alerts चालू रखें, लेकिन notification पर अकेले निर्भर न रहें। महीने में एक बार sessions review करें, नए device जोड़ते समय उसका नाम नोट करें और recovery methods अपडेट रखें। किसी भी व्यक्ति को OTP, backup code या login approval prompt न भेजें—भले वह support staff होने का दावा करे। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "महीने में एक बार sessions review करें, नए device जोड़ते समय उसका नाम नोट करें और recovery methods अपडेट रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "Google Account Help",

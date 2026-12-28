@@ -12,7 +12,7 @@
     "ONT",
     "Wi-Fi coverage"
   ],
-  "intro": "नया router लेने से पहले internet line, modem/ONT, ISP authentication और coverage की समस्या अलग करें। सही upgrade और setup का निर्णय लें। Internet speed केवल Wi-Fi router पर निर्भर नहीं। Fibre/DSL/cable modem या ONT, ISP plan, line quality, router WAN port और client device सभी bottleneck बन सकते हैं। यदि wired Ethernet पर भी speed plan से बहुत कम है तो नया Wi-Fi router खरीदना मूल समस्या ठीक नहीं करेगा। पहले provider outage और plan speed की पुष्टि करें। Router replacement से पहले current network का record रखें: ISP username/password या PPPoE credentials, VLAN ID (यदि ISP ने दिया हो), Wi-Fi name/password, port forwarding, parental controls, static IP और mesh nodes।",
+  "intro": "नया router लेने से पहले internet line, modem/ONT, ISP authentication और coverage की समस्या अलग करें। सही upgrade और setup का निर्णय लें। इस लेख में Wired baseline speed test लें और Existing network settings लिखें पर क्रम से चर्चा है। इस लेख में Modem/ONT role समझें और Coverage map बनाएं पर क्रम से चर्चा है। इस लेख में Secure setup करें और Devices reconnect और test करें पर क्रम से चर्चा है। व्यावहारिक रूप से Wired baseline speed test लें और Existing network settings लिखें के चरण अपनाएँ और परिणाम जाँचें।",
   "keyPoints": [
     "Wired baseline speed test लें — Router/modem के Ethernet port पर laptop से speed test करें और ISP plan/outage से compare करें।",
     "Existing network settings लिखें — PPPoE/VLAN, Wi-Fi credentials, static IP, port forward, mesh और parental controls note करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Wired baseline speed test लें",
-      "description": "Router/modem के Ethernet port पर laptop से speed test करें और ISP plan/outage से compare करें। पहले provider outage और plan speed की पुष्टि करें।"
+      "description": "Router/modem के Ethernet port पर laptop से speed test करें और ISP plan/outage से compare करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Existing network settings लिखें",
-      "description": "PPPoE/VLAN, Wi-Fi credentials, static IP, port forward, mesh और parental controls note करें। नया router लगाने पर कुछ ISP devices को bridge mode या specific WAN setup चाहिए हो सकता है।"
+      "description": "PPPoE/VLAN, Wi-Fi credentials, static IP, port forward, mesh और parental controls note करें। इस चरण में 'Existing network settings लिखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Modem/ONT role समझें",
-      "description": "ISP gateway, bridge mode और double NAT की स्थिति पूछें; बिना निर्देश mode न बदलें। Bridge/AP mode चुनने से पहले ISP और manufacturer instructions पढ़ें; गलत mode से internet बंद हो सकता है।"
+      "description": "ISP gateway, bridge mode और double NAT की स्थिति पूछें; बिना निर्देश mode न बदलें। इस चरण में 'Modem/ONT role समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Coverage map बनाएं",
-      "description": "Router के पास और दूर कमरे में signal/speed/latency test करें; walls और placement note करें। Router को central/open place रखें और metal cabinet/closed shelf से बचाएँ।"
+      "description": "Router के पास और दूर कमरे में signal/speed/latency test करें; walls और placement note करें। इस चरण में 'Coverage map बनाएं' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Secure setup करें",
-      "description": "Firmware update, admin password, WPA mode, guest network और remote management review करें। IoT devices के लिए guest/isolated network उपयोगी हो सकता है, लेकिन isolation features model-specific हैं।"
+      "description": "Firmware update, admin password, WPA mode, guest network और remote management review करें। इस चरण में 'Secure setup करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Devices reconnect और test करें",
-      "description": "Internet, printer, NAS, VPN और smart home devices test करें; पुराने router का data reset/secure करें। Firmware support period समाप्त हो तो replacement security के लिए भी उचित हो सकता है।"
+      "description": "Internet, printer, NAS, VPN और smart home devices test करें; पुराने router का data reset/secure करें। इस चरण में 'Devices reconnect और test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Factory reset, ISP/account credentials removal और firmware/account unlink प्रक्रिया करें। ISP-owned equipment return rules देखें।"
     }
   ],
-  "conclusion": "Setup के बाद phone/laptop/TV/smart devices reconnect करें और wired/wireless speed test करें। Printer/NAS/port forwarding और VPN भी जाँचें। पुराने router को factory reset करके account credentials हटाएँ; ISP-owned modem/ONT को बिना अनुमति reset/return न करें। Firmware support period समाप्त हो तो replacement security के लिए भी उचित हो सकता है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "पुराने router को factory reset करके account credentials हटाएँ; ISP-owned modem/ONT को बिना अनुमति reset/return न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "Wi-Fi Alliance",

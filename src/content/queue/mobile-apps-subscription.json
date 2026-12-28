@@ -12,7 +12,7 @@
     "free trial",
     "billing safety"
   ],
-  "intro": "Free trial, monthly subscription और one-time purchase में फर्क समझें। खरीदने से पहले renewal date, cancellation और refund नियम जाँचें। कई apps install करने के बाद free trial या premium upgrade दिखाते हैं। Free trial का अर्थ हमेशा “बिना शर्त मुफ्त” नहीं होता; trial खत्म होने पर payment method से charge लग सकता है। खरीदने से पहले plan का billing period, total amount, tax, renewal date और trial समाप्त होने की तारीख एक साथ पढ़ें। In-app subscription अक्सर Apple App Store या Google Play billing से manage होती है, लेकिन कुछ services अपनी website से भी subscription बेचती हैं।",
+  "intro": "Free trial, monthly subscription और one-time purchase में फर्क समझें। खरीदने से पहले renewal date, cancellation और refund नियम जाँचें। Free trial का अर्थ हमेशा “बिना शर्त मुफ्त” नहीं होता; trial खत्म होने पर payment method से charge लग सकता है। इस लेख में Plan और billing channel पहचानें और सही account खोलें पर क्रम से चर्चा है। इस लेख में Renewal date पहले नोट करें और Cancellation पूरा करें पर क्रम से चर्चा है। इस लेख में Refund की अलग जाँच करें और Statement से दोबारा verify करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Plan और billing channel पहचानें — Monthly/yearly, trial end date, amount और payment channel की screenshot/receipt सुरक्षित रखें।",
     "सही account खोलें — Google Play/Apple Account के Subscriptions या service की official billing page में login करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Plan और billing channel पहचानें",
-      "description": "Monthly/yearly, trial end date, amount और payment channel की screenshot/receipt सुरक्षित रखें। खरीदने से पहले plan का billing period, total amount, tax, renewal date और trial समाप्त होने की तारीख एक साथ पढ़ें।"
+      "description": "Monthly/yearly, trial end date, amount और payment channel की screenshot/receipt सुरक्षित रखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "सही account खोलें",
-      "description": "Google Play/Apple Account के Subscriptions या service की official billing page में login करें। Bank statement में merchant name और app account के Billing section से source identify करें।"
+      "description": "Google Play/Apple Account के Subscriptions या service की official billing page में login करें। इस चरण में 'सही account खोलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Renewal date पहले नोट करें",
-      "description": "Calendar reminder trial खत्म होने से कुछ दिन पहले रखें; last-minute cancellation पर निर्भर न रहें। Trial के आखिरी दिन तक इंतजार करने के बजाय reminder पहले सेट करें, क्योंकि time zone और billing cycle के कारण renewal date का व्यवहार अलग हो सकता है।"
+      "description": "Calendar reminder trial खत्म होने से कुछ दिन पहले रखें; last-minute cancellation पर निर्भर न रहें। इस चरण में 'Renewal date पहले नोट करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Cancellation पूरा करें",
-      "description": "Cancel/Turn off auto-renewal चुनें और confirmation/status देखें; केवल app uninstall न करें। Website subscription हो तो provider की official billing page पर जाएँ; unsolicited cancellation link न खोलें।"
+      "description": "Cancel/Turn off auto-renewal चुनें और confirmation/status देखें; केवल app uninstall न करें। इस चरण में 'Cancellation पूरा करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Refund की अलग जाँच करें",
-      "description": "Charge लग चुका हो तो store/provider की official refund process और eligibility पढ़ें। किसी third-party support agent को card number, OTP या password न दें।"
+      "description": "Charge लग चुका हो तो store/provider की official refund process और eligibility पढ़ें। इस चरण में 'Refund की अलग जाँच करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Statement से दोबारा verify करें",
-      "description": "अगले billing cycle में charge न लगने की पुष्टि करें; जरूरत हो तो receipt और support case रखें। अगर charge जारी रहे तो payment provider से official dispute guidance लें।"
+      "description": "अगले billing cycle में charge न लगने की पुष्टि करें; जरूरत हो तो receipt और support case रखें। इस चरण में 'Statement से दोबारा verify करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "जरूरी नहीं। Account deletion से पहले active subscription cancel करें और status/confirmation रखें।"
     }
   ],
-  "conclusion": "हर महीने bank statement और subscription list जाँचें। Duplicate subscription, unused plan और annual renewal पर ध्यान दें। Account delete करने से पहले active plan cancel करें; कुछ services में data export और cancellation अलग कदम हैं। अगर charge जारी रहे तो payment provider से official dispute guidance लें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "Account delete करने से पहले active plan cancel करें; कुछ services में data export और cancellation अलग कदम हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "Google Android Help",

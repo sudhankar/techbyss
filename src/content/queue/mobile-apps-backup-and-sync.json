@@ -12,7 +12,7 @@
     "Google account",
     "data recovery"
   ],
-  "intro": "Backup और Sync एक चीज नहीं हैं। एक data की अलग copy रख सकता है, दूसरा बदलाव को कई devices पर पहुँचा सकता है। अंतर समझकर सेट करें। Backup का उद्देश्य खोई या खराब हुई जानकारी की दूसरी copy देना है; Sync का उद्देश्य एक ही account के devices पर data को समान रखना है। यदि synced folder से file delete की जाए तो deletion दूसरे device तक पहुँच सकता है। इसलिए sync को independent backup समझना खतरनाक है। महत्वपूर्ण files की अलग offline या versioned copy रखें। किसी app में backup setting चालू करने से पहले पता करें कि कौन-सा data शामिल है: messages, media, settings, app data, contacts या केवल selected folders।",
+  "intro": "Backup और Sync एक चीज नहीं हैं। एक data की अलग copy रख सकता है, दूसरा बदलाव को कई devices पर पहुँचा सकता है। अंतर समझकर सेट करें। इस लेख में Backup और Sync का अंतर लिखें और सही account और storage चुनें पर क्रम से चर्चा है। इस लेख में Included data की सूची पढ़ें और Backup status पूरा होने दें पर क्रम से चर्चा है। इस लेख में छोटी restore test करें और Reset से पहले checklist पूरी करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Backup और Sync का अंतर लिखें — कौन-सी setting copy बनाती है और कौन-सी devices में बदलाव मिलाती है, यह सेवा की help में पढ़ें।",
     "सही account और storage चुनें — Profile icon से account पहचानें; cloud quota और local phone space दोनों देखें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Backup और Sync का अंतर लिखें",
-      "description": "कौन-सी setting copy बनाती है और कौन-सी devices में बदलाव मिलाती है, यह सेवा की help में पढ़ें। महत्वपूर्ण files की अलग offline या versioned copy रखें।"
+      "description": "कौन-सी setting copy बनाती है और कौन-सी devices में बदलाव मिलाती है, यह सेवा की help में पढ़ें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "सही account और storage चुनें",
-      "description": "Profile icon से account पहचानें; cloud quota और local phone space दोनों देखें। Photos service का backup अलग है और phone backup से अलग status दिखा सकता है।"
+      "description": "Profile icon से account पहचानें; cloud quota और local phone space दोनों देखें। इस चरण में 'सही account और storage चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Included data की सूची पढ़ें",
-      "description": "Photos, messages, contacts, app data और settings सभी शामिल हैं या नहीं—अलग-अलग पुष्टि करें। बड़े video backup में data allowance और battery usage पर असर पड़ सकता है।"
+      "description": "Photos, messages, contacts, app data और settings सभी शामिल हैं या नहीं—अलग-अलग पुष्टि करें। इस चरण में 'Included data की सूची पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Backup status पूरा होने दें",
-      "description": "Last backup date/time देखें और failed या paused item की सूची खोलें। सिर्फ toggle On होना पर्याप्त नहीं। कुछ apps अपनी internal backup प्रक्रिया रखते हैं; messaging app में encrypted backup, passphrase या cloud-account linkage अलग सेट करना पड़ सकता है।"
+      "description": "Last backup date/time देखें और failed या paused item की सूची खोलें। सिर्फ toggle On होना पर्याप्त नहीं। इस चरण में 'Backup status पूरा होने दें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "छोटी restore test करें",
-      "description": "महत्वपूर्ण data हटाए बिना test file को दूसरे device पर खोलें या official restore preview देखें। Sync में deletion propagation की जाँच भी test file से करें।"
+      "description": "महत्वपूर्ण data हटाए बिना test file को दूसरे device पर खोलें या official restore preview देखें। इस चरण में 'छोटी restore test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Reset से पहले checklist पूरी करें",
-      "description": "Authenticator, chat backup, documents और photos की copy verify करने के बाद ही old phone erase करें। एक अतिरिक्त external drive या trusted storage में महत्वपूर्ण records की independent copy रखें।"
+      "description": "Authenticator, chat backup, documents और photos की copy verify करने के बाद ही old phone erase करें। इस चरण में 'Reset से पहले checklist पूरी करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "जिस data में बदलाव अधिक होता है उसके लिए automatic/regular backup रखें और बड़े बदलाव, phone migration या reset से पहले manual status जाँचें।"
     }
   ],
-  "conclusion": "Backup की नियमित समीक्षा करें। पुराना phone reset करने से पहले नए device पर contacts, photos, files, authenticator access और messaging history अलग-अलग जाँचें। Cloud storage full हो, account locked हो या network error आए तो backup रुक सकता है। एक अतिरिक्त external drive या trusted storage में महत्वपूर्ण records की independent copy रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Backup और Sync का अंतर लिखें। इसके बाद सही account और storage चुनें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

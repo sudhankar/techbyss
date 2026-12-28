@@ -12,7 +12,7 @@
     "redaction",
     "workplace security"
   ],
-  "intro": "AI chatbot में document, email या code डालने से पहले समझें कि कौन-सा डेटा साझा हो रहा है, उसे कौन देख सकता है और उसे कैसे हटाएँ। AI सेवा को दिया गया text, file, image या voice prompt संवेदनशील जानकारी रख सकता है। इसमें नाम, address, invoice, customer record, password reset link, company source code और contract शामिल हो सकते हैं। हर AI product की data handling, retention और training setting अलग हो सकती है; एक service की policy दूसरी पर लागू न मानें। किसी काम के लिए पूरा document upload करने से पहले देखें कि AI को वास्तव में कौन-सा अंश चाहिए।",
+  "intro": "AI chatbot में document, email या code डालने से पहले समझें कि कौन-सा डेटा साझा हो रहा है, उसे कौन देख सकता है और उसे कैसे हटाएँ। इस लेख में Data classification करें और काम के लिए जरूरी data ही साझा करें पर क्रम से चर्चा है। इस लेख में Service और workspace जाँचें और Data controls पढ़ें पर क्रम से चर्चा है। इस लेख में Share करने से पहले summary में निजी data जाँचें और Exposure पर प्रतिक्रिया दें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Data classification करें — पहले तय करें कि सामग्री public, internal, confidential या highly sensitive है। कंपनी की policy से बाहर का data consumer chatbot में न डालें।",
     "न्यूनतम जरूरी सामग्री दें — पूरा file भेजने के बजाय relevant excerpt दें। नाम, phone, email, ID, account number और secrets को placeholder से बदलें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Data classification करें",
-      "description": "पहले तय करें कि सामग्री public, internal, confidential या highly sensitive है। कंपनी की policy से बाहर का data consumer chatbot में न डालें। हर AI product की data handling, retention और training setting अलग हो सकती है; एक service की policy दूसरी पर लागू न मानें।"
+      "description": "पहले तय करें कि सामग्री public, internal, confidential या highly sensitive है। कंपनी की policy से बाहर का data consumer chatbot में न डालें।"
     },
     {
       "title": "न्यूनतम जरूरी सामग्री दें",
-      "description": "पूरा file भेजने के बजाय relevant excerpt दें। नाम, phone, email, ID, account number और secrets को placeholder से बदलें। “Anonymous” करने के बाद भी rare job title, date या location से व्यक्ति की पहचान निकल सकती है।"
+      "description": "पूरा file भेजने के बजाय relevant excerpt दें। नाम, phone, email, ID, account number और secrets को placeholder से बदलें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Service और workspace जाँचें",
-      "description": "Personal, business और API plans की privacy terms अलग हो सकती हैं; सही account और organization-approved tool चुनें। Work account में organization की policy लागू हो सकती है; personal toggle से company policy override नहीं होती।"
+      "description": "Personal, business और API plans की privacy terms अलग हो सकती हैं; सही account और organization-approved tool चुनें। इस चरण में 'Service और workspace जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Data controls पढ़ें",
-      "description": "Chat history, model improvement, temporary mode, connected apps और retention settings देखें; setting बदलने के बाद confirmation जाँचें। Prompt में यह स्पष्ट लिखें कि output में personal data दोबारा न दिखाया जाए, फिर returned answer में भी जाँच करें।"
+      "description": "Chat history, model improvement, temporary mode, connected apps और retention settings देखें; setting बदलने के बाद confirmation जाँचें।"
     },
     {
       "title": "Output की दोबारा समीक्षा करें",
-      "description": "Generated answer में मूल document का confidential हिस्सा लौट आया हो सकता है। Share करने से पहले names, numbers और quotations जाँचें। डेटा हटाने का विकल्प मौजूद हो तो उसका scope और retention period पढ़ें; “delete” का अर्थ हर backup से तुरंत मिटना जरूरी नहीं।"
+      "description": "Generated answer में मूल document का confidential हिस्सा लौट आया हो सकता है। Share करने से पहले names, numbers और quotations जाँचें।"
     },
     {
       "title": "Exposure पर प्रतिक्रिया दें",
-      "description": "Password/API key उजागर हो तो rotate करें, admin/security team को सूचित करें और provider के official data request path का पालन करें। आगे के लिए approved tool और redaction checklist अपनाएँ।"
+      "description": "Password/API key उजागर हो तो rotate करें, admin/security team को सूचित करें और provider के official data request path का पालन करें।"
     }
   ],
   "sections": [
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "heading": "न्यूनतम जरूरी सामग्री दें",
+      "heading": "काम के लिए जरूरी data ही साझा करें",
       "paragraphs": [
         "किसी काम के लिए पूरा document upload करने से पहले देखें कि AI को वास्तव में कौन-सा अंश चाहिए। नाम, फोन, account number, signature, patient/customer details",
         "और internal identifiers हटा दें या dummy values से बदलें। “Anonymous” करने के बाद भी rare job title, date या location से व्यक्ति की पहचान निकल सकती है।"
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "heading": "Output की दोबारा समीक्षा करें",
+      "heading": "Share करने से पहले summary में निजी data जाँचें",
       "paragraphs": [
         "AI-generated summary को दूसरे लोगों के साथ share करने से पहले देखें कि उसमें original data का कोई अंश, customer name या confidential figure बचा तो नहीं।",
         "Public sharing link, plugin/connector access और shared workspace permissions भी जाँचें। डेटा हटाने का विकल्प मौजूद हो तो उसका scope और retention period पढ़ें; “delete” का अर्थ हर backup से तुरंत मिटना जरूरी नहीं।"
@@ -112,7 +112,7 @@
       "answer": "अपने IT या security team द्वारा स्वीकृत workspace/tool का उपयोग करें। व्यक्तिगत account में company files डालने से policy और access-control समस्या हो सकती है।"
     }
   ],
-  "conclusion": "यदि गलती से secret या निजी data साझा हो गया है तो केवल chat delete कर देना पर्याप्त न समझें। API key या password उजागर हुआ हो तो उसे rotate करें, संबंधित organization के security contact को बताएं और provider की privacy/data deletion प्रक्रिया देखें। आगे के लिए approved tool और redaction checklist अपनाएँ। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "API key या password उजागर हुआ हो तो उसे rotate करें, संबंधित organization के security contact को बताएं और provider की privacy/data deletion प्रक्रिया देखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "OpenAI Help Center",

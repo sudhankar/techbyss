@@ -12,7 +12,7 @@
     "charging",
     "mobile troubleshooting"
   ],
-  "intro": "फोन गर्म होने पर हर बार battery खराब नहीं होती। Normal heat, overheating warning, charging और hardware risk को अलग-अलग पहचानना सीखें। Phone का तापमान camera/video recording, gaming, navigation, hotspot, large downloads और system updates के दौरान बढ़ सकता है। गर्म मौसम, direct sunlight और case heat बाहर निकलने से रोक सकते हैं। हल्का गर्म होना और लगातार बहुत गरम होना अलग स्थितियाँ हैं। यदि phone warning दिखाए, touch करना कठिन हो या unusual smell/swelling हो तो use रोकें। पहले context note करें: phone charging में था, कौन-सा app चल रहा था, signal कमजोर था, screen brightness कितनी थी और device धूप में था या नहीं।",
+  "intro": "फोन गर्म होने पर हर बार battery खराब नहीं होती। Normal heat, overheating warning, charging और hardware risk को अलग-अलग पहचानना सीखें। इस लेख में Heat का समय और activity लिखें और Heat का कारण पहचानें और phone को ठंडा होने दें पर क्रम से चर्चा है। इस लेख में Charger और cable जाँचें और Network और heavy workload का असर समझें पर क्रम से चर्चा है। इस लेख में Signal और combined workload कम करें और Warning, swelling या smell पर service लें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Heat का समय और activity लिखें — Charging, game, camera, GPS, hotspot, update या sunlight जैसी स्थिति note करें।",
     "Phone को सुरक्षित जगह पर रखें — Direct sun और bedding से हटाएँ; भारी apps बंद करें और device को naturally cool होने दें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Heat का समय और activity लिखें",
-      "description": "Charging, game, camera, GPS, hotspot, update या sunlight जैसी स्थिति note करें। यदि phone warning दिखाए, touch करना कठिन हो या unusual smell/swelling हो तो use रोकें।"
+      "description": "Charging, game, camera, GPS, hotspot, update या sunlight जैसी स्थिति note करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Phone को सुरक्षित जगह पर रखें",
-      "description": "Direct sun और bedding से हटाएँ; भारी apps बंद करें और device को naturally cool होने दें। Battery usage report में high-consumption app, background activity और recent update देखें।"
+      "description": "Direct sun और bedding से हटाएँ; भारी apps बंद करें और device को naturally cool होने दें। इस चरण में 'Phone को सुरक्षित जगह पर रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Charger और cable जाँचें",
-      "description": "Compatible adapter/cable लें; damaged port/cable और overheating charger का उपयोग रोकें। Wireless charging alignment और case thickness भी heat पर असर डाल सकते हैं।"
+      "description": "Compatible adapter/cable लें; damaged port/cable और overheating charger का उपयोग रोकें। इस चरण में 'Charger और cable जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Battery/app usage देखें",
-      "description": "Top consuming apps और background activity जाँचें; अनजान app हटाएँ और OS/app updates करें। गैरजरूरी heavy task बंद करें और device को आराम दें; overheating के दौरान freezer या बर्फ से अचानक ठंडा न करें।"
+      "description": "Top consuming apps और background activity जाँचें; अनजान app हटाएँ और OS/app updates करें। इस चरण में 'Battery/app usage देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Signal और combined workload कम करें",
-      "description": "Weak coverage, 5G hotspot, GPS और video call साथ चल रहे हों तो गैरजरूरी task रोकें। Manufacturer की thermal warning/diagnostic guidance का पालन करें।"
+      "description": "Weak coverage, 5G hotspot, GPS और video call साथ चल रहे हों तो गैरजरूरी task रोकें। इस चरण में 'Signal और combined workload कम करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Warning, swelling या smell पर service लें",
-      "description": "Device को charge/use न करें; battery खोलने या ठंडा करने के DIY तरीकों से बचें। Swollen lithium battery को सामान्य कचरे में न डालें।"
+      "description": "Device को charge/use न करें; battery खोलने या ठंडा करने के DIY तरीकों से बचें। इस चरण में 'Warning, swelling या smell पर service लें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "heading": "Phone को सुरक्षित जगह पर रखें",
+      "heading": "Heat का कारण पहचानें और phone को ठंडा होने दें",
       "paragraphs": [
         "पहले context note करें: phone charging में था, कौन-सा app चल रहा था, signal कमजोर था, screen brightness कितनी थी और device धूप में था या नहीं।",
         "एक साथ सभी settings बदलने के बजाय उस condition को दोहराकर देखें। Battery usage report में high-consumption app, background activity और recent update देखें।"
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "heading": "Battery/app usage देखें",
+      "heading": "Network और heavy workload का असर समझें",
       "paragraphs": [
         "Weak mobile signal में phone network खोजने के लिए अधिक power लगा सकता है। Basement/lift या दूरस्थ स्थान में heat बढ़े तो network condition देखें।",
         "GPS navigation, 5G hotspot और video call एक साथ चलाने से load बढ़ता है। गैरजरूरी heavy task बंद करें और device को आराम दें; overheating के दौरान freezer या बर्फ से अचानक ठंडा न करें।"
@@ -112,7 +112,7 @@
       "answer": "Recent app/update, background activity और charger/accessory देखें। बार-बार हो तो manufacturer diagnostic/authorised service से जाँच कराएँ।"
     }
   ],
-  "conclusion": "यदि phone बार-बार idle अवस्था में भी बहुत गर्म होता है, battery फूलती है, बंद होता है या charging port से जलने जैसी गंध आती है तो charger निकालें और device बंद करें यदि सुरक्षित हो। Case न दबाएँ, battery न खोलें और authorised service centre से जाँच कराएँ। Swollen lithium battery को सामान्य कचरे में न डालें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Heat का समय और activity लिखें। इसके बाद Phone को सुरक्षित जगह पर रखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Apple Support",

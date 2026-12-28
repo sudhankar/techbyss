@@ -13,7 +13,7 @@
     "panel",
     "display"
   ],
-  "intro": "काम, पढ़ाई, design या gaming के लिए monitor खरीदते समय resolution अकेला पर्याप्त नहीं। Pixel density, refresh rate, panel, color और connectivity समझें। Monitor का size diagonal inches में होता है, जबकि resolution pixels की संख्या बताता है। 27-inch 1080p पर pixels बड़े दिख सकते हैं; उसी size पर 1440p अधिक workspace और sharper text दे सकता है। 4K में अधिक detail है, लेकिन scaling और GPU output की जरूरत देखनी होगी। “अधिक resolution” हमेशा बेहतर नहीं यदि आपकी desk distance, eyesight या computer उसे आराम से नहीं चला सकता। Pixel density (PPI) screen size और resolution दोनों पर निर्भर करती है।",
+  "intro": "काम, पढ़ाई, design या gaming के लिए monitor खरीदते समय resolution अकेला पर्याप्त नहीं। Pixel density, refresh rate, panel, color और connectivity समझें। इस लेख में Screen size और desk distance तय करें और Resolution और scaling compare करें पर क्रम से चर्चा है। इस लेख में Refresh और sync specification पढ़ें और Panel और color need चुनें पर क्रम से चर्चा है। इस लेख में Ports की compatibility मिलाएँ और Return period में panel test करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Screen size और desk distance तय करें — Desk width, viewing distance और window arrangement नापें; बहुत बड़ा panel गर्दन घुमाने की जरूरत बढ़ा सकता है।",
     "Resolution और scaling compare करें — Size के साथ native resolution और OS scaling देखें। अपने computer की output capability जाँचें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Screen size और desk distance तय करें",
-      "description": "Desk width, viewing distance और window arrangement नापें; बहुत बड़ा panel गर्दन घुमाने की जरूरत बढ़ा सकता है। “अधिक resolution” हमेशा बेहतर नहीं यदि आपकी desk distance, eyesight या computer उसे आराम से नहीं चला सकता।"
+      "description": "Desk width, viewing distance और window arrangement नापें; बहुत बड़ा panel गर्दन घुमाने की जरूरत बढ़ा सकता है। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Resolution और scaling compare करें",
-      "description": "Size के साथ native resolution और OS scaling देखें। अपने computer की output capability जाँचें। Monitor की native resolution और OS recommended scaling देखें ताकि interface बहुत छोटा न लगे।"
+      "description": "Size के साथ native resolution और OS scaling देखें। अपने computer की output capability जाँचें। इस चरण में 'Resolution और scaling compare करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Refresh और sync specification पढ़ें",
-      "description": "Native/max refresh, supported port, adaptive sync range और response behavior की समीक्षा करें। VESA Adaptive-Sync/FreeSync/G-SYNC compatibility model-specific हो सकती है।"
+      "description": "Native/max refresh, supported port, adaptive sync range और response behavior की समीक्षा करें। इस चरण में 'Refresh और sync specification पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Panel और color need चुनें",
-      "description": "Office, design, video और gaming के लिए contrast, color coverage, brightness और burn-in/warranty trade-off देखें। केवल panel नाम से हर product का परिणाम तय नहीं होता; independent measurements और warranty terms देखें।"
+      "description": "Office, design, video और gaming के लिए contrast, color coverage, brightness और burn-in/warranty trade-off देखें। इस चरण में 'Panel और color need चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Ports की compatibility मिलाएँ",
-      "description": "Laptop/desktop output और monitor input का version/mode compare करें; सही cable और USB-C capability confirm करें। General office use में ergonomic stand, height adjustment, anti-glare और eye comfort उपयोगी हैं।"
+      "description": "Laptop/desktop output और monitor input का version/mode compare करें; सही cable और USB-C capability confirm करें। इस चरण में 'Ports की compatibility मिलाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Return period में panel test करें",
-      "description": "Native resolution, dead pixels, backlight uniformity, flicker, stand ergonomics और actual refresh rate जाँचें। Dead pixel policy, stand/VESA mount, cable-in-box, warranty और return test भी तुलना में शामिल करें।"
+      "description": "Native resolution, dead pixels, backlight uniformity, flicker, stand ergonomics और actual refresh rate जाँचें। इस चरण में 'Return period में panel test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "नहीं। Brightness, contrast, local dimming, color volume और certification details भी देखें। केवल badge पर निर्भर न रहें।"
     }
   ],
-  "conclusion": "HDMI और DisplayPort versions तथा USB-C alt mode/Power Delivery की exact support जाँचें। हर USB-C cable display signal नहीं ले जाती और हर laptop port monitor को power नहीं देता। खरीद से पहले laptop के output resolution/refresh support और monitor input limits मिलाएँ। Dead pixel policy, stand/VESA mount, cable-in-box, warranty और return test भी तुलना में शामिल करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Screen size और desk distance तय करें। इसके बाद Resolution और scaling compare करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "VESA",

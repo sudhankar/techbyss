@@ -12,7 +12,7 @@
     "OTP safety",
     "document upload"
   ],
-  "intro": "सरकारी, बैंकिंग और नौकरी के forms में गलत website पर ID, address या OTP देने से नुकसान हो सकता है। Form की authenticity और सुरक्षित submission जाँचें। Online form भरने से पहले पता करें कि form किस संस्था का है और वह किस काम के लिए जानकारी माँग रही है। URL को अक्षर-दर-अक्षर पढ़ें, HTTPS के साथ सही domain देखें और विज्ञापन या WhatsApp link से सीधे sensitive form न खोलें। सरकारी सेवा हो तो संबंधित विभाग की official website या official portal से form तक जाएँ। Search engine का पहला result official होने की गारंटी नहीं। Form में केवल आवश्यक data दें।",
+  "intro": "सरकारी, बैंकिंग और नौकरी के forms में गलत website पर ID, address या OTP देने से नुकसान हो सकता है। Form की authenticity और सुरक्षित submission जाँचें। इस लेख में Official portal से शुरुआत करें और Data request का कारण समझें पर क्रम से चर्चा है। इस लेख में Document upload से पहले जाँचें और OTP केवल अपने शुरू किए काम में डालें पर क्रम से चर्चा है। इस लेख में Submit summary और receipt सुरक्षित करें और गलती या fraud पर तुरंत रिपोर्ट करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Official portal से शुरुआत करें — Department/bank की official website या verified app से form खोलें; search ad और forwarded link पर भरोसा न करें।",
     "Data request का कारण समझें — हर field के लिए देखें कि यह service के लिए जरूरी है या नहीं। अनावश्यक ID/document sharing रोकें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Official portal से शुरुआत करें",
-      "description": "Department/bank की official website या verified app से form खोलें; search ad और forwarded link पर भरोसा न करें। Search engine का पहला result official होने की गारंटी नहीं।"
+      "description": "Department/bank की official website या verified app से form खोलें; search ad और forwarded link पर भरोसा न करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Data request का कारण समझें",
-      "description": "हर field के लिए देखें कि यह service के लिए जरूरी है या नहीं। अनावश्यक ID/document sharing रोकें। Unknown app या agent को ID document भेजने के बजाय official upload portal इस्तेमाल करें।"
+      "description": "हर field के लिए देखें कि यह service के लिए जरूरी है या नहीं। अनावश्यक ID/document sharing रोकें। इस चरण में 'Data request का कारण समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Document upload से पहले जाँचें",
-      "description": "सही व्यक्ति, सही pages और सही format verify करें। Shared computer पर local file छोड़कर न जाएँ। Original document की सुरक्षित copy अलग रखें।"
+      "description": "सही व्यक्ति, सही pages और सही format verify करें। Shared computer पर local file छोड़कर न जाएँ। इस चरण में 'Document upload से पहले जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "OTP केवल अपने शुरू किए काम में डालें",
-      "description": "Caller/agent को OTP न बताएं; official page पर service, amount और purpose पढ़कर ही submit करें। KYC के नाम पर screen-sharing या remote-access app install करने की माँग red flag है।"
+      "description": "Caller/agent को OTP न बताएं; official page पर service, amount और purpose पढ़कर ही submit करें। इस चरण में 'OTP केवल अपने शुरू किए काम में डालें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Submit summary और receipt सुरक्षित करें",
-      "description": "Details proofread करें, application/reference number नोट करें और official portal में status जाँचें। Payment हुआ हो तो transaction reference और receipt रखें; payment page बंद हो जाए तो दोबारा payment करने से पहले status verify करें।"
+      "description": "Details proofread करें, application/reference number नोट करें और official portal में status जाँचें। इस चरण में 'Submit summary और receipt सुरक्षित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "गलती या fraud पर तुरंत रिपोर्ट करें",
-      "description": "Bank/issuing service के official channel से संपर्क करें, evidence रखें और credentials/payment सुरक्षा के कदम उठाएँ। Phishing page का URL, time और transaction/reference details सुरक्षित रखें और official reporting channel में complaint दें।"
+      "description": "Bank/issuing service के official channel से संपर्क करें, evidence रखें और credentials/payment सुरक्षा के कदम उठाएँ। इस चरण में 'गलती या fraud पर तुरंत रिपोर्ट करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Issuing authority और संबंधित account provider को सूचित करें, passwords/recovery methods जाँचें और suspected fraud evidence के साथ report करें।"
     }
   ],
-  "conclusion": "अगर गलत website पर document/OTP दे दिया तो password/UPI PIN बदलने से लेकर issuing authority और bank को सूचित करने तक कदम data type पर निर्भर होंगे। Payment fraud पर तुरंत bank/payment provider से संपर्क करें। Phishing page का URL, time और transaction/reference details सुरक्षित रखें और official reporting channel में complaint दें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Official portal से शुरुआत करें। इसके बाद Data request का कारण समझें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Federal Trade Commission",

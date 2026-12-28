@@ -12,7 +12,7 @@
     "content credentials",
     "digital media"
   ],
-  "intro": "AI-generated image में वास्तविक और काल्पनिक तत्व मिल सकते हैं। इस गाइड में तस्वीर की जाँच, disclosure, privacy और उपयोग-अधिकार समझाए गए हैं। AI image generator text prompt से नई तस्वीर बना सकता है, लेकिन तस्वीर में दिख रही चीज का वास्तविक दुनिया में होना जरूरी नहीं। उंगलियों, लिखे हुए शब्द, reflections, लोगो, shadow और background में ऐसी गलतियाँ हो सकती हैं जिन्हें पहली नजर में पकड़ना कठिन है। इसलिए सुंदर दिखना या high resolution होना authenticity का प्रमाण नहीं है। तस्वीर का उपयोग तय करने से पहले पूछें कि उसे किस उद्देश्य से इस्तेमाल करेंगे: निजी artwork, विज्ञापन, समाचार, product listing या किसी वास्तविक व्यक्ति की तस्वीर के रूप में।",
+  "intro": "AI-generated image में वास्तविक और काल्पनिक तत्व मिल सकते हैं। इस गाइड में तस्वीर की जाँच, disclosure, privacy और उपयोग-अधिकार समझाए गए हैं। इस लेख में उद्देश्य पहले तय करें और Prompt में पहचान की सावधानी रखें पर क्रम से चर्चा है। इस लेख में Image की detail और artifacts जाँचें और Metadata और provenance देखें पर क्रम से चर्चा है। इस लेख में साफ disclosure जोड़ें और Image licence और व्यक्ति की consent दर्ज करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "उद्देश्य पहले तय करें — तस्वीर artwork है, illustration है या वास्तविक घटना का प्रमाण दिखाना चाहती है—यह पहले तय करें। News या product evidence में generated image न रखें।",
     "Prompt में पहचान की सावधानी रखें — किसी असली व्यक्ति का चेहरा, private detail या protected logo उपयोग करने से पहले अनुमति और tool की terms जाँचें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "उद्देश्य पहले तय करें",
-      "description": "तस्वीर artwork है, illustration है या वास्तविक घटना का प्रमाण दिखाना चाहती है—यह पहले तय करें। News या product evidence में generated image न रखें। इसलिए सुंदर दिखना या high resolution होना authenticity का प्रमाण नहीं है।"
+      "description": "तस्वीर artwork है, illustration है या वास्तविक घटना का प्रमाण दिखाना चाहती है—यह पहले तय करें। News या product evidence में generated image न रखें।"
     },
     {
       "title": "Prompt में पहचान की सावधानी रखें",
-      "description": "किसी असली व्यक्ति का चेहरा, private detail या protected logo उपयोग करने से पहले अनुमति और tool की terms जाँचें। किसी वास्तविक व्यक्ति की नकली तस्वीर बनाना, बिना अनुमति चेहरा उपयोग करना या किसी घटना का झूठा दृश्य बनाना नुकसान पहुँचा सकता है।"
+      "description": "किसी असली व्यक्ति का चेहरा, private detail या protected logo उपयोग करने से पहले अनुमति और tool की terms जाँचें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Output को zoom करके जाँचें",
-      "description": "हाथ, चेहरे, लिखावट, shadow, mirror और background में असंगति ढूँढें; छोटी crop भी context बदल सकती है। जिस image tool का उपयोग किया है उसकी current terms और commercial-use नियम पढ़ें; अलग services के नियम एक जैसे नहीं होते।"
+      "description": "हाथ, चेहरे, लिखावट, shadow, mirror और background में असंगति ढूँढें; छोटी crop भी context बदल सकती है। इस चरण में 'Output को zoom करके जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Metadata और provenance देखें",
-      "description": "उपलब्ध Content Credentials या metadata सुरक्षित रखें। Metadata न मिले तो उसे authenticity का प्रमाण या खंडन न मानें। Reverse image search या provenance metadata मदद कर सकता है, लेकिन हर AI image में metadata मौजूद नहीं होता और metadata का न होना भी नकली होने का प्रमाण नहीं है।"
+      "description": "उपलब्ध Content Credentials या metadata सुरक्षित रखें। Metadata न मिले तो उसे authenticity का प्रमाण या खंडन न मानें। इस चरण में 'Metadata और provenance देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "साफ disclosure जोड़ें",
-      "description": "जहाँ पाठक को वास्तविक photo समझने का खतरा हो वहाँ “AI से निर्मित चित्र” लिखें, विशेषकर news और विज्ञापन में। Product की वास्तविक shape, port, label या size दिखाना जरूरी हो तो AI image को प्रमाण के रूप में न इस्तेमाल करें; original product photo या official diagram दें।"
+      "description": "जहाँ पाठक को वास्तविक photo समझने का खतरा हो वहाँ “AI से निर्मित चित्र” लिखें, विशेषकर news और विज्ञापन में। इस चरण में 'साफ disclosure जोड़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Licence और consent रिकॉर्ड रखें",
-      "description": "Tool terms, prompt, output date और permission का रिकॉर्ड रखें ताकि बाद में उपयोग का अधिकार समझा जा सके। अगर कोई व्यक्ति तस्वीर हटाने का अनुरोध करे या अधिकार पर विवाद हो तो publication रोककर licence/consent की समीक्षा करें।"
+      "description": "Tool terms, prompt, output date और permission का रिकॉर्ड रखें ताकि बाद में उपयोग का अधिकार समझा जा सके। इस चरण में 'Licence और consent रिकॉर्ड रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "heading": "Output को zoom करके जाँचें",
+      "heading": "Image की detail और artifacts जाँचें",
       "paragraphs": [
         "तस्वीर बनाते समय prompt में व्यक्ति की पहचान, brand logo, copyrighted character या निजी जानकारी शामिल करने से पहले अधिकार और अनुमति समझें।",
         "किसी वास्तविक व्यक्ति की likeness पर आधारित चित्र के लिए सहमति लें। जिस image tool का उपयोग किया है उसकी current terms और commercial-use नियम पढ़ें; अलग services के नियम एक जैसे नहीं होते।"
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "heading": "Licence और consent रिकॉर्ड रखें",
+      "heading": "Image licence और व्यक्ति की consent दर्ज करें",
       "paragraphs": [
         "एक सुरक्षित workflow रखें: prompt और tool का नाम नोट करें, output की जाँच करें, source/provenance जानकारी बचाएँ और final image के साथ",
         "disclosure तैयार करें। अगर कोई व्यक्ति तस्वीर हटाने का अनुरोध करे या अधिकार पर विवाद हो तो publication रोककर licence/consent की समीक्षा करें।"
@@ -112,7 +112,7 @@
       "answer": "बिना अनुमति किसी की पहचान/चेहरा उपयोग करना privacy और reputational harm पैदा कर सकता है। पहले consent लें और tool की policy पढ़ें।"
     }
   ],
-  "conclusion": "एक सुरक्षित workflow रखें: prompt और tool का नाम नोट करें, output की जाँच करें, source/provenance जानकारी बचाएँ और final image के साथ disclosure तैयार करें। अगर कोई व्यक्ति तस्वीर हटाने का अनुरोध करे या अधिकार पर विवाद हो तो publication रोककर licence/consent की समीक्षा करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "एक सुरक्षित workflow रखें: prompt और tool का नाम नोट करें, output की जाँच करें, source/provenance जानकारी बचाएँ और final image के साथ disclosure तैयार करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "NIST",

@@ -12,7 +12,7 @@
     "iPhone battery",
     "battery health"
   ],
-  "intro": "Battery percentage गिरने का कारण जानने के लिए app usage, screen time, background activity और signal को अलग-अलग पढ़ना सीखें। Battery usage report बताती है कि चुनी गई अवधि में किन apps और phone features ने कितनी battery इस्तेमाल की। यह किसी एक app को दोषी ठहराने का प्रमाण नहीं; screen-on time, mobile signal, GPS, camera और system updates भी खपत बढ़ा सकते हैं। तुलना करते समय समान समय अवधि देखें—आज की 6 घंटे की रिपोर्ट को कल के पूरे दिन से तुलना न करें। Android में Settings खोलकर Battery या Battery usage section खोजें।",
+  "intro": "Battery percentage गिरने का कारण जानने के लिए app usage, screen time, background activity और signal को अलग-अलग पढ़ना सीखें। यह किसी एक app को दोषी ठहराने का प्रमाण नहीं; screen-on time, mobile signal, GPS, camera और system updates भी खपत बढ़ा सकते हैं। इस लेख में समान अवधि चुनें और Top app और system activity पहचानें पर क्रम से चर्चा है। इस लेख में Permissions जाँचें और Signal और screen प्रभाव देखें पर क्रम से चर्चा है। साथ ही, सही परिणाम की पहचान भी करें।",
   "keyPoints": [
     "समान अवधि चुनें — Battery graph में वही 24 घंटे या वही charge cycle देखें; अलग अवधि की app percentages सीधे compare न करें।",
     "Top app और system activity पहचानें — Foreground/background, screen-on और system components को साथ पढ़ें। High percentage के पीछे long usage हो सकता है।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "समान अवधि चुनें",
-      "description": "Battery graph में वही 24 घंटे या वही charge cycle देखें; अलग अवधि की app percentages सीधे compare न करें। तुलना करते समय समान समय अवधि देखें—आज की 6 घंटे की रिपोर्ट को कल के पूरे दिन से तुलना न करें।"
+      "description": "Battery graph में वही 24 घंटे या वही charge cycle देखें; अलग अवधि की app percentages सीधे compare न करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Top app और system activity पहचानें",
-      "description": "Foreground/background, screen-on और system components को साथ पढ़ें। High percentage के पीछे long usage हो सकता है। किसी app का प्रतिशत अधिक होना कभी-कभी सामान्य है यदि आपने उसे video, navigation या camera के लिए लंबे समय उपयोग किया हो।"
+      "description": "Foreground/background, screen-on और system components को साथ पढ़ें। High percentage के पीछे long usage हो सकता है। इस चरण में 'Top app और system activity पहचानें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Permissions जाँचें",
-      "description": "Unusual background app की location, background refresh और notifications जरूरत अनुसार सीमित करें। App को force-close करना हर समय battery बचाता है, ऐसा मानना गलत है; बार-बार restart करने से उल्टा खर्च हो सकता है।"
+      "description": "Unusual background app की location, background refresh और notifications जरूरत अनुसार सीमित करें। इस चरण में 'Permissions जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Signal और screen प्रभाव देखें",
-      "description": "कम signal, अधिक brightness, GPS, camera और hotspot usage का समय note करें। एक दिन की report के आधार पर hardware खराब घोषित न करें—कुछ दिनों की समान pattern देखें।"
+      "description": "कम signal, अधिक brightness, GPS, camera और hotspot usage का समय note करें। इस चरण में 'Signal और screen प्रभाव देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Battery health अलग देखें",
-      "description": "Maximum capacity/health status को usage graph से अलग समझें; sudden shutdown या swelling पर service लें। Battery calibration के नाम पर बार-बार zero तक discharge न करें।"
+      "description": "Maximum capacity/health status को usage graph से अलग समझें; sudden shutdown या swelling पर service लें। इस चरण में 'Battery health अलग देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Controlled test दोहराएँ",
-      "description": "2–3 दिन समान brightness/network/use रखकर बदलाव का असर देखें; एक setting बदलकर परिणाम compare करें। महत्वपूर्ण safety warning या swollen battery को ignore न करें।"
+      "description": "2–3 दिन समान brightness/network/use रखकर बदलाव का असर देखें; एक setting बदलकर परिणाम compare करें। इस चरण में 'Controlled test दोहराएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Heavy use रोकें, phone को ठंडी हवादार जगह रखें, charger/cable हटाएँ यदि असामान्य heat हो और swelling/smell पर service लें।"
     }
   ],
-  "conclusion": "एक practical test करें: समान brightness, समान network और समान app use के साथ 2–3 दिन का pattern देखें। किसी app को background/location permission सीमित करने पर battery और feature behavior दोनों जाँचें। यदि update के बाद समस्या शुरू हुई है तो app update, system update status और manufacturer diagnostic देखें। महत्वपूर्ण safety warning या swollen battery को ignore न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: समान अवधि चुनें। इसके बाद Top app और system activity पहचानें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Apple Support",

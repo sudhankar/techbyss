@@ -13,7 +13,7 @@
     "5G",
     "software updates"
   ],
-  "intro": "नया smartphone केवल megapixel या RAM देखकर न चुनें। अपने उपयोग, software support, battery, display, repair और network compatibility की जाँच करें। फोन खरीदने से पहले 3 उपयोग लिखें: calls/social media, photography/video, gaming/navigation, banking/work या long-term use। बजट में केवल handset price नहीं, charger, case, storage और repair cost भी जोड़ें। Discount के साथ पुराना stock या छोटा software support period हो सकता है; exact model number और launch/update policy देखें। Processor की तुलना exact model और generation से करें।",
+  "intro": "नया smartphone केवल megapixel या RAM देखकर न चुनें। अपने उपयोग, software support, battery, display, repair और network compatibility की जाँच करें। इस लेख में अपने उपयोग और budget का हिसाब करें और Exact processor और storage देखें पर क्रम से चर्चा है। इस लेख में Camera samples और video test करें और Battery और charging compatibility जाँचें पर क्रम से चर्चा है। इस लेख में Update policy और warranty पढ़ें और Return period में हर function जाँचें पर क्रम से चर्चा है।",
   "keyPoints": [
     "अपने उपयोग और budget का हिसाब करें — Gaming/camera/work/battery में किसकी प्राथमिकता है लिखें। Case, charger, repair और storage cost भी जोड़ें।",
     "Exact processor और storage देखें — Model number, chipset generation, RAM type, UFS/eMMC storage और microSD support official specification में देखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "अपने उपयोग और budget का हिसाब करें",
-      "description": "Gaming/camera/work/battery में किसकी प्राथमिकता है लिखें। Case, charger, repair और storage cost भी जोड़ें। Discount के साथ पुराना stock या छोटा software support period हो सकता है; exact model number और launch/update policy देखें।"
+      "description": "Gaming/camera/work/battery में किसकी प्राथमिकता है लिखें। Case, charger, repair और storage cost भी जोड़ें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Exact processor और storage देखें",
-      "description": "Model number, chipset generation, RAM type, UFS/eMMC storage और microSD support official specification में देखें। Storage type/capacity और microSD support अलग से देखें।"
+      "description": "Model number, chipset generation, RAM type, UFS/eMMC storage और microSD support official specification में देखें। इस चरण में 'Exact processor और storage देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Camera samples और video test करें",
-      "description": "Indoor, outdoor, low-light, moving subject और front video samples देखें; केवल megapixel तुलना न करें। 4K video option होने का अर्थ हर frame rate या lens पर 4K support नहीं।"
+      "description": "Indoor, outdoor, low-light, moving subject और front video samples देखें; केवल megapixel तुलना न करें। इस चरण में 'Camera samples और video test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Battery और charging compatibility जाँचें",
-      "description": "mAh के साथ real-use reviews, supported wattage, charger inclusion और USB-C/PD support देखें। Charging wattage और box में charger शामिल है या नहीं, verify करें; wireless charging और reverse charging model-specific हैं।"
+      "description": "mAh के साथ real-use reviews, supported wattage, charger inclusion और USB-C/PD support देखें। इस चरण में 'Battery और charging compatibility जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Update policy और warranty पढ़ें",
-      "description": "OS/security support अवधि, IP rating conditions, repair parts और authorised service network verify करें। IP rating पानी में हर प्रकार के उपयोग की guarantee नहीं; warranty conditions पढ़ें।"
+      "description": "OS/security support अवधि, IP rating conditions, repair parts और authorised service network verify करें। इस चरण में 'Update policy और warranty पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Return period में हर function जाँचें",
-      "description": "SIM/network, calls, GPS, camera, speakers, charging, biometrics, screen और IMEI/invoice मिलान करें। IMEI/serial number invoice से मिलाएँ और authorised service coverage verify करें।"
+      "description": "SIM/network, calls, GPS, camera, speakers, charging, biometrics, screen और IMEI/invoice मिलान करें। इस चरण में 'Return period में हर function जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "Security patches vulnerabilities ठीक करते हैं और OS upgrades compatibility/features बदलते हैं। Long-term use के लिए support duration और delivery policy देखें।"
     }
   ],
-  "conclusion": "Network bands, 5G support, VoLTE/VoWi-Fi, eSIM, NFC, USB-C data/display और dual SIM support carrier और region के अनुसार बदल सकते हैं। खरीद के बाद return window में calls, mobile data, camera, speaker, mic, GPS, fingerprint, charging, display और battery behavior जाँचें। IMEI/serial number invoice से मिलाएँ और authorised service coverage verify करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: अपने उपयोग और budget का हिसाब करें। इसके बाद Exact processor और storage देखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

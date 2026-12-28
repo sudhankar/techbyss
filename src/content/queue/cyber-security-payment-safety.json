@@ -12,7 +12,7 @@
     "card fraud",
     "payment scam"
   ],
-  "intro": "Online payment में पैसे भेजने से पहले receiver, amount, collect request और merchant domain जाँचें। UPI PIN, OTP और screen-sharing scams से बचने का तरीका सीखें। UPI में पैसा पाने के लिए आम तौर पर UPI PIN डालने की जरूरत नहीं होती; PIN डालना payment authorize करने का कदम है। अगर कोई “refund receive” या “prize claim” कहकर PIN दर्ज करने को कहे तो रुकें। QR code scan करना भी केवल camera खोलना नहीं—कौन-सा payment intent और amount दिख रहा है, यह पढ़ना जरूरी है। Payment करने से पहले receiver का displayed name, UPI ID या merchant name देखें।",
+  "intro": "Online payment में पैसे भेजने से पहले receiver, amount, collect request और merchant domain जाँचें। UPI PIN, OTP और screen-sharing scams से बचने का तरीका सीखें। अगर कोई “refund receive” या “prize claim” कहकर PIN दर्ज करने को कहे तो रुकें। इस लेख में Payment screen खुद खोलें और Receiver और amount मिलाएँ पर क्रम से चर्चा है। इस लेख में Collect request का अर्थ समझें और OTP/PIN निजी रखें पर क्रम से चर्चा है। इस लेख में Remote access से बचें और Fraud पर तुरंत report करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Payment screen खुद खोलें — Message link से payment app न खोलें; अपने known app या official merchant site से आगे बढ़ें।",
     "Receiver और amount मिलाएँ — Name, UPI ID, bank details और amount पढ़ें; mismatch या spelling difference हो तो cancel करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Payment screen खुद खोलें",
-      "description": "Message link से payment app न खोलें; अपने known app या official merchant site से आगे बढ़ें। QR code scan करना भी केवल camera खोलना नहीं—कौन-सा payment intent और amount दिख रहा है, यह पढ़ना जरूरी है।"
+      "description": "Message link से payment app न खोलें; अपने known app या official merchant site से आगे बढ़ें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Receiver और amount मिलाएँ",
-      "description": "Name, UPI ID, bank details और amount पढ़ें; mismatch या spelling difference हो तो cancel करें। WhatsApp पर भेजे गए screenshot को payment proof न मानें; अपने bank/payment app की transaction history में status देखें।"
+      "description": "Name, UPI ID, bank details और amount पढ़ें; mismatch या spelling difference हो तो cancel करें। इस चरण में 'Receiver और amount मिलाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Collect request का अर्थ समझें",
-      "description": "Refund/receive money के नाम पर PIN न डालें; हर approval prompt को payment instruction मानकर जाँचें। Bank का official number card/website से लें; incoming call पर बताई helpline को बिना verify न करें।"
+      "description": "Refund/receive money के नाम पर PIN न डालें; हर approval prompt को payment instruction मानकर जाँचें। इस चरण में 'Collect request का अर्थ समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "OTP/PIN निजी रखें",
-      "description": "UPI PIN, card PIN, CVV, password या OTP किसी caller/chat support agent को न बताएं। Public computer पर payment न करें; browser में payment details save न करें और OTP केवल official transaction flow में दर्ज करें।"
+      "description": "UPI PIN, card PIN, CVV, password या OTP किसी caller/chat support agent को न बताएं। इस चरण में 'OTP/PIN निजी रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Remote access से बचें",
-      "description": "अनजान support caller के कहने पर screen sharing, APK या remote-control app install न करें। Customer support के नाम पर OTP, UPI PIN, CVV, card PIN या full password माँगना red flag है।"
+      "description": "अनजान support caller के कहने पर screen sharing, APK या remote-control app install न करें। इस चरण में 'Remote access से बचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Fraud पर तुरंत report करें",
-      "description": "Bank/payment provider को call करें, transaction evidence रखें और official cybercrime reporting channel पर शिकायत करें। भारत में cyber fraud की शिकायत के लिए official national cybercrime reporting route और 1930 helpline का उपयोग किया जा सकता है; recovery की गारंटी नहीं, इसलिए देरी न करें।"
+      "description": "Bank/payment provider को call करें, transaction evidence रखें और official cybercrime reporting channel पर शिकायत करें। इस चरण में 'Fraud पर तुरंत report करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "आपको OTP, UPI PIN या card security code किसी caller को साझा नहीं करना चाहिए। Official app/website से सहायता लें।"
     }
   ],
-  "conclusion": "गलत या unauthorized transaction हो जाए तो तुरंत bank/payment provider के official fraud channel में report करें और transaction ID, time, amount, merchant/UPI ID सुरक्षित रखें। भारत में cyber fraud की शिकायत के लिए official national cybercrime reporting route और 1930 helpline का उपयोग किया जा सकता है; recovery की गारंटी नहीं, इसलिए देरी न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Payment screen खुद खोलें। इसके बाद Receiver और amount मिलाएँ की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "CISA",

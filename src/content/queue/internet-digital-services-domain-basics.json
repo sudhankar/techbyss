@@ -13,7 +13,7 @@
     "HTTPS",
     "website security"
   ],
-  "intro": "Website खोलते समय domain, subdomain, path, HTTPS और DNS की भूमिका समझें। सही URL पहचानने और fake website से बचने का व्यावहारिक तरीका जानें। URL कई हिस्सों से बनता है। `https://shop.example.com/products?id=2` में protocol HTTPS है, host `shop.example.com`, path `/products` और query `id=2` है। Domain owner का नाम बताता है, जबकि path website के अंदर specific page बताता है। असली domain पहचानने के लिए host के अंतिम registered domain हिस्से पर ध्यान दें; `example.com.attacker.net` का domain `attacker.net` है, example.com नहीं। DNS इंटरनेट की address book की तरह काम करता है: browser domain name पूछता है और DNS system उसे server के IP address तक पहुँचाने में मदद करता है।",
+  "intro": "Website खोलते समय domain, subdomain, path, HTTPS और DNS की भूमिका समझें। सही URL पहचानने और fake website से बचने का व्यावहारिक तरीका जानें। इस लेख में URL के हिस्से पहचानें और Domain को अक्षर-दर-अक्षर पढ़ें पर क्रम से चर्चा है। इस लेख में HTTPS को भरोसे का अकेला संकेत न मानें और Official portal स्वयं खोलें पर क्रम से चर्चा है। इस लेख में Domain owner हो तो renewal संभालें और Website outage में रिकॉर्ड सुरक्षित रखें पर क्रम से चर्चा है।",
   "keyPoints": [
     "URL के हिस्से पहचानें — Protocol, hostname, path और query अलग करें। Domain के बाद आने वाले शब्द subdomain/path हो सकते हैं; असली registered domain verify करें।",
     "Domain को अक्षर-दर-अक्षर पढ़ें — Misspelling, extra hyphen, unusual ending और `example.com.attacker.net` जैसे deceptive host देखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "URL के हिस्से पहचानें",
-      "description": "Protocol, hostname, path और query अलग करें। Domain के बाद आने वाले शब्द subdomain/path हो सकते हैं; असली registered domain verify करें। असली domain पहचानने के लिए host के अंतिम registered domain हिस्से पर ध्यान दें; `example.com.attacker.net` का domain `attacker.net` है, example.com नहीं।"
+      "description": "Protocol, hostname, path और query अलग करें। Domain के बाद आने वाले शब्द subdomain/path हो सकते हैं; असली registered domain verify करें।"
     },
     {
       "title": "Domain को अक्षर-दर-अक्षर पढ़ें",
-      "description": "Misspelling, extra hyphen, unusual ending और `example.com.attacker.net` जैसे deceptive host देखें। सामान्य user को इन्हें बदलने की जरूरत नहीं, लेकिन समझना उपयोगी है कि domain registration, DNS hosting और website hosting अलग सेवाएँ हो सकती हैं।"
+      "description": "Misspelling, extra hyphen, unusual ending और `example। net` जैसे deceptive host देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "HTTPS को भरोसे का अकेला संकेत न मानें",
-      "description": "Certificate connection सुरक्षा देता है; वह merchant या website के ईमानदार होने की guarantee नहीं है। इसलिए spelling, domain age/official link, contact details और payment destination जाँचें।"
+      "description": "Certificate connection सुरक्षा देता है; वह merchant या website के ईमानदार होने की guarantee नहीं है। इस चरण में 'HTTPS को भरोसे का अकेला संकेत न मानें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Official portal स्वयं खोलें",
-      "description": "Bank, government और payment service के लिए saved bookmark/official app उपयोग करें; message के link से login न करें। Registrar की login email विशेष रूप से सुरक्षित रखें, क्योंकि domain transfer और password reset उसी पर निर्भर हो सकते हैं।"
+      "description": "Bank, government और payment service के लिए saved bookmark/official app उपयोग करें; message के link से login न करें। इस चरण में 'Official portal स्वयं खोलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Domain owner हो तो renewal संभालें",
-      "description": "Registrar account पर MFA, current recovery email, auto-renewal और DNS change controls जाँचें। Certificate warning bypass न करें।"
+      "description": "Registrar account पर MFA, current recovery email, auto-renewal और DNS change controls जाँचें। इस चरण में 'Domain owner हो तो renewal संभालें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Website outage में रिकॉर्ड सुरक्षित रखें",
-      "description": "Domain expiry, nameserver, DNS records, hosting और SSL status देखें; record export के बाद ही बदलाव करें। Registrar/host dashboard का status, DNS records और SSL certificate expiry जाँचें; change करने से पहले मौजूदा records का export/screenshot रखें।"
+      "description": "Domain expiry, nameserver, DNS records, hosting और SSL status देखें; record export के बाद ही बदलाव करें। इस चरण में 'Website outage में रिकॉर्ड सुरक्षित रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "नहीं। यह गलत domain, expired certificate या network interception का संकेत हो सकता है। आगे बढ़ने से पहले official support/network से कारण पता करें।"
     }
   ],
-  "conclusion": "अगर आपकी website नहीं खुल रही तो एक साथ DNS records बदलने से पहले जाँचें कि domain renew है, nameserver सही हैं और hosting service active है। DNS propagation में समय लग सकता है, लेकिन हर outage propagation नहीं होता। Registrar/host dashboard का status, DNS records और SSL certificate expiry जाँचें; change करने से पहले मौजूदा records का export/screenshot रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: URL के हिस्से पहचानें। इसके बाद Domain को अक्षर-दर-अक्षर पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Cloudflare Learning Center",

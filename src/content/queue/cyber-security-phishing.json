@@ -12,7 +12,7 @@
     "SMS fraud",
     "QR scam"
   ],
-  "intro": "फिशिंग संदेश डर, लालच या जल्दी का दबाव बनाकर password, OTP या payment लेने की कोशिश करते हैं। असली संकेत और जाँच के कदम सीखें। Phishing में attacker किसी भरोसेमंद संस्था, delivery company, bank, employer या परिचित की नकल करके link खोलने या file download कराने की कोशिश करता है। संदेश email, SMS, social media DM, QR code या phone call में आ सकता है। भाषा अच्छी होने से वह असली नहीं हो जाता और spelling mistake न होने से भी भरोसा साबित नहीं होता। पहला संकेत context है: क्या आपने इस parcel, invoice, password reset या payment को initiate किया था? “आज ही account बंद होगा”, “refund expire होगा” या “कानूनी कार्रवाई” जैसे दबाव में निर्णय न लें।",
+  "intro": "फिशिंग संदेश डर, लालच या जल्दी का दबाव बनाकर password, OTP या payment लेने की कोशिश करते हैं। असली संकेत और जाँच के कदम सीखें। “आज ही account बंद होगा”, “refund expire होगा” या “कानूनी कार्रवाई” जैसे दबाव में निर्णय न लें। इस लेख में संदेश का context जाँचें और संदेश का संदर्भ और दबाव जाँचें पर क्रम से चर्चा है। इस लेख में Link अलग से verify करें और Attachment की पुष्टि करें पर क्रम से चर्चा है। इस लेख में Credential दे दिया हो तो तुरंत बदलें और Report और evidence रखें पर क्रम से चर्चा है।",
   "keyPoints": [
     "संदेश का context जाँचें — क्या आपने ऐसा transaction, delivery या password reset माँगा था? Unsolicited urgent message पर तुरंत action न लें।",
     "Sender और domain पढ़ें — Display name नहीं, full email address और domain देखें; misspelling, extra hyphen और look-alike spelling पहचानें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "संदेश का context जाँचें",
-      "description": "क्या आपने ऐसा transaction, delivery या password reset माँगा था? Unsolicited urgent message पर तुरंत action न लें। भाषा अच्छी होने से वह असली नहीं हो जाता और spelling mistake न होने से भी भरोसा साबित नहीं होता।"
+      "description": "क्या आपने ऐसा transaction, delivery या password reset माँगा था। Unsolicited urgent message पर तुरंत action न लें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Sender और domain पढ़ें",
-      "description": "Display name नहीं, full email address और domain देखें; misspelling, extra hyphen और look-alike spelling पहचानें। संदेश में आपका नाम होना भी authenticity का प्रमाण नहीं; data breach से basic personal details मिल सकती हैं।"
+      "description": "Display name नहीं, full email address और domain देखें; misspelling, extra hyphen और look-alike spelling पहचानें। इस चरण में 'Sender और domain पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Link अलग से verify करें",
-      "description": "Message link न खोलें; official app/bookmark से account खोलकर वही alert देखें। QR code के destination को भी पढ़ें। Sensitive account के लिए message link की जगह official app या saved bookmark खोलें।"
+      "description": "Message link न खोलें; official app/bookmark से account खोलकर वही alert देखें। QR code के destination को भी पढ़ें। इस चरण में 'Link अलग से verify करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Attachment की पुष्टि करें",
-      "description": "Sender से known channel पर पूछें; unknown APK, executable या macro-enabled file न खोलें। QR code भी link ही है; scan करने के बाद destination पढ़ें।"
+      "description": "Sender से known channel पर पूछें; unknown APK, executable या macro-enabled file न खोलें। इस चरण में 'Attachment की पुष्टि करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Credential दे दिया हो तो तुरंत बदलें",
-      "description": "Password reset, sessions sign-out, MFA और linked account review करें; payment info exposure पर bank को call करें। Device में malware का शक हो तो security scan और trusted technical support लें।"
+      "description": "Password reset, sessions sign-out, MFA और linked account review करें; payment info exposure पर bank को call करें। इस चरण में 'Credential दे दिया हो तो तुरंत बदलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Report और evidence रखें",
-      "description": "Report phishing विकल्प/IT security team को सूचना दें; URL, sender और समय सुरक्षित रखें। Evidence के लिए sender, date, URL और screenshot रखें; पर suspicious attachment दोबारा न खोलें।"
+      "description": "Report phishing विकल्प/IT security team को सूचना दें; URL, sender और समय सुरक्षित रखें। इस चरण में 'Report और evidence रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "heading": "Sender और domain पढ़ें",
+      "heading": "संदेश का संदर्भ और दबाव जाँचें",
       "paragraphs": [
         "पहला संकेत context है: क्या आपने इस parcel, invoice, password reset या payment को initiate किया था? “आज ही account बंद होगा”, “refund expire होगा” या",
         "“कानूनी कार्रवाई” जैसे दबाव में निर्णय न लें। संदेश में आपका नाम होना भी authenticity का प्रमाण नहीं; data breach से basic personal details मिल सकती हैं।"
@@ -112,7 +112,7 @@
       "answer": "नहीं। इससे link/attachment फैल सकता है। Mail client का Report phishing विकल्प या organisation की security team का channel उपयोग करें।"
     }
   ],
-  "conclusion": "Phishing report करने के लिए mail client का Report phishing/Report spam विकल्प उपयोग करें और sender/domain को organisation की IT/security team तक पहुँचाएँ। संदेश को दूसरों को forward करके link फैलाएँ नहीं। Evidence के लिए sender, date, URL और screenshot रखें; पर suspicious attachment दोबारा न खोलें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: संदेश का context जाँचें। इसके बाद Sender और domain पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "CISA",

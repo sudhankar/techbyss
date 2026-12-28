@@ -13,7 +13,7 @@
     "Disk usage",
     "Windows troubleshooting"
   ],
-  "intro": "PC धीमा हो तो अनुमान से cleaner install न करें। Task Manager में CPU, Memory, Disk, Startup और process की वास्तविक स्थिति पढ़ना सीखें। Task Manager Windows का built-in diagnostic view है, लेकिन किसी process को देखकर तुरंत End Task करना सही नहीं। Ctrl+Shift+Esc से खोलें; compact view हो तो More details चुनें। Processes tab में CPU, Memory, Disk और Network columns देखें। एक बार का spike सामान्य हो सकता है—कुछ मिनट के अंतर पर कई observations लेकर pattern पहचानें। CPU percentage बताता है कि processor कितना busy है।",
+  "intro": "PC धीमा हो तो अनुमान से cleaner install न करें। Task Manager में CPU, Memory, Disk, Startup और process की वास्तविक स्थिति पढ़ना सीखें। इस लेख में Task Manager खोलें और CPU column sort करें पर क्रम से चर्चा है। इस लेख में Memory usage देखें और Disk activity पहचानें पर क्रम से चर्चा है। इस लेख में Performance और Startup apps देखें और दूसरी वजहें जाँचें पर क्रम से चर्चा है। व्यावहारिक रूप से Task Manager खोलें और CPU column sort करें के चरण अपनाएँ और परिणाम जाँचें।",
   "keyPoints": [
     "Task Manager खोलें — Ctrl+Shift+Esc दबाएँ और जरूरत हो तो More details चुनें। Processes tab को 1–2 मिनट observe करें।",
     "CPU column sort करें — High CPU process का नाम, publisher और repeat activity नोट करें। Windows core process को force stop न करें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Task Manager खोलें",
-      "description": "Ctrl+Shift+Esc दबाएँ और जरूरत हो तो More details चुनें। Processes tab को 1–2 मिनट observe करें। एक बार का spike सामान्य हो सकता है—कुछ मिनट के अंतर पर कई observations लेकर pattern पहचानें।"
+      "description": "Ctrl+Shift+Esc दबाएँ और जरूरत हो तो More details चुनें। Processes tab को 1–2 मिनट observe करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "CPU column sort करें",
-      "description": "High CPU process का नाम, publisher और repeat activity नोट करें। Windows core process को force stop न करें। Windows process जैसे System/Service Host को बिना समझे बंद न करें; इससे system instability हो सकती है।"
+      "description": "High CPU process का नाम, publisher और repeat activity नोट करें। Windows core process को force stop न करें। इस चरण में 'CPU column sort करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Memory usage देखें",
-      "description": "Memory पर sort करें; unused apps/tabs बंद करें और available memory के साथ overall behavior देखें। “Memory compression” या cached memory को देखकर panic न करें; Available memory और overall performance भी देखें।"
+      "description": "Memory पर sort करें; unused apps/tabs बंद करें और available memory के साथ overall behavior देखें। इस चरण में 'Memory usage देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Disk activity पहचानें",
-      "description": "Disk पर sort करें; update, sync और scan complete होने दें। 100% देखकर तुरंत drive बदलने का निर्णय न लें। कौन-सा process disk use कर रहा है देखें, update/sync पूरा होने दें और storage health को अलग tool/diagnostic से जाँचें।"
+      "description": "Disk पर sort करें; update, sync और scan complete होने दें। 100% देखकर तुरंत drive बदलने का निर्णय न लें। इस चरण में 'Disk activity पहचानें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Startup apps review करें",
-      "description": "Startup tab में nonessential apps का purpose समझें; केवल जरूरत न होने पर disable करें। Background apps बंद करने से notifications या sync पर असर हो सकता है।"
+      "description": "Startup tab में nonessential apps का purpose समझें; केवल जरूरत न होने पर disable करें। इस चरण में 'Startup apps review करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "दूसरी वजहें जाँचें",
-      "description": "Storage free space, Windows Update, malware scan और heat देखें; work-managed PC पर IT policy follow करें। Work PC हो तो IT admin policy के खिलाफ services disable न करें।"
+      "description": "Storage free space, Windows Update, malware scan और heat देखें; work-managed PC पर IT policy follow करें। इस चरण में 'दूसरी वजहें जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "heading": "Startup apps review करें",
+      "heading": "Performance और Startup apps देखें",
       "paragraphs": [
         "Performance tab में CPU model, RAM, disk type और Wi-Fi/Ethernet activity का overview मिलता है। Startup apps tab में boot-time impact दिख सकता है।",
         "रोज जरूरी app को disable न करें; केवल unfamiliar/updater/auto-launch app का purpose समझकर change करें। Background apps बंद करने से notifications या sync पर असर हो सकता है।"
@@ -113,7 +113,7 @@
       "answer": "Storage, startup apps, malware, overheating और OS updates जाँचें। Hardware diagnostic/IT support की मदद लें।"
     }
   ],
-  "conclusion": "अगर Task Manager में कोई स्पष्ट कारण नहीं दिखता, तो malware scan, disk space, Windows updates और thermal throttling जाँचें। Laptop overheating होने पर CPU speed घट सकती है। Unknown process हटाने से पहले System Restore/backup और publisher check करें। Work PC हो तो IT admin policy के खिलाफ services disable न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Task Manager खोलें। इसके बाद CPU column sort करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Microsoft Support",

@@ -13,7 +13,7 @@
     "WPA3",
     "home network"
   ],
-  "intro": "Router खरीदने से पहले घर का आकार, दीवारें, device count, internet plan और wired devices देखें। Wi-Fi generation और mesh/extender का सही चुनाव करें। Router का काम internet connection को local network में बाँटना है, लेकिन घर के हर कमरे में signal router की advertised speed पर निर्भर नहीं होता। दूरी, concrete walls, floors, metal furniture और neighboring networks signal कमजोर कर सकते हैं। पहले घर का floor plan बनाएं और जहाँ Wi-Fi जरूरी है—work desk, bedroom, TV और balcony—उन जगहों को mark करें। Wi-Fi generation जैसे Wi-Fi 5/6/6E/7 की capability के साथ device compatibility भी देखें।",
+  "intro": "Router खरीदने से पहले घर का आकार, दीवारें, device count, internet plan और wired devices देखें। Wi-Fi generation और mesh/extender का सही चुनाव करें। इस लेख में Coverage map बनाएँ और Devices और Wi-Fi support गिनें पर क्रम से चर्चा है। इस लेख में WAN/LAN port speed match करें और Mesh बनाम Extender तय करें पर क्रम से चर्चा है। इस लेख में Security setup पूरा करें और घर में वास्तविक test करें पर क्रम से चर्चा है। साथ ही, सही परिणाम की पहचान भी करें।",
   "keyPoints": [
     "Coverage map बनाएँ — कमरे, floors, thick walls और internet-use locations mark करें। सिर्फ square-footage marketing claim पर भरोसा न करें।",
     "Devices और Wi-Fi support गिनें — Phones, TV, camera, laptop और IoT devices की bands/generation support सूची बनाएँ।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Coverage map बनाएँ",
-      "description": "कमरे, floors, thick walls और internet-use locations mark करें। सिर्फ square-footage marketing claim पर भरोसा न करें। पहले घर का floor plan बनाएं और जहाँ Wi-Fi जरूरी है—work desk, bedroom, TV और balcony—उन जगहों को mark करें।"
+      "description": "कमरे, floors, thick walls और internet-use locations mark करें। सिर्फ square-footage marketing claim पर भरोसा न करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Devices और Wi-Fi support गिनें",
-      "description": "Phones, TV, camera, laptop और IoT devices की bands/generation support सूची बनाएँ। 6 GHz support के लिए region, device और router compatibility चाहिए।"
+      "description": "Phones, TV, camera, laptop और IoT devices की bands/generation support सूची बनाएँ। इस चरण में 'Devices और Wi-Fi support गिनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "WAN/LAN port speed match करें",
-      "description": "ISP plan की speed और Ethernet port rating compare करें; wired devices की जरूरत भी शामिल करें। Extender existing signal दोहराता है, इसलिए बहुत कमजोर जगह पर रखने से समस्या बनी रह सकती है।"
+      "description": "ISP plan की speed और Ethernet port rating compare करें; wired devices की जरूरत भी शामिल करें। इस चरण में 'WAN/LAN port speed match करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Mesh बनाम Extender तय करें",
-      "description": "कई floors/dead zones में mesh/access point उपयोगी हो सकता है। Node को signal मिलने वाली जगह रखें, dead zone के अंदर नहीं। USB port, guest network, parental controls और VPN features model-specific होते हैं; केवल box पर लिखे “advanced” शब्द से capability न मानें।"
+      "description": "कई floors/dead zones में mesh/access point उपयोगी हो सकता है। Node को signal मिलने वाली जगह रखें, dead zone के अंदर नहीं।"
     },
     {
       "title": "Security setup पूरा करें",
-      "description": "Default admin password बदलें, WPA2/WPA3 चुनें, firmware update करें और guest network की isolation जाँचें। Router का cloud management account भी MFA से सुरक्षित रखें।"
+      "description": "Default admin password बदलें, WPA2/WPA3 चुनें, firmware update करें और guest network की isolation जाँचें। इस चरण में 'Security setup पूरा करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "घर में वास्तविक test करें",
-      "description": "हर जरूरी कमरे में speed/latency test करें; router/node position बदलकर coverage फिर जाँचें। ISP modem/router combo के bridge mode और support policy समझे बिना reset/change न करें।"
+      "description": "हर जरूरी कमरे में speed/latency test करें; router/node position बदलकर coverage फिर जाँचें। इस चरण में 'घर में वास्तविक test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "पहले ISP outage, modem, cable, firmware, overheating, channel interference और placement जाँचें। Hardware failure साबित होने पर replacement पर विचार करें।"
     }
   ],
-  "conclusion": "Router को खुले, ऊँचे और घर के अधिक केंद्रीय स्थान पर रखें; cupboard, floor या microwave के पास छिपाने से signal प्रभावित हो सकता है। Setup के बाद घर के अलग-अलग हिस्सों में speed और latency test करें। Dead zone रहे तो node reposition करें या wired access point लें। ISP modem/router combo के bridge mode और support policy समझे बिना reset/change न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Coverage map बनाएँ। इसके बाद Devices और Wi-Fi support गिनें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Wi-Fi Alliance",

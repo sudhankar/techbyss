@@ -12,7 +12,7 @@
     "Bluetooth codec",
     "microphone"
   ],
-  "intro": "Wireless earbuds में sound quality के साथ fit, ANC, microphone, codec, latency और battery भी मायने रखते हैं। अपनी जरूरत के अनुसार feature जाँचें। Earbud का sound केवल driver size से तय नहीं होता। Ear-tip seal, tuning, codec, Bluetooth connection और phone processing सब असर डालते हैं। सही fit न हो तो bass कम और बाहरी आवाज ज्यादा सुनाई दे सकती है। खरीदने से पहले ear-tip sizes, replacement availability और return/hygiene policy देखें; एक कान का आकार दूसरे से थोड़ा अलग हो सकता है। Active Noise Cancellation (ANC) microphone से आसपास का noise मापकर inverse signal बनाती है।",
+  "intro": "Wireless earbuds में sound quality के साथ fit, ANC, microphone, codec, latency और battery भी मायने रखते हैं। अपनी जरूरत के अनुसार feature जाँचें। इस लेख में Ear-tip fit और seal test करें और ANC और Transparency आजमाएँ पर क्रम से चर्चा है। इस लेख में Call microphone sample सुनें और Phone codec compatibility देखें पर क्रम से चर्चा है। इस लेख में Latency और multipoint features समझें और Cleaning manual अपनाएँ पर क्रम से चर्चा है। व्यावहारिक रूप से Ear-tip fit और seal test करें और ANC और Transparency आजमाएँ के चरण अपनाएँ और परिणाम जाँचें।",
   "keyPoints": [
     "Ear-tip fit और seal test करें — अलग tip size लगाकर हल्का seal जाँचें; बहुत tight या painful fit न रखें। दोनों कान अलग tip size माँग सकते हैं।",
     "ANC और Transparency आजमाएँ — स्थिर hum, conversation और outdoor environment में दोनों modes compare करें; सड़क पर awareness बनाए रखें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Ear-tip fit और seal test करें",
-      "description": "अलग tip size लगाकर हल्का seal जाँचें; बहुत tight या painful fit न रखें। दोनों कान अलग tip size माँग सकते हैं। खरीदने से पहले ear-tip sizes, replacement availability और return/hygiene policy देखें; एक कान का आकार दूसरे से थोड़ा अलग हो सकता है।"
+      "description": "अलग tip size लगाकर हल्का seal जाँचें; बहुत tight या painful fit न रखें। दोनों कान अलग tip size माँग सकते हैं। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "ANC और Transparency आजमाएँ",
-      "description": "स्थिर hum, conversation और outdoor environment में दोनों modes compare करें; सड़क पर awareness बनाए रखें। Transparency/Ambient mode आसपास की आवाज सुनने में मदद करता है; सड़क पार करते समय safety के लिए केवल earbuds पर निर्भर न रहें।"
+      "description": "स्थिर hum, conversation और outdoor environment में दोनों modes compare करें; सड़क पर awareness बनाए रखें। इस चरण में 'ANC और Transparency आजमाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Call microphone sample सुनें",
-      "description": "Quiet और noisy room में test call करें। अपनी आवाज, wind handling और background suppression परखें। Multiple microphones होने से हर environment में आपकी आवाज साफ होगी, यह जरूरी नहीं।"
+      "description": "Quiet और noisy room में test call करें। अपनी आवाज, wind handling और background suppression परखें। इस चरण में 'Call microphone sample सुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Phone codec compatibility देखें",
-      "description": "Phone और earbuds दोनों के supported codecs तथा multipoint/latency behavior verify करें। High-resolution codec label से खराब fit, source quality या noisy environment ठीक नहीं होता।"
+      "description": "Phone और earbuds दोनों के supported codecs तथा multipoint/latency behavior verify करें। इस चरण में 'Phone codec compatibility देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Battery और case specification पढ़ें",
-      "description": "ANC on/off runtime, case recharge, port, firmware update और warranty देखें। Bluetooth version अकेले range/audio quality की guarantee नहीं; antennas और software भी प्रभाव डालते हैं।"
+      "description": "ANC on/off runtime, case recharge, port, firmware update और warranty देखें। इस चरण में 'Battery और case specification पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Cleaning manual अपनाएँ",
-      "description": "Ear tips निकालकर manufacturer के अनुसार साफ करें; charging contacts dry रखें और कान में irritation पर उपयोग रोकें। कान में दर्द या irritation हो तो उपयोग रोकें।"
+      "description": "Ear tips निकालकर manufacturer के अनुसार साफ करें; charging contacts dry रखें और कान में irritation पर उपयोग रोकें। इस चरण में 'Cleaning manual अपनाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "heading": "Battery और case specification पढ़ें",
+      "heading": "Latency और multipoint features समझें",
       "paragraphs": [
         "Latency gaming/video sync के लिए महत्वपूर्ण है; low-latency mode सभी apps/phones में समान नहीं चलता। Multipoint दो devices से connection बदलना आसान कर सकता है,",
         "लेकिन call priority और codec features सीमित हो सकते हैं। Bluetooth version अकेले range/audio quality की guarantee नहीं; antennas और software भी प्रभाव डालते हैं।"
@@ -112,7 +112,7 @@
       "answer": "केवल तब जब manufacturer इसकी अनुमति दे। कई tips/mesh पर liquid नुकसान कर सकता है। Cleaning instructions और dryness requirements follow करें।"
     }
   ],
-  "conclusion": "Battery life earbuds और charging case की अलग-अलग संख्या हो सकती है। ANC on/off के साथ estimate देखें। Case की USB-C/wireless charging, battery indicator, firmware update और replaceability जाँचें। Ear tips और mesh साफ करने के लिए manufacturer instructions अपनाएँ; पानी/अल्कोहल से damage न करें। कान में दर्द या irritation हो तो उपयोग रोकें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Ear-tip fit और seal test करें। इसके बाद ANC और Transparency आजमाएँ की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Bluetooth SIG",

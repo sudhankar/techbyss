@@ -13,7 +13,7 @@
     "Editor",
     "privacy"
   ],
-  "intro": "Document भेजते समय गलत permission से निजी file public हो सकती है या जरूरी बदलाव खो सकते हैं। Google Drive sharing settings को उदाहरण सहित समझें। Drive sharing में तीन सामान्य roles का असर अलग है। Viewer file पढ़ सकता है, Commenter feedback दे सकता है और Editor content बदल सकता है तथा कुछ मामलों में दूसरे लोगों को share कर सकता है। Role केवल नाम से न चुनें—काम किसे करना है, क्या उसे download/copy की जरूरत है और क्या उसे दूसरों को invite करना चाहिए, यह तय करें। किसी file या folder पर Share खोलकर पहले General access देखें।",
+  "intro": "Document भेजते समय गलत permission से निजी file public हो सकती है या जरूरी बदलाव खो सकते हैं। Google Drive sharing settings को उदाहरण सहित समझें। इस लेख में Share से पहले file साफ करें और General access Restricted रखें पर क्रम से चर्चा है। इस लेख में Role काम के अनुसार चुनें और Recipient address जाँचें पर क्रम से चर्चा है। इस लेख में Version history और download controls की सीमा समझें और काम खत्म होने पर access हटाएँ पर क्रम से चर्चा है।",
   "keyPoints": [
     "Share से पहले file साफ करें — Personal IDs, hidden sheets, comments और unnecessary metadata हटाएँ; सही final copy चुनें।",
     "General access Restricted रखें — Share dialog में Restricted चुनें; anyone-with-link permission केवल आवश्यक और approved content के लिए दें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Share से पहले file साफ करें",
-      "description": "Personal IDs, hidden sheets, comments और unnecessary metadata हटाएँ; सही final copy चुनें। Role केवल नाम से न चुनें—काम किसे करना है, क्या उसे download/copy की जरूरत है और क्या उसे दूसरों को invite करना चाहिए, यह तय करें।"
+      "description": "Personal IDs, hidden sheets, comments और unnecessary metadata हटाएँ; सही final copy चुनें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "General access Restricted रखें",
-      "description": "Share dialog में Restricted चुनें; anyone-with-link permission केवल आवश्यक और approved content के लिए दें। Public link बनाने से पहले data minimisation करें और file में अनावश्यक personal information हटाएँ।"
+      "description": "Share dialog में Restricted चुनें; anyone-with-link permission केवल आवश्यक और approved content के लिए दें। इस चरण में 'General access Restricted रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Role काम के अनुसार चुनें",
-      "description": "Read-only के लिए Viewer, feedback के लिए Commenter और वास्तविक co-editing के लिए Editor दें। यदि recipient के पास Google account नहीं है तो current service policy के अनुसार visitor access/verification विकल्प हो सकते हैं; उसे बिना जाँचे public link न बनाएं।"
+      "description": "Read-only के लिए Viewer, feedback के लिए Commenter और वास्तविक co-editing के लिए Editor दें। इस चरण में 'Role काम के अनुसार चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Recipient address जाँचें",
-      "description": "Email spelling और domain verify करें। Similar contact name के आधार पर share न करें। Parent folder inherited access की समीक्षा करें और sensitive subfolder को अलग location/permission में रखने पर विचार करें।"
+      "description": "Email spelling और domain verify करें। Similar contact name के आधार पर share न करें। इस चरण में 'Recipient address जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Folder inheritance जाँचें",
-      "description": "Parent folder किसे visible है देखें; केवल एक document share करना हो तो whole folder access न दें। Screenshot या external copy पूरी तरह रोकी नहीं जा सकती।"
+      "description": "Parent folder किसे visible है देखें; केवल एक document share करना हो तो whole folder access न दें। इस चरण में 'Folder inheritance जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "काम खत्म होने पर access हटाएँ",
-      "description": "Collaborator remove करें, general link Restricted करें और version history में unexpected edits की जाँच करें। संवेदनशील file के लिए sharing review की तारीख तय करें।"
+      "description": "Collaborator remove करें, general link Restricted करें और version history में unexpected edits की जाँच करें। इस चरण में 'काम खत्म होने पर access हटाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "heading": "Folder inheritance जाँचें",
+      "heading": "Version history और download controls की सीमा समझें",
       "paragraphs": [
         "Editor access देते समय version history उपयोगी है, लेकिन इसे backup न समझें। Important document से पहले copy बनाएं या version name दें।",
         "Download, print और copy सीमित करने के controls हर account/role/file type में उपलब्ध नहीं हो सकते; UI में option न दिखे तो assume न करें कि content copy नहीं हो सकता। Screenshot या external copy पूरी तरह रोकी नहीं जा सकती।"
@@ -113,7 +113,7 @@
       "answer": "Share dialog में उस व्यक्ति का access हटाएँ, General access Restricted करें, file contents/activity देखें और संवेदनशील जानकारी हो तो organisation/privacy response follow करें।"
     }
   ],
-  "conclusion": "काम पूरा होने पर Share > People with access में जाकर temporary collaborators हटाएँ और general access वापस Restricted करें। यदि link public हो चुका है तो केवल recipient हटाना पर्याप्त नहीं; General access भी बदलें। Activity/versions देखें और accidental edit हुआ हो तो version history से restore करें। संवेदनशील file के लिए sharing review की तारीख तय करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "यदि link public हो चुका है तो केवल recipient हटाना पर्याप्त नहीं; General access भी बदलें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "Google Drive Help",

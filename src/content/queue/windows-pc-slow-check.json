@@ -12,7 +12,7 @@
     "Windows troubleshooting",
     "storage"
   ],
-  "intro": "PC की धीमी गति का कारण RAM, disk, startup app, update, malware या overheating हो सकता है। बिना cleaner install किए जाँच का क्रम अपनाएँ। पहले समस्या का रूप पहचानें: boot धीमा है, apps खुलने में समय लेते हैं, browser ही slow है या पूरा system freeze होता है। कौन-सा बदलाव हाल में हुआ—नया app, update, driver या hardware—लिखें। एक ही उपाय सभी PC में काम नहीं करता। Restart के बाद और कुछ मिनट idle रहने पर performance देखें; update/indexing अस्थायी load दे सकते हैं। Task Manager में CPU, Memory, Disk और Startup impact जाँचें।",
+  "intro": "PC की धीमी गति का कारण RAM, disk, startup app, update, malware या overheating हो सकता है। बिना cleaner install किए जाँच का क्रम अपनाएँ। इस लेख में Slowdown का प्रकार नोट करें और Task Manager से resource bottleneck देखें पर क्रम से चर्चा है। इस लेख में Storage और disk health जाँचें और Startup और browser साफ करें पर क्रम से चर्चा है। इस लेख में Updates और official drivers देखें और Heat और hardware की जाँच करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Slowdown का प्रकार नोट करें — Boot, browser, apps या whole system में क्या धीमा है और कब शुरू हुआ, लिखें।",
     "Task Manager से resource bottleneck देखें — CPU/Memory/Disk columns और Startup impact देखें; top process की पहचान करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Slowdown का प्रकार नोट करें",
-      "description": "Boot, browser, apps या whole system में क्या धीमा है और कब शुरू हुआ, लिखें। Restart के बाद और कुछ मिनट idle रहने पर performance देखें; update/indexing अस्थायी load दे सकते हैं।"
+      "description": "Boot, browser, apps या whole system में क्या धीमा है और कब शुरू हुआ, लिखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Task Manager से resource bottleneck देखें",
-      "description": "CPU/Memory/Disk columns और Startup impact देखें; top process की पहचान करें। Windows core process बंद करने से system unstable हो सकता है।"
+      "description": "CPU/Memory/Disk columns और Startup impact देखें; top process की पहचान करें। इस चरण में 'Task Manager से resource bottleneck देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Storage और disk health जाँचें",
-      "description": "C: free space और largest folders देखें; disk error संकेत पर backup पहले लें। SSD/HDD में error संकेत मिले तो backup पहले लें; diagnostic tool manufacturer का उपयोग करें।"
+      "description": "C: free space और largest folders देखें; disk error संकेत पर backup पहले लें। इस चरण में 'Storage और disk health जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Startup और browser साफ करें",
-      "description": "Nonessential startup apps और unwanted extensions हटाएँ; security/driver apps disable न करें। Recent installation के बाद समस्या शुरू हुई तो app को official uninstaller से हटाकर test करें।"
+      "description": "Nonessential startup apps और unwanted extensions हटाएँ; security/driver apps disable न करें। इस चरण में 'Startup और browser साफ करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Updates और official drivers देखें",
-      "description": "Windows Update history और PC manufacturer support page से सही driver verify करें। System updates के बीच forced shutdown न करें और important files का backup रखें।"
+      "description": "Windows Update history और PC manufacturer support page से सही driver verify करें। इस चरण में 'Updates और official drivers देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Heat और hardware की जाँच करें",
-      "description": "Vents साफ रखें, hard surface उपयोग करें और persistent heat/lag पर authorised diagnostic लें। लगातार lag रहे तो RAM/storage upgrade compatibility और PC age पर विचार करें।"
+      "description": "Vents साफ रखें, hard surface उपयोग करें और persistent heat/lag पर authorised diagnostic लें। इस चरण में 'Heat और hardware की जाँच करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "हाँ। Thermal throttling CPU/GPU speed सीमित कर सकती है। Vents, surface और fan behavior देखें; overheating पर service लें।"
     }
   ],
-  "conclusion": "Overheating में CPU/GPU performance throttling हो सकती है। Fan vents block, dust, soft surface और high ambient temperature देखें। Laptop को hard surface पर रखें और fan/thermal repair के लिए authorised service लें; laptop खोलकर battery/fan पर DIY काम न करें यदि model/service manual support न हो। लगातार lag रहे तो RAM/storage upgrade compatibility और PC age पर विचार करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "Laptop को hard surface पर रखें और fan/thermal repair के लिए authorised service लें; laptop खोलकर battery/fan पर DIY काम न करें यदि model/service manual support न हो। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "Microsoft Support",

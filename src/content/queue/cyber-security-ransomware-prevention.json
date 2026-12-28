@@ -12,7 +12,7 @@
     "recovery plan",
     "cybersecurity"
   ],
-  "intro": "Ransomware files को inaccessible कर सकता है। सिर्फ antivirus पर निर्भर रहने के बजाय 3-2-1 backup, restore test और account security की योजना बनाएँ। Ransomware ऐसा malware है जो files encrypt या system access बाधित कर सकता है और फिर पैसे माँग सकता है। कुछ attacks data चोरी की धमकी भी देते हैं। इसलिए तैयारी का लक्ष्य केवल malware रोकना नहीं, बल्कि साफ backup से काम बहाल करना और attacker के initial access को सीमित करना है। Backup को original disk से अलग रखें।",
+  "intro": "Ransomware files को inaccessible कर सकता है। सिर्फ antivirus पर निर्भर रहने के बजाय 3-2-1 backup, restore test और account security की योजना बनाएँ। इस लेख में Ransomware का असर और recovery लक्ष्य समझें और अलग backup बनाएं पर क्रम से चर्चा है। इस लेख में Backup की अलग और versioned copy रखें और Backup की restore क्षमता जाँचें पर क्रम से चर्चा है। इस लेख में Account access मजबूत करें और Incident पर सुरक्षित प्रतिक्रिया दें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Important data सूचीबद्ध करें — Documents, photos, accounting, project files और app exports पहचानें; केवल Desktop/Documents ही नहीं देखें।",
     "अलग backup बनाएं — External drive, versioned cloud backup या दूसरा independent method चुनें; backup copy को रोजमर्रा के write access से अलग रखें।",
@@ -23,32 +23,32 @@
   "steps": [
     {
       "title": "Important data सूचीबद्ध करें",
-      "description": "Documents, photos, accounting, project files और app exports पहचानें; केवल Desktop/Documents ही नहीं देखें। इसलिए तैयारी का लक्ष्य केवल malware रोकना नहीं, बल्कि साफ backup से काम बहाल करना और attacker के initial access को सीमित करना है।"
+      "description": "Documents, photos, accounting, project files और app exports पहचानें; केवल Desktop/Documents ही नहीं देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "अलग backup बनाएं",
-      "description": "External drive, versioned cloud backup या दूसरा independent method चुनें; backup copy को रोजमर्रा के write access से अलग रखें। यह हर छोटे user के लिए कठोर formula नहीं, पर यह याद दिलाता है कि उसी computer से permanently connected drive अकेली backup नहीं है।"
+      "description": "External drive, versioned cloud backup या दूसरा independent method चुनें; backup copy को रोजमर्रा के write access से अलग रखें।"
     },
     {
       "title": "Restore test करें",
-      "description": "एक sample folder अलग location पर restore करके files खोलें; backup credentials और encryption key verify करें। External drive backup के बाद disconnect करें ताकि malware उसी drive तक न पहुँचे।"
+      "description": "एक sample folder अलग location पर restore करके files खोलें; backup credentials और encryption key verify करें। इस चरण में 'Restore test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Security updates लगाएँ",
-      "description": "OS, browser, office apps और router firmware update रखें; unsupported software बदलने की योजना बनाएं। Backup password खो गया तो encrypted backup भी बेकार हो सकता है।"
+      "description": "OS, browser, office apps और router firmware update रखें; unsupported software बदलने की योजना बनाएं। इस चरण में 'Security updates लगाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Account access मजबूत करें",
-      "description": "Unique password, MFA और least-privilege account उपयोग करें; unused remote access बंद करें। Remote Desktop/remote access सेवाएँ खुली हों तो strong authentication और access restrictions जाँचें।"
+      "description": "Unique password, MFA और least-privilege account उपयोग करें; unused remote access बंद करें। इस चरण में 'Account access मजबूत करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Incident पर सुरक्षित प्रतिक्रिया दें",
-      "description": "Suspected device isolate करें, IT/provider को सूचित करें और clean recovery plan से restore करें। Backup restore करने से पहले clean system तैयार करें; पैसे देने से file recovery की गारंटी नहीं होती।"
+      "description": "Suspected device isolate करें, IT/provider को सूचित करें और clean recovery plan से restore करें। इस चरण में 'Incident पर सुरक्षित प्रतिक्रिया दें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
     {
-      "heading": "Important data सूचीबद्ध करें",
+      "heading": "Ransomware का असर और recovery लक्ष्य समझें",
       "paragraphs": [
         "Ransomware ऐसा malware है जो files encrypt या system access बाधित कर सकता है और फिर पैसे माँग सकता है। कुछ attacks data चोरी की धमकी भी देते हैं।",
         "इसलिए तैयारी का लक्ष्य केवल malware रोकना नहीं, बल्कि साफ backup से काम बहाल करना और attacker के initial access को सीमित करना है।"
@@ -62,14 +62,14 @@
       ]
     },
     {
-      "heading": "Restore test करें",
+      "heading": "Backup की अलग और versioned copy रखें",
       "paragraphs": [
         "Windows में File History या Windows Backup जैसे विकल्प files/settings की copy बना सकते हैं; cloud sync भी मदद करता है, लेकिन sync deletion/alteration को propagate कर सकता है।",
         "Critical documents के लिए versioned backup और अलग external drive रखें। External drive backup के बाद disconnect करें ताकि malware उसी drive तक न पहुँचे।"
       ]
     },
     {
-      "heading": "Security updates लगाएँ",
+      "heading": "Backup की restore क्षमता जाँचें",
       "paragraphs": [
         "Backup की सफलता सिर्फ “last backup today” से न तय करें। हर कुछ महीने में sample file restore करें, folder structure और file open होने की जाँच करें।",
         "Recovery key, account access और backup software की instructions सुरक्षित जगह रखें। Backup password खो गया तो encrypted backup भी बेकार हो सकता है।"
@@ -112,7 +112,7 @@
       "answer": "Payment recovery की गारंटी नहीं देता और criminals को आगे बढ़ावा दे सकता है। Incident response, law enforcement और verified recovery options पर जाएँ।"
     }
   ],
-  "conclusion": "संक्रमण का शक हो तो प्रभावित device को network से अलग करें, लेकिन evidence मिटाने या drive format करने से पहले incident response guidance लें। Ransom note, suspicious file और time नोट करें। Organisation device हो तो IT/security team को तुरंत बताएं। Backup restore करने से पहले clean system तैयार करें; पैसे देने से file recovery की गारंटी नहीं होती। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Important data सूचीबद्ध करें। इसके बाद अलग backup बनाएं की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "CISA",

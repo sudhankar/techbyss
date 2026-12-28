@@ -12,7 +12,7 @@
     "background sync",
     "hotspot"
   ],
-  "intro": "Data balance कम होने पर केवल plan बदलना जरूरी नहीं। Android/iPhone में data usage पढ़ें, background apps और video quality नियंत्रित करें। पहले billing cycle की तारीख और operator की data policy समझें। Phone का data counter और telecom provider का counter अलग हो सकता है, क्योंकि reset date, roaming, hotspot या billing rounding अलग हो सकती है। तुलना के लिए phone data usage cycle को plan renewal date पर reset करें और provider app में actual balance देखें। Android में Settings > Network & Internet/SIM > App data usage जैसे section में current cycle और per-app data देखें; manufacturer menu बदल सकता है।",
+  "intro": "Data balance कम होने पर केवल plan बदलना जरूरी नहीं। Android/iPhone में data usage पढ़ें, background apps और video quality नियंत्रित करें। Phone का data counter और telecom provider का counter अलग हो सकता है, क्योंकि reset date, roaming, hotspot या billing rounding अलग हो सकती है। इस लेख में Billing cycle की तारीख मिलाएँ और Top data-consuming apps देखें पर क्रम से चर्चा है। इस लेख में Streaming quality और autoplay बदलें और Background data और sync नियंत्रित करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Billing cycle की तारीख मिलाएँ — Provider plan renewal date देखें और phone के data usage cycle को उसी तारीख के आसपास सेट करें।",
     "Top data-consuming apps देखें — Android App Data Usage या iPhone Cellular usage में app-wise numbers देखें; period mismatch न हो।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Billing cycle की तारीख मिलाएँ",
-      "description": "Provider plan renewal date देखें और phone के data usage cycle को उसी तारीख के आसपास सेट करें। तुलना के लिए phone data usage cycle को plan renewal date पर reset करें और provider app में actual balance देखें।"
+      "description": "Provider plan renewal date देखें और phone के data usage cycle को उसी तारीख के आसपास सेट करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Top data-consuming apps देखें",
-      "description": "Android App Data Usage या iPhone Cellular usage में app-wise numbers देखें; period mismatch न हो। दोनों phones पर usage period सही है यह सुनिश्चित करें।"
+      "description": "Android App Data Usage या iPhone Cellular usage में app-wise numbers देखें; period mismatch न हो। इस चरण में 'Top data-consuming apps देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Streaming quality और autoplay बदलें",
-      "description": "Video/music apps में Data Saver/Standard quality और autoplay off करें; offline downloads Wi-Fi पर रखें। हर app की data saver setting अलग हो सकती है; एक global toggle पर निर्भर न रहें।"
+      "description": "Video/music apps में Data Saver/Standard quality और autoplay off करें; offline downloads Wi-Fi पर रखें। इस चरण में 'Streaming quality और autoplay बदलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Background sync सीमित करें",
-      "description": "Photos, cloud drive और app updates को Wi-Fi-only करें जहाँ उचित हो; bank/security alerts बंद न करें। App permission और OS background data restriction लागू करने पर notifications में delay हो सकता है—यह trade-off समझें।"
+      "description": "Photos, cloud drive और app updates को Wi-Fi-only करें जहाँ उचित हो; bank/security alerts बंद न करें। इस चरण में 'Background sync सीमित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Hotspot connections जाँचें",
-      "description": "Connected devices, password और laptop background downloads देखें; काम पूरा होने पर hotspot बंद करें। Laptop को metered connection के रूप में mark करने से कुछ downloads सीमित हो सकते हैं, लेकिन exact steps OS version पर निर्भर हैं।"
+      "description": "Connected devices, password और laptop background downloads देखें; काम पूरा होने पर hotspot बंद करें। इस चरण में 'Hotspot connections जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Phone और operator counter मिलाएँ",
-      "description": "Provider app/statement से usage compare करें; अंतर हो तो screenshots और billing details के साथ support लें। Data counter reset करके evidence न मिटाएँ; पहले screenshots और operator usage statement सुरक्षित रखें।"
+      "description": "Provider app/statement से usage compare करें; अंतर हो तो screenshots और billing details के साथ support लें। इस चरण में 'Phone और operator counter मिलाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "heading": "Background sync सीमित करें",
+      "heading": "Background data और sync नियंत्रित करें",
       "paragraphs": [
         "Background data और sync समझें। Email, cloud photos, drive sync, maps offline updates और social feeds background में data ले सकते हैं। जरूरी services जैसे bank alerts को बंद न करें;",
         "केवल nonessential sync को Wi-Fi-only करें। App permission और OS background data restriction लागू करने पर notifications में delay हो सकता है—यह trade-off समझें।"
@@ -112,7 +112,7 @@
       "answer": "Billing cycle, roaming, other SIM, hotspot और provider usage statement जाँचें। Evidence के साथ telecom support से बात करें।"
     }
   ],
-  "conclusion": "यदि phone data usage कम दिखाता है लेकिन operator balance तेजी से घटता है, तो roaming, multiple SIM, hotspot, provider tariff और cycle mismatch जाँचें। Unknown app या malware का शक हो तो recently installed apps, permissions और background usage देखें। Data counter reset करके evidence न मिटाएँ; पहले screenshots और operator usage statement सुरक्षित रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Billing cycle की तारीख मिलाएँ। इसके बाद Top data-consuming apps देखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

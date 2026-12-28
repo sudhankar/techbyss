@@ -12,7 +12,7 @@
     "photo backup",
     "downloads"
   ],
-  "intro": "Phone storage भरने पर random cleaner apps चलाने के बजाय बड़े files, downloads, app cache और photo backup की जाँच करके सुरक्षित जगह बनाएँ। पहले देखें कि storage किस category में भर रही है: Apps, Photos/Videos, Downloads, System या Other. Android Settings > Storage में category breakdown मिलता है; menu manufacturer/version के अनुसार बदलता है। Storage almost full होने पर app updates और camera saves रुक सकते हैं। कम-से-कम इतना free space रखें कि OS updates और temporary files के लिए जगह हो। Files app या manufacturer file manager में Downloads, large videos और duplicate documents पहचानें।",
+  "intro": "Phone storage भरने पर random cleaner apps चलाने के बजाय बड़े files, downloads, app cache और photo backup की जाँच करके सुरक्षित जगह बनाएँ। Android Settings > Storage में category breakdown मिलता है; menu manufacturer/version के अनुसार बदलता है। इस लेख में Storage breakdown देखें और Downloads और large media जाँचें पर क्रम से चर्चा है। इस लेख में Cache और Data में अंतर समझें और Photo backup verify करें पर क्रम से चर्चा है। इस लेख में Streaming/offline downloads हटाएँ और Free space दोबारा जाँचें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Storage breakdown देखें — Settings > Storage में Apps, Photos, Downloads और System categories की स्थिति नोट करें।",
     "Downloads और large media जाँचें — File manager में size/date sort करें; file खोलकर पहचानें और जरूरी documents का backup लें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Storage breakdown देखें",
-      "description": "Settings > Storage में Apps, Photos, Downloads और System categories की स्थिति नोट करें। कम-से-कम इतना free space रखें कि OS updates और temporary files के लिए जगह हो।"
+      "description": "Settings > Storage में Apps, Photos, Downloads और System categories की स्थिति नोट करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Downloads और large media जाँचें",
-      "description": "File manager में size/date sort करें; file खोलकर पहचानें और जरूरी documents का backup लें। WhatsApp/Telegram media में forwarded duplicates बहुत जगह ले सकते हैं; app के Storage and Data section से large files चुनकर हटाएँ, पूरा conversation delete करने से पहले backup सोचें।"
+      "description": "File manager में size/date sort करें; file खोलकर पहचानें और जरूरी documents का backup लें। इस चरण में 'Downloads और large media जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Cache और Data में अंतर समझें",
-      "description": "केवल cache साफ करें जहाँ उचित हो। Clear Data से local files/login हट सकते हैं; पहले backup रखें। “Cleaner/booster” apps को broad file access देने से बचें।"
+      "description": "केवल cache साफ करें जहाँ उचित हो। Clear Data से local files/login हट सकते हैं; पहले backup रखें। इस चरण में 'Cache और Data में अंतर समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Photo backup verify करें",
-      "description": "Cloud app में backup complete देखें और दूसरे device से sample photo खोलें; तभी Free up space उपयोग करें। सिर्फ thumbnail देखकर original photo cloud में है मान लेना गलती है।"
+      "description": "Cloud app में backup complete देखें और दूसरे device से sample photo खोलें; तभी Free up space उपयोग करें। इस चरण में 'Photo backup verify करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Streaming/offline downloads हटाएँ",
-      "description": "Music/video/maps app के own download manager में unneeded offline content हटाएँ। Unknown `.apk`, obb या system folder हटाने से app break हो सकती है।"
+      "description": "Music/video/maps app के own download manager में unneeded offline content हटाएँ। इस चरण में 'Streaming/offline downloads हटाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Free space दोबारा जाँचें",
-      "description": "Storage screen refresh करें, phone restart करें और system folders/APK को random तरीके से delete न करें। Important files की copy और restore path verify किए बिना delete न करें।"
+      "description": "Storage screen refresh करें, phone restart करें और system folders/APK को random तरीके से delete न करें। इस चरण में 'Free space दोबारा जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Card को settings से safely eject/unmount करें और data backup लें। Adopted/internal storage के रूप में format card दूसरे phone में पढ़ा न जा सके।"
     }
   ],
-  "conclusion": "अंत में storage screen refresh करें और free space देखें। अगर “Other/System” असामान्य रूप से बड़ा है, phone restart और app updates के बाद देखें; factory reset अंतिम विकल्प है, पहला नहीं। Storage card adoptable/internal format में हो तो उसे निकालने से data inaccessible हो सकता है। Important files की copy और restore path verify किए बिना delete न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Storage breakdown देखें। इसके बाद Downloads और large media जाँचें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

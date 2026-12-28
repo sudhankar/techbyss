@@ -12,7 +12,7 @@
     "data portability",
     "backup"
   ],
-  "intro": "Cloud account बंद करने पर photos, email, files और contacts खो सकते हैं। Google या दूसरे cloud account का data export करके उसकी copy verify करना सीखें। Cloud account में अलग-अलग services का data जुड़ा हो सकता है: Drive files, Photos, contacts, mail, calendar, app settings और sign-in identity। Account deletion से सिर्फ एक folder नहीं, कई सेवाएँ प्रभावित हो सकती हैं। इसलिए पहले inventory बनाएं और तय करें कि क्या रखना है, किस format में export चाहिए और क्या किसी दूसरे account को transfer करना है। Google Account के data export tool में data select करने के बाद file type, archive size और delivery method चुनना होता है।",
+  "intro": "Cloud account बंद करने पर photos, email, files और contacts खो सकते हैं। Google या दूसरे cloud account का data export करके उसकी copy verify करना सीखें। इस लेख में Cloud data की सूची बनाएं और Official Export tool खोलें पर क्रम से चर्चा है। इस लेख में Archive Download और Extract करें और Export की sample files जाँचें पर क्रम से चर्चा है। इस लेख में दूसरे account में transfer जाँचें और Deletion तभी करें जब सब सुरक्षित हो पर क्रम से चर्चा है।",
   "keyPoints": [
     "Cloud data की सूची बनाएं — Drive, Photos, Mail, Contacts, Calendar और connected apps में क्या जरूरी है लिखें। Shared या family-owned files भी अलग पहचानें।",
     "Official Export tool खोलें — अपने cloud provider के account privacy/data section से export शुरू करें। केवल जरूरी services चुनें और archive format/size समझें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Cloud data की सूची बनाएं",
-      "description": "Drive, Photos, Mail, Contacts, Calendar और connected apps में क्या जरूरी है लिखें। Shared या family-owned files भी अलग पहचानें। इसलिए पहले inventory बनाएं और तय करें कि क्या रखना है, किस format में export चाहिए और क्या किसी दूसरे account को transfer करना है।"
+      "description": "Drive, Photos, Mail, Contacts, Calendar और connected apps में क्या जरूरी है लिखें। Shared या family-owned files भी अलग पहचानें।"
     },
     {
       "title": "Official Export tool खोलें",
-      "description": "अपने cloud provider के account privacy/data section से export शुरू करें। केवल जरूरी services चुनें और archive format/size समझें। Format और metadata की सीमा समझें।"
+      "description": "अपने cloud provider के account privacy/data section से export शुरू करें। केवल जरूरी services चुनें और archive format/size समझें।"
     },
     {
       "title": "Archive Download और Extract करें",
-      "description": "पूरी download होने दें। ZIP/TGZ को extract करके folders, JSON, MBOX और media files की मौजूदगी जाँचें। Email export MBOX में हो तो compatible mail client से खोलने का तरीका पहले जाँचें।"
+      "description": "पूरी download होने दें। ZIP/TGZ को extract करके folders, JSON, MBOX और media files की मौजूदगी जाँचें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Sample restore/import test करें",
-      "description": "कुछ photos/documents खोलें, contacts import test करें और email archive पढ़ने की प्रक्रिया verify करें। Export file में बहुत निजी डेटा होता है, इसलिए public link या shared computer पर न छोड़ें।"
+      "description": "कुछ photos/documents खोलें, contacts import test करें और email archive पढ़ने की प्रक्रिया verify करें। इस चरण में 'Sample restore/import test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "दूसरे account में transfer जाँचें",
-      "description": "Ownership, share permissions, file count, timestamps और storage quota देखें। पुराने account का access अभी न हटाएँ। पुरानी service बंद करने से पहले नए account में data खुलने और दूसरों को access मिलने की पुष्टि करें।"
+      "description": "Ownership, share permissions, file count, timestamps और storage quota देखें। पुराने account का access अभी न हटाएँ। इस चरण में 'दूसरे account में transfer जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Deletion तभी करें जब सब सुरक्षित हो",
-      "description": "दो अलग सुरक्षित copies रखें, billing cancel करें, recovery route/linked services बदलें और export confirmation सुरक्षित करें। Account deletion से पहले export archive को कम-से-कम दो सुरक्षित जगह रखें; फिर ही deletion request और उसकी confirmation संभालें।"
+      "description": "दो अलग सुरक्षित copies रखें, billing cancel करें, recovery route/linked services बदलें और export confirmation सुरक्षित करें।"
     }
   ],
   "sections": [
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "heading": "Sample restore/import test करें",
+      "heading": "Export की sample files जाँचें",
       "paragraphs": [
         "सिर्फ download पूरा होना पर्याप्त नहीं। Sample photos खोलें, documents का size देखें, contacts import करके count मिलाएँ और email archive में तारीख/attachments की जाँच करें। Folder structure और file names की तुलना मूल service से करें।",
         "Archive के checksum उपलब्ध हों तो verify करें; encrypted destination पर दूसरी copy रखें। Export file में बहुत निजी डेटा होता है, इसलिए public link या shared computer पर न छोड़ें।"
@@ -112,7 +112,7 @@
       "answer": "Recovery email/phone, “Sign in with” dependencies, shared file ownership, paid subscription, family plans और connected devices का access पहले बदलें।"
     }
   ],
-  "conclusion": "अंत में recovery email/phone, paid storage, family plan और connected apps देखें। Export fail हो तो छोटे data set में दोबारा प्रयास करें, stable network उपयोग करें और provider की quota/expiry limit पढ़ें। Account deletion से पहले export archive को कम-से-कम दो सुरक्षित जगह रखें; फिर ही deletion request और उसकी confirmation संभालें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Cloud data की सूची बनाएं। इसके बाद Official Export tool खोलें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Account Help",

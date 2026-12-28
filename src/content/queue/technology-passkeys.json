@@ -12,7 +12,7 @@
     "FIDO",
     "account recovery"
   ],
-  "intro": "Passkey में public-key cryptography से login होता है। Device lock, account recovery और दूसरे device पर sign-in के साथ इसे समझें। Password में user एक secret text service को देता है; phishing site पर वही password डालने का खतरा है। Passkey में service एक public key रखती है और private key user के device/password manager में रहती है। Sign-in के समय device challenge का जवाब private key से देता है; private key website को भेजी नहीं जाती। इससे सही domain की verification और phishing resistance बेहतर हो सकती है। Passkey बनाते समय service account security में “Create passkey” या समान विकल्प दे सकती है।",
+  "intro": "Passkey में public-key cryptography से login होता है। Device lock, account recovery और दूसरे device पर sign-in के साथ इसे समझें। इस लेख में Passkey में public और private key का काम समझें और Trusted device पर passkey बनाएँ पर क्रम से चर्चा है। इस लेख में Sign-in test करें और Recovery method रखें पर क्रम से चर्चा है। इस लेख में Device खोने की प्रक्रिया समझें और पुराने device को remove करें पर क्रम से चर्चा है। साथ ही, सही परिणाम की पहचान भी करें।",
   "keyPoints": [
     "Service support जाँचें — Account Security page में passkey option और supported platform देखें।",
     "Trusted device पर passkey बनाएँ — Official site/app खोलें, Create passkey चुनें और device lock से confirm करें।",
@@ -23,32 +23,32 @@
   "steps": [
     {
       "title": "Service support जाँचें",
-      "description": "Account Security page में passkey option और supported platform देखें। इससे सही domain की verification और phishing resistance बेहतर हो सकती है।"
+      "description": "Account Security page में passkey option और supported platform देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Trusted device पर passkey बनाएँ",
-      "description": "Official site/app खोलें, Create passkey चुनें और device lock से confirm करें। Account बनाने के बाद available recovery methods note करें।"
+      "description": "Official site/app खोलें, Create passkey चुनें और device lock से confirm करें। इस चरण में 'Trusted device पर passkey बनाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Sign-in test करें",
-      "description": "Sign out के बाद same device पर passkey login करें और सही domain/credential prompt verify करें। Shared computer पर passkey provider/phone selection सावधानी से करें; QR code या cross-device sign-in flow केवल official login page पर ही शुरू करें।"
+      "description": "Sign out के बाद same device पर passkey login करें और सही domain/credential prompt verify करें। इस चरण में 'Sign-in test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Recovery method रखें",
-      "description": "Alternative sign-in, recovery email/phone और trusted second device की स्थिति जाँचें। “Passkey enabled” के बाद भी backup/recovery methods जाँचें।"
+      "description": "Alternative sign-in, recovery email/phone और trusted second device की स्थिति जाँचें। इस चरण में 'Recovery method रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Device खोने की प्रक्रिया समझें",
-      "description": "Account device list, remote lock/wipe और passkey sync provider का recovery flow पढ़ें। Recovery email/phone current रखें; support scams से सावधान रहें।"
+      "description": "Account device list, remote lock/wipe और passkey sync provider का recovery flow पढ़ें। इस चरण में 'Device खोने की प्रक्रिया समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "पुराने device को remove करें",
-      "description": "Device बेचने/reset करने से पहले account से sign out/remove करें और backup login method verify करें। Public/shared device पर passkey save न करें और पुराने device बेचने से पहले account/device list review करें।"
+      "description": "Device बेचने/reset करने से पहले account से sign out/remove करें और backup login method verify करें। इस चरण में 'पुराने device को remove करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
     {
-      "heading": "Service support जाँचें",
+      "heading": "Passkey में public और private key का काम समझें",
       "paragraphs": [
         "Password में user एक secret text service को देता है; phishing site पर वही password डालने का खतरा है। Passkey में service एक public key रखती है और private key user के device/password manager में रहती है।",
         "Sign-in के समय device challenge का जवाब private key से देता है; private key website को भेजी नहीं जाती। इससे सही domain की verification और phishing resistance बेहतर हो सकती है।"
@@ -112,7 +112,7 @@
       "answer": "नहीं। Shared device पर credential save न करें; cross-device sign-in भी official prompt और trusted phone से ही करें।"
     }
   ],
-  "conclusion": "Passkey phishing को कम करती है, पर compromised device, malware, unlocked session, weak account recovery या social engineering का पूरा इलाज नहीं। Device update, strong screen lock, trusted app store और account alerts रखें। Public/shared device पर passkey save न करें और पुराने device बेचने से पहले account/device list review करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Service support जाँचें। इसके बाद Trusted device पर passkey बनाएँ की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "FIDO Alliance",

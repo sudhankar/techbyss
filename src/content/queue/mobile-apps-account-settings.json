@@ -12,7 +12,7 @@
     "recovery email",
     "connected accounts"
   ],
-  "intro": "एक ऐप में नाम, phone number, recovery email, visibility और connected accounts बदल सकते हैं। गलत profile setting से account recovery और privacy दोनों प्रभावित होते हैं। कई ऐप में profile केवल नाम और तस्वीर नहीं होती; वही account पहचान, recovery और दूसरे लोगों को दिखने वाली जानकारी नियंत्रित करता है। Phone number या email पुराना हो तो password भूलने पर recovery code उसी पते पर जा सकता है जिस तक अब आपकी पहुँच नहीं। इसलिए profile edit करने से पहले current recovery channel को काम करता हुआ जाँचें। Account settings में आम तौर पर Personal information, Login and security, Privacy, Connected accounts और Notifications जैसे हिस्से मिलते हैं।",
+  "intro": "एक ऐप में नाम, phone number, recovery email, visibility और connected accounts बदल सकते हैं। गलत profile setting से account recovery और privacy दोनों प्रभावित होते हैं। इस लेख में Profile में दिखने वाली जानकारी और recovery details जाँचें और Recovery details पहले सत्यापित करें पर क्रम से चर्चा है। इस लेख में Visibility अलग-अलग नियंत्रित करें और Connected login methods जाँचें पर क्रम से चर्चा है। इस लेख में Active sessions review करें और बदलाव के बाद recovery test करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Profile का public preview देखें — ऐप में View profile as या public profile option हो तो उससे जाँचें कि अनजान व्यक्ति क्या देख सकता है।",
     "Recovery details पहले सत्यापित करें — Settings में email और phone number की spelling तथा access जाँचें; नया address जोड़ने पर verification पूरा करें।",
@@ -23,32 +23,32 @@
   "steps": [
     {
       "title": "Profile का public preview देखें",
-      "description": "ऐप में View profile as या public profile option हो तो उससे जाँचें कि अनजान व्यक्ति क्या देख सकता है। इसलिए profile edit करने से पहले current recovery channel को काम करता हुआ जाँचें।"
+      "description": "ऐप में View profile as या public profile option हो तो उससे जाँचें कि अनजान व्यक्ति क्या देख सकता है। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Recovery details पहले सत्यापित करें",
-      "description": "Settings में email और phone number की spelling तथा access जाँचें; नया address जोड़ने पर verification पूरा करें। बच्चों या shared family devices पर audience setting विशेष रूप से सावधानी से चुनें।"
+      "description": "Settings में email और phone number की spelling तथा access जाँचें; नया address जोड़ने पर verification पूरा करें। इस चरण में 'Recovery details पहले सत्यापित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Visibility अलग-अलग नियंत्रित करें",
-      "description": "Photo, bio, birthday, last seen और contact discovery की audience अलग हो सकती है; हर field का audience चुनें। Password update के बाद अन्य active sessions और trusted devices की सूची देखना भी जरूरी है।"
+      "description": "Photo, bio, birthday, last seen और contact discovery की audience अलग हो सकती है; हर field का audience चुनें। इस चरण में 'Visibility अलग-अलग नियंत्रित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Connected login methods जाँचें",
-      "description": "Google/Apple/Facebook sign-in या third-party services की सूची देखें; अज्ञात access revoke करने से पहले alternate login जोड़ें। Third-party access की सूची में अनजान service मिले तो revoke करें और संबंधित app का password बदलें।"
+      "description": "Google/Apple/Facebook sign-in या third-party services की सूची देखें; अज्ञात access revoke करने से पहले alternate login जोड़ें।"
     },
     {
       "title": "Active sessions review करें",
-      "description": "Login devices, sessions और trusted devices की सूची में अपना device पहचानें; अनजान session sign out करें और password बदलें। Public profile preview उपलब्ध हो तो उसी view से देखें कि अनजान व्यक्ति को क्या दिख रहा है।"
+      "description": "Login devices, sessions और trusted devices की सूची में अपना device पहचानें; अनजान session sign out करें और password बदलें।"
     },
     {
       "title": "बदलाव के बाद recovery test करें",
-      "description": "सुरक्षित तरीके से sign-out/login या recovery option की जाँच करें; कोई भी verification code दूसरे व्यक्ति को न दें। हर 3–6 महीने और phone number/email बदलने पर profile review करें।"
+      "description": "सुरक्षित तरीके से sign-out/login या recovery option की जाँच करें; कोई भी verification code दूसरे व्यक्ति को न दें। इस चरण में 'बदलाव के बाद recovery test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
     {
-      "heading": "Profile का public preview देखें",
+      "heading": "Profile में दिखने वाली जानकारी और recovery details जाँचें",
       "paragraphs": [
         "कई ऐप में profile केवल नाम और तस्वीर नहीं होती; वही account पहचान, recovery और दूसरे लोगों को दिखने वाली जानकारी नियंत्रित करता है।",
         "Phone number या email पुराना हो तो password भूलने पर recovery code उसी पते पर जा सकता है जिस तक अब आपकी पहुँच नहीं। इसलिए profile edit करने से पहले current recovery channel को काम करता हुआ जाँचें।"
@@ -112,7 +112,7 @@
       "answer": "उसे sign out करें, password बदलें, MFA लगाएँ और recovery details तथा connected app access की भी समीक्षा करें।"
     }
   ],
-  "conclusion": "बदलाव के बाद app से sign out करके recovery method और login flow जाँचें, लेकिन ऐसा तभी करें जब password तथा recovery device आपके पास हो। Settings का screenshot लेते समय password, code या personal data छिपाएँ। हर 3–6 महीने और phone number/email बदलने पर profile review करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Profile का public preview देखें। इसके बाद Recovery details पहले सत्यापित करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

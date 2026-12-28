@@ -13,7 +13,7 @@
     "Activation Lock",
     "FRP"
   ],
-  "intro": "फोन बेचने या किसी को देने से पहले photos, chats, eSIM, banking apps और account locks की सुरक्षित तैयारी करें। Factory reset का सही क्रम सीखें। पुराने phone को बेचने से पहले तय करें कि कौन-सा data रखना है: photos/videos, contacts, messages, notes, authenticator codes, WhatsApp backup, downloaded documents और app data। Phone का cloud backup चालू दिखना पर्याप्त नहीं; last backup time, selected categories और restore test देखें। Important files को एक अलग device/storage पर copy करें। Android में Google backup और manufacturer cloud अलग हो सकते हैं।",
+  "intro": "फोन बेचने या किसी को देने से पहले photos, chats, eSIM, banking apps और account locks की सुरक्षित तैयारी करें। Factory reset का सही क्रम सीखें। इस लेख में Backup सूची बनाएं और Backup पूरा और readable verify करें पर क्रम से चर्चा है। इस लेख में SIM/eSIM और जुड़े devices संभालें और Account protection हटाने की प्रक्रिया पढ़ें पर क्रम से चर्चा है। इस लेख में Official Factory Reset करें और Setup screen और account list verify करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Backup सूची बनाएं — Photos, contacts, chats, files, notes और authenticator recovery की list बनाएं। Cloud backup के साथ independent copy रखें।",
     "Backup पूरा और readable verify करें — Last backup date/time देखें, sample photo/file खोलें और जरूरी chat restore process समझें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Backup सूची बनाएं",
-      "description": "Photos, contacts, chats, files, notes और authenticator recovery की list बनाएं। Cloud backup के साथ independent copy रखें। Important files को एक अलग device/storage पर copy करें।"
+      "description": "Photos, contacts, chats, files, notes और authenticator recovery की list बनाएं। Cloud backup के साथ independent copy रखें।"
     },
     {
       "title": "Backup पूरा और readable verify करें",
-      "description": "Last backup date/time देखें, sample photo/file खोलें और जरूरी chat restore process समझें। Authenticator app और banking token transfer का official process पहले पूरा करें; factory reset के बाद recovery मुश्किल हो सकती है।"
+      "description": "Last backup date/time देखें, sample photo/file खोलें और जरूरी chat restore process समझें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "SIM/eSIM और payment services संभालें",
-      "description": "Physical SIM निकालें, eSIM transfer/remove carrier से verify करें और banking/wallet apps की device access बदलें। Bluetooth watches, earbuds और smart locks जैसे devices unpair करें।"
+      "description": "Physical SIM निकालें, eSIM transfer/remove carrier से verify करें और banking/wallet apps की device access बदलें। इस चरण में 'SIM/eSIM और payment services संभालें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Account protection हटाने की प्रक्रिया पढ़ें",
-      "description": "Android Google account/FRP तथा iPhone Find My/Activation Lock के official steps समझें; passwords buyer को न दें। Reset के बाद setup screen पर पुरानी account activation माँगती है तो device handover अभी complete नहीं हुआ।"
+      "description": "Android Google account/FRP तथा iPhone Find My/Activation Lock के official steps समझें; passwords buyer को न दें। इस चरण में 'Account protection हटाने की प्रक्रिया पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Official Factory Reset करें",
-      "description": "Settings में Reset/Erase विकल्प से प्रक्रिया चलाएँ। Prompts पढ़ें, पर्याप्त battery रखें और reset पूरा होने दें। SD card हो तो निकालें या अलग से securely erase करने का तरीका देखें।"
+      "description": "Settings में Reset/Erase विकल्प से प्रक्रिया चलाएँ। Prompts पढ़ें, पर्याप्त battery रखें और reset पूरा होने दें। इस चरण में 'Official Factory Reset करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Setup screen और account list verify करें",
-      "description": "Phone welcome screen पर हो और आपके account device list से हट चुका हो; तभी handover करें। अगर phone damaged या battery swollen है तो normal sale/transport न करें; authorised service/recycling guidance लें।"
+      "description": "Phone welcome screen पर हो और आपके account device list से हट चुका हो; तभी handover करें। इस चरण में 'Setup screen और account list verify करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "heading": "SIM/eSIM और payment services संभालें",
+      "heading": "SIM/eSIM और जुड़े devices संभालें",
       "paragraphs": [
         "SIM और eSIM के लिए carrier instructions पढ़ें। Physical SIM निकालें; eSIM transfer/remove का क्रम carrier और phone के अनुसार अलग है।",
         "Banking apps, UPI, wallet और transit card को पुराने phone से deregister/log out करें जहाँ आवश्यक हो। Bluetooth watches, earbuds और smart locks जैसे devices unpair करें।"
@@ -113,7 +113,7 @@
       "answer": "Device protection अभी linked account चाह सकती है। पुराना owner official account removal करे; bypass tools या अनजान दुकानदार को credentials न दें।"
     }
   ],
-  "conclusion": "Reset के बाद phone welcome/setup screen पर आए और आपके account से device हट चुका हो, यह पुष्टि करें। IMEI/serial number, purchase invoice और warranty document से buyer की privacy का ध्यान रखें; serial number public listing में पूरा न दिखाएँ। अगर phone damaged या battery swollen है तो normal sale/transport न करें; authorised service/recycling guidance लें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "IMEI/serial number, purchase invoice और warranty document से buyer की privacy का ध्यान रखें; serial number public listing में पूरा न दिखाएँ। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "Google Android Help",

@@ -13,7 +13,7 @@
     "security key",
     "account safety"
   ],
-  "intro": "Password के अलावा दूसरा प्रमाण account takeover का जोखिम घटाता है। Authenticator app, passkey, security key और recovery codes का अंतर समझें। Authentication factor तीन broad प्रकार के हो सकते हैं: कुछ जो आप जानते हैं (password/PIN), कुछ जो आपके पास है (security key/device) और कुछ जो आप हैं (biometric)। Two-factor authentication में अलग प्रकार के दो proofs उपयोग होते हैं। सिर्फ दो passwords लगाना वास्तविक multi-factor नहीं। MFA login में password leak होने पर भी extra barrier दे सकती है। SMS OTP आसानी से उपलब्ध है, लेकिन SIM swap, number reassignment, message interception और phishing जैसी सीमाएँ हैं।",
+  "intro": "Password के अलावा दूसरा प्रमाण account takeover का जोखिम घटाता है। Authenticator app, passkey, security key और recovery codes का अंतर समझें। इस लेख में Service में उपलब्ध methods देखें और Phishing-resistant method को प्राथमिकता दें पर क्रम से चर्चा है। इस लेख में Security key और passkey का सुरक्षित setup करें और Backup codes अलग रखें पर क्रम से चर्चा है। इस लेख में नया phone लेने से पहले transfer करें और Unexpected prompt पर Deny करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Service में उपलब्ध methods देखें — Security settings में passkey, security key, authenticator, push और SMS options compare करें।",
     "Phishing-resistant method को प्राथमिकता दें — जहाँ supported हो passkey/security key पर विचार करें; recovery/backup key पहले तैयार रखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Service में उपलब्ध methods देखें",
-      "description": "Security settings में passkey, security key, authenticator, push और SMS options compare करें। MFA login में password leak होने पर भी extra barrier दे सकती है।"
+      "description": "Security settings में passkey, security key, authenticator, push और SMS options compare करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Phishing-resistant method को प्राथमिकता दें",
-      "description": "जहाँ supported हो passkey/security key पर विचार करें; recovery/backup key पहले तैयार रखें। Push approval सुविधा आसान है, पर unexpected login prompt को approve नहीं करना चाहिए; number matching उपलब्ध हो तो उसका उपयोग समझें।"
+      "description": "जहाँ supported हो passkey/security key पर विचार करें; recovery/backup key पहले तैयार रखें। इस चरण में 'Phishing-resistant method को प्राथमिकता दें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Authenticator method सुरक्षित setup करें",
-      "description": "Official account page पर QR scan करें, codes निजी रखें और setup test करें। Service जो methods support करे, उनमें stronger method चुनें।"
+      "description": "Official account page पर QR scan करें, codes निजी रखें और setup test करें। इस चरण में 'Authenticator method सुरक्षित setup करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Backup codes अलग रखें",
-      "description": "Secure password manager/offline safe location में रखें; public screenshot/email में न छोड़ें। Setup पूरा होने पर sign out करके दूसरे session में login test करें।"
+      "description": "Secure password manager/offline safe location में रखें; public screenshot/email में न छोड़ें। इस चरण में 'Backup codes अलग रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "नया phone लेने से पहले transfer करें",
-      "description": "Authenticator migration और recovery method test करें; old device access तुरंत न हटाएँ। Organisation account में admin recovery policy और backup factor समझें।"
+      "description": "Authenticator migration और recovery method test करें; old device access तुरंत न हटाएँ। इस चरण में 'नया phone लेने से पहले transfer करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Unexpected prompt पर Deny करें",
-      "description": "Recent login activity, sessions, password और connected apps review करें। Strong unique password, updates और cautious link behavior साथ रखें।"
+      "description": "Recent login activity, sessions, password और connected apps review करें। इस चरण में 'Unexpected prompt पर Deny करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "heading": "Authenticator method सुरक्षित setup करें",
+      "heading": "Security key और passkey का सुरक्षित setup करें",
       "paragraphs": [
         "Security key और passkey phishing-resistant authentication दे सकते हैं क्योंकि credential सही website/service से जुड़ा होता है। Security key खोने की स्थिति में backup key/recovery method जरूरी है।",
         "Passkey phone/platform account से sync हो सकती है; account recovery और device trust समझें। Service जो methods support करे, उनमें stronger method चुनें।"
@@ -113,7 +113,7 @@
       "answer": "Deny करें, password और sessions review करें, unfamiliar devices revoke करें और account provider की security guidance अपनाएँ।"
     }
   ],
-  "conclusion": "यदि unexpected 2FA prompt आए तो Deny करें और account password/session review करें। Login alerts, recent devices, app passwords और connected apps देखें। 2FA पूरी सुरक्षा नहीं: phishing, malware, session theft और support-channel social engineering के जोखिम रहते हैं। Strong unique password, updates और cautious link behavior साथ रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "2FA पूरी सुरक्षा नहीं: phishing, malware, session theft और support-channel social engineering के जोखिम रहते हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "CISA",

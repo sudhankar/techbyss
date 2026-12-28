@@ -13,7 +13,7 @@
     "end-to-end encryption",
     "BitLocker"
   ],
-  "intro": "Encryption data को पढ़ने योग्य रूप से cipher text में बदलती है। Device encryption, HTTPS और end-to-end encrypted messaging का अंतर सरल उदाहरणों से समझें। Encryption data को key और algorithm से ऐसे रूप में बदलती है जिसे सही key के बिना पढ़ना कठिन हो। Plain text “मेरी file” cipher text बन सकता है। Decryption सही key से original data लौटाती है। Encryption का अर्थ data हमेशा सुरक्षित है नहीं; कमजोर password, compromised device या गलत key handling से जानकारी फिर भी उजागर हो सकती है। Device encryption laptop/phone की storage को protect कर सकती है ताकि device खोने पर drive निकालकर files पढ़ना मुश्किल हो।",
+  "intro": "Encryption data को पढ़ने योग्य रूप से cipher text में बदलती है। Device encryption, HTTPS और end-to-end encrypted messaging का अंतर सरल उदाहरणों से समझें। इस लेख में Data किस अवस्था में है पहचानें और Device encryption status जाँचें पर क्रम से चर्चा है। इस लेख में HTTPS और site identity पढ़ें और Messaging backup और linked devices देखें पर क्रम से चर्चा है। इस लेख में Encryption recovery key की सुरक्षित copy रखें और Encryption के साथ account security रखें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Data किस अवस्था में है पहचानें — Device पर stored, network में भेजा जा रहा या messaging app में share किया data अलग security जरूरत रखता है।",
     "Device encryption status जाँचें — Phone/laptop के official settings में encryption/BitLocker status और recovery key availability देखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Data किस अवस्था में है पहचानें",
-      "description": "Device पर stored, network में भेजा जा रहा या messaging app में share किया data अलग security जरूरत रखता है। Encryption का अर्थ data हमेशा सुरक्षित है नहीं; कमजोर password, compromised device या गलत key handling से जानकारी फिर भी उजागर हो सकती है।"
+      "description": "Device पर stored, network में भेजा जा रहा या messaging app में share किया data अलग security जरूरत रखता है। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Device encryption status जाँचें",
-      "description": "Phone/laptop के official settings में encryption/BitLocker status और recovery key availability देखें। Screen lock और account recovery भी जरूरी हैं, क्योंकि encryption key तक पहुँच उन्हीं से जुड़ी हो सकती है।"
+      "description": "Phone/laptop के official settings में encryption/BitLocker status और recovery key availability देखें। इस चरण में 'Device encryption status जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "HTTPS और site identity पढ़ें",
-      "description": "Correct domain और certificate warning जाँचें; HTTPS को business trust/privacy का प्रमाण न मानें। Privacy policy अलग पढ़ें।"
+      "description": "Correct domain और certificate warning जाँचें; HTTPS को business trust/privacy का प्रमाण न मानें। इस चरण में 'HTTPS और site identity पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Messaging backup और linked devices देखें",
-      "description": "E2EE, cloud backup, linked devices और screen capture की policy समझें। Cloud backups, linked devices और screenshots अलग attack surface हैं; E2EE का label सभी stored copies पर स्वतः लागू नहीं मानें।"
+      "description": "E2EE, cloud backup, linked devices और screen capture की policy समझें। इस चरण में 'Messaging backup और linked devices देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Recovery key सुरक्षित रखें",
-      "description": "Key/code अलग secure place में रखें और खोने पर data access की सीमा समझें। Key को किसी caller/support agent से साझा न करें।"
+      "description": "Key/code अलग secure place में रखें और खोने पर data access की सीमा समझें। इस चरण में 'Recovery key सुरक्षित रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Encryption के साथ account security रखें",
-      "description": "Strong lock, MFA, updates, backups और least-privilege sharing अपनाएँ। इसलिए device hygiene और backup दोनों जरूरी हैं।"
+      "description": "Strong lock, MFA, updates, backups और least-privilege sharing अपनाएँ। इस चरण में 'Encryption के साथ account security रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "heading": "Recovery key सुरक्षित रखें",
+      "heading": "Encryption recovery key की सुरक्षित copy रखें",
       "paragraphs": [
         "Encryption keys और recovery codes का backup जरूरी है। Device reset, password loss या hardware failure के बाद key खो जाए तो encrypted data वापस पाना कठिन हो सकता है।",
         "Recovery key को उसी laptop पर अकेला store न करें; secure password manager या offline safe copy रखें। Key को किसी caller/support agent से साझा न करें।"
@@ -113,7 +113,7 @@
       "answer": "Encryption malware को unlocked session में user की files पढ़ने से हमेशा नहीं रोकती। Updates, endpoint protection, backups और cautious behavior भी चाहिए।"
     }
   ],
-  "conclusion": "सुरक्षा बढ़ाने के लिए encryption के साथ strong screen lock, OS update, MFA, phishing awareness और access control अपनाएँ। Sensitive files share करने से पहले recipient और permission जाँचें। Encryption malware को device पर खुली file पढ़ने से हमेशा नहीं रोकती; active session और unlocked app में data readable होता है। इसलिए device hygiene और backup दोनों जरूरी हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Data किस अवस्था में है पहचानें। इसके बाद Device encryption status जाँचें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Cloudflare Learning Center",

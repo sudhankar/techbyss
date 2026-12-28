@@ -13,7 +13,7 @@
     "SSD",
     "display"
   ],
-  "intro": "Laptop चुनते समय केवल processor का नाम या discount न देखें। अपने काम, software, RAM, storage, screen, ports और upgrade विकल्पों के आधार पर सही model चुनें। Laptop खरीदने से पहले अपना मुख्य काम लिखें: browsing/classes, office documents, coding, photo/video editing, 3D work या gaming। हर काम की जरूरत अलग होती है। केवल “i5” या “Ryzen 5” देखकर निर्णय न लें; processor generation, exact model number, power limit और cooling भी प्रदर्शन बदलते हैं। एक ही नाम की series में low-power और high-performance variants हो सकते हैं। Processor compare करते समय full model string पढ़ें और manufacturer की official specifications में cores, threads, base/boost behavior, integrated graphics और supported memory देखें।",
+  "intro": "Laptop चुनते समय केवल processor का नाम या discount न देखें। अपने काम, software, RAM, storage, screen, ports और upgrade विकल्पों के आधार पर सही model चुनें। केवल “i5” या “Ryzen 5” देखकर निर्णय न लें; processor generation, exact model number, power limit और cooling भी प्रदर्शन बदलते हैं। इस लेख में अपना workload लिखें और Exact Processor model verify करें पर क्रम से चर्चा है। इस लेख में RAM और upgrade की जाँच करें और SSD और storage expansion देखें पर क्रम से चर्चा है।",
   "keyPoints": [
     "अपना workload लिखें — 5–6 मुख्य apps और काम लिखें। Editing, coding या gaming के software की official minimum/recommended hardware requirements देखें।",
     "Exact Processor model verify करें — पूरा CPU model code लें और manufacturer spec sheet में generation, core/thread, graphics और power class देखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "अपना workload लिखें",
-      "description": "5–6 मुख्य apps और काम लिखें। Editing, coding या gaming के software की official minimum/recommended hardware requirements देखें। एक ही नाम की series में low-power और high-performance variants हो सकते हैं।"
+      "description": "5–6 मुख्य apps और काम लिखें। Editing, coding या gaming के software की official minimum/recommended hardware requirements देखें।"
     },
     {
       "title": "Exact Processor model verify करें",
-      "description": "पूरा CPU model code लें और manufacturer spec sheet में generation, core/thread, graphics और power class देखें। Thin laptop तेज burst दे सकता है, लेकिन लंबे render में thermal limits के कारण गति घट सकती है।"
+      "description": "पूरा CPU model code लें और manufacturer spec sheet में generation, core/thread, graphics और power class देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "RAM और upgrade की जाँच करें",
-      "description": "Installed RAM, free slot, soldered memory और maximum capacity पूछें। Workload के अनुसार capacity तय करें। RAM soldered है या slot उपलब्ध है, यह खरीदने से पहले service manual/spec sheet में जाँचें।"
+      "description": "Installed RAM, free slot, soldered memory और maximum capacity पूछें। Workload के अनुसार capacity तय करें। इस चरण में 'RAM और upgrade की जाँच करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "SSD और storage expansion देखें",
-      "description": "Capacity, NVMe/SATA, second slot और replaceability जाँचें। अपनी file growth के लिए पर्याप्त जगह रखें। SSD replaceable है या soldered, यह भी देखें।"
+      "description": "Capacity, NVMe/SATA, second slot और replaceability जाँचें। अपनी file growth के लिए पर्याप्त जगह रखें। इस चरण में 'SSD और storage expansion देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Display और ports प्रत्यक्ष जाँचें",
-      "description": "Resolution, brightness, color, keyboard, hinge, webcam और USB-C/HDMI capabilities का exact specification देखें। Webcam, keyboard layout, touchpad, hinge, fan noise और weight रोजमर्रा के अनुभव को उतना ही प्रभावित करते हैं।"
+      "description": "Resolution, brightness, color, keyboard, hinge, webcam और USB-C/HDMI capabilities का exact specification देखें। इस चरण में 'Display और ports प्रत्यक्ष जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "SKU, warranty और return test करें",
-      "description": "Exact model number, charger, warranty terms और service availability verify करें; return period में hardware tests करें। Return window में keyboard, dead pixels, battery report, Wi-Fi, webcam और sleep/wake test करें; invoice और serial number सुरक्षित रखें।"
+      "description": "Exact model number, charger, warranty terms और service availability verify करें; return period में hardware tests करें। इस चरण में 'SKU, warranty और return test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "Keyboard, touchpad, display pixels, webcam, microphone, Wi-Fi, ports, battery behavior, sleep/wake और charger test करें। Exact SKU और invoice सुरक्षित रखें।"
     }
   ],
-  "conclusion": "Ports, Wi-Fi, battery, charger, warranty और after-sales service की जाँच करें। USB-C port का होना charging, display output या fast data transfer की guarantee नहीं—port specification पढ़ें। Model number का exact SKU और included charger verify करें। Return window में keyboard, dead pixels, battery report, Wi-Fi, webcam और sleep/wake test करें; invoice और serial number सुरक्षित रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: अपना workload लिखें। इसके बाद Exact Processor model verify करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Intel Support",

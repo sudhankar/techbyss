@@ -13,7 +13,7 @@
     "USB-C PD",
     "charging"
   ],
-  "intro": "Power bank खरीदते समय केवल 20,000 mAh देखकर निर्णय न लें। Cell energy, output wattage, charging protocol, ports और safety certification जाँचें। mAh बताता है कि battery कितनी electric charge क्षमता रखती है, लेकिन यह voltage बताए बिना ऊर्जा की पूरी तुलना नहीं करता। Wh ऊर्जा का बेहतर माप है: Wh लगभग (mAh × nominal cell voltage) / 1000 होता है। इसलिए 20,000 mAh power bank को सीधे phone की 5,000 mAh battery से चार गुना charge मानना गलत है; voltage conversion और heat loss के कारण usable output कम होता है। Power bank की input और output rating अलग-अलग पढ़ें।",
+  "intro": "Power bank खरीदते समय केवल 20,000 mAh देखकर निर्णय न लें। Cell energy, output wattage, charging protocol, ports और safety certification जाँचें। इस लेख में कुल ऊर्जा Wh में तुलना करें और Device की charging जरूरत लिखें पर क्रम से चर्चा है। इस लेख में हर port का input/output पढ़ें और Cable compatibility चुनें पर क्रम से चर्चा है। इस लेख में Safety और airline policy जाँचें और Damage या overheating पर उपयोग रोकें पर क्रम से चर्चा है। साथ ही, सही परिणाम की पहचान भी करें।",
   "keyPoints": [
     "कुल ऊर्जा Wh में तुलना करें — mAh के साथ nominal voltage और Wh देखें। अलग voltage वाले products की capacity तुलना केवल mAh से न करें।",
     "Device की charging जरूरत लिखें — Phone/laptop की required wattage और supported PD/PPS profiles manufacturer specs से देखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "कुल ऊर्जा Wh में तुलना करें",
-      "description": "mAh के साथ nominal voltage और Wh देखें। अलग voltage वाले products की capacity तुलना केवल mAh से न करें। इसलिए 20,000 mAh power bank को सीधे phone की 5,000 mAh battery से चार गुना charge मानना गलत है; voltage conversion और heat loss के कारण usable output कम होता है।"
+      "description": "mAh के साथ nominal voltage और Wh देखें। अलग voltage वाले products की capacity तुलना केवल mAh से न करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Device की charging जरूरत लिखें",
-      "description": "Phone/laptop की required wattage और supported PD/PPS profiles manufacturer specs से देखें। फोन 18 W पर सीमित है तो 65 W power bank उसे अनिवार्य रूप से तेज नहीं करेगा।"
+      "description": "Phone/laptop की required wattage और supported PD/PPS profiles manufacturer specs से देखें। इस चरण में 'Device की charging जरूरत लिखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "हर port का input/output पढ़ें",
-      "description": "USB-C port दोनों दिशाओं में काम करता है या नहीं, single-port और multi-port output limits जाँचें। PD के साथ PPS जैसी charging modes के लिए phone compatibility देखें; केवल cable का connector USB-C होना पर्याप्त नहीं।"
+      "description": "USB-C port दोनों दिशाओं में काम करता है या नहीं, single-port और multi-port output limits जाँचें। इस चरण में 'हर port का input/output पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Cable compatibility चुनें",
-      "description": "Power और data rating वाली प्रमाणित cable लें; high-wattage charging के लिए cable capability भी जरूरी है। Laptop charge करना है तो required voltage profiles, sustained wattage और output port compatibility जाँचें।"
+      "description": "Power और data rating वाली प्रमाणित cable लें; high-wattage charging के लिए cable capability भी जरूरी है। इस चरण में 'Cable compatibility चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Safety और airline policy जाँचें",
-      "description": "Protection features, warranty, manufacturer और battery Wh rating देखें; उड़ान से पहले airline की current rule पढ़ें। Airline travel में Wh limit और carry-on नियम airline तथा देश के अनुसार बदल सकते हैं; यात्रा से पहले अपनी airline की current policy देखें।"
+      "description": "Protection features, warranty, manufacturer और battery Wh rating देखें; उड़ान से पहले airline की current rule पढ़ें। इस चरण में 'Safety और airline policy जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Damage या overheating पर उपयोग रोकें",
-      "description": "Swelling, smell, heat या broken port मिले तो charge/discharge बंद करें और manufacturer की service लें। सस्ता unbranded product केवल अधिक mAh के कारण बेहतर value नहीं होता।"
+      "description": "Swelling, smell, heat या broken port मिले तो charge/discharge बंद करें और manufacturer की service लें। इस चरण में 'Damage या overheating पर उपयोग रोकें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "तुरंत उपयोग बंद करें, दबाएँ/छेदें नहीं और manufacturer/authorised disposal guidance लें। Damaged lithium battery को सामान्य कचरे में न डालें।"
     }
   ],
-  "conclusion": "पहली बार उपयोग में manufacturer के निर्देश के अनुसार charge करें और original/quality cable लें। Power bank बहुत गर्म हो, case फूलने लगे, smell आए या port loose हो तो उपयोग रोकें। लंबे समय तक store करते समय charge level और temperature के लिए manual देखें। सस्ता unbranded product केवल अधिक mAh के कारण बेहतर value नहीं होता। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: कुल ऊर्जा Wh में तुलना करें। इसके बाद Device की charging जरूरत लिखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "USB Implementers Forum",

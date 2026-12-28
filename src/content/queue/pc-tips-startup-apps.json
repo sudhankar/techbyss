@@ -12,7 +12,7 @@
     "boot time",
     "background apps"
   ],
-  "intro": "PC शुरू होते ही बहुत apps खुलें तो login धीमा और background load बढ़ सकता है। Startup list में जरूरी और गैरजरूरी apps पहचानें। Startup apps वे programs हैं जो sign-in या system start के बाद अपने-आप launch होते हैं। Cloud sync, security software और device utilities का startup उपयोगी हो सकता है; chat app, game launcher या updater हर user को तुरंत जरूरी नहीं। हर startup item disable करने से PC तेज होगा, यह मानना गलत है—कुछ drivers और security services आवश्यक हो सकती हैं। Windows 11 में Settings > Apps > Startup या Task Manager > Startup apps खोलें।",
+  "intro": "PC शुरू होते ही बहुत apps खुलें तो login धीमा और background load बढ़ सकता है। Startup list में जरूरी और गैरजरूरी apps पहचानें। Cloud sync, security software और device utilities का startup उपयोगी हो सकता है; chat app, game launcher या updater हर user को तुरंत जरूरी नहीं। इस लेख में Startup list खोलें और Publisher और impact पढ़ें पर क्रम से चर्चा है। इस लेख में Nonessential app चुनें और Security और sync apps सावधानी से रखें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Startup list खोलें — Settings > Apps > Startup या Task Manager > Startup apps खोलें; exact layout Windows version पर निर्भर है।",
     "Publisher और impact पढ़ें — Unknown app का publisher/path verify करें; High impact को malware न मानें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Startup list खोलें",
-      "description": "Settings > Apps > Startup या Task Manager > Startup apps खोलें; exact layout Windows version पर निर्भर है। हर startup item disable करने से PC तेज होगा, यह मानना गलत है—कुछ drivers और security services आवश्यक हो सकती हैं।"
+      "description": "Settings > Apps > Startup या Task Manager > Startup apps खोलें; exact layout Windows version पर निर्भर है। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Publisher और impact पढ़ें",
-      "description": "Unknown app का publisher/path verify करें; High impact को malware न मानें। Unknown name को search/Properties से publisher और install location के साथ verify करें।"
+      "description": "Unknown app का publisher/path verify करें; High impact को malware न मानें। इस चरण में 'Publisher और impact पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Nonessential app चुनें",
-      "description": "Game launcher/chat helper जैसी app जिसे तुरंत जरूरत नहीं, पहले disable करें। Change से पहले app का function जानें।"
+      "description": "Game launcher/chat helper जैसी app जिसे तुरंत जरूरत नहीं, पहले disable करें। इस चरण में 'Nonessential app चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Security और sync apps सावधानी से रखें",
-      "description": "Antivirus, backup, touchpad, audio और cloud sync utility का role समझे बिना disable न करें। Work-managed PC में IT approval लें।"
+      "description": "Antivirus, backup, touchpad, audio और cloud sync utility का role समझे बिना disable न करें। इस चरण में 'Security और sync apps सावधानी से रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Restart के बाद परिणाम जाँचें",
-      "description": "Sign-in time, notification, sync और device shortcut जाँचें; जरूरी function टूटे तो toggle वापस on करें। Startup impact के साथ login के बाद CPU/disk load भी observe करें; PC slow होने का कारण storage, malware या thermal issue भी हो सकता है।"
+      "description": "Sign-in time, notification, sync और device shortcut जाँचें; जरूरी function टूटे तो toggle वापस on करें। इस चरण में 'Restart के बाद परिणाम जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "नई installs के बाद review करें",
-      "description": "Installer के “Run at startup” विकल्प देखें और अनावश्यक software uninstall करें। Repeated pop-ups या unknown startup item मिले तो updated security scan और official app review करें।"
+      "description": "Installer के “Run at startup” विकल्प देखें और अनावश्यक software uninstall करें। इस चरण में 'नई installs के बाद review करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Startup toggle वापस enable करें और app/driver support देखें। Change एक समय में कम रखें ताकि कारण पहचान सकें।"
     }
   ],
-  "conclusion": "समय-समय पर startup list review करें, खासकर नया software install करने के बाद। Install wizard में “Launch at startup” या “Run when Windows starts” checkbox पढ़ें। Unneeded app को uninstall करना startup disable से अलग है। Repeated pop-ups या unknown startup item मिले तो updated security scan और official app review करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Startup list खोलें। इसके बाद Publisher और impact पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Microsoft Support",

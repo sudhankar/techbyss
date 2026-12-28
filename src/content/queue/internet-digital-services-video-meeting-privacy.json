@@ -12,7 +12,7 @@
     "camera privacy",
     "recording"
   ],
-  "intro": "Online meeting में गलत screen, background या recording साझा हो सकती है। Zoom, Meet या Teams में शामिल होने से पहले और meeting के दौरान privacy जाँचें। Meeting link खोलने से पहले organizer, meeting title और domain verify करें। Unexpected invite में “join to view document” जैसे prompts से सावधान रहें। Browser/app को camera और microphone permission तभी दें जब meeting करनी हो। Permission मिलना हर समय recording होने का अर्थ नहीं; लेकिन app को device access मिलता है, इसलिए operating-system permission controls समझना जरूरी है। Join से पहले preview में camera frame देखें।",
+  "intro": "Online meeting में गलत screen, background या recording साझा हो सकती है। Zoom, Meet या Teams में शामिल होने से पहले और meeting के दौरान privacy जाँचें। इस लेख में Invite और participant verify करें और Camera और microphone preview देखें पर क्रम से चर्चा है। इस लेख में Screen share की तैयारी करें और Participant और recording controls देखें पर क्रम से चर्चा है। इस लेख में Recording/Transcript पर consent लें और Meeting के बाद access हटाएँ पर क्रम से चर्चा है।",
   "keyPoints": [
     "Invite और participant verify करें — Meeting link official calendar/invite से खोलें; meeting title और organiser जाँचें। Unknown invite पर credentials न दें।",
     "Camera और microphone preview देखें — Background साफ करें, camera framing जाँचें और सही mic/speaker चुनें। जरूरत न हो तो permission deny रखें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Invite और participant verify करें",
-      "description": "Meeting link official calendar/invite से खोलें; meeting title और organiser जाँचें। Unknown invite पर credentials न दें। Permission मिलना हर समय recording होने का अर्थ नहीं; लेकिन app को device access मिलता है, इसलिए operating-system permission controls समझना जरूरी है।"
+      "description": "Meeting link official calendar/invite से खोलें; meeting title और organiser जाँचें। Unknown invite पर credentials न दें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Camera और microphone preview देखें",
-      "description": "Background साफ करें, camera framing जाँचें और सही mic/speaker चुनें। जरूरत न हो तो permission deny रखें। Microphone mute रखें और सही input device चुनें; Bluetooth earbuds connect हों तो आवाज गलत device से जा सकती है।"
+      "description": "Background साफ करें, camera framing जाँचें और सही mic/speaker चुनें। जरूरत न हो तो permission deny रखें। इस चरण में 'Camera और microphone preview देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Screen share की तैयारी करें",
-      "description": "Private tabs और notifications बंद करें; पूरे desktop की बजाय specific window share करें। Screen sharing indicator पर नज़र रखें; जरूरत खत्म हो तो Stop sharing चुनें।"
+      "description": "Private tabs और notifications बंद करें; पूरे desktop की बजाय specific window share करें। इस चरण में 'Screen share की तैयारी करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Participant और recording controls देखें",
-      "description": "Waiting room, mute, remove participant, file sharing और recording indicators समझें। यदि कोई participant recording कर रहा है तो organisation policy और consent नियम लागू हो सकते हैं।"
+      "description": "Waiting room, mute, remove participant, file sharing और recording indicators समझें। इस चरण में 'Participant और recording controls देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Recording/Transcript पर consent लें",
-      "description": "Recording का उद्देश्य, storage, access और retention स्पष्ट करें; policy के बिना public link न बनाएं। Transcript में names, client details और private discussion आ सकती है; उसे public folder में स्वतः save न होने दें।"
+      "description": "Recording का उद्देश्य, storage, access और retention स्पष्ट करें; policy के बिना public link न बनाएं। इस चरण में 'Recording/Transcript पर consent लें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Meeting के बाद access हटाएँ",
-      "description": "Cloud recording, shared files, transcript और guest links की permissions जाँचें; गलती पर host/IT को तुरंत सूचित करें। अगर गलती से confidential screen साझा हुई तो तुरंत share रोकें, host/IT को बताएं और recording/download copy के प्रसार को सीमित करने की कार्रवाई करें।"
+      "description": "Cloud recording, shared files, transcript और guest links की permissions जाँचें; गलती पर host/IT को तुरंत सूचित करें। इस चरण में 'Meeting के बाद access हटाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "तुरंत Stop sharing करें, host/IT को सूचित करें और recording/clip की access नियंत्रित करने के लिए platform admin से मदद लें।"
     }
   ],
-  "conclusion": "Meeting के बाद shared links, cloud recording, transcript, chat files और calendar invite की access जाँचें। Meeting खत्म होते ही unnecessary guest access बंद करें। अगर गलती से confidential screen साझा हुई तो तुरंत share रोकें, host/IT को बताएं और recording/download copy के प्रसार को सीमित करने की कार्रवाई करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Invite और participant verify करें। इसके बाद Camera और microphone preview देखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Account Help",

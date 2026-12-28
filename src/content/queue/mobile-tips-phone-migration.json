@@ -12,7 +12,7 @@
     "data transfer",
     "authenticator"
   ],
-  "intro": "पुराने phone से नए Android या iPhone में data ले जाते समय केवल photos नहीं, chats, banking access और authenticator recovery भी सुरक्षित रूप से transfer करें। Phone migration शुरू करने से पहले दोनों devices का model/OS, available storage, Wi-Fi, battery और cable compatibility जाँचें। नया phone पुराने phone से कम storage वाला हो तो सभी photos/apps एक साथ transfer नहीं हो पाएँगे। पुराने phone को wipe न करें; जब तक नया device सही तरह चलने लगे और जरूरी data verify न हो, पुराना सुरक्षित रखें। Contacts किस account में हैं—Google, Apple, SIM या local phone—पहले पहचानें।",
+  "intro": "पुराने phone से नए Android या iPhone में data ले जाते समय केवल photos नहीं, chats, banking access और authenticator recovery भी सुरक्षित रूप से transfer करें। इस लेख में दोनों phones तैयार करें और Contacts और Photos का source पहचानें पर क्रम से चर्चा है। इस लेख में Official migration method चुनें और Authenticator और Banking transfer करें पर क्रम से चर्चा है। इस लेख में Chats और media restore verify करें और सभी services test करके ही पुराना reset करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "दोनों phones तैयार करें — Battery charge, Wi-Fi, storage, OS update और cable/adapter जाँचें; पुराने phone का backup करें।",
     "Contacts और Photos का source पहचानें — Google/iCloud/SIM/local contacts और cloud/local photos अलग करें; sample data export/open करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "दोनों phones तैयार करें",
-      "description": "Battery charge, Wi-Fi, storage, OS update और cable/adapter जाँचें; पुराने phone का backup करें। पुराने phone को wipe न करें; जब तक नया device सही तरह चलने लगे और जरूरी data verify न हो, पुराना सुरक्षित रखें।"
+      "description": "Battery charge, Wi-Fi, storage, OS update और cable/adapter जाँचें; पुराने phone का backup करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Contacts और Photos का source पहचानें",
-      "description": "Google/iCloud/SIM/local contacts और cloud/local photos अलग करें; sample data export/open करें। Album sharing, edits और metadata नए phone पर अलग तरह दिख सकते हैं; कुछ sample files दोनों devices पर verify करें।"
+      "description": "Google/iCloud/SIM/local contacts और cloud/local photos अलग करें; sample data export/open करें। इस चरण में 'Contacts और Photos का source पहचानें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Official migration method चुनें",
-      "description": "Device setup wizard या official Apple/Google migration tool उपयोग करें; supported data categories पढ़ें। WhatsApp chat, eSIM, banking apps और authenticator के लिए अलग transfer steps हो सकते हैं।"
+      "description": "Device setup wizard या official Apple/Google migration tool उपयोग करें; supported data categories पढ़ें। इस चरण में 'Official migration method चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Authenticator और Banking transfer करें",
-      "description": "Authenticator codes/backup keys और bank/UPI device reactivation की प्रक्रिया अलग से पूरी करें। Banking/UPI apps device binding माँग सकती हैं; SIM/number verification और bank-specific reactivation process समझें।"
+      "description": "Authenticator codes/backup keys और bank/UPI device reactivation की प्रक्रिया अलग से पूरी करें। इस चरण में 'Authenticator और Banking transfer करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Chats और media restore verify करें",
-      "description": "WhatsApp backup date, phone number और cloud account मिलाएँ; new phone पर chat/media open करके देखें। End-to-end encrypted backup का password/key भूलने पर restore सीमित हो सकता है।"
+      "description": "WhatsApp backup date, phone number और cloud account मिलाएँ; new phone पर chat/media open करके देखें। इस चरण में 'Chats और media restore verify करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "सभी services test करके ही पुराना reset करें",
-      "description": "Calls, SMS, data, apps, photos, contacts, eSIM और MFA test करें; उसके बाद पुराने phone को reset करें। दोनों phones के IMEI/serial और purchase invoice सुरक्षित रखें।"
+      "description": "Calls, SMS, data, apps, photos, contacts, eSIM और MFA test करें; उसके बाद पुराने phone को reset करें। इस चरण में 'सभी services test करके ही पुराना reset करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Carrier, phone model और region के अनुसार प्रक्रिया अलग है। Carrier के official transfer/QR flow का उपयोग करें; पुरानी profile हटाने से पहले नई service verify करें।"
     }
   ],
-  "conclusion": "नए phone पर calls, SMS, mobile data, contacts, photos, chats, email, banking, biometrics, GPS, Bluetooth और notifications test करें। eSIM transfer पूरा हुआ है या नहीं carrier app से देखें। नया phone verified होने के बाद ही पुराने पर account sign-out, factory reset और device removal करें। दोनों phones के IMEI/serial और purchase invoice सुरक्षित रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: दोनों phones तैयार करें। इसके बाद Contacts और Photos का source पहचानें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

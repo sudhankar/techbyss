@@ -12,7 +12,7 @@
     "lock screen privacy",
     "mobile settings"
   ],
-  "intro": "हर notification बंद करना भी सही नहीं और सब चालू रखना भी नहीं। जरूरी security, payment और personal alerts को बचाकर बाकी noise कम करें। Notifications तीन तरह की हो सकती हैं: जरूरी transaction/security alerts, व्यक्ति से जुड़े messages और promotional/engagement alerts। इन्हें अलग समझें। बैंक का transaction alert, password-change alert या delivery update उपयोगी हो सकता है; लेकिन “आज वापस आइए” जैसे promotional ping को बंद किया जा सकता है। पहले phone के Settings में Notification history या app notification list देखें।",
+  "intro": "हर notification बंद करना भी सही नहीं और सब चालू रखना भी नहीं। जरूरी security, payment और personal alerts को बचाकर बाकी noise कम करें। इस लेख में Notification list खोलें और ऐप को category में बाँटें पर क्रम से चर्चा है। इस लेख में Selective toggle बदलें और Lock-screen preview नियंत्रित करें पर क्रम से चर्चा है। इस लेख में Focus या Do Not Disturb समय तय करें और एक सप्ताह बाद परिणाम देखें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Notification list खोलें — Android में Settings > Notifications > App notifications; iPhone में Settings > Notifications पर जाएँ।",
     "ऐप को category में बाँटें — Security/transaction, personal messages और marketing/promotional alerts अलग पहचानें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Notification list खोलें",
-      "description": "Android में Settings > Notifications > App notifications; iPhone में Settings > Notifications पर जाएँ। बैंक का transaction alert, password-change alert या delivery update उपयोगी हो सकता है; लेकिन “आज वापस आइए” जैसे promotional ping को बंद किया जा सकता है।"
+      "description": "Android में Settings > Notifications > App notifications; iPhone में Settings > Notifications पर जाएँ। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "ऐप को category में बाँटें",
-      "description": "Security/transaction, personal messages और marketing/promotional alerts अलग पहचानें। App के अंदर भी notification preferences हो सकती हैं।"
+      "description": "Security/transaction, personal messages और marketing/promotional alerts अलग पहचानें। इस चरण में 'ऐप को category में बाँटें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Selective toggle बदलें",
-      "description": "जहाँ category/channel मौजूद हो वहाँ केवल promotional category बंद करें, जरूरी alerts चालू रखें। यदि ऐप categories नहीं देता तो critical alert कौन-से channel से मिलेगा—email/SMS/official account page—यह पहले तय करें।"
+      "description": "जहाँ category/channel मौजूद हो वहाँ केवल promotional category बंद करें, जरूरी alerts चालू रखें। इस चरण में 'Selective toggle बदलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Lock-screen preview नियंत्रित करें",
-      "description": "Sensitive message preview को hide या summary mode पर रखें ताकि OTP/private detail बाहर न दिखे। Notification preview lock screen पर दिखता है तो OTP या private message बाहर दिखाई दे सकता है।"
+      "description": "Sensitive message preview को hide या summary mode पर रखें ताकि OTP/private detail बाहर न दिखे। इस चरण में 'Lock-screen preview नियंत्रित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Focus या Do Not Disturb समय तय करें",
-      "description": "काम/नींद के समय schedule बनाएं, लेकिन emergency calls और जरूरी alerts के exceptions जाँचें। App icon badge, sound और banner अलग-अलग नियंत्रित करें; हर alert को mute करने से बाद में missed message खोजने में परेशानी हो सकती है।"
+      "description": "काम/नींद के समय schedule बनाएं, लेकिन emergency calls और जरूरी alerts के exceptions जाँचें। इस चरण में 'Focus या Do Not Disturb समय तय करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "एक सप्ताह बाद परिणाम देखें",
-      "description": "Missed security alerts और बची हुई distractions के आधार पर settings दोबारा संतुलित करें। Emergency/financial service के alerts बंद करने से पहले risk समझें।"
+      "description": "Missed security alerts और बची हुई distractions के आधार पर settings दोबारा संतुलित करें। इस चरण में 'एक सप्ताह बाद परिणाम देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Transaction और suspicious login alerts बंद करने से fraud जल्दी पकड़ने का अवसर घट सकता है। इन्हें चालू रखने या alternate alert चुनने की सलाह है।"
     }
   ],
-  "conclusion": "एक सप्ताह बाद देखें कि कौन-सी notifications वास्तव में उपयोगी रहीं। अगर जरूरी alert miss हुआ तो संबंधित category वापस चालू करें; अगर promotional alerts आते रहें तो app की internal marketing preference या email unsubscribe विकल्प देखें। Emergency/financial service के alerts बंद करने से पहले risk समझें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "अगर जरूरी alert miss हुआ तो संबंधित category वापस चालू करें; अगर promotional alerts आते रहें तो app की internal marketing preference या email unsubscribe विकल्प देखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
   "sources": [
     {
       "publisher": "Google Android Help",

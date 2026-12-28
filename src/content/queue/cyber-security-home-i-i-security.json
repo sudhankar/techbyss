@@ -12,7 +12,7 @@
     "WPA3",
     "home network"
   ],
-  "intro": "घर के router का admin password, Wi-Fi encryption, firmware और guest network ठीक न हो तो अनजान लोग आपके network तक पहुँच सकते हैं। घर का Wi-Fi केवल internet जोड़ने का साधन नहीं; इससे phone, laptop, camera, TV और smart devices एक ही local network में जुड़ते हैं। Router का admin panel कमजोर password से खुला हो, पुराना firmware हो या guest access गलत configure हो तो दूसरे व्यक्ति आपके network और devices तक पहुँचने की कोशिश कर सकते हैं। Router की setting बदलने से पहले उसका model, firmware version और ISP द्वारा दिए गए credentials पहचानें।",
+  "intro": "घर के router का admin password, Wi-Fi encryption, firmware और guest network ठीक न हो तो अनजान लोग आपके network तक पहुँच सकते हैं। इस लेख में Router model और admin access पहचानें और Admin password बदलें पर क्रम से चर्चा है। इस लेख में Wi-Fi encryption चुनें और Firmware update जाँचें पर क्रम से चर्चा है। इस लेख में Guest network अलग बनाएँ और Router की client list पहचानें पर क्रम से चर्चा है। व्यावहारिक रूप से Router model और admin access पहचानें और Admin password बदलें के चरण अपनाएँ और परिणाम जाँचें।",
   "keyPoints": [
     "Router model और admin access पहचानें — Router के label/manual में model और management address देखें; default admin password बदलने की तैयारी करें।",
     "Admin password बदलें — Wi-Fi password से अलग लंबा, unique admin password रखें और उसे सुरक्षित password manager में दर्ज करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Router model और admin access पहचानें",
-      "description": "Router के label/manual में model और management address देखें; default admin password बदलने की तैयारी करें। Router का admin panel कमजोर password से खुला हो, पुराना firmware हो या guest access गलत configure हो तो दूसरे व्यक्ति आपके network और devices तक पहुँचने की कोशिश कर सकते हैं।"
+      "description": "Router के label/manual में model और management address देखें; default admin password बदलने की तैयारी करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Admin password बदलें",
-      "description": "Wi-Fi password से अलग लंबा, unique admin password रखें और उसे सुरक्षित password manager में दर्ज करें। Settings बदलने पर internet बंद हो सकता है, इसलिए ISP support number और factory-reset procedure का record रखें; reset से configuration मिट सकती है।"
+      "description": "Wi-Fi password से अलग लंबा, unique admin password रखें और उसे सुरक्षित password manager में दर्ज करें। इस चरण में 'Admin password बदलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Wi-Fi encryption चुनें",
-      "description": "WPA3 उपलब्ध हो तो use करें; compatibility के लिए WPA2-AES विकल्प की सीमा पढ़ें। Open/WEP network से बचें। WPS सुविधा यदि इस्तेमाल नहीं करते तो router manual के अनुसार बंद रखने पर विचार करें।"
+      "description": "WPA3 उपलब्ध हो तो use करें; compatibility के लिए WPA2-AES विकल्प की सीमा पढ़ें। Open/WEP network से बचें। इस चरण में 'Wi-Fi encryption चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Firmware update जाँचें",
-      "description": "Manufacturer/ISP के official panel से update देखें; file install करते समय power/network न काटें। Router में remote administration, UPnP और port forwarding जैसी settings जरूरत से ज्यादा खुली न रखें।"
+      "description": "Manufacturer/ISP के official panel से update देखें; file install करते समय power/network न काटें। इस चरण में 'Firmware update जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Guest network अलग बनाएँ",
-      "description": "Visitors और IoT devices के लिए अलग SSID/password रखें; guest access को main LAN से सीमित करें। इससे visitor को internet मिलता है, लेकिन local file sharing/printer access सीमित रह सकती है।"
+      "description": "Visitors और IoT devices के लिए अलग SSID/password रखें; guest access को main LAN से सीमित करें। इस चरण में 'Guest network अलग बनाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Connected devices review करें",
-      "description": "Device list को household devices से मिलाएँ; unknown access पर password बदलें और ISP/manufacturer support लें। यदि ISP-managed router है तो support से पूछें; reset करने से पहले connection details तैयार रखें।"
+      "description": "Device list को household devices से मिलाएँ; unknown access पर password बदलें और ISP/manufacturer support लें। इस चरण में 'Connected devices review करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "heading": "Connected devices review करें",
+      "heading": "Router की client list पहचानें",
       "paragraphs": [
         "अगर unknown device network list में दिखे तो पहले household devices का नाम और MAC/address list मिलाएँ; random MAC feature के कारण नाम अनजान हो सकता है।",
         "फिर Wi-Fi password बदलें, connected clients दोबारा जोड़ें और router firmware जाँचें। यदि ISP-managed router है तो support से पूछें; reset करने से पहले connection details तैयार रखें।"
@@ -112,7 +112,7 @@
       "answer": "पहले परिवार के phones और random MAC addresses से मिलाएँ। पुष्टि के बाद password update करें, clients reconnect करें और firmware जाँचें।"
     }
   ],
-  "conclusion": "अगर unknown device network list में दिखे तो पहले household devices का नाम और MAC/address list मिलाएँ; random MAC feature के कारण नाम अनजान हो सकता है। फिर Wi-Fi password बदलें, connected clients दोबारा जोड़ें और router firmware जाँचें। यदि ISP-managed router है तो support से पूछें; reset करने से पहले connection details तैयार रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Router model और admin access पहचानें। इसके बाद Admin password बदलें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Wi-Fi Alliance",

@@ -12,7 +12,7 @@
     "removable media",
     "Windows safety"
   ],
-  "intro": "किसी अनजान USB drive में malware, malicious shortcut या keyboard-emulation device हो सकता है। Office और घर के PC को सुरक्षित रखने के कदम सीखें। USB drive केवल file storage नहीं; connected device firmware/interface के माध्यम से keyboard, network adapter या दूसरे प्रकार का device बनकर भी दिख सकता है। इसलिए “यह सिर्फ pendrive है” मानना सुरक्षित नहीं। Unknown USB मिलने पर उसे curiosity में अपने personal या office PC में न लगाएँ। Organisation की security team या lost-and-found process को दें। अगर source trusted है तो भी USB file को खोलने से पहले publisher/owner और expected content verify करें।",
+  "intro": "किसी अनजान USB drive में malware, malicious shortcut या keyboard-emulation device हो सकता है। Office और घर के PC को सुरक्षित रखने के कदम सीखें। इस लेख में Unknown USB को PC में न लगाएँ और Trusted device policy जाँचें पर क्रम से चर्चा है। इस लेख में File extensions और AutoPlay देखें और Alternative transfer चुनें पर क्रम से चर्चा है। इस लेख में Accidental connection पर प्रतिक्रिया दें और Credentials exposed हों तो secure करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "USB का source verify करें — अज्ञात/मिली हुई drive को न लगाएँ। Owner या organisation security process से पुष्टि करें।",
     "Trusted device policy जाँचें — Office PC पर approved encrypted storage और removable-device rules follow करें।",
@@ -23,32 +23,32 @@
   "steps": [
     {
       "title": "USB का source verify करें",
-      "description": "अज्ञात/मिली हुई drive को न लगाएँ। Owner या organisation security process से पुष्टि करें। Organisation की security team या lost-and-found process को दें।"
+      "description": "अज्ञात/मिली हुई drive को न लगाएँ। Owner या organisation security process से पुष्टि करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Trusted device policy जाँचें",
-      "description": "Office PC पर approved encrypted storage और removable-device rules follow करें। Shortcut files और unexpected script/installer पर विशेष सावधानी रखें।"
+      "description": "Office PC पर approved encrypted storage और removable-device rules follow करें। इस चरण में 'Trusted device policy जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "File extensions और AutoPlay देखें",
-      "description": "Windows में extensions visible रखें; unknown `.exe`, script, shortcut या unexpected installer न खोलें। Sensitive data की copy USB में रखने से पहले encryption, access control और retention policy समझें; lost drive से data expose हो सकता है।"
+      "description": "Windows में extensions visible रखें; unknown `। exe`, script, shortcut या unexpected installer न खोलें। इस चरण में 'File extensions और AutoPlay देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Alternative transfer चुनें",
-      "description": "Approved cloud share/portal से files लें; sender और filename को अलग channel से verify करें। यदि file executable है तो digital signature/publisher और official download source verify करें; signature होना भी absolute safety proof नहीं।"
+      "description": "Approved cloud share/portal से files लें; sender और filename को अलग channel से verify करें। इस चरण में 'Alternative transfer चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Accidental connection पर प्रतिक्रिया दें",
-      "description": "Installer न चलाएँ, drive eject करें, alert/IT process follow करें और system scan करें। Antivirus scan और system status verify करें; credentials दर्ज किए हों तो clean device से password बदलें और sessions revoke करें।"
+      "description": "Installer न चलाएँ, drive eject करें, alert/IT process follow करें और system scan करें। इस चरण में 'Accidental connection पर प्रतिक्रिया दें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Credentials exposed हों तो secure करें",
-      "description": "Clean device से password बदलें, sessions revoke करें और MFA/account alerts जाँचें। Device provenance और approved source सबसे महत्वपूर्ण हैं।"
+      "description": "Clean device से password बदलें, sessions revoke करें और MFA/account alerts जाँचें। इस चरण में 'Credentials exposed हों तो secure करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
     {
-      "heading": "USB का source verify करें",
+      "heading": "Unknown USB को PC में न लगाएँ",
       "paragraphs": [
         "USB drive केवल file storage नहीं; connected device firmware/interface के माध्यम से keyboard, network adapter या दूसरे प्रकार का device बनकर भी दिख सकता है।",
         "इसलिए “यह सिर्फ pendrive है” मानना सुरक्षित नहीं। Unknown USB मिलने पर उसे curiosity में अपने personal या office PC में न लगाएँ। Organisation की security team या lost-and-found process को दें।"
@@ -112,7 +112,7 @@
       "answer": "कुछ execute न करें, drive eject करें, alert पर कार्रवाई करें और office device हो तो IT/security team को बताएँ। Credentials दिए हों तो clean device से account secure करें।"
     }
   ],
-  "conclusion": "USB drive को दूसरे device में इस्तेमाल करने से पहले scan करें और केवल जरूरी files copy करें। Important data का backup रखें। किसी unknown USB को “format करके safe” मानना सही नहीं, क्योंकि malicious hardware behavior या firmware risk format से नहीं हटता। Device provenance और approved source सबसे महत्वपूर्ण हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: USB का source verify करें। इसके बाद Trusted device policy जाँचें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "CISA",

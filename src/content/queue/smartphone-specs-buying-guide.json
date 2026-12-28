@@ -13,7 +13,7 @@
     "UFS storage",
     "display"
   ],
-  "intro": "Smartphone की spec sheet में chipset, RAM, UFS storage, display और charging के शब्दों का अर्थ समझें, ताकि marketing number की जगह सही तुलना कर सकें। Chipset केवल brand name नहीं। इसमें CPU, GPU, image signal processor, modem और कई बार AI acceleration blocks होते हैं। Exact chipset model और fabrication generation के साथ sustained performance, heat management और network support देखें। Benchmark एक तुलना है, पूरे user experience का प्रमाण नहीं; game, camera processing और background tasks में परिणाम अलग हो सकते हैं। RAM multitasking के लिए temporary working memory है।",
+  "intro": "Smartphone की spec sheet में chipset, RAM, UFS storage, display और charging के शब्दों का अर्थ समझें, ताकि marketing number की जगह सही तुलना कर सकें। इस लेख में Exact chipset name नोट करें और RAM की असली मात्रा पहचानें पर क्रम से चर्चा है। इस लेख में Storage type और capacity जाँचें और Display के वास्तविक आंकड़े तुलना करें पर क्रम से चर्चा है। इस लेख में Camera samples और video capabilities देखें और Charging और update policy पढ़ें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Exact chipset name नोट करें — Marketing series नहीं, पूरा chipset model देखें और manufacturer/independent benchmarks में sustained load तुलना करें।",
     "RAM की असली मात्रा पहचानें — Physical RAM और virtual RAM expansion अलग देखें; अपने app/game workload के अनुसार तय करें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Exact chipset name नोट करें",
-      "description": "Marketing series नहीं, पूरा chipset model देखें और manufacturer/independent benchmarks में sustained load तुलना करें। Benchmark एक तुलना है, पूरे user experience का प्रमाण नहीं; game, camera processing और background tasks में परिणाम अलग हो सकते हैं।"
+      "description": "Marketing series नहीं, पूरा chipset model देखें और manufacturer/independent benchmarks में sustained load तुलना करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "RAM की असली मात्रा पहचानें",
-      "description": "Physical RAM और virtual RAM expansion अलग देखें; अपने app/game workload के अनुसार तय करें। Spec sheet में actual RAM और virtual expansion अलग पढ़ें।"
+      "description": "Physical RAM और virtual RAM expansion अलग देखें; अपने app/game workload के अनुसार तय करें। इस चरण में 'RAM की असली मात्रा पहचानें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Storage type और capacity जाँचें",
-      "description": "UFS/eMMC version, available capacity, microSD slot और cloud dependency का हिसाब करें। कुछ phones में storage non-expandable है और बाद में बदलना संभव नहीं।"
+      "description": "UFS/eMMC version, available capacity, microSD slot और cloud dependency का हिसाब करें। इस चरण में 'Storage type और capacity जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Display के वास्तविक आंकड़े तुलना करें",
-      "description": "Resolution, PPI, brightness, refresh behavior, HDR support और panel type की अलग-अलग जाँच करें। Outdoor visibility के लिए sustained brightness और auto-brightness review पढ़ें, केवल peak number नहीं।"
+      "description": "Resolution, PPI, brightness, refresh behavior, HDR support और panel type की अलग-अलग जाँच करें। इस चरण में 'Display के वास्तविक आंकड़े तुलना करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Camera samples और video capabilities देखें",
-      "description": "Lens types, OIS, sensor, autofocus और actual low-light/video samples का मूल्यांकन करें। Sample photos और video test महत्वपूर्ण हैं।"
+      "description": "Lens types, OIS, sensor, autofocus और actual low-light/video samples का मूल्यांकन करें। इस चरण में 'Camera samples और video capabilities देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Charging और update policy पढ़ें",
-      "description": "Wattage/protocol, charger, USB-C data/display capability, OS/security updates और warranty verify करें। Update policy और warranty भी spec sheet की अनदेखी की जाने वाली लेकिन महत्वपूर्ण बातें हैं।"
+      "description": "Wattage/protocol, charger, USB-C data/display capability, OS/security updates और warranty verify करें। इस चरण में 'Charging और update policy पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "नहीं। Connector shape और USB data generation, display alt mode तथा Power Delivery अलग capabilities हैं। Manufacturer spec sheet देखें।"
     }
   ],
-  "conclusion": "Charging specification में wattage, protocol, charger included, USB-C capabilities और battery capacity देखें। 67 W लिखा होना हर समय 67 W charge का अर्थ नहीं—battery level और temperature के अनुसार charging धीमी हो सकती है। USB-C connector से USB 3 data speed, display output या PD compatibility स्वतः नहीं मिलती। Update policy और warranty भी spec sheet की अनदेखी की जाने वाली लेकिन महत्वपूर्ण बातें हैं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Exact chipset name नोट करें। इसके बाद RAM की असली मात्रा पहचानें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Intel Support",

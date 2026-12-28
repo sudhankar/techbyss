@@ -12,7 +12,7 @@
     "app privacy",
     "retention"
   ],
-  "intro": "Privacy Policy लंबी हो सकती है, लेकिन पाँच हिस्से पढ़कर आप जान सकते हैं कि app कौन-सा data लेता है, किससे साझा करता है और हटाने का तरीका क्या है। Privacy policy में केवल यह न देखें कि ऐप “data सुरक्षित रखता है।” यह भी देखें कि कौन-सी जानकारी collect होती है: account details, location, contacts, device identifiers, usage analytics, payment data और user-generated content। App का काम समझें; photo editor में image processing जरूरी हो सकती है, लेकिन precise location क्यों चाहिए—यह अलग प्रश्न है। Data collection और permission अलग चीजें हैं।",
+  "intro": "Privacy Policy लंबी हो सकती है, लेकिन पाँच हिस्से पढ़कर आप जान सकते हैं कि app कौन-सा data लेता है, किससे साझा करता है और हटाने का तरीका क्या है। इस लेख में Privacy policy में data collection समझें और Collected data सूची पढ़ें पर क्रम से चर्चा है। इस लेख में Purpose और sharing अलग करें और Policy date और sensitive data पहचानें पर क्रम से चर्चा है। इस लेख में Permission से तुलना करें और Policy change पर पुनः समीक्षा करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Developer और policy date पहचानें — Policy उसी app/developer की है या नहीं देखें और last updated date नोट करें।",
     "Collected data सूची पढ़ें — Location, contacts, photos, identifiers, usage, payments और content uploads के नाम ढूँढें।",
@@ -23,32 +23,32 @@
   "steps": [
     {
       "title": "Developer और policy date पहचानें",
-      "description": "Policy उसी app/developer की है या नहीं देखें और last updated date नोट करें। App का काम समझें; photo editor में image processing जरूरी हो सकती है, लेकिन precise location क्यों चाहिए—यह अलग प्रश्न है।"
+      "description": "Policy उसी app/developer की है या नहीं देखें और last updated date नोट करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Collected data सूची पढ़ें",
-      "description": "Location, contacts, photos, identifiers, usage, payments और content uploads के नाम ढूँढें। इसलिए दोनों दस्तावेज़ साथ पढ़ें।"
+      "description": "Location, contacts, photos, identifiers, usage, payments और content uploads के नाम ढूँढें। इस चरण में 'Collected data सूची पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Purpose और sharing अलग करें",
-      "description": "हर data item किस काम के लिए लिया और किन partners/service providers से साझा हो सकता है, यह पढ़ें। Data retention section में account बंद होने के बाद जानकारी कब तक रखी जाती है, और deletion request कैसे करनी है, यह देखें।"
+      "description": "हर data item किस काम के लिए लिया और किन partners/service providers से साझा हो सकता है, यह पढ़ें। इस चरण में 'Purpose और sharing अलग करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Retention और deletion खोजें",
-      "description": "Account बंद करने, export करने और deletion request का official path नोट करें; exceptions भी पढ़ें। Policy के updated date और change notification पढ़ें; पुरानी screenshot current terms का प्रमाण नहीं है।"
+      "description": "Account बंद करने, export करने और deletion request का official path नोट करें; exceptions भी पढ़ें। इस चरण में 'Retention और deletion खोजें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Permission से तुलना करें",
-      "description": "OS permission screen और app privacy label को policy से मिलाएँ; unexplained access पर सवाल करें। Sensitive काम के लिए app के support/domain को verify करें और अनावश्यक data देने से बचें।"
+      "description": "OS permission screen और app privacy label को policy से मिलाएँ; unexplained access पर सवाल करें। इस चरण में 'Permission से तुलना करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Policy change पर पुनः समीक्षा करें",
-      "description": "नया version आने पर update notice पढ़ें और तय करें कि app उपयोग जारी रखना है या नहीं। यदि policy अस्पष्ट है और ऐप की जरूरत कम है तो कम data माँगने वाला विकल्प चुनना भी privacy decision है।"
+      "description": "नया version आने पर update notice पढ़ें और तय करें कि app उपयोग जारी रखना है या नहीं। इस चरण में 'Policy change पर पुनः समीक्षा करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
     {
-      "heading": "Developer और policy date पहचानें",
+      "heading": "Privacy policy में data collection समझें",
       "paragraphs": [
         "Privacy policy में केवल यह न देखें कि ऐप “data सुरक्षित रखता है।” यह भी देखें कि कौन-सी जानकारी collect होती है: account details, location, contacts, device identifiers, usage analytics, payment data और user-generated content।",
         "App का काम समझें; photo editor में image processing जरूरी हो सकती है, लेकिन precise location क्यों चाहिए—यह अलग प्रश्न है।"
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "heading": "Retention और deletion खोजें",
+      "heading": "Policy date और sensitive data पहचानें",
       "paragraphs": [
         "यदि policy में “may collect” जैसे व्यापक शब्द हैं तो app developer से specific clarification माँगना ठीक है। बच्चों के उपयोग, precise location, biometric data",
         "और financial information के लिए अधिक सावधानी रखें। Policy के updated date और change notification पढ़ें; पुरानी screenshot current terms का प्रमाण नहीं है।"
@@ -112,7 +112,7 @@
       "answer": "Specific प्रश्न लिखें, developer support से पूछें और sensitive data देने से रोकें। जरूरत कम हो तो कम data वाला विकल्प चुनें।"
     }
   ],
-  "conclusion": "एक छोटा record रखें: app का नाम, developer, policy date, sensitive permissions, deletion path और subscription terms। App बदलने या नई policy आने पर फिर review करें। यदि policy अस्पष्ट है और ऐप की जरूरत कम है तो कम data माँगने वाला विकल्प चुनना भी privacy decision है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "App बदलने या नई policy आने पर फिर review करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Developer और policy date पहचानें। इसके बाद Collected data सूची पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

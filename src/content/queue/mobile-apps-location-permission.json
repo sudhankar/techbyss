@@ -12,7 +12,7 @@
     "iPhone privacy",
     "GPS"
   ],
-  "intro": "हर ऐप को हमेशा आपकी location जानने की जरूरत नहीं। While using, approximate location और background access में अंतर समझकर privacy बनाए रखें। Location permission का असर इस बात पर निर्भर है कि ऐप आपकी स्थिति कब और कितनी सटीकता से ले सकता है। Maps या ride service को यात्रा के समय location चाहिए; लेकिन flashlight या offline notes app के मुख्य काम के लिए location की जरूरत सामान्यतः स्पष्ट नहीं होती। Permission देने से पहले feature और सुविधा का संबंध समझें। Android में location options में “Allow all the time”, “Allow only while using”, “Ask every time” और “Don’t allow” जैसे विकल्प हो सकते हैं; कुछ versions approximate location भी देते हैं।",
+  "intro": "हर ऐप को हमेशा आपकी location जानने की जरूरत नहीं। While using, approximate location और background access में अंतर समझकर privacy बनाए रखें। Maps या ride service को यात्रा के समय location चाहिए; लेकिन flashlight या offline notes app के मुख्य काम के लिए location की जरूरत सामान्यतः स्पष्ट नहीं होती। इस लेख में App का वास्तविक काम पहचानें और Android या iPhone location settings खोलें पर क्रम से चर्चा है। इस लेख में कम से कम access चुनें और Background access का कारण जाँचें पर क्रम से चर्चा है।",
   "keyPoints": [
     "App का वास्तविक काम पहचानें — ऐप को location किस feature के लिए चाहिए, उसका जवाब पढ़ें। केवल “better experience” पर्याप्त कारण नहीं है।",
     "Android या iPhone location settings खोलें — Android में App info > Permissions > Location; iPhone में Settings > Privacy & Security > Location Services खोलें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "App का वास्तविक काम पहचानें",
-      "description": "ऐप को location किस feature के लिए चाहिए, उसका जवाब पढ़ें। केवल “better experience” पर्याप्त कारण नहीं है। Permission देने से पहले feature और सुविधा का संबंध समझें।"
+      "description": "ऐप को location किस feature के लिए चाहिए, उसका जवाब पढ़ें। केवल “better experience” पर्याप्त कारण नहीं है। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Android या iPhone location settings खोलें",
-      "description": "Android में App info > Permissions > Location; iPhone में Settings > Privacy & Security > Location Services खोलें। Labels version के अनुसार बदल सकते हैं।"
+      "description": "Android में App info > Permissions > Location; iPhone में Settings > Privacy & Security > Location Services खोलें। इस चरण में 'Android या iPhone location settings खोलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "कम से कम access चुनें",
-      "description": "While using या Ask every time से शुरुआत करें; approximate location उपलब्ध हो तो जरूरत के अनुसार चुनें। App permission dialog में “Allow all the time” चुनने से पहले developer की explanation और privacy policy देखें।"
+      "description": "While using या Ask every time से शुरुआत करें; approximate location उपलब्ध हो तो जरूरत के अनुसार चुनें। इस चरण में 'कम से कम access चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Background access का कारण जाँचें",
-      "description": "Always permission केवल navigation/fitness/safety जैसे स्पष्ट use case में दें और app की policy पढ़ें। Approximate location से nearby area मिल सकता है, exact building नहीं; इसलिए banking, emergency या navigation use case में accuracy की जरूरत समझें।"
+      "description": "Always permission केवल navigation/fitness/safety जैसे स्पष्ट use case में दें और app की policy पढ़ें। इस चरण में 'Background access का कारण जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Feature test करें",
-      "description": "Permission बदलने के बाद map, weather या ride feature जाँचें; गलत location पर device GPS/network settings भी देखें। Google/Apple account तथा app के अंदर location sharing अलग से review करें; पुरानी shared links या family access भी बंद करने पड़ सकते हैं।"
+      "description": "Permission बदलने के बाद map, weather या ride feature जाँचें; गलत location पर device GPS/network settings भी देखें। इस चरण में 'Feature test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "पुरानी sharing बंद करें",
-      "description": "Live location, account location history और family sharing settings अलग-अलग review करें। यदि कोई ऐप permission बंद करने पर भी location का दावा करता है, तो OS privacy indicators और app support की जाँच करें।"
+      "description": "Live location, account location history और family sharing settings अलग-अलग review करें। इस चरण में 'पुरानी sharing बंद करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "अवधि और app पर निर्भर है। Live sharing screen में recipients और duration जाँचें; यात्रा के बाद manually stop करना बेहतर है।"
     }
   ],
-  "conclusion": "हर कुछ महीने location permission list देखें। “Always” access केवल उन्हीं apps को रहने दें जिन्हें background location सचमुच चाहिए। यात्रा खत्म होने पर live sharing बंद करें और app की location history retention समझें। यदि कोई ऐप permission बंद करने पर भी location का दावा करता है, तो OS privacy indicators और app support की जाँच करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: App का वास्तविक काम पहचानें। इसके बाद Android या iPhone location settings खोलें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",

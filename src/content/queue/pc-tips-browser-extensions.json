@@ -13,7 +13,7 @@
     "permissions",
     "privacy"
   ],
-  "intro": "Browser extension आपके tabs, browsing data और page content तक पहुँच सकती है। Installed extensions की publisher, permission और जरूरत की जाँच करें। Extension browser में नया feature जोड़ सकती है—password manager, translator, ad blocker या coupon helper. लेकिन उसे कौन-सी permission मिली है यह समझना जरूरी है। “Read and change all your data on websites you visit” जैसी permission व्यापक हो सकती है। Extension के feature के लिए यह सचमुच जरूरी है या नहीं देखें। Chrome में address bar के पास Extensions puzzle icon से Manage extensions खोलें; Edge में Extensions > Manage extensions. Installed list में name, publisher, version और site access देखें।",
+  "intro": "Browser extension आपके tabs, browsing data और page content तक पहुँच सकती है। Installed extensions की publisher, permission और जरूरत की जाँच करें। इस लेख में Installed extension list खोलें और Permission wording पढ़ें पर क्रम से चर्चा है। इस लेख में Publisher और privacy policy verify करें और Extension की site permissions सीमित करें पर क्रम से चर्चा है। इस लेख में Unneeded extension Disable/Remove करें और Suspicious behavior पर account review करें पर क्रम से चर्चा है। साथ ही, सही परिणाम की पहचान भी करें।",
   "keyPoints": [
     "Installed extension list खोलें — Chrome/Edge Manage extensions page में सभी installed items, publisher और last update देखें।",
     "Permission wording पढ़ें — All websites, tabs, downloads और clipboard जैसी permissions का scope समझें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Installed extension list खोलें",
-      "description": "Chrome/Edge Manage extensions page में सभी installed items, publisher और last update देखें। Extension के feature के लिए यह सचमुच जरूरी है या नहीं देखें।"
+      "description": "Chrome/Edge Manage extensions page में सभी installed items, publisher और last update देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Permission wording पढ़ें",
-      "description": "All websites, tabs, downloads और clipboard जैसी permissions का scope समझें। Menu names version के अनुसार बदल सकते हैं।"
+      "description": "All websites, tabs, downloads और clipboard जैसी permissions का scope समझें। इस चरण में 'Permission wording पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Publisher और privacy policy verify करें",
-      "description": "Official store listing, support URL, update history और data collection policy जाँचें। “Free” extension का business model समझना जरूरी है, खासकर जब वह browsing activity पढ़ सकती हो।"
+      "description": "Official store listing, support URL, update history और data collection policy जाँचें। इस चरण में 'Publisher और privacy policy verify करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Site access सीमित करें",
-      "description": "On click या selected sites चुनें जहाँ feature को global access की जरूरत नहीं। Incognito access default बंद रखें। Work profile में organisation policy के अनुसार approved extensions ही रखें।"
+      "description": "On click या selected sites चुनें जहाँ feature को global access की जरूरत नहीं। Incognito access default बंद रखें। इस चरण में 'Site access सीमित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Unneeded extension Disable/Remove करें",
-      "description": "पहले disable करके browser behavior जाँचें; जरूरत न हो तो remove करें। Unknown download links से alternative install न करें। Suspicious sign-in, password theft या redirects दिखें तो clean device से passwords बदलें और MFA जाँचें।"
+      "description": "पहले disable करके browser behavior जाँचें; जरूरत न हो तो remove करें। Unknown download links से alternative install न करें।"
     },
     {
       "title": "Suspicious behavior पर account review करें",
-      "description": "Redirect/login alert दिखे तो clean device से password बदलें, sessions revoke करें और MFA verify करें। Corporate device पर security team को report करें; policies bypass न करें।"
+      "description": "Redirect/login alert दिखे तो clean device से password बदलें, sessions revoke करें और MFA verify करें। इस चरण में 'Suspicious behavior पर account review करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "heading": "Site access सीमित करें",
+      "heading": "Extension की site permissions सीमित करें",
       "paragraphs": [
         "Site access setting में “On all sites”, “On click” या selected sites जैसे options हो सकते हैं। जिस extension को हर website की जरूरत नहीं, उसे केवल जरूरी sites पर permission दें या click पर चलाएँ।",
         "Private/incognito access default से बंद रखना बेहतर है; enable करने से पहले कारण समझें। Work profile में organisation policy के अनुसार approved extensions ही रखें।"
@@ -113,7 +113,7 @@
       "answer": "Organisation policy और approved software list देखें। Security controls bypass करके extension install न करें।"
     }
   ],
-  "conclusion": "Extensions कम रखें और समय-समय पर review करें। Browser update के बाद permission prompt आए तो उसे पढ़ें। Developer का ownership बदल सकता है या extension update से behavior बदल सकता है। जरूरी extension का विकल्प खोजें, लेकिन पुराने extension को केवल habit से न रखें। Corporate device पर security team को report करें; policies bypass न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Installed extension list खोलें। इसके बाद Permission wording पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "CISA",

@@ -12,7 +12,7 @@
     "SSD",
     "Storage Sense"
   ],
-  "intro": "C: drive भरने पर Windows update और apps प्रभावित हो सकते हैं। Storage breakdown, temporary files, Downloads और backup जाँचकर सुरक्षित सफाई करें। Windows में Settings > System > Storage खोलकर देखिए कि Apps, Temporary files, Documents, Pictures और Other कितना स्थान ले रहे हैं। केवल total free space नहीं, category का कारण समझें। “Other” बड़ा हो तो folder sizes identify करें; system folders को manually delete करना जोखिम भरा है। पहले Recycle Bin और Downloads जैसी user-controlled जगहें देखें। Temporary files section में Windows temporary files, thumbnails, delivery optimisation files या previous installation जैसे विकल्प हो सकते हैं।",
+  "intro": "C: drive भरने पर Windows update और apps प्रभावित हो सकते हैं। Storage breakdown, temporary files, Downloads और backup जाँचकर सुरक्षित सफाई करें। इस लेख में Storage breakdown खोलें और Temporary file list ध्यान से पढ़ें पर क्रम से चर्चा है। इस लेख में Apps को सही तरीके से uninstall करें और Cloud-only file behavior समझें पर क्रम से चर्चा है। इस लेख में Personal files backup करें और Cleanup के बाद कारण monitor करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Storage breakdown खोलें — Settings > System > Storage में category usage और drive free space देखें।",
     "Temporary file list ध्यान से पढ़ें — हर checkbox का description देखें; Downloads/previous Windows installation को बिना जाँच न हटाएँ।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Storage breakdown खोलें",
-      "description": "Settings > System > Storage में category usage और drive free space देखें। पहले Recycle Bin और Downloads जैसी user-controlled जगहें देखें।"
+      "description": "Settings > System > Storage में category usage और drive free space देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Temporary file list ध्यान से पढ़ें",
-      "description": "हर checkbox का description देखें; Downloads/previous Windows installation को बिना जाँच न हटाएँ। Windows.old हटाने पर previous Windows version पर rollback का रास्ता बंद हो सकता है।"
+      "description": "हर checkbox का description देखें; Downloads/previous Windows installation को बिना जाँच न हटाएँ। इस चरण में 'Temporary file list ध्यान से पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Apps को सही तरीके से uninstall करें",
-      "description": "Settings > Apps से unused apps हटाएँ; install folder manually delete न करें। License key, project file और save data का backup रखें।"
+      "description": "Settings > Apps से unused apps हटाएँ; install folder manually delete न करें। इस चरण में 'Apps को सही तरीके से uninstall करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Cloud-only file behavior समझें",
-      "description": "OneDrive Files On-Demand/Free up space से पहले offline access और sync behavior जाँचें। “Free up space” का मतलब local copy हटना हो सकता है—sync/delete behavior पढ़े बिना इसे महत्वपूर्ण project पर लागू न करें।"
+      "description": "OneDrive Files On-Demand/Free up space से पहले offline access और sync behavior जाँचें। इस चरण में 'Cloud-only file behavior समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Personal files backup करें",
-      "description": "Large photos/videos/projects की copy external drive/cloud पर रखें और sample open करके verify करें। Storage Sense automatic cleanup करता है; उसकी schedule/criteria पहले पढ़ें।"
+      "description": "Large photos/videos/projects की copy external drive/cloud पर रखें और sample open करके verify करें। इस चरण में 'Personal files backup करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Cleanup के बाद कारण monitor करें",
-      "description": "Restart, free space check और largest folders review करें; unknown system folders न मिटाएँ। SSD को पूरी तरह भरना performance/updates को प्रभावित कर सकता है; regular cleanup और file archive plan बनाएँ।"
+      "description": "Restart, free space check और largest folders review करें; unknown system folders न मिटाएँ। इस चरण में 'Cleanup के बाद कारण monitor करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "नहीं, पूरा folder manually हटाना app profiles/settings और system behavior बिगाड़ सकता है। App cleanup या official uninstall tool उपयोग करें।"
     }
   ],
-  "conclusion": "Cleanup के बाद PC restart करके Storage page refresh करें और free space देखें। Windows Update या app install के लिए पर्याप्त headroom रखें। Space फिर जल्दी भर जाए तो Storage settings में largest folder identify करें और backup/sync log देखें। SSD को पूरी तरह भरना performance/updates को प्रभावित कर सकता है; regular cleanup और file archive plan बनाएँ। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Storage breakdown खोलें। इसके बाद Temporary file list ध्यान से पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Microsoft Support",

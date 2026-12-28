@@ -12,7 +12,7 @@
     "background apps",
     "mobile troubleshooting"
   ],
-  "intro": "Battery drain को केवल app percentage से न आँकें। Screen, weak signal, location, updates और battery aging को अलग-अलग test करके कारण पहचानें। Battery usage report और battery drain diagnosis अलग काम हैं। Report बताती है कि किस app ने कितनी ऊर्जा इस्तेमाल की; diagnosis पूछता है कि क्या यह usage आपकी सामान्य आदत से असामान्य है। पहले समस्या की शुरुआत का दिन, OS/app update, नया accessory और network/location pattern लिखें। एक दिन में कई settings बदल देंगे तो असली कारण पता नहीं चलेगा। पहला test screen का करें।",
+  "intro": "Battery drain को केवल app percentage से न आँकें। Screen, weak signal, location, updates और battery aging को अलग-अलग test करके कारण पहचानें। इस लेख में समस्या की शुरुआत note करें और Screen settings नियंत्रित test करें पर क्रम से चर्चा है। इस लेख में Connectivity का controlled test करें और Background apps पहचानें पर क्रम से चर्चा है। इस लेख में Battery health और heat देखें और 2–3 दिन परिणाम compare करें पर क्रम से चर्चा है। साथ ही, सही परिणाम की पहचान भी करें।",
   "keyPoints": [
     "समस्या की शुरुआत note करें — कब से drain है, कौन-सा update/app/new accessory आया और phone किस network/location पर था, लिखें।",
     "Screen settings नियंत्रित test करें — Brightness, refresh, screen timeout और Always-On Display का असर समान समय अवधि में compare करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "समस्या की शुरुआत note करें",
-      "description": "कब से drain है, कौन-सा update/app/new accessory आया और phone किस network/location पर था, लिखें। एक दिन में कई settings बदल देंगे तो असली कारण पता नहीं चलेगा।"
+      "description": "कब से drain है, कौन-सा update/app/new accessory आया और phone किस network/location पर था, लिखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Screen settings नियंत्रित test करें",
-      "description": "Brightness, refresh, screen timeout और Always-On Display का असर समान समय अवधि में compare करें। तुलना समान screen-on duration में करें।"
+      "description": "Brightness, refresh, screen timeout और Always-On Display का असर समान समय अवधि में compare करें। इस चरण में 'Screen settings नियंत्रित test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Connectivity का controlled test करें",
-      "description": "Weak signal, hotspot और GPS usage note करें; strong coverage वाले स्थान में battery pattern देखें। Airplane mode केवल controlled short test के लिए करें; इससे calls/SMS बंद होंगे, इसलिए इसे स्थायी समाधान न मानें।"
+      "description": "Weak signal, hotspot और GPS usage note करें; strong coverage वाले स्थान में battery pattern देखें। इस चरण में 'Connectivity का controlled test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Background apps पहचानें",
-      "description": "Foreground/background usage और recent app updates जाँचें; अनजान apps/permissions review करें। Background restriction लगाने पर push alerts delay हो सकते हैं; banking/security apps पर blindly restriction न लगाएँ।"
+      "description": "Foreground/background usage और recent app updates जाँचें; अनजान apps/permissions review करें। इस चरण में 'Background apps पहचानें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Battery health और heat देखें",
-      "description": "Capacity/health status, sudden shutdown, swelling और unusual temperature पर ध्यान दें। Phone निर्माता की temperature/charging guidance follow करें और damaged/swollen battery को स्वयं खोलने का प्रयास न करें।"
+      "description": "Capacity/health status, sudden shutdown, swelling और unusual temperature पर ध्यान दें। इस चरण में 'Battery health और heat देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "2–3 दिन परिणाम compare करें",
-      "description": "एक बार में एक setting बदलें; समस्या बनी रहे तो official diagnostic/service लें। Reset करने से पहले backup, account access और authenticator recovery तैयार करें; factory reset आखिरी troubleshooting step है।"
+      "description": "एक बार में एक setting बदलें; समस्या बनी रहे तो official diagnostic/service लें। इस चरण में '2–3 दिन परिणाम compare करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "यह आपकी call/SMS जरूरत पर निर्भर है। Airplane Mode connectivity बंद करता है; इसे drain diagnosis के temporary test और personal preference से अलग समझें।"
     }
   ],
-  "conclusion": "निष्कर्ष निकालने के लिए 2–3 दिन controlled comparison करें: समान brightness, signal, app load और charge range रखें। यदि drain idle अवस्था में भी तेज है या phone बंद हो जाता है, manufacturer diagnostic/authorised service लें। Reset करने से पहले backup, account access और authenticator recovery तैयार करें; factory reset आखिरी troubleshooting step है। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: समस्या की शुरुआत note करें। इसके बाद Screen settings नियंत्रित test करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Apple Support",

@@ -12,7 +12,7 @@
     "MFA",
     "phishing"
   ],
-  "intro": "अनजान device या location से login alert मिले तो panic में link न खोलें। पहले वास्तविक activity verify करें, sessions revoke करें और recovery details सुरक्षित करें। Login alert का मतलब यह हो सकता है कि किसी नए device से sign-in हुआ, किसी पुराने session ने दोबारा authentication किया या service ने unusual activity देखी। Location IP address से अनुमानित होती है, इसलिए शहर गलत हो सकता है। फिर भी अगर time, device और browser आपके उपयोग से मेल नहीं खाते तो इसे गंभीर संकेत मानें। Alert email/SMS के अंदर दिए link पर click करने के बजाय खुद official app या website खोलें।",
+  "intro": "अनजान device या location से login alert मिले तो panic में link न खोलें। पहले वास्तविक activity verify करें, sessions revoke करें और recovery details सुरक्षित करें। इस लेख में Alert verify करें और Device और समय मिलाएँ पर क्रम से चर्चा है। इस लेख में अनजान session revoke करें और Unique password बदलें पर क्रम से चर्चा है। इस लेख में MFA और recovery check करें और जरूरत पर incident report करें पर क्रम से चर्चा है। व्यावहारिक रूप से Alert verify करें और Device और समय मिलाएँ के चरण अपनाएँ और परिणाम जाँचें।",
   "keyPoints": [
     "Alert verify करें — Email link न खोलें; official app/site स्वयं खोलें और Recent security activity देखें।",
     "Device और समय मिलाएँ — Device name, browser, time और approximate location अपने travel/VPN/device history से compare करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Alert verify करें",
-      "description": "Email link न खोलें; official app/site स्वयं खोलें और Recent security activity देखें। फिर भी अगर time, device और browser आपके उपयोग से मेल नहीं खाते तो इसे गंभीर संकेत मानें।"
+      "description": "Email link न खोलें; official app/site स्वयं खोलें और Recent security activity देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Device और समय मिलाएँ",
-      "description": "Device name, browser, time और approximate location अपने travel/VPN/device history से compare करें। Account में Security, Recent activity, Devices या Where you are logged in जैसा section खोजें।"
+      "description": "Device name, browser, time और approximate location अपने travel/VPN/device history से compare करें। इस चरण में 'Device और समय मिलाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "अनजान session revoke करें",
-      "description": "Unknown device sign out करें; अगर all sessions sign out option है तो उसका प्रभाव पढ़ें। Password unique रखें ताकि दूसरी site leak होने पर यह account भी न खुले।"
+      "description": "Unknown device sign out करें; अगर all sessions sign out option है तो उसका प्रभाव पढ़ें। इस चरण में 'अनजान session revoke करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Unique password बदलें",
-      "description": "Trusted clean device से password बदलें और उसी password का दूसरी websites पर उपयोग न करें। Password reset email भी सुरक्षित करें क्योंकि वही अन्य accounts की recovery कुंजी हो सकता है।"
+      "description": "Trusted clean device से password बदलें और उसी password का दूसरी websites पर उपयोग न करें। इस चरण में 'Unique password बदलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "MFA और recovery check करें",
-      "description": "MFA enable करें, recovery email/phone सही करें, backup codes सुरक्षित रखें और linked apps review करें। Bank/payment account का login involved हो तो provider के official fraud channel से संपर्क करें।"
+      "description": "MFA enable करें, recovery email/phone सही करें, backup codes सुरक्षित रखें और linked apps review करें। इस चरण में 'MFA और recovery check करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "जरूरत पर incident report करें",
-      "description": "Compromised account, financial exposure या unauthorized messages पर provider के official support/fraud route से संपर्क करें। यदि खाते में वापस प्रवेश नहीं हो रहा है तो केवल official recovery portal का पालन करें; paid “account recovery expert” या social media DM scams से बचें।"
+      "description": "Compromised account, financial exposure या unauthorized messages पर provider के official support/fraud route से संपर्क करें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "Provider का official recovery portal उपयोग करें। Social media DM या पैसे लेकर account वापस दिलाने वाले अनजान लोगों से बचें।"
     }
   ],
-  "conclusion": "आगे के लिए login notifications चालू रखें, password manager से unique passwords उपयोग करें और हर महीने sessions जाँचें। किसी support agent को OTP या backup code न दें। यदि खाते में वापस प्रवेश नहीं हो रहा है तो केवल official recovery portal का पालन करें; paid “account recovery expert” या social media DM scams से बचें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Alert verify करें। इसके बाद Device और समय मिलाएँ की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Account Help",

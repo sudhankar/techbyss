@@ -12,7 +12,7 @@
     "Instagram security",
     "MFA"
   ],
-  "intro": "Instagram या दूसरे social account पर कब्जा होने पर password, email, sessions और connected apps की एक साथ जाँच जरूरी है। क्रमवार recovery जानें। Account takeover के संकेत केवल password बदल जाना नहीं हैं। अनजान posts/messages, profile email/phone change, नए linked accounts, ads/payment activity या followers को suspicious links जाना भी संकेत हो सकता है। पहले यह पता करें कि आप अभी login कर पा रहे हैं या account से पूरी तरह बाहर हैं; दोनों स्थितियों के कदम अलग होंगे। अगर login हो रहा है तो clean trusted device से password बदलें और unknown sessions sign out करें।",
+  "intro": "Instagram या दूसरे social account पर कब्जा होने पर password, email, sessions और connected apps की एक साथ जाँच जरूरी है। क्रमवार recovery जानें। अनजान posts/messages, profile email/phone change, नए linked accounts, ads/payment activity या followers को suspicious links जाना भी संकेत हो सकता है। इस लेख में Login स्थिति पहचानें और अगर access है तो secure करें पर क्रम से चर्चा है। इस लेख में अगर access नहीं है तो official recovery लें और Linked email और phone सुरक्षित करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Login स्थिति पहचानें — क्या आप account खोल पा रहे हैं? Login करते समय email/phone/password बदले जाने का message देखें।",
     "अगर access है तो secure करें — Password बदलें, MFA लगाएँ, unknown sessions sign out करें और third-party app access revoke करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Login स्थिति पहचानें",
-      "description": "क्या आप account खोल पा रहे हैं? Login करते समय email/phone/password बदले जाने का message देखें। पहले यह पता करें कि आप अभी login कर पा रहे हैं या account से पूरी तरह बाहर हैं; दोनों स्थितियों के कदम अलग होंगे।"
+      "description": "क्या आप account खोल पा रहे हैं। Login करते समय email/phone/password बदले जाने का message देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "अगर access है तो secure करें",
-      "description": "Password बदलें, MFA लगाएँ, unknown sessions sign out करें और third-party app access revoke करें। अगर attacker ने email बदलने का alert भेजा है तो provider की official undo/secure link प्रक्रिया जल्दी देखें; email message की authenticity verify करें।"
+      "description": "Password बदलें, MFA लगाएँ, unknown sessions sign out करें और third-party app access revoke करें। इस चरण में 'अगर access है तो secure करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "अगर access नहीं है तो official recovery लें",
-      "description": "Platform की official hacked-account/recovery page खोलें; DM recovery agents को password/OTP न दें। कोई व्यक्ति DM में account वापस दिलाने की गारंटी देकर पैसे या OTP माँगे तो वह दूसरा scam हो सकता है।"
+      "description": "Platform की official hacked-account/recovery page खोलें; DM recovery agents को password/OTP न दें। इस चरण में 'अगर access नहीं है तो official recovery लें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Linked email और phone सुरक्षित करें",
-      "description": "Email password, forwarding, recovery channel और mobile number ownership जाँचें। Phone number पर SIM-swap का शक हो तो mobile operator से official support लें।"
+      "description": "Email password, forwarding, recovery channel और mobile number ownership जाँचें। इस चरण में 'Linked email और phone सुरक्षित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Account activity साफ करें",
-      "description": "Unauthorized posts, messages, ads, payment methods और admin roles की समीक्षा करें। यदि account business/creator है तो admin roles और page access भी जाँचें।"
+      "description": "Unauthorized posts, messages, ads, payment methods और admin roles की समीक्षा करें। इस चरण में 'Account activity साफ करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Followers को सावधान करें",
-      "description": "अगर आपके account से suspicious link गया हो तो trusted channel से warning भेजें और future MFA/review रखें। Recovery process platform के प्रकार और account status के अनुसार बदल सकता है; official help page में दी गई current instructions ही मानें।"
+      "description": "अगर आपके account से suspicious link गया हो तो trusted channel से warning भेजें और future MFA/review रखें। इस चरण में 'Followers को सावधान करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "अगर account से scam messages गए हों तो उन्हें सावधान करें। वे suspicious link न खोलें और आपके नाम से payment request verify करें।"
     }
   ],
-  "conclusion": "आगे की सुरक्षा के लिए MFA, recovery codes, unique password और login alerts रखें। Account में recovery email current रखें और suspicious third-party “followers/likes” apps को access न दें। Recovery process platform के प्रकार और account status के अनुसार बदल सकता है; official help page में दी गई current instructions ही मानें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Login स्थिति पहचानें। इसके बाद अगर access है तो secure करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Instagram Help Center",

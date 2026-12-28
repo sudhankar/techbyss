@@ -12,7 +12,7 @@
     "location privacy",
     "social media"
   ],
-  "intro": "Online search, social posts, app permissions और पुराने accounts से digital footprint बनता है। अपनी सार्वजनिक जानकारी खोजने और exposure कम करने का तरीका सीखें। Digital footprint में वह जानकारी शामिल हो सकती है जो आप खुद publish करते हैं—posts, comments, photos, public profiles—और कुछ data जो services आपके उपयोग से जोड़ती हैं, जैसे searches, location, cookies और account activity। हर data collection गलत नहीं, पर यह समझना जरूरी है कि कौन-सी जानकारी public है, कौन service account में रखती है और कौन third party के साथ साझा हो सकती है। पहला audit अपने नाम, username, पुराने email address और public business name से करें।",
+  "intro": "Online search, social posts, app permissions और पुराने accounts से digital footprint बनता है। अपनी सार्वजनिक जानकारी खोजने और exposure कम करने का तरीका सीखें। इस लेख में अपना public footprint खोजें और Social posts और tags audit करें पर क्रम से चर्चा है। इस लेख में Connected apps हटाएँ और Location permission सीमित करें पर क्रम से चर्चा है। इस लेख में पुराने accounts और उनसे जुड़ा data जाँचें और नियमित review trigger तय करें पर क्रम से चर्चा है।",
   "keyPoints": [
     "अपना public footprint खोजें — अपने नाम, username और पुराने email से search करें; परिणाम का URL और source site note करें।",
     "Social posts और tags audit करें — Profile visibility, old posts, tagged photos और contact discoverability settings जाँचें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "अपना public footprint खोजें",
-      "description": "अपने नाम, username और पुराने email से search करें; परिणाम का URL और source site note करें। हर data collection गलत नहीं, पर यह समझना जरूरी है कि कौन-सी जानकारी public है, कौन service account में रखती है और कौन third party के साथ साझा हो सकती है।"
+      "description": "अपने नाम, username और पुराने email से search करें; परिणाम का URL और source site note करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Social posts और tags audit करें",
-      "description": "Profile visibility, old posts, tagged photos और contact discoverability settings जाँचें। यदि कोई गलत/private data मिला तो website owner या platform के removal/reporting process की पहचान करें।"
+      "description": "Profile visibility, old posts, tagged photos और contact discoverability settings जाँचें। इस चरण में 'Social posts और tags audit करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Connected apps हटाएँ",
-      "description": "Unused third-party apps/websites की access revoke करें; जरूरी integration का effect समझें। Public post को delete करने के बाद भी screenshots/copies रह सकते हैं।"
+      "description": "Unused third-party apps/websites की access revoke करें; जरूरी integration का effect समझें। इस चरण में 'Connected apps हटाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Location permission सीमित करें",
-      "description": "App-wise precise/background location देखें और “while using” विकल्प जहाँ उपयुक्त हो चुनें। Location permission बंद करने से emergency, delivery या navigation feature प्रभावित हो सकता है।"
+      "description": "App-wise precise/background location देखें और “while using” विकल्प जहाँ उपयुक्त हो चुनें। इस चरण में 'Location permission सीमित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "पुराने accounts की सुरक्षित सफाई करें",
-      "description": "Data export और subscription जाँचकर unused accounts delete/deactivate करें; recovery dependencies पहले बदलें। Browser tracking controls मदद करते हैं, लेकिन fingerprinting/cookies का पूरा अंत नहीं करते।"
+      "description": "Data export और subscription जाँचकर unused accounts delete/deactivate करें; recovery dependencies पहले बदलें। इस चरण में 'पुराने accounts की सुरक्षित सफाई करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "नियमित review trigger तय करें",
-      "description": "Data breach, phone change या profile change पर privacy और account security पुनः जाँचें। किसी data removal service को भुगतान करने से पहले उसकी authority, fee और actual removal limits समझें; हर online record मिटाना संभव नहीं।"
+      "description": "Data breach, phone change या profile change पर privacy और account security पुनः जाँचें। इस चरण में 'नियमित review trigger तय करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "heading": "पुराने accounts की सुरक्षित सफाई करें",
+      "heading": "पुराने accounts और उनसे जुड़ा data जाँचें",
       "paragraphs": [
         "Account security digital footprint का हिस्सा है। पुराने accounts पर unique password/MFA रखें; unused services delete करने से पहले data export और billing देख लें।",
         "Email aliases और recovery address का उपयोग करके future signups को अलग रखना आसान हो सकता है। Browser tracking controls मदद करते हैं, लेकिन fingerprinting/cookies का पूरा अंत नहीं करते।"
@@ -112,7 +112,7 @@
       "answer": "Data export, billing, linked logins, recovery email, shared files और ownership transfer की जाँच करें।"
     }
   ],
-  "conclusion": "हर महीने privacy audit जरूरी नहीं, लेकिन बड़े बदलाव—नया phone, job change, public profile, data breach या account deletion—के बाद review करें। बच्चों/परिवार की photos और personal details public करने से पहले consent और future impact सोचें। किसी data removal service को भुगतान करने से पहले उसकी authority, fee और actual removal limits समझें; हर online record मिटाना संभव नहीं। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: अपना public footprint खोजें। इसके बाद Social posts और tags audit करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Account Help",

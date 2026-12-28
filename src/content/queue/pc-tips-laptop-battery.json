@@ -12,7 +12,7 @@
     "powercfg",
     "battery health"
   ],
-  "intro": "Windows में battery report से Design Capacity, Full Charge Capacity और cycle history समझें। अनुमान के बजाय battery aging का संकेत पढ़ें। Laptop battery समय के साथ capacity खोती है। Design Capacity नई battery की nominal capacity और Full Charge Capacity मौजूदा maximum charge का estimate है। दोनों का अंतर aging का संकेत दे सकता है, लेकिन यह अकेला battery failure test नहीं। Temperature, calibration, workload और battery firmware measurements को प्रभावित कर सकते हैं। Windows में Command Prompt/Terminal को सामान्य user के रूप में खोलकर `powercfg /batteryreport` चलाएँ।",
+  "intro": "Windows में battery report से Design Capacity, Full Charge Capacity और cycle history समझें। अनुमान के बजाय battery aging का संकेत पढ़ें। इस लेख में Battery Report generate करें और Installed Battery values पढ़ें पर क्रम से चर्चा है। इस लेख में Runtime और history verify करें और Power mode और screen use adjust करें पर क्रम से चर्चा है। इस लेख में Heat और charging guidance follow करें और Swelling/heat पर authorised service लें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Battery Report generate करें — Command Prompt/Terminal में `powercfg /batteryreport` चलाएँ और दिए गए HTML path को खोलें।",
     "Installed Battery values पढ़ें — Design Capacity और Full Charge Capacity की तुलना करें; Cycle Count उपलब्ध हो तो note करें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Battery Report generate करें",
-      "description": "Command Prompt/Terminal में `powercfg /batteryreport` चलाएँ और दिए गए HTML path को खोलें। Temperature, calibration, workload और battery firmware measurements को प्रभावित कर सकते हैं।"
+      "description": "Command Prompt/Terminal में `powercfg /batteryreport` चलाएँ और दिए गए HTML path को खोलें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "Installed Battery values पढ़ें",
-      "description": "Design Capacity और Full Charge Capacity की तुलना करें; Cycle Count उपलब्ध हो तो note करें। Managed device पर command access सीमित हो सकता है।"
+      "description": "Design Capacity और Full Charge Capacity की तुलना करें; Cycle Count उपलब्ध हो तो note करें। इस चरण में 'Installed Battery values पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Runtime और history verify करें",
-      "description": "Recent Usage और Battery Usage sections को अपने वास्तविक unplugged runtime से compare करें। Battery report historical estimate है, live remaining time का exact predictor नहीं।"
+      "description": "Recent Usage और Battery Usage sections को अपने वास्तविक unplugged runtime से compare करें। इस चरण में 'Runtime और history verify करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Power mode और screen use adjust करें",
-      "description": "Brightness, background apps, external display और Battery Saver settings देखें। Battery saver का enable threshold अपनी usage के अनुसार सेट करें।"
+      "description": "Brightness, background apps, external display और Battery Saver settings देखें। इस चरण में 'Power mode और screen use adjust करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Heat और charging guidance follow करें",
-      "description": "Vents साफ रखें, soft bedding पर न चलाएँ और manufacturer charge-limit feature उपलब्ध हो तो manual पढ़ें। लंबे समय plugged-in usage या travel के लिए manufacturer की charging guidance follow करें; internet myths के आधार पर battery को बार-बार 0% न करें।"
+      "description": "Vents साफ रखें, soft bedding पर न चलाएँ और manufacturer charge-limit feature उपलब्ध हो तो manual पढ़ें। इस चरण में 'Heat और charging guidance follow करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Swelling/heat पर authorised service लें",
-      "description": "Case deformation, smell या unusual heat पर battery use बंद करें; खुद खोलने/छेदने का प्रयास न करें। Report में abnormal capacity दिखे तो warranty/repair cost और replacement safety देखें; self-replacement केवल model manual में स्पष्ट रूप से permitted हो तो करें।"
+      "description": "Case deformation, smell या unusual heat पर battery use बंद करें; खुद खोलने/छेदने का प्रयास न करें। इस चरण में 'Swelling/heat पर authorised service लें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -112,7 +112,7 @@
       "answer": "नहीं। बार-बार deep discharge आवश्यक नहीं और aging बढ़ा सकता है। Manufacturer instructions और normal charge behavior follow करें।"
     }
   ],
-  "conclusion": "यदि battery फूल रही है, case/trackpad उठ रहा है, unusual smell/heat या sudden power-off है तो laptop बंद करें, charger हटाएँ और authorised service लें। Battery को puncture या दबाएँ नहीं। Report में abnormal capacity दिखे तो warranty/repair cost और replacement safety देखें; self-replacement केवल model manual में स्पष्ट रूप से permitted हो तो करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Battery Report generate करें। इसके बाद Installed Battery values पढ़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Microsoft Support",

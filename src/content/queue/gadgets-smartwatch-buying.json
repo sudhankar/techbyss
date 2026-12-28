@@ -12,7 +12,7 @@
     "health sensors",
     "battery"
   ],
-  "intro": "Smartwatch खरीदने से पहले phone compatibility, notification support, battery, sensor limits और water rating की जाँच करें। केवल health feature की सूची देखकर न खरीदें। Smartwatch का सबसे पहला सवाल compatibility है: आपका phone Android है या iPhone, OS version कौन-सा है और companion app उपलब्ध है या नहीं। कुछ watches एक platform पर पूरी सुविधा देती हैं, दूसरे पर limited. खरीदने से पहले manufacturer की compatibility page में exact phone/OS requirement देखें। Bluetooth pairing होना हर feature support होने का प्रमाण नहीं। Notifications, calls, music control, maps, payments और app replies में से आपको क्या चाहिए, यह तय करें।",
+  "intro": "Smartwatch खरीदने से पहले phone compatibility, notification support, battery, sensor limits और water rating की जाँच करें। केवल health feature की सूची देखकर न खरीदें। इस लेख में Phone compatibility verify करें और जरूरी features चुनें पर क्रम से चर्चा है। इस लेख में Health sensors की readings की सीमा समझें और Battery estimate और charger देखें पर क्रम से चर्चा है। इस लेख में Water rating और strap जाँचें और Security और reset तैयार रखें पर क्रम से चर्चा है।",
   "keyPoints": [
     "Phone compatibility verify करें — Manufacturer page पर exact phone OS, companion app और supported features देखें; सिर्फ Bluetooth version न देखें।",
     "जरूरी features चुनें — Calls, notifications, GPS, payments और LTE में से वास्तविक जरूरत चुनें; carrier/issuer support अलग जाँचें।",
@@ -23,27 +23,27 @@
   "steps": [
     {
       "title": "Phone compatibility verify करें",
-      "description": "Manufacturer page पर exact phone OS, companion app और supported features देखें; सिर्फ Bluetooth version न देखें। Bluetooth pairing होना हर feature support होने का प्रमाण नहीं।"
+      "description": "Manufacturer page पर exact phone OS, companion app और supported features देखें; सिर्फ Bluetooth version न देखें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
     },
     {
       "title": "जरूरी features चुनें",
-      "description": "Calls, notifications, GPS, payments और LTE में से वास्तविक जरूरत चुनें; carrier/issuer support अलग जाँचें। Watch में NFC होने का मतलब हर bank/payment network compatible होना नहीं; supported country और issuer list देखें।"
+      "description": "Calls, notifications, GPS, payments और LTE में से वास्तविक जरूरत चुनें; carrier/issuer support अलग जाँचें। इस चरण में 'जरूरी features चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Sensor claims की सीमा समझें",
-      "description": "Health tracking को trend/fitness information मानें; medical decision के लिए approved device और clinician का उपयोग करें। Watch की marketing में “health monitoring” लिखा हो तो regulatory/medical approval का scope पढ़ें।"
+      "description": "Health tracking को trend/fitness information मानें; medical decision के लिए approved device और clinician का उपयोग करें। इस चरण में 'Sensor claims की सीमा समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Battery estimate और charger देखें",
-      "description": "Always-on, GPS और LTE usage वाले reviews पढ़ें; charger type और battery replacement policy पूछें। Proprietary charging puck और battery replacement support भी long-term cost में जोड़ें।"
+      "description": "Always-on, GPS और LTE usage वाले reviews पढ़ें; charger type और battery replacement policy पूछें। इस चरण में 'Battery estimate और charger देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Water rating और strap जाँचें",
-      "description": "Manual में swimming/shower restrictions पढ़ें। Strap fit, skin comfort और warranty conditions देखें। Strap material skin sensitivity और sports comfort पर असर डाल सकता है।"
+      "description": "Manual में swimming/shower restrictions पढ़ें। Strap fit, skin comfort और warranty conditions देखें। इस चरण में 'Water rating और strap जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     },
     {
       "title": "Security और reset तैयार रखें",
-      "description": "PIN, lost-device feature और app permissions सेट करें; बेचने से पहले unpair, backup और factory reset करें। Pairing हटाने या watch बेचने से पहले backup, unpair और factory reset का सही क्रम अपनाएँ ताकि personal data तथा activation lock की समस्या न रहे।"
+      "description": "PIN, lost-device feature और app permissions सेट करें; बेचने से पहले unpair, backup और factory reset करें। इस चरण में 'Security और reset तैयार रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "heading": "Sensor claims की सीमा समझें",
+      "heading": "Health sensors की readings की सीमा समझें",
       "paragraphs": [
         "Heart-rate, SpO₂, temperature, ECG या sleep tracking को medical diagnosis न मानें। Sensor reading movement, skin contact, fit, tattoo और device model से प्रभावित हो सकती है।",
         "यदि health concern है तो clinical measurement और qualified clinician की सलाह लें। Watch की marketing में “health monitoring” लिखा हो तो regulatory/medical approval का scope पढ़ें।"
@@ -112,7 +112,7 @@
       "answer": "Data backup, account unpair/remove, activation lock disable और factory reset की manufacturer प्रक्रिया अपनाएँ; personal health data मिटने की पुष्टि करें।"
     }
   ],
-  "conclusion": "Watch खरीदने के बाद firmware update करें, screen lock/PIN लगाएँ और lost-device feature enable करें। App permissions में location, contacts और health data का access देखें। Pairing हटाने या watch बेचने से पहले backup, unpair और factory reset का सही क्रम अपनाएँ ताकि personal data तथा activation lock की समस्या न रहे। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Phone compatibility verify करें। इसके बाद जरूरी features चुनें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Bluetooth SIG",
