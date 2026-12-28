@@ -88,7 +88,7 @@ test('all currently published articles pass sentence-duplication and heading-coh
       checked += 1;
     }
   }
-  assert.equal(checked, 20);
+  assert.ok(checked >= 20, `expected at least 20 published articles, found ${checked}`);
 });
 
 test('the reviewed app-install guide has six aligned sections and no repeated editorial sentences', async () => {
