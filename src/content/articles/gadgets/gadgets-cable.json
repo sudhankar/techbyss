@@ -13,7 +13,7 @@
     "E-marker",
     "DisplayPort"
   ],
-  "intro": "USB-C का आकार देखकर cable की speed या charging तय नहीं होती। सही cable चुनने के लिए data standard, USB Power Delivery, E-marker और device compatibility समझें। USB-C एक connector का आकार और reversible plug design बताता है, पूरी cable capability नहीं। दो USB-C cables देखने में एक जैसी हो सकती हैं, लेकिन एक केवल USB 2.0 data दे सकती है जबकि दूसरी तेज data या video signal support कर सकती है। इसलिए खरीदते समय packaging/specification पर data speed, power rating और supported features अलग-अलग देखें। Charging के लिए तीन चीजें साथ काम करती हैं: charger, cable और phone/laptop. USB Power Delivery में charger और device अपनी supported power profile negotiate करते हैं।",
+  "intro": "USB-C का आकार देखकर cable की speed या charging तय नहीं होती। सही cable चुनने के लिए data standard, USB Power Delivery, E-marker और device compatibility समझें। 0 data दे सकती है जबकि दूसरी तेज data या video signal support कर सकती है। इस लेख में Device की जरूरत लिखें और Cable पर केवल connector नहीं देखें पर क्रम से चर्चा है। व्यावहारिक शुरुआत Device की जरूरत लिखें से करें और परिणाम जाँचें। इसके बाद Charger और device की rating मिलाएँ के बारे में भी जानें।",
   "keyPoints": [
     "Device की जरूरत लिखें — Phone/laptop का charging wattage, external SSD की data speed और monitor की display requirement अलग note करें।",
     "Cable पर केवल connector नहीं देखें — USB-C के साथ data standard, power rating, E-marker/certification और video support की specification देखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Device की जरूरत लिखें",
-      "description": "Phone/laptop का charging wattage, external SSD की data speed और monitor की display requirement अलग note करें। इसलिए खरीदते समय packaging/specification पर data speed, power rating और supported features अलग-अलग देखें।"
+      "description": "Phone/laptop का charging wattage, external SSD की data speed और monitor की display requirement अलग note करें। इस चरण में 'Device की जरूरत लिखें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Cable पर केवल connector नहीं देखें",
-      "description": "USB-C के साथ data standard, power rating, E-marker/certification और video support की specification देखें। केवल “100 W cable” लिखे होने से हर device उतनी power नहीं लेगा।"
+      "description": "USB-C के साथ data standard, power rating, E-marker/certification और video support की specification देखें। इस चरण में 'Cable पर केवल connector नहीं देखें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Charger और device की rating मिलाएँ",
-      "description": "USB-PD profile, charger output और device input compare करें; सबसे कम supported component वास्तविक सीमा तय करेगा। Laptop charging के लिए device manufacturer की required wattage तथा cable की rating दोनों match करें।"
+      "description": "USB-PD profile, charger output और device input compare करें; सबसे कम supported component वास्तविक सीमा तय करेगा। इस चरण में 'Charger और device की rating मिलाएँ' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Data speed test की अपेक्षा तय करें",
-      "description": "USB 2.0 और USB 3.x/USB4 cable के फर्क को समझें; SSD/drive port भी उसी standard को support करे। Computer के port और cable दोनों में वही तेज standard support होना चाहिए।"
+      "description": "USB 2। 0 और USB 3। x/USB4 cable के फर्क को समझें; SSD/drive port भी उसी standard को support करे। इस चरण में 'Data speed test की अपेक्षा तय करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Display support verify करें",
-      "description": "Laptop port में DisplayPort Alt Mode/USB4/Thunderbolt support और monitor input की पुष्टि करें। Cable का “charging only” होना या data/video support सीमित होना packaging में लिखा हो सकता है; अस्पष्ट listing से बचें।"
+      "description": "Laptop port में DisplayPort Alt Mode/USB4/Thunderbolt support और monitor input की पुष्टि करें। इस चरण में 'Display support verify करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "पहले उपयोग में cable जाँचें",
-      "description": "Charging stability, heat, connector fit और file transfer test करें; damaged cable तुरंत बदलें। एक ही cable को power bank, phone, SSD और monitor के लिए लेने से पहले उन सभी के required power/data/video standards की तुलना करें।"
+      "description": "Charging stability, heat, connector fit और file transfer test करें; damaged cable तुरंत बदलें। इस चरण में 'पहले उपयोग में cable जाँचें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "सही standard-compliant USB-PD system में power negotiation device की जरूरत के अनुसार होती है। फिर भी reputable certified cable/charger लें और damaged/unknown accessory से बचें।"
     }
   ],
-  "conclusion": "Cable खरीदने के बाद connector में ढील, गर्मी, intermittent disconnect और charging drop देखें। Phone/laptop को charge करते समय cable को मोड़कर या दबाकर इस्तेमाल न करें। Damaged insulation या exposed wire हो तो बदलें। एक ही cable को power bank, phone, SSD और monitor के लिए लेने से पहले उन सभी के required power/data/video standards की तुलना करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Device की जरूरत लिखें। इसके बाद Cable पर केवल connector नहीं देखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना पुष्टि कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "USB Implementers Forum",
