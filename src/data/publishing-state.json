@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-28T12:17:48.381Z",
-  "lastRunDate": "2026-12-28",
-  "categoryCursor": 3,
+  "lastPublishedAt": "2026-12-28T20:17:53.675Z",
+  "lastRunDate": "2026-12-29",
+  "categoryCursor": 4,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -53,32 +53,26 @@
     "mobile-apps-app-guides": 9
   },
   "dailyStats": {
-    "date": "2026-12-28",
-    "publishedCount": 2,
+    "date": "2026-12-29",
+    "publishedCount": 1,
     "publishedCategories": [
-      "mobile-tips",
-      "pc-tips"
+      "technology"
     ],
     "queuePublished": [
       {
-        "file": "mobile-tips-battery-usage.json",
-        "slug": "mobile-tips-battery-usage",
-        "category": "mobile-tips",
-        "publishedAt": "2026-12-27T20:00:59.382Z"
-      },
-      {
-        "file": "pc-tips-ask-anager.json",
-        "slug": "pc-tips-ask-anager",
-        "category": "pc-tips",
-        "publishedAt": "2026-12-28T12:17:48.381Z"
+        "file": "technology-cloud-storage.json",
+        "slug": "technology-cloud-storage",
+        "category": "technology",
+        "publishedAt": "2026-12-28T20:17:53.675Z"
       }
     ]
   },
-  "queueCategoryCursor": 4,
+  "queueCategoryCursor": 6,
   "queueSourceCursors": {
     "mobile-tips": 1,
     "pc-tips": 1,
-    "ai-technology": 1
+    "ai-technology": 1,
+    "internet-digital-services": 1
   },
   "queueSourceUrls": [
     "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility",
@@ -108,17 +102,19 @@
     "https://www.makeuseof.com/unpatched-router-security-flaws",
     "https://openai.com/index/chatgpt-financial-services-updates",
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "https://huggingface.co/blog/adaptionlabs/autoscientist-automating-model-training"
+    "https://huggingface.co/blog/adaptionlabs/autoscientist-automating-model-training",
+    "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+    "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026"
   ],
   "queueRefillStats": {
-    "date": "2026-12-27",
+    "date": "2026-12-29",
     "generatedCount": 1
   },
   "queueRefill": {
-    "date": "2026-12-27",
-    "lastGeneratedAt": "2026-12-27T10:40:34.207Z",
-    "lastCategory": "ai-technology",
-    "lastTitle": "आर्टिफिशियल इंटेलिजेंस में भविष्य की तकनीक: नए एआई मॉडल्स की क्षमताएँ और सुरक्षा",
+    "date": "2026-12-29",
+    "lastGeneratedAt": "2026-12-28T20:20:07.576Z",
+    "lastCategory": "internet-digital-services",
+    "lastTitle": "एआई-संचालित साइबर हमलों से डिजिटल खातों और क्लाउड सेवाओं को कैसे सुरक्षित रखें",
     "attempts": 2
   }
 }
