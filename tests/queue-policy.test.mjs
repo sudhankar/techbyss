@@ -4,17 +4,17 @@ import { readFile } from 'node:fs/promises';
 import { refillBudgetForDate, validateQueuedArticle, orderedQueueCandidates } from '../scripts/lib/queue-policy.mjs';
 
 function validArticle(overrides = {}) {
-  const paragraph = Array.from({ length: 85 }, (_, i) => `उदाहरण ${i + 1} में उपयोगकर्ता पहले स्थिति दर्ज करता है, फिर उपलब्ध विकल्पों की तुलना और परिणाम की पुष्टि करता है।`).join(' ');
+  const paragraphFor = (sectionIndex, paragraphIndex) => Array.from({ length: 85 }, (_, i) => `ईमेल सुरक्षा सेक्शन ${sectionIndex + 1} पैराग्राफ ${paragraphIndex + 1} उदाहरण ${i + 1} में उपयोगकर्ता पहले स्थिति दर्ज करता है, फिर उपलब्ध विकल्पों की तुलना और परिणाम की पुष्टि करता है।`).join(' ');
   return {
     slug: 'email-security-guide',
     title: 'ईमेल खाते को सुरक्षित रखने की checklist',
     description: 'ईमेल खाते की सुरक्षा के लिए पासवर्ड, बहु-स्तरीय प्रमाणीकरण, रिकवरी विकल्प और अनजान access की व्यवस्थित जाँच करना सीखें। यह मार्गदर्शिका सुरक्षित प्रक्रिया और परिणाम की पुष्टि भी समझाती है।',
-    intro: 'ईमेल सुरक्षा का विस्तृत परिचय। '.repeat(35),
-    conclusion: 'ईमेल खाते की सुरक्षा के लिए नियमित जाँच, सुरक्षित रिकवरी और बहु-स्तरीय प्रमाणीकरण अपनाएँ। '.repeat(5),
+    intro: 'ईमेल सुरक्षा का विस्तृत परिचय। इस लेख में account recovery, login alerts और MFA के बीच संबंध समझें। पहले अपने account में recovery email और phone number की मौजूदा स्थिति देखें। फिर sessions और forwarding settings की जाँच करें। किसी अनजान login पर link दबाने के बजाय official account page खोलें। हर बदलाव के बाद दूसरे device से sign-in करके परिणाम verify करें। अपने निष्कर्ष सुरक्षित जगह लिखें ताकि आगे समस्या आए तो तुलना कर सकें।',
+    conclusion: 'ईमेल खाते की सुरक्षा के लिए नियमित जाँच करें। Recovery email और phone number वर्तमान रखें। नया login दिखे तो official account page से session की पुष्टि करें। बदलाव के बाद दूसरे device से sign-in जाँचें और recovery details सुरक्षित स्थान पर रखें। इससे समस्या आने पर अगला कदम स्पष्ट रहेगा।',
     keyPoints: ['पासवर्ड और passkey में अंतर समझें तथा सुरक्षित विकल्प चुनें', 'MFA को उपलब्ध सुरक्षित तरीके से चालू करें और recovery जाँचें', 'Recovery details की वर्तमान स्थिति और पहुँच सत्यापित करें', 'Forwarding और linked access की अनजान entries हटाएँ', 'संदिग्ध login पर सुरक्षित channel से कार्रवाई करें'],
-    sections: Array.from({ length: 6 }, (_, i) => ({ heading: `ईमेल सुरक्षा का व्यावहारिक सेक्शन ${i + 1}`, paragraphs: [paragraph, paragraph] })),
-    steps: Array.from({ length: 6 }, (_, i) => ({ title: `ईमेल सुरक्षा चरण ${i + 1}`, description: 'पहले मौजूदा स्थिति जाँचें, फिर उपलब्ध विकल्प चुनें और अंत में दूसरे device या सुरक्षित तरीके से परिणाम verify करें। '.repeat(3) })),
-    faq: Array.from({ length: 5 }, (_, i) => ({ q: `ईमेल सुरक्षा से जुड़ा प्रश्न ${i + 1}?`, a: 'उत्तर में इस सुविधा का उद्देश्य, उसका असर, उपलब्ध विकल्प और बदलाव के बाद परिणाम जाँचने का तरीका स्पष्ट किया गया है। '.repeat(2) })),
+    sections: Array.from({ length: 6 }, (_, i) => ({ heading: `ईमेल सुरक्षा का व्यावहारिक सेक्शन ${i + 1}`, paragraphs: [paragraphFor(i, 0), paragraphFor(i, 1)] })),
+    steps: Array.from({ length: 6 }, (_, i) => ({ title: `ईमेल सुरक्षा चरण ${i + 1}`, description: `चरण ${i + 1} में मौजूदा स्थिति जाँचें और उसका विवरण दर्ज करें। चरण ${i + 1} के उपलब्ध विकल्पों की तुलना करें तथा account पर उसके असर को समझें। अंत में device ${i + 1} पर परिणाम verify करें।` })),
+    faq: Array.from({ length: 5 }, (_, i) => ({ q: `ईमेल सुरक्षा से जुड़ा प्रश्न ${i + 1}?`, a: `प्रश्न ${i + 1} के संदर्भ में सुविधा का उद्देश्य और account पर उसका असर समझें। प्रश्न ${i + 1} के विकल्पों की तुलना करें और बदलाव के बाद सुरक्षित तरीके से परिणाम जाँचें।` })),
     tags: ['ईमेल', 'सुरक्षा', 'MFA', 'रिकवरी'],
     sources: [{ publisher: 'Example A', title: 'Official guide A', url: 'https://example.com/a' }, { publisher: 'Example B', title: 'Official guide B', url: 'https://example.org/b' }],
     ...overrides,

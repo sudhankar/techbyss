@@ -107,3 +107,18 @@ test('all articles remaining in the live queue are approved, unique, and structu
   }
   assert.ok(counts.size <= allowedCategories.size);
 });
+
+
+test('daily workflow publishes existing stock before refilling for a future run', async () => {
+  const workflow = await readFile(new URL('../.github/workflows/daily-content.yml', import.meta.url), 'utf8');
+  assert.ok(workflow.indexOf('Publish one article that was already approved before this run') < workflow.indexOf('Refill the approved article queue for a future publishing run'));
+});
+
+test('article step renderer does not add decorative arrows or a second ordered-list number', async () => {
+  const page = await readFile(new URL('../src/pages/[category]/[slug].astro', import.meta.url), 'utf8');
+  const styles = await readFile(new URL('../src/styles/global.css', import.meta.url), 'utf8');
+  assert.match(page, /class="step-number"/);
+  assert.doesNotMatch(page, /step-arrow|aria-hidden="true">↓/);
+  assert.match(styles, /article-steps ol\{list-style:none/);
+  assert.doesNotMatch(styles, /step-arrow/);
+});

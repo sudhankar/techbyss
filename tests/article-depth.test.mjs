@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
+import { validateEditorialCoherence } from '../scripts/lib/editorial-quality.mjs';
 
 const readJson = async (relative) => JSON.parse(await readFile(new URL(relative, import.meta.url), 'utf8'));
 const countWords = (value) => (String(value || '').match(/[\p{L}\p{N}]+/gu) || []).length;
@@ -72,4 +73,27 @@ test('replaced published evergreen guides meet the same depth standard', async (
     assert.ok(article.faq.length >= 5);
     assert.ok(article.steps.length >= 5);
   }
+});
+
+
+test('all currently published articles pass sentence-duplication and heading-coherence checks', async () => {
+  const root = new URL('../src/content/articles/', import.meta.url);
+  const categories = await readdir(root, { withFileTypes: true });
+  let checked = 0;
+  for (const category of categories.filter((entry) => entry.isDirectory())) {
+    const files = await readdir(new URL(`${category.name}/`, root));
+    for (const file of files.filter((name) => name.endsWith('.json'))) {
+      const article = JSON.parse(await readFile(new URL(`${category.name}/${file}`, root), 'utf8'));
+      assert.deepEqual(validateEditorialCoherence(article), [], `${category.name}/${file}`);
+      checked += 1;
+    }
+  }
+  assert.equal(checked, 20);
+});
+
+test('the reviewed app-install guide has six aligned sections and no repeated editorial sentences', async () => {
+  const article = await readJson('../src/content/articles/mobile-apps/app-install-checklist.json');
+  assert.equal(article.sections.length, 6);
+  assert.deepEqual(validateEditorialCoherence(article), []);
+  assert.ok(countTotalWords(article) >= 1400);
 });

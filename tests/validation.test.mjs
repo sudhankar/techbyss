@@ -2,6 +2,19 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from '../scripts/lib/validation.mjs';
 import { extractPublishedDate, stripHtml } from '../scripts/lib/source-reader.mjs';
+import { validateEditorialCoherence } from '../scripts/lib/editorial-quality.mjs';
+
+
+test('editorial gate rejects a heading whose section discusses a different topic', () => {
+  const article = { sections: [{ heading: 'Permissions को feature से मिलाएँ', paragraphs: ['Reviews और ratings पढ़ें तथा शिकायतों के उत्तर देखें।', 'Download count को अकेले भरोसे का प्रमाण न मानें।'] }] };
+  assert.ok(validateEditorialCoherence(article).some((message) => message.includes('शीर्षक')));
+});
+
+test('editorial gate rejects a sentence repeated between intro and main section', () => {
+  const repeated = 'यह वाक्य उदाहरण के रूप में बार-बार दोहराया गया है और पाठक को नई जानकारी नहीं देता।';
+  const article = { intro: repeated, sections: [{ heading: 'विषय की जाँच करें', paragraphs: [repeated, 'यह अलग जानकारी वाला दूसरा पैराग्राफ है।'] }] };
+  assert.ok(validateEditorialCoherence(article).some((message) => message.includes('दोहराया')));
+});
 
 test('slug generator produces stable lowercase URL segments', () => {
   assert.equal(makeSlug('AI की नई सुविधा! 2026'), 'ai-2026');
