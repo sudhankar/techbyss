@@ -13,7 +13,7 @@
     "filters",
     "search operators"
   ],
-  "intro": "Gmail में जरूरी बैंक, काम और account-recovery mail को अलग रखें। Labels, Filters, Search और Archive को computer पर क्रम से बनाना सीखें। Gmail में label और folder एक ही चीज नहीं हैं। Folder-based service में message एक जगह रखा जा सकता है, जबकि Gmail label एक message पर कई labels लगा सकता है। उदाहरण के लिए बिजली बिल वाले mail पर “Bills” और “2026” दोनों labels लग सकते हैं। Label message को inbox से अपने-आप नहीं हटाता; Archive अलग action है। इस अंतर को समझकर system बनाना जरूरी है। पहले केवल 4–6 labels बनाएँ: Action Required, Bills, Purchases, Travel, Work और Reference।",
+  "intro": "Gmail में जरूरी बैंक, काम और account-recovery mail को अलग रखें। Labels, Filters, Search और Archive को computer पर क्रम से बनाना सीखें। इस लेख में पहले Labels बनाएँ और एक sender की पहचान करें पर क्रम से चर्चा है। व्यावहारिक शुरुआत पहले Labels बनाएँ से करें और परिणाम जाँचें। इसके बाद Search criteria भरें के बारे में भी जानें। इसके बाद Filter बनाएँ और केवल Label लगाएँ के बारे में भी जानें। इस जाँच को समय-समय पर दोहराएँ और बदलाव का record रखें।",
   "keyPoints": [
     "पहले Labels बनाएँ — Gmail computer पर left panel के Labels के पास Create new label चुनें। “Bills”, “Work” और “Action Required” जैसे सीमित, समझने योग्य नाम रखें।",
     "एक sender की पहचान करें — किसी असली invoice mail को खोलें और From address का पूरा domain देखें। Display name पर भरोसा न करें; sender की legitimacy पहले verify करें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "पहले Labels बनाएँ",
-      "description": "Gmail computer पर left panel के Labels के पास Create new label चुनें। “Bills”, “Work” और “Action Required” जैसे सीमित, समझने योग्य नाम रखें। इस अंतर को समझकर system बनाना जरूरी है।"
+      "description": "Gmail computer पर left panel के Labels के पास Create new label चुनें। “Bills”, “Work” और “Action Required” जैसे सीमित, समझने योग्य नाम रखें।"
     },
     {
       "title": "एक sender की पहचान करें",
-      "description": "किसी असली invoice mail को खोलें और From address का पूरा domain देखें। Display name पर भरोसा न करें; sender की legitimacy पहले verify करें। हर label का उद्देश्य स्पष्ट रखें, नहीं तो बहुत अधिक labels खोज को कठिन बना देंगे।"
+      "description": "किसी असली invoice mail को खोलें और From address का पूरा domain देखें। Display name पर भरोसा न करें; sender की legitimacy पहले verify करें।"
     },
     {
       "title": "Search criteria भरें",
-      "description": "Search options में From, Subject और Has the words भरें। Search दबाकर 5–10 matching messages खोलें और गलत matches भी देखें। फिर search options में “Create filter” चुनें।"
+      "description": "Search options में From, Subject और Has the words भरें। Search दबाकर 5–10 matching messages खोलें और गलत matches भी देखें।"
     },
     {
       "title": "Filter बनाएँ और केवल Label लगाएँ",
-      "description": "Create filter चुनें, Apply the label टिक करें और सही label चुनें। पहले चरण में auto-delete या forwarding action न जोड़ें। बैंक alert, password reset और security warning के लिए auto-delete filter न बनाएं।"
+      "description": "Create filter चुनें, Apply the label टिक करें और सही label चुनें। पहले चरण में auto-delete या forwarding action न जोड़ें।"
     },
     {
       "title": "Filter का परिणाम जाँचें",
-      "description": "कुछ दिनों बाद वही search दोबारा चलाएँ। जरूरी mail Inbox में रह रहे हैं और केवल intended label लग रहा है, यह पुष्टि करें। `older_than:1y` जैसे search से पुराना mail मिल सकता है; bulk delete करने से पहले result count और sample messages जाँचें।"
+      "description": "कुछ दिनों बाद वही search दोबारा चलाएँ। जरूरी mail Inbox में रह रहे हैं और केवल intended label लग रहा है, यह पुष्टि करें। इस चरण में 'Filter का परिणाम जाँचें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "गलत rule हटाएँ और mail वापस पाएँ",
-      "description": "Settings > Filters and blocked addresses में rule edit/delete करें। Archive mail All Mail/Search से खोजें; Trash mail Trash से निर्धारित अवधि के भीतर restore करें। किसी महत्वपूर्ण mail का backup चाहिए तो उसे local export या trusted archive में रखें।"
+      "description": "Settings > Filters and blocked addresses में rule edit/delete करें। Archive mail All Mail/Search से खोजें; Trash mail Trash से निर्धारित अवधि के भीतर restore करें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "Settings > Filters and blocked addresses में rule edit या delete करें। फिर query को अधिक specific बनाकर पहले Search preview देखें। पहले से affected messages को search और bulk selection से ठीक किया जा सकता है।"
     }
   ],
-  "conclusion": "Archive और Delete का फर्क याद रखें: Archive message को Inbox से हटाकर All Mail में रखता है; Delete message को Trash में भेजता है, जहाँ वह service की retention अवधि तक रह सकता है। गलत filter लगा हो तो Settings में Filters and blocked addresses में जाकर उसे Edit या Delete करें। पहले से label लगे messages को search करके सही label दें। किसी महत्वपूर्ण mail का backup चाहिए तो उसे local export या trusted archive में रखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: पहले Labels बनाएँ। इसके बाद एक sender की पहचान करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना पुष्टि कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Gmail Help",
