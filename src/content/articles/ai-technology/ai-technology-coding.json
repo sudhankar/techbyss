@@ -12,7 +12,7 @@
     "software testing",
     "dependency review"
   ],
-  "intro": "AI coding assistant से code जल्दी बन सकता है, लेकिन उसे चलाने से पहले logic, dependencies, permissions और secrets की समीक्षा करना जरूरी है। AI से बना code किसी नए developer के लिखे code की तरह ही माना जाना चाहिए: वह उपयोगी हो सकता है, पर अपने-आप सही या सुरक्षित प्रमाणित नहीं होता। वह ऐसी library सुझा सकता है जो पुरानी हो, गलत API इस्तेमाल कर सकता है या edge case छोड़ सकता है। इसलिए generated code को सीधे production में डालने के बजाय पहले छोटे test project या अलग branch में रखें। काम शुरू करने से पहले AI को पूरा production secret, API key, customer database या निजी repository का संवेदनशील हिस्सा न दें।",
+  "intro": "AI coding assistant से code जल्दी बन सकता है, लेकिन उसे चलाने से पहले logic, dependencies, permissions और secrets की समीक्षा करना जरूरी है। इस लेख में Generated code को test के बाद अपनाएँ और पर्यावरण स्पष्ट लिखें पर क्रम से चर्चा है। व्यावहारिक शुरुआत काम को छोटे हिस्से में बाँटें से करें और परिणाम जाँचें। इसके बाद Diff और dependencies पढ़ें के बारे में भी जानें। इस जाँच को समय-समय पर दोहराएँ और बदलाव का record रखें।",
   "keyPoints": [
     "काम को छोटे हिस्से में बाँटें — AI को एक साथ पूरा application न लिखवाएँ। पहले एक function या स्पष्ट bug दें और expected input-output बताएं।",
     "पर्यावरण स्पष्ट लिखें — Language, framework, version, operating system और उपलब्ध libraries बताएँ; real secrets की जगह dummy values दें।",
@@ -23,32 +23,32 @@
   "steps": [
     {
       "title": "काम को छोटे हिस्से में बाँटें",
-      "description": "AI को एक साथ पूरा application न लिखवाएँ। पहले एक function या स्पष्ट bug दें और expected input-output बताएं। इसलिए generated code को सीधे production में डालने के बजाय पहले छोटे test project या अलग branch में रखें।"
+      "description": "AI को एक साथ पूरा application न लिखवाएँ। पहले एक function या स्पष्ट bug दें और expected input-output बताएं। इस चरण में 'काम को छोटे हिस्से में बाँटें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "पर्यावरण स्पष्ट लिखें",
-      "description": "Language, framework, version, operating system और उपलब्ध libraries बताएँ; real secrets की जगह dummy values दें। AI से code के साथ assumptions, dependencies, error handling और test cases भी माँगें; इससे समीक्षा का आधार मिलता है।"
+      "description": "Language, framework, version, operating system और उपलब्ध libraries बताएँ; real secrets की जगह dummy values दें। इस चरण में 'पर्यावरण स्पष्ट लिखें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Diff और dependencies पढ़ें",
-      "description": "देखें कि AI ने कौन-सी files बदलीं और package.json/lockfile में क्या नया आया। अनजान dependency को registry पर जाँचें। Database migration, authentication, payment, file upload और permission वाले code को अलग से पढ़ें; केवल test pass होना security review का विकल्प नहीं है।"
+      "description": "देखें कि AI ने कौन-सी files बदलीं और package। json/lockfile में क्या नया आया। अनजान dependency को registry पर जाँचें। इस चरण में 'Diff और dependencies पढ़ें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Tests अलग से चलाएँ",
-      "description": "Unit tests, lint और relevant integration tests चलाएँ। Failure को छिपाने के लिए test हटाने या assertion कमजोर करने न दें। यदि code file path, shell command या SQL input लेता है तो path traversal, command injection और parameterised query जैसे जोखिम देखें।"
+      "description": "Unit tests, lint और relevant integration tests चलाएँ। Failure को छिपाने के लिए test हटाने या assertion कमजोर करने न दें। इस चरण में 'Tests अलग से चलाएँ' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Security-sensitive हिस्से जाँचें",
-      "description": "Authentication, authorisation, SQL, file access, uploads और cryptography की स्वतंत्र समीक्षा करें। dependency के नाम और version package registry में जाँचें; अनजान package को केवल इसलिए install न करें कि AI ने उसे सुझाया है।"
+      "description": "Authentication, authorisation, SQL, file access, uploads और cryptography की स्वतंत्र समीक्षा करें। इस चरण में 'Security-sensitive हिस्से जाँचें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "छोटे चरण में deploy करें",
-      "description": "पहले staging पर चलाएँ, logs देखें और rollback का तरीका तैयार रखें; उसके बाद ही production में बदलें। Code review में किसी दूसरे developer से security-sensitive हिस्से की जाँच कराएँ और production deploy के बाद logs तथा error rate देखें।"
+      "description": "पहले staging पर चलाएँ, logs देखें और rollback का तरीका तैयार रखें; उसके बाद ही production में बदलें। इस चरण में 'छोटे चरण में deploy करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     }
   ],
   "sections": [
     {
-      "heading": "काम को छोटे हिस्से में बाँटें",
+      "heading": "Generated code को test के बाद अपनाएँ",
       "paragraphs": [
         "AI से बना code किसी नए developer के लिखे code की तरह ही माना जाना चाहिए: वह उपयोगी हो सकता है, पर अपने-आप सही या सुरक्षित प्रमाणित नहीं होता।",
         "वह ऐसी library सुझा सकता है जो पुरानी हो, गलत API इस्तेमाल कर सकता है या edge case छोड़ सकता है। इसलिए generated code को सीधे production में डालने के बजाय पहले छोटे test project या अलग branch में रखें।"
@@ -112,7 +112,7 @@
       "answer": "Payment, login, personal data, encryption, admin permissions या production database बदलने वाले code में qualified reviewer से review कराएँ।"
     }
   ],
-  "conclusion": "यदि code समझ में नहीं आता, test fail होता है या generated dependency असामान्य network/file access माँगती है, तो change रोकें। छोटे commits रखें ताकि खराब बदलाव वापस हो सके। Code review में किसी दूसरे developer से security-sensitive हिस्से की जाँच कराएँ और production deploy के बाद logs तथा error rate देखें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: काम को छोटे हिस्से में बाँटें। इसके बाद पर्यावरण स्पष्ट लिखें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना पुष्टि कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "NIST",
