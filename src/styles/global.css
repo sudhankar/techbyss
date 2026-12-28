@@ -588,7 +588,6 @@ a:hover { color: var(--cyan); }
 .article-steps .step-number{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--violet));color:#15121d;font-weight:900}
 .article-steps h3{font-size:15px;margin:1px 0 4px;color:var(--text)}
 .article-steps p{font-size:14px;line-height:1.75;color:#c9c7d4;margin:0}
-.article-steps .step-arrow{position:absolute;left:24px;bottom:-18px;z-index:2;color:var(--cyan);font-weight:900;font-size:16px}
 @media(max-width:600px){.article-steps{padding:15px}.topic-visual .visual-label{font-size:9px}}
 
 
@@ -803,7 +802,6 @@ body {
   font-size: 14px;
   line-height: 1.85;
 }
-.article-steps .step-arrow { color: #087f8c; }
 
 .article-section h2 {
   color: #173a52;
