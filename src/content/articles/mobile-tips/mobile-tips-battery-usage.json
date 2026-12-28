@@ -1,135 +1,137 @@
 {
   "title": "Android और iPhone में Battery Usage Report पढ़कर असली खपत समझें",
   "slug": "mobile-tips-battery-usage",
-  "description": "Battery percentage गिरने का कारण जानने के लिए app usage, screen time, background activity और signal को अलग-अलग पढ़ना सीखें।",
+  "description": "फोन की Battery Usage Report में app, system activity, screen time और कमजोर signal का असर अलग-अलग पहचानें। Android और iPhone के लिए आसान जाँच और troubleshooting सीखें।",
   "category": "mobile-tips",
   "pubDate": "2026-12-27T20:00:59.382Z",
+  "updatedDate": "2026-12-28T10:30:00+05:30",
   "author": "TechBySS Editorial Desk",
-  "readingTime": 7,
+  "readingTime": 9,
   "tags": [
     "battery usage",
     "Android battery",
     "iPhone battery",
-    "battery health"
+    "battery health",
+    "phone troubleshooting"
   ],
-  "intro": "Battery percentage गिरने का कारण जानने के लिए app usage, screen time, background activity और signal को अलग-अलग पढ़ना सीखें। Battery usage report बताती है कि चुनी गई अवधि में किन apps और phone features ने कितनी battery इस्तेमाल की। यह किसी एक app को दोषी ठहराने का प्रमाण नहीं; screen-on time, mobile signal, GPS, camera और system updates भी खपत बढ़ा सकते हैं। तुलना करते समय समान समय अवधि देखें—आज की 6 घंटे की रिपोर्ट को कल के पूरे दिन से तुलना न करें। Android में Settings खोलकर Battery या Battery usage section खोजें।",
+  "intro": "फोन की battery जल्दी घटे तो सबसे पहले यह जानना जरूरी है कि ऊर्जा किस काम में खर्च हुई। Battery Usage Report इसी सवाल का शुरुआती जवाब देती है, लेकिन सूची में सबसे ऊपर दिखने वाला app अपने-आप खराब या दोषी साबित नहीं होता। लंबे समय तक video देखना, navigation चलाना, कमजोर mobile signal और screen का अधिक उपयोग भी खपत बढ़ा सकते हैं। इस गाइड में Android और iPhone की रिपोर्ट खोलने, उसका सही अर्थ समझने और बिना जरूरी सुविधा बंद किए समस्या की जाँच करने का तरीका बताया गया है।",
   "keyPoints": [
-    "समान अवधि चुनें — Battery graph में वही 24 घंटे या वही charge cycle देखें; अलग अवधि की app percentages सीधे compare न करें।",
-    "Top app और system activity पहचानें — Foreground/background, screen-on और system components को साथ पढ़ें। High percentage के पीछे long usage हो सकता है।",
-    "Permissions जाँचें — Unusual background app की location, background refresh और notifications जरूरत अनुसार सीमित करें।",
-    "Signal और screen प्रभाव देखें — कम signal, अधिक brightness, GPS, camera और hotspot usage का समय note करें।",
-    "Battery health अलग देखें — Maximum capacity/health status को usage graph से अलग समझें; sudden shutdown या swelling पर service लें।"
+    "Android और iPhone में battery report खोलने का रास्ता अलग है; कुछ Android brands में menu का नाम भी बदलता है।",
+    "किसी app का ऊँचा प्रतिशत तभी समझ आता है जब उसके इस्तेमाल का समय और background activity भी देखी जाए।",
+    "एक जैसी अवधि की reports की तुलना करें; अलग-अलग समय के आंकड़े सीधे मिलाना भ्रामक हो सकता है।",
+    "कमजोर signal, screen, hotspot और location जैसी गतिविधियों को app usage से अलग पहचानें।",
+    "Battery Usage मौजूदा खपत बताती है, जबकि Battery Health बैटरी की क्षमता और उम्र से जुड़ी जानकारी देती है।"
   ],
   "steps": [
     {
-      "title": "समान अवधि चुनें",
-      "description": "Battery graph में वही 24 घंटे या वही charge cycle देखें; अलग अवधि की app percentages सीधे compare न करें। तुलना करते समय समान समय अवधि देखें—आज की 6 घंटे की रिपोर्ट को कल के पूरे दिन से तुलना न करें।"
+      "title": "रिपोर्ट खोलने से पहले फोन की जानकारी लिखें",
+      "description": "फोन का model, Android या iOS version और जाँच की तारीख नोट करें। इससे बाद में menu का नाम अलग मिलने पर भ्रम नहीं होगा और आप दो अलग समय की reports को गलती से एक जैसा नहीं मानेंगे।"
     },
     {
-      "title": "Top app और system activity पहचानें",
-      "description": "Foreground/background, screen-on और system components को साथ पढ़ें। High percentage के पीछे long usage हो सकता है। किसी app का प्रतिशत अधिक होना कभी-कभी सामान्य है यदि आपने उसे video, navigation या camera के लिए लंबे समय उपयोग किया हो।"
+      "title": "Android में Battery usage तक जाएँ",
+      "description": "Settings खोलें और Battery या Battery usage खोजें। Google Pixel पर Settings > Battery > Battery usage में जाकर View by apps और View by systems जैसे विकल्प देखें; दूसरे निर्माताओं के फोन में यही सुविधा किसी मिलते-जुलते नाम से मिल सकती है।"
     },
     {
-      "title": "Permissions जाँचें",
-      "description": "Unusual background app की location, background refresh और notifications जरूरत अनुसार सीमित करें। App को force-close करना हर समय battery बचाता है, ऐसा मानना गलत है; बार-बार restart करने से उल्टा खर्च हो सकता है।"
+      "title": "iPhone में संबंधित दिन चुनें",
+      "description": "Settings > Battery खोलें। Daily Usage graph देखें और उपलब्ध होने पर View All Battery Usage चुनें। फिर उस दिन पर जाएँ जिसकी खपत समझनी है, ताकि app और system activity उसी अवधि के संदर्भ में पढ़ी जा सके।"
     },
     {
-      "title": "Signal और screen प्रभाव देखें",
-      "description": "कम signal, अधिक brightness, GPS, camera और hotspot usage का समय note करें। एक दिन की report के आधार पर hardware खराब घोषित न करें—कुछ दिनों की समान pattern देखें।"
+      "title": "सबसे अधिक खपत वाले नाम के साथ उसका समय भी देखें",
+      "description": "App list में केवल प्रतिशत न देखें। यह भी जाँचें कि app कितनी देर screen पर खुला था और background में कितनी activity हुई; video या maps का लंबा उपयोग स्वाभाविक रूप से सूची में ऊपर आ सकता है।"
     },
     {
-      "title": "Battery health अलग देखें",
-      "description": "Maximum capacity/health status को usage graph से अलग समझें; sudden shutdown या swelling पर service लें। Battery calibration के नाम पर बार-बार zero तक discharge न करें।"
+      "title": "फोन की परिस्थितियों को भी मिलाकर देखें",
+      "description": "जिस समय battery तेजी से घटी, उस दौरान network signal, brightness, hotspot, GPS, camera और notifications का उपयोग याद करें। जरूरत हो तो अगले दिन इनमें से एक परिस्थिति बदलकर नया परिणाम दर्ज करें।"
     },
     {
-      "title": "Controlled test दोहराएँ",
-      "description": "2–3 दिन समान brightness/network/use रखकर बदलाव का असर देखें; एक setting बदलकर परिणाम compare करें। महत्वपूर्ण safety warning या swollen battery को ignore न करें।"
+      "title": "एक बदलाव के बाद दोबारा तुलना करें",
+      "description": "किसी अनावश्यक background access या setting को बदलने के बाद समान तरह का उपयोग करें और अगली report देखें। एक साथ कई settings बदलने से यह पता लगाना कठिन हो जाता है कि वास्तविक फर्क किस बदलाव से आया।"
     }
   ],
   "sections": [
     {
-      "heading": "समान अवधि चुनें",
+      "heading": "Android में Battery Usage Report कहाँ मिलेगी",
       "paragraphs": [
-        "Battery usage report बताती है कि चुनी गई अवधि में किन apps और phone features ने कितनी battery इस्तेमाल की। यह किसी एक app को दोषी ठहराने का प्रमाण नहीं;",
-        "screen-on time, mobile signal, GPS, camera और system updates भी खपत बढ़ा सकते हैं। तुलना करते समय समान समय अवधि देखें—आज की 6 घंटे की रिपोर्ट को कल के पूरे दिन से तुलना न करें।"
+        "अधिकांश Android फोन में शुरुआत Settings app से होती है। वहाँ Battery नाम का menu खोलें और Battery usage, App battery usage या इसी तरह का विकल्प खोजें। अलग-अलग कंपनियाँ अपनी interface बनाती हैं, इसलिए Samsung, Xiaomi, Motorola और अन्य फोन में menu का स्थान या शब्द Pixel से अलग हो सकता है। Settings के search box में battery लिखना अक्सर सबसे तेज तरीका होता है; किसी अनजान cleaner app को install करने की जरूरत नहीं है।",
+        "Google Pixel की आधिकारिक सहायता के अनुसार Battery usage स्क्रीन में View by apps और View by systems से जानकारी अलग-अलग देखी जा सकती है। Apps वाला दृश्य बताता है कि अलग applications ने चुनी गई अवधि में कितनी battery इस्तेमाल की, जबकि systems वाला दृश्य Android OS, Screen, CPU, Wi-Fi या Mobile network जैसे घटकों की भूमिका समझने में मदद करता है। Pixel के menu labels दूसरे Android फोन पर हूबहू उपलब्ध हों, यह जरूरी नहीं; अपने निर्माता के सहायता पेज से रास्ता मिलाएँ।"
       ]
     },
     {
-      "heading": "Top app और system activity पहचानें",
+      "heading": "iPhone में Battery Usage और Daily Usage पढ़ें",
       "paragraphs": [
-        "Android में Settings खोलकर Battery या Battery usage section खोजें। Manufacturer के अनुसार menu का नाम और layout बदल सकता है।",
-        "Graph में battery level के गिरने का समय देखें और नीचे app list में foreground/background usage compare करें। किसी app का प्रतिशत अधिक होना कभी-कभी सामान्य है यदि आपने उसे video, navigation या camera के लिए लंबे समय उपयोग किया हो।"
+        "iPhone पर Settings खोलकर Battery पर जाएँ। इस पेज पर Daily Usage graph फोन के हाल के उपयोग का दृश्य देता है। उपलब्ध iOS version में View All Battery Usage खोलकर पिछले दिनों की जानकारी देखी जा सकती है; किसी खास दिन को चुनने पर उस अवधि के app और system activity विवरण समझना आसान होता है। यदि आपके iPhone पर शब्द या layout अलग दिखे, तो iOS version और Apple की मौजूदा सहायता जानकारी मिलाकर देखें।",
+        "Apple की रिपोर्ट में Screen Active और Screen Idle जैसे संकेत मिल सकते हैं। Screen Active का अर्थ है कि display के साथ उपयोग हुआ, जबकि Screen Idle बताता है कि screen बंद रहने पर भी कुछ गतिविधि चल रही थी। किसी app के सामने Background Activity दिखना यह बताता है कि उसका कुछ काम screen पर खुले बिना हुआ; उदाहरण के लिए location tracking या audio playback जैसी सुविधा ऐसा कर सकती है। यह संकेत अपने-आप गलत व्यवहार का प्रमाण नहीं है, इसलिए app की भूमिका और आपने उसे किस काम के लिए इस्तेमाल किया, दोनों देखें।"
       ]
     },
     {
-      "heading": "Permissions जाँचें",
+      "heading": "Battery Graph में अवधि और प्रतिशत का सही अर्थ समझें",
       "paragraphs": [
-        "iPhone में Settings > Battery में usage graph और app activity देखें। Screen Active, Screen Idle और background activity के बीच अंतर समझें।",
-        "यदि किसी app की background activity असामान्य रूप से बढ़ी हो तो उसका Background App Refresh, location permission और notifications review करें। App को force-close करना हर समय battery बचाता है, ऐसा मानना गलत है; बार-बार restart करने से उल्टा खर्च हो सकता है।"
+        "Graph को पढ़ते समय सबसे पहले उसकी समय-सीमा पहचानें। Pixel की Battery usage स्क्रीन battery level को आखिरी full charge के बाद से दिखा सकती है, जबकि iPhone अलग-अलग दिनों की तुलना और चुने हुए दिन की activity दिखाता है। इसलिए सोमवार की कुछ घंटों वाली report को रविवार के पूरे दिन के आंकड़े से मिलाकर यह निष्कर्ष न निकालें कि किसी app ने अचानक कई गुना ऊर्जा खर्च करना शुरू कर दिया। तुलना हमेशा लगभग समान अवधि और समान तरह के उपयोग पर करें।",
+        "App के सामने दिखने वाला प्रतिशत पूरी कहानी नहीं बताता। यदि आपने किसी video app को दो घंटे चलाया है तो उसका हिस्सा अधिक होना अपेक्षित हो सकता है; उसी तरह कम इस्तेमाल वाला messaging app background में सक्रिय रहने पर ध्यान खींच सकता है। देखें कि खपत किस समय बढ़ी, उस समय phone charging पर था या नहीं, और screen या system activity में क्या बदलाव आया। Usage graph जांच का संकेत देता है, laboratory measurement या battery की शेष उम्र का सटीक अनुमान नहीं।"
       ]
     },
     {
-      "heading": "Signal और screen प्रभाव देखें",
+      "heading": "App और System Activity को अलग-अलग पहचानें",
       "paragraphs": [
-        "Graph में अचानक गिरावट की जगह देखें: कमजोर cellular signal में phone network खोजने में अधिक power लगा सकता है; यात्रा के दौरान GPS, camera और 5G use भी असर करते हैं।",
-        "Update के बाद indexing/photos sync अस्थायी रूप से battery बढ़ा सकता है। एक दिन की report के आधार पर hardware खराब घोषित न करें—कुछ दिनों की समान pattern देखें।"
+        "App list में किसी नाम का ऊपर आना यह नहीं बताता कि app खराब है। उसका उपयोग कितना लंबा था, वह screen पर चल रहा था या background में, और उसने कौन-सा काम किया—इन बातों को साथ पढ़ें। Navigation, camera, video calling और streaming जैसे काम processor, display, network या GPS को सक्रिय रखते हैं। ऐसे app को केवल ऊँचा प्रतिशत देखकर हटाने से जरूरी सुविधा बंद हो सकती है, जबकि वास्तविक कारण आपकी उपयोग अवधि हो सकती है।",
+        "System activity को भी app की तरह दोष न दें। Mobile network, Wi-Fi, screen या Android OS जैसे घटक कई apps के काम से जुड़े हो सकते हैं। यदि system का हिस्सा बढ़ा है तो उस समय के signal, software update, hotspot और display usage पर गौर करें। अलग-अलग निर्माताओं की report में system categories के नाम और विवरण बदल सकते हैं; किसी एक प्रतिशत को सभी Android phones के लिए तय सीमा न समझें।"
       ]
     },
     {
-      "heading": "Battery health अलग देखें",
+      "heading": "Background Activity, Signal और Screen का असर जाँचें",
       "paragraphs": [
-        "Battery Health/Maximum Capacity और usage report अलग चीजें हैं। Usage report वर्तमान खपत दिखाती है; battery health समय के साथ battery की अधिकतम क्षमता/aging का संकेत देती है।",
-        "यदि phone गरम हो, अचानक बंद हो, percentage jump करे या swelling दिखे तो केवल settings बदलने के बजाय service support लें। Battery calibration के नाम पर बार-बार zero तक discharge न करें।"
+        "Background activity का अर्थ है कि app screen पर दिखाई न देने पर भी कोई काम कर रहा था। यह messaging sync, location आधारित सुविधा, audio या अन्य जरूरी कार्य हो सकता है। पहले app की जानकारी खोलकर देखें कि वह सुविधा आपके लिए जरूरी है या नहीं; उसके बाद ही background battery access या location permission सीमित करने पर विचार करें। हर app को force stop करना या हर notification बंद कर देना अच्छा सार्वभौमिक उपाय नहीं है, क्योंकि इससे alerts, sync और कुछ सुविधाएँ प्रभावित हो सकती हैं।",
+        "Signal कमजोर होने पर फोन network खोजने या connection बनाए रखने में अधिक ऊर्जा लगा सकता है। अधिक brightness, लंबा screen-on time, GPS navigation, camera और hotspot भी कुल खपत पर असर डाल सकते हैं। iPhone की battery details में Low Signal, No Mobile Coverage, Notifications या Background Activity जैसे संकेत दिखाई दे सकते हैं। रिपोर्ट में समय देखकर इन परिस्थितियों से मिलान करें; अगर उसी समय आप यात्रा कर रहे थे या hotspot चला रहे थे तो केवल app को दोष देना अधूरा निष्कर्ष होगा।"
       ]
     },
     {
-      "heading": "Controlled test दोहराएँ",
+      "heading": "Battery Health और Battery Usage में अंतर समझें",
       "paragraphs": [
-        "एक practical test करें: समान brightness, समान network और समान app use के साथ 2–3 दिन का pattern देखें। किसी app को background/location permission सीमित करने पर battery और feature behavior दोनों जाँचें।",
-        "यदि update के बाद समस्या शुरू हुई है तो app update, system update status और manufacturer diagnostic देखें। महत्वपूर्ण safety warning या swollen battery को ignore न करें।"
+        "Battery Usage बताती है कि हाल की अवधि में ऊर्जा कहाँ खर्च हुई, जबकि Battery Health बैटरी की क्षमता और समय के साथ होने वाले बदलाव से जुड़ी जानकारी देती है। इसलिए एक दिन की तेज खपत का अर्थ यह नहीं कि बैटरी की maximum capacity अचानक घट गई है। iPhone में Settings > Battery के भीतर Battery Health से जुड़ा विकल्प model और iOS के अनुसार दिखाई दे सकता है; Android पर उपलब्ध health जानकारी निर्माता और model पर निर्भर करती है।",
+        "यदि समस्या किसी update के बाद शुरू हुई है तो कुछ समय तक usage pattern देखें और लंबित app तथा system updates की जाँच करें। समान brightness और network परिस्थितियों में दो या तीन दिन के आंकड़े दर्ज करना एक उपयोगी शुरुआती परीक्षण है। फोन असामान्य रूप से गरम हो, बैटरी फूलती दिखे, गंध आए या device अचानक बंद हो तो प्रयोग जारी न रखें; charging रोकें और निर्माता या अधिकृत service centre से सहायता लें। ऐसी स्थिति को केवल background setting बदलकर ठीक करने की कोशिश सुरक्षित नहीं है।"
       ]
     }
   ],
   "faq": [
     {
-      "question": "Battery Usage में सबसे ऊपर app दिखे तो क्या उसे delete करें?",
-      "answer": "पहले usage time और काम देखें। Navigation/video app लंबे समय खुला था तो high usage सामान्य हो सकता है। Background activity बिना कारण बढ़े तभी permissions/update जाँचें।"
+      "question": "Battery Usage में सबसे ऊपर दिख रहे app को uninstall कर देना चाहिए?",
+      "answer": "तुरंत नहीं। पहले देखें कि आपने उसे कितनी देर सक्रिय रूप से चलाया और उसकी background activity कितनी थी। यदि उपयोग सामान्य था तो ऊँचा हिस्सा अपेक्षित हो सकता है; समस्या तभी मानें जब बिना स्पष्ट कारण वह लगातार अधिक ऊर्जा ले रहा हो।"
     },
     {
-      "question": "क्या Force Stop या हर समय app बंद करने से battery बचती है?",
-      "answer": "हर app को बार-बार बंद करना जरूरी नहीं। Operating system background processes manage करता है; force stop से notifications/sync टूट सकते हैं। वास्तविक background drain का प्रमाण देखकर कदम लें।"
+      "question": "क्या हर app को बार-बार बंद करने से battery बचेगी?",
+      "answer": "हर बार app को बंद करना जरूरी नहीं है। Operating system background काम को नियंत्रित करता है और कुछ apps को alerts या sync के लिए चलना पड़ता है। केवल उस app पर कार्रवाई करें जिसकी activity report में असामान्य दिख रही हो और जिसकी पृष्ठभूमि में चलने की जरूरत न हो।"
     },
     {
-      "question": "Battery Health और Battery Usage में अंतर क्या है?",
-      "answer": "Usage बताती है कि हाल में power कहाँ खर्च हुई; Battery Health battery की aging/capacity का संकेत देती है। दोनों अलग समस्याएँ समझने में मदद करते हैं।"
+      "question": "Android और iPhone की battery percentages की सीधी तुलना कर सकते हैं?",
+      "answer": "नहीं, दोनों platforms report की अवधि, category और गणना का तरीका अलग तरह से दिखा सकते हैं। बेहतर है कि एक ही device पर समान अवधि और मिलते-जुलते उपयोग के दिनों को compare करें। अलग फोन के प्रतिशत को performance ranking न मानें।"
     },
     {
-      "question": "Update के बाद battery जल्दी गिरती है तो?",
-      "answer": "कभी-कभी indexing/sync अस्थायी रूप से बढ़ती है। कुछ दिन देखें, apps/system update करें और लगातार समस्या रहे तो manufacturer support से जाँचें।"
+      "question": "Update के बाद battery जल्दी घटने लगे तो क्या करें?",
+      "answer": "पहले कुछ समय का pattern देखें, क्योंकि update के बाद downloads, indexing या background sync अस्थायी रूप से चल सकते हैं। फिर app updates, system update status और battery report जाँचें। समस्या लगातार बनी रहे तो अपने phone manufacturer की सहायता लें।"
     },
     {
-      "question": "Phone गर्म हो और battery गिरती जाए तो क्या करें?",
-      "answer": "Heavy use रोकें, phone को ठंडी हवादार जगह रखें, charger/cable हटाएँ यदि असामान्य heat हो और swelling/smell पर service लें।"
+      "question": "Battery Usage और Battery Health में कौन-सी जानकारी ज्यादा जरूरी है?",
+      "answer": "दोनों अलग सवालों का जवाब देती हैं। रोजमर्रा में किस app या activity से ऊर्जा खर्च हो रही है, यह समझने के लिए Usage देखें; बैटरी की क्षमता या aging का संकेत जानने के लिए Health section देखें। तेज खपत और घिसी हुई बैटरी एक ही समस्या नहीं हैं।"
     }
   ],
-  "conclusion": "एक practical test करें: समान brightness, समान network और समान app use के साथ 2–3 दिन का pattern देखें। किसी app को background/location permission सीमित करने पर battery और feature behavior दोनों जाँचें। यदि update के बाद समस्या शुरू हुई है तो app update, system update status और manufacturer diagnostic देखें। महत्वपूर्ण safety warning या swollen battery को ignore न करें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "एक उपयोगी battery जाँच का लक्ष्य किसी app को जल्दबाजी में दोषी ठहराना नहीं, बल्कि ऐसा कारण ढूँढ़ना है जिसे आप दोबारा परख सकें। अपने फोन की report में दिखे समय, गतिविधि और परिस्थितियों का छोटा रिकॉर्ड रखें; फिर केवल एक उपयुक्त setting बदलकर उसके असर को देखें। यदि संकेत hardware की खराबी या बैटरी फूलने जैसे खतरे की ओर हों तो software प्रयोग छोड़कर अधिकृत सहायता लें।",
   "sources": [
     {
+      "publisher": "Google Pixel Help",
+      "title": "Check battery level and use on your Pixel phone",
+      "url": "https://support.google.com/pixelphone/answer/2819525?hl=en-IN"
+    },
+    {
       "publisher": "Apple Support",
-      "title": "iPhone में battery usage देखना",
+      "title": "Check battery usage on your iPhone",
       "url": "https://support.apple.com/en-in/102432"
     },
     {
-      "publisher": "Google Android Help",
-      "title": "ऐप की permissions बदलना",
-      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
-    },
-    {
-      "publisher": "Microsoft Support",
-      "title": "Windows laptop battery की देखभाल और report",
-      "url": "https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows"
+      "publisher": "Apple Support",
+      "title": "If the battery in your iPhone or iPad drains too quickly",
+      "url": "https://support.apple.com/en-in/120745"
     }
   ],
   "visual": "mobile",
-  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है। यह मूल, evergreen मार्गदर्शिका है; इसे किसी एक बाहरी लेख का अनुवाद या पुनर्लेखन बनाकर तैयार नहीं किया गया। विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+  "editorialNote": "यह स्वतंत्र हिंदी व्याख्यात्मक लेख है। Android के उदाहरण Google Pixel की आधिकारिक सहायता पर आधारित हैं; अन्य निर्माताओं के menu अलग हो सकते हैं। iPhone के menu और report labels iOS version के अनुसार बदल सकते हैं। स्रोतों से समर्थित प्रक्रिया और संकेत शामिल किए गए हैं; स्वचालित जाँच मानव विशेषज्ञ की समीक्षा का विकल्प नहीं है।"
 }
