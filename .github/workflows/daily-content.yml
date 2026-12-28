@@ -37,7 +37,12 @@ jobs:
       - name: Install packages
         run: npm install
 
-      - name: Refill the approved article queue from permitted sources (free Gemini only)
+      - name: Publish one article that was already approved before this run
+        id: publisher
+        run: npm run publish:queue
+
+
+      - name: Refill the approved article queue for a future publishing run (free Gemini only)
         id: refill
         continue-on-error: true
         env:
@@ -45,10 +50,6 @@ jobs:
           GEMINI_MODEL: gemini-3.8-flash
           GEMINI_FALLBACK_MODEL: gemini-3.5-flash-lite
         run: npm run replenish:queue
-
-      - name: Publish one pre-approved article from the local queue
-        id: publisher
-        run: npm run publish:queue
 
       - name: Validate website build
         run: npm run build
