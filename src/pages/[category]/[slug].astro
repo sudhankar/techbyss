@@ -70,7 +70,7 @@ const structured = {
       <div class="article-content">
         <p class="intro">{data.intro}</p>
         {data.keyPoints?.length > 0 && <div class="key-points"><h2>इस लेख की मुख्य बातें</h2><ul>{data.keyPoints.map((point) => <li>{point}</li>)}</ul></div>}
-        {data.steps?.length >= 2 && <section class="article-steps" aria-label="कदम-दर-कदम प्रक्रिया"><h2>इसे ऐसे करें: कदम-दर-कदम</h2><ol>{data.steps.map((step, index) => <li><span class="step-number">{index + 1}</span><div><h3>{step.title}</h3><p>{step.description}</p></div>{index < data.steps.length - 1 && <span class="step-arrow" aria-hidden="true">↓</span>}</li>)}</ol></section>}
+        {data.steps?.length >= 2 && <section class="article-steps" aria-label="कदम-दर-कदम प्रक्रिया"><h2>इसे ऐसे करें: कदम-दर-कदम</h2><ol>{data.steps.map((step, index) => <li><span class="step-number">{index + 1}</span><div><h3>{step.title}</h3><p>{step.description}</p></div></li>)}</ol></section>}
         {data.sections.slice(0, 2).map((section, index) => <section class="article-section" id={`section-${index + 1}`}><h2>{section.heading}</h2>{section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}{section.bullets && <ul>{section.bullets.map((bullet) => <li>{bullet}</li>)}</ul>}{section.note && <aside class="article-note">{section.note}</aside>}</section>)}
         {related.length > 0 && <nav class="internal-links" aria-label="संबंधित लेख">
           <div class="internal-links-heading"><span>आगे पढ़ें</span><h2>इस विषय से जुड़े लेख</h2></div>
