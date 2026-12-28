@@ -13,7 +13,7 @@
     "location permission",
     "microphone"
   ],
-  "intro": "हर app को हर permission की जरूरत नहीं होती। Android और iPhone में camera, microphone, location और photos access को समझकर सीमित करना सीखें। Permission वह अनुमति है जिससे app phone के किसी data या hardware तक पहुँच सकती है—जैसे camera, microphone, contacts, photos, location या nearby devices। Permission देने से app के हर उपयोग का अर्थ स्पष्ट नहीं होता; असली सवाल है कि उस feature के लिए access जरूरी है या नहीं। उदाहरण के लिए video call app को camera/microphone चाहिए, लेकिन calculator को contacts की अनुमति की वजह समझना मुश्किल है। Android में Settings > Security & privacy/Privacy > Permission manager जैसे menu में permission type चुनकर apps की सूची देखें।",
+  "intro": "हर app को हर permission की जरूरत नहीं होती। Android और iPhone में camera, microphone, location और photos access को समझकर सीमित करना सीखें। Permission देने से app के हर उपयोग का अर्थ स्पष्ट नहीं होता; असली सवाल है कि उस feature के लिए access जरूरी है या नहीं। इस लेख में Permission का उद्देश्य पहचानें और Android Permission Manager खोलें पर क्रम से चर्चा है। व्यावहारिक शुरुआत Permission का उद्देश्य पहचानें से करें और परिणाम जाँचें। इसके बाद iPhone Privacy & Security खोलें के बारे में भी जानें।",
   "keyPoints": [
     "Permission का उद्देश्य पहचानें — Camera, mic, contacts, location या photos किस feature के लिए चाहिए—app की जरूरत से मिलाएँ।",
     "Android Permission Manager खोलें — Settings में Privacy/Permission Manager से एक permission चुनें और allowed apps की सूची देखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Permission का उद्देश्य पहचानें",
-      "description": "Camera, mic, contacts, location या photos किस feature के लिए चाहिए—app की जरूरत से मिलाएँ। उदाहरण के लिए video call app को camera/microphone चाहिए, लेकिन calculator को contacts की अनुमति की वजह समझना मुश्किल है।"
+      "description": "Camera, mic, contacts, location या photos किस feature के लिए चाहिए—app की जरूरत से मिलाएँ। इस चरण में 'Permission का उद्देश्य पहचानें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Android Permission Manager खोलें",
-      "description": "Settings में Privacy/Permission Manager से एक permission चुनें और allowed apps की सूची देखें। “Allowed all the time”, “Allow only while using”, “Ask every time” और “Not allowed” का अर्थ समझें; app काम के समय permission माँगे तो context देखें।"
+      "description": "Settings में Privacy/Permission Manager से एक permission चुनें और allowed apps की सूची देखें। इस चरण में 'Android Permission Manager खोलें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "iPhone Privacy & Security खोलें",
-      "description": "Settings में संबंधित category चुनें और app-wise access scope review करें। हर app में सभी choices उपलब्ध नहीं होतीं।"
+      "description": "Settings में संबंधित category चुनें और app-wise access scope review करें। इस चरण में 'iPhone Privacy & Security खोलें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "सबसे सीमित उपयोगी विकल्प चुनें",
-      "description": "While using, Ask every time, selected photos या approximate location जैसी choice जहाँ उपलब्ध हो चुनें। समस्या आए तो केवल उसी permission को वापस दें जिसकी जरूरत स्पष्ट हो।"
+      "description": "While using, Ask every time, selected photos या approximate location जैसी choice जहाँ उपलब्ध हो चुनें। इस चरण में 'सबसे सीमित उपयोगी विकल्प चुनें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Feature test करें",
-      "description": "Permission बदलने के बाद app में आवश्यक feature चलाएँ; समस्या आए तो कारण स्पष्ट करके सीमित access वापस दें। Battery, privacy और safety असर को देखें।"
+      "description": "Permission बदलने के बाद app में आवश्यक feature चलाएँ; समस्या आए तो कारण स्पष्ट करके सीमित access वापस दें। इस चरण में 'Feature test करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     },
     {
       "title": "Update और unused apps की review करें",
-      "description": "नए permission prompts पढ़ें, unused apps हटाएँ और camera/microphone activity indicator पर ध्यान दें। Work-managed phone पर organisation policy के अनुसार ही settings बदलें।"
+      "description": "नए permission prompts पढ़ें, unused apps हटाएँ और camera/microphone activity indicator पर ध्यान दें। इस चरण में 'Update और unused apps की review करें' के विकल्प दर्ज करें, आवश्यक setting बदलें और उसी feature में परिणाम जाँचें।"
     }
   ],
   "sections": [
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "heading": "सबसे सीमित उपयोगी विकल्प चुनें",
+      "heading": "Permission बदलने के बाद feature जाँचें",
       "paragraphs": [
         "Permission कम करने पर feature बदल सकता है। Maps को location access न दें तो live navigation काम नहीं कर सकता; photo editor को selected photos दें तो वह पूरी gallery नहीं देखेगा।",
         "Microphone बंद करने पर voice message/meeting record नहीं होगी। इसलिए permission हटाकर तुरंत app खोलें और आवश्यक feature test करें। समस्या आए तो केवल उसी permission को वापस दें जिसकी जरूरत स्पष्ट हो।"
@@ -113,7 +113,7 @@
       "answer": "Indicator camera/mic activity का संकेत है, अपने-आप misuse का प्रमाण नहीं। Recent app activity और permission list देखें।"
     }
   ],
-  "conclusion": "Permission review के साथ app publisher और privacy policy भी पढ़ें। App update के बाद नया permission prompt आए तो feature का कारण समझें। Unused app की permissions हटाएँ या app uninstall करें। Android/iOS के privacy indicators microphone/camera access दिखा सकते हैं; अनजान indicator आए तो recent app activity देखें। Work-managed phone पर organisation policy के अनुसार ही settings बदलें। इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है।",
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Permission का उद्देश्य पहचानें। इसके बाद Android Permission Manager खोलें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना पुष्टि कोई अतिरिक्त बदलाव न करें।",
   "sources": [
     {
       "publisher": "Google Android Help",
