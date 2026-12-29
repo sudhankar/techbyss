@@ -1,4 +1,4 @@
-import { validateEditorialCoherence } from './editorial-quality.mjs';
+import { validateEditorialCoherence, validateCrossBlockDistinctness } from './editorial-quality.mjs';
 
 const BRAND_REPLACEMENTS = [
   [/टेक\s*बिस|टेकबिस|TechBySS|Tech By SS/giu, 'TechBySS'],
@@ -106,12 +106,12 @@ export function validateGeneratedArticle(article, { category, sources, published
   const errors = [];
   if (!article || typeof article !== 'object') return ['AI उत्तर खाली या गलत प्रारूप में है।'];
   errors.push(...validateEditorialCoherence(article));
+  errors.push(...validateCrossBlockDistinctness(article));
   if (article.publishable === false) return [String(article.reason || 'AI ने उपलब्ध स्रोतों को इस श्रेणी के लिए अनुपयुक्त बताया।').slice(0, 500)];
   if (article.publishable !== true) errors.push('AI ने publishable=true नहीं लौटाया।');
   if (typeof article.title !== 'string' || article.title.trim().length < 18 || article.title.length > 150) errors.push('शीर्षक की लंबाई सही नहीं है।');
   if (typeof article.description !== 'string' || article.description.trim().length < 120 || article.description.length > 220) errors.push('विवरण 120–220 अक्षरों का स्पष्ट सार होना चाहिए।');
   if (typeof article.intro !== 'string' || article.intro.trim().length < 400) errors.push('परिचय कम-से-कम 400 अक्षरों का स्पष्ट और उपयोगी संदर्भ होना चाहिए।');
-  if (!Array.isArray(article.keyPoints) || article.keyPoints.length < 5 || article.keyPoints.some((point) => typeof point !== 'string' || point.trim().length < 25)) errors.push('कम-से-कम 5 विषय-विशेष मुख्य बिंदु जरूरी हैं।');
   if (!Array.isArray(article.sections) || article.sections.length < 6) errors.push('कम-से-कम 6 विषय-विशेष मुख्य सेक्शन जरूरी हैं।');
   else {
     const weakSection = article.sections.find((section) => !section.heading || section.heading.trim().length < 6 || !Array.isArray(section.paragraphs) || section.paragraphs.length < 2 || section.paragraphs.some((p) => typeof p !== 'string' || p.trim().length < 220));

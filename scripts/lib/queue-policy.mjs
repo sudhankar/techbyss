@@ -22,9 +22,6 @@ export function validateQueuedArticle(article) {
   for (const [field, minimum] of Object.entries(TEXT_MINIMUMS)) {
     if (typeof article?.[field] !== 'string' || article[field].trim().length < minimum) errors.push(`${field} अधूरा है (कम-से-कम ${minimum} अक्षर जरूरी)।`);
   }
-  if (!Array.isArray(article?.keyPoints) || article.keyPoints.length < 5 || article.keyPoints.some((point) => typeof point !== 'string' || point.trim().length < 25)) {
-    errors.push('कम-से-कम 5 विषय-विशेष मुख्य बिंदु जरूरी हैं।');
-  }
   if (!Array.isArray(article?.sections) || article.sections.length < 6 || article.sections.some(section =>
     typeof section?.heading !== 'string' || section.heading.trim().length < 6 || !Array.isArray(section.paragraphs) || section.paragraphs.length < 2 ||
     section.paragraphs.some(paragraph => typeof paragraph !== 'string' || paragraph.trim().length < 120)

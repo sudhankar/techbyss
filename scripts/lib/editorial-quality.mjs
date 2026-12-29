@@ -70,6 +70,144 @@ function sentenceList(article) {
     value.split(/[.!?।\n]+/u).map((sentence) => sentence.trim()).filter(Boolean));
 }
 
+
+
+const REDUNDANCY_STOP_WORDS = new Set([
+  'और', 'या', 'है', 'हैं', 'था', 'थी', 'थे', 'को', 'से', 'में', 'पर', 'का', 'की', 'के',
+  'यह', 'वह', 'इस', 'उस', 'एक', 'भी', 'तो', 'लेकिन', 'यदि', 'जब', 'जहाँ', 'जो', 'तक',
+  'लिए', 'ही', 'नहीं', 'सकते', 'सकता', 'सकती', 'करें', 'करना', 'करने', 'हो', 'होता', 'होती',
+  'the', 'a', 'an', 'and', 'or', 'to', 'of', 'in', 'on', 'for', 'with', 'by', 'is', 'are',
+  'be', 'this', 'that', 'your', 'you', 'it', 'as', 'at', 'from', 'then', 'when', 'if',
+]);
+
+function meaningfulTokens(value) {
+  return norm(value).split(' ').filter((word) => word.length > 1 && !REDUNDANCY_STOP_WORDS.has(word));
+}
+
+function sentenceFragments(value) {
+  return String(value || '').split(/(?<=[.!?।;])\s+|\n+/u).map((part) => part.trim()).filter(Boolean);
+}
+
+function bigrams(tokens) {
+  const result = new Set();
+  for (let index = 0; index < tokens.length - 1; index += 1) {
+    result.add(`${tokens[index]} ${tokens[index + 1]}`);
+  }
+  return result;
+}
+
+/**
+ * Conservative cross-block repetition detector. It looks for the same
+ * substantive sentence/phrase even when one block adds a short qualifier.
+ * Topic-only overlap is not enough to trigger it.
+ */
+export function areTextsSubstantiallyRepeated(left, right) {
+  const leftFragments = sentenceFragments(left);
+  const rightFragments = sentenceFragments(right);
+  for (const leftFragment of leftFragments) {
+    const leftTokens = meaningfulTokens(leftFragment);
+    if (leftTokens.length < 8) continue;
+    const leftSet = new Set(leftTokens);
+    const leftPairs = bigrams(leftTokens);
+    for (const rightFragment of rightFragments) {
+      const rightTokens = meaningfulTokens(rightFragment);
+      if (rightTokens.length < 8) continue;
+      const rightSet = new Set(rightTokens);
+      const shared = [...leftSet].filter((token) => rightSet.has(token)).length;
+      const smallerSize = Math.min(leftSet.size, rightSet.size);
+      const tokenCoverage = smallerSize ? shared / smallerSize : 0;
+      if (shared >= 8 && tokenCoverage >= 0.78) return true;
+
+      const rightPairs = bigrams(rightTokens);
+      const smallerPairs = Math.min(leftPairs.size, rightPairs.size);
+      const sharedPairs = [...leftPairs].filter((pair) => rightPairs.has(pair)).length;
+      if (smallerPairs >= 6 && sharedPairs >= 5 && sharedPairs / smallerPairs >= 0.72) return true;
+    }
+  }
+  return false;
+}
+
+/**
+ * New AI drafts must give each editorial block a separate job. The summary
+ * bullets, action steps and explanatory body must not repeat the same guidance.
+ */
+export function validateCrossBlockDistinctness(article) {
+  const errors = [];
+  const keyPoints = Array.isArray(article?.keyPoints) ? article.keyPoints : [];
+  const steps = Array.isArray(article?.steps) ? article.steps : [];
+  const sections = Array.isArray(article?.sections) ? article.sections : [];
+  const sectionParagraphs = sections.flatMap((section, sectionIndex) => [
+    ...(section?.paragraphs || []).map((text) => ({ text, sectionIndex })),
+    ...(section?.bullets || []).map((text) => ({ text, sectionIndex })),
+    ...(section?.note ? [{ text: section.note, sectionIndex }] : []),
+  ]).filter((item) => typeof item.text === 'string' && item.text.trim());
+
+  const keyPointRepeats = keyPoints.some((point) =>
+    steps.some((step) => areTextsSubstantiallyRepeated(point, `${step?.title || ''}. ${step?.description || ''}`))
+    || sectionParagraphs.some(({ text }) => areTextsSubstantiallyRepeated(point, text)));
+  if (keyPointRepeats) {
+    errors.push('मुख्य बातें में ऐसी जानकारी दोहराई गई है जो steps या मुख्य लेख में पहले से मौजूद है; summary bullets हटाएँ या उन्हें अलग उपयोगी निष्कर्ष बनाएँ।');
+  }
+
+  const stepRepeats = steps.find((step) => sectionParagraphs.some(({ text }) =>
+    areTextsSubstantiallyRepeated(step?.description, text)));
+  if (stepRepeats) {
+    errors.push(`Step "${String(stepRepeats?.title || '').slice(0, 80)}" की कार्रवाई मुख्य लेख के paragraph में दोहराई गई है; step को अलग जाँच/कार्रवाई दें या मुख्य लेख से वह दोहराव हटाएँ।`);
+  }
+
+  const intro = article?.intro;
+  if (intro && sectionParagraphs.some(({ text }) => areTextsSubstantiallyRepeated(intro, text))) {
+    errors.push('परिचय में वही विस्तृत जानकारी दोहराई गई है जो मुख्य sections में मौजूद है; परिचय को केवल समस्या और संदर्भ तक सीमित करें।');
+  }
+
+  let repeatedSection = false;
+  for (let left = 0; left < sectionParagraphs.length && !repeatedSection; left += 1) {
+    for (let right = left + 1; right < sectionParagraphs.length; right += 1) {
+      if (sectionParagraphs[left].sectionIndex !== sectionParagraphs[right].sectionIndex
+        && areTextsSubstantiallyRepeated(sectionParagraphs[left].text, sectionParagraphs[right].text)) {
+        repeatedSection = true;
+        break;
+      }
+    }
+  }
+  if (repeatedSection) errors.push('दो अलग मुख्य sections में लगभग वही जानकारी दोहराई गई है; हर section को अलग सवाल और अलग जानकारी दें।');
+
+  const faqAnswers = (article?.faq || []).map((item) => item?.answer ?? item?.a).filter((text) => typeof text === 'string' && text.trim());
+  if (faqAnswers.some((answer) => sectionParagraphs.some(({ text }) => areTextsSubstantiallyRepeated(answer, text)))) {
+    errors.push('FAQ का उत्तर मुख्य लेख में पहले से दी गई जानकारी दोहरा रहा है; FAQ में केवल नया अपवाद या पाठक का अलग संदेह रखें।');
+  }
+
+  if (article?.conclusion && sectionParagraphs.some(({ text }) => areTextsSubstantiallyRepeated(article.conclusion, text))) {
+    errors.push('निष्कर्ष मुख्य section की जानकारी दोहरा रहा है; निष्कर्ष में केवल निर्णय, सावधानी या अगला कदम दें।');
+  }
+
+  return [...new Set(errors)];
+}
+
+/**
+ * Legacy articles may contain redundant summary bullets and steps. The public
+ * page no longer renders keyPoints; a step sequence is shown only when the
+ * complete sequence adds information not already explained in the article.
+ */
+export function getDistinctStepsForDisplay(article) {
+  const steps = Array.isArray(article?.steps) ? article.steps : [];
+  if (steps.length < 2) return [];
+  const body = [
+    article?.intro,
+    ...(article?.sections || []).flatMap((section) => [
+      ...(section?.paragraphs || []), ...(section?.bullets || []), section?.note,
+    ]),
+    ...(article?.faq || []).map((item) => item?.answer ?? item?.a),
+    article?.conclusion,
+  ].filter((value) => typeof value === 'string' && value.trim());
+
+  // Do not show a partial numbered procedure: if one step repeats the body,
+  // readers would otherwise see an incomplete sequence with missing actions.
+  const hasRepeatedStep = steps.some((step) => body.some((paragraph) =>
+    areTextsSubstantiallyRepeated(step?.description, paragraph)));
+  return hasRepeatedStep ? [] : steps;
+}
+
 export function validateEditorialCoherence(article) {
   const errors = [];
   const paragraphs = (article?.sections || []).flatMap((section) => section?.paragraphs || []);
@@ -106,4 +244,64 @@ export function validateEditorialCoherence(article) {
     }
   }
   return [...new Set(errors)];
+}
+
+
+function removeRepeatedSentencesForDisplay(value, seen) {
+  if (typeof value !== 'string' || !value.trim()) return '';
+  const clauses = value.split(/(?<=[.!?।;])\s+|\n+/u).filter(Boolean);
+  const kept = [];
+  for (const clause of clauses) {
+    const sentence = clause.trim();
+    if (!sentence) continue;
+    if (/इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें|बदलाव के बाद वास्तविक काम करके देखें|केवल menu पर निर्भर न रहें/i.test(sentence)) continue;
+    if (seen.some((previous) => areTextsSubstantiallyRepeated(sentence, previous))) continue;
+    kept.push(sentence);
+    if (meaningfulTokens(sentence).length >= 8) seen.push(sentence);
+  }
+  return kept.join(' ').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * Returns clean display fields for legacy stock and published articles. It
+ * keeps the first useful explanation and removes repeated sentences from
+ * later sections, FAQ answers and conclusion instead of printing the same
+ * guidance in several places.
+ */
+export function getArticleContentForDisplay(article) {
+  const seen = [];
+  const intro = removeRepeatedSentencesForDisplay(article?.intro, seen);
+  let steps = getDistinctStepsForDisplay(article);
+  if (steps.some((step) => areTextsSubstantiallyRepeated(step?.description, intro))) steps = [];
+  if (steps.length) {
+    for (const step of steps) {
+      if (meaningfulTokens(step?.description).length >= 8) seen.push(step.description);
+    }
+  }
+
+  const sections = (article?.sections || []).map((section, index) => {
+    const paragraphs = (section?.paragraphs || [])
+      .map((paragraph) => removeRepeatedSentencesForDisplay(paragraph, seen))
+      .filter(Boolean);
+    const bullets = (section?.bullets || [])
+      .map((bullet) => removeRepeatedSentencesForDisplay(bullet, seen))
+      .filter(Boolean);
+    const note = removeRepeatedSentencesForDisplay(section?.note, seen);
+    return {
+      ...section,
+      paragraphs,
+      bullets,
+      note,
+      anchorId: `section-${index + 1}`,
+      hasContent: paragraphs.length > 0 || bullets.length > 0 || Boolean(note),
+    };
+  }).filter((section) => section.hasContent);
+
+  const faq = (article?.faq || []).map((item) => ({
+    ...item,
+    answer: removeRepeatedSentencesForDisplay(item?.answer ?? item?.a, seen),
+  })).filter((item) => item.answer.length >= 25);
+
+  const conclusion = removeRepeatedSentencesForDisplay(article?.conclusion, seen);
+  return { intro, steps, sections, faq, conclusion };
 }
