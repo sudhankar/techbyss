@@ -13,7 +13,7 @@
     "sync",
     "privacy"
   ],
-  "intro": "Google Drive या OneDrive जैसी cloud service और external SSD में फर्क समझें। Speed, access, backup, privacy और recurring cost की तुलना करें। इस लेख में Data की जरूरत और आकार लिखें और Sync बनाम Backup तय करें पर क्रम से चर्चा है। इस लेख में Privacy और sharing policy पढ़ें और Total cost compare करें पर क्रम से चर्चा है। इस लेख में Local drive और independent copy रखें और Restore और export test करें पर क्रम से चर्चा है।",
+  "intro": "Cloud storage और external drive दोनों files बचा सकते हैं, लेकिन उनका काम एक जैसा नहीं है। Cloud में account और internet के जरिए कई devices पर files मिलती हैं; local drive पर data आपके पास रहता है और offline भी खुल सकता है। सही चुनाव इस बात पर निर्भर है कि आपको sync, पुरानी file वापस पाने वाला backup या दोनों चाहिए।",
   "keyPoints": [
     "Data की जरूरत और आकार लिखें — Documents, photos, video, collaboration और offline needs का अंदाजा लगाएँ।",
     "Sync बनाम Backup तय करें — क्या files devices में मिलानी हैं या पुराना version restore करना है—दोनों का अलग solution रखें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Data की जरूरत और आकार लिखें",
-      "description": "Documents, photos, video, collaboration और offline needs का अंदाजा लगाएँ। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
+      "description": "Documents, photos, videos और work files का कुल आकार देखें। यह भी तय करें कि कौन-सी files रोज बदलती हैं, किन्हें कई लोगों के साथ edit करना है और किन्हें internet न होने पर भी खोलना जरूरी है।"
     },
     {
-      "title": "Sync बनाम Backup तय करें",
-      "description": "क्या files devices में मिलानी हैं या पुराना version restore करना है—दोनों का अलग solution रखें। इस चरण में 'Sync बनाम Backup तय करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "title": "Sync और backup का फर्क तय करें",
+      "description": "जिन files को phone और laptop पर एक जैसा रखना है, उनके लिए sync उपयोगी है। गलती से delete या corrupt हुई पुरानी file वापस चाहिए तो versioned backup या अलग backup copy चुनें; सिर्फ sync को backup न मानें।"
     },
     {
       "title": "Privacy और sharing policy पढ़ें",
-      "description": "Encryption, account recovery, MFA, region, link sharing और provider data policy देखें। इस चरण में 'Privacy और sharing policy पढ़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "description": "Upload करने से पहले account MFA, recovery email/phone, encryption और link-sharing default देखें। निजी दस्तावेज़ों के लिए Restricted access रखें; “Anyone with the link” तभी चुनें जब file सचमुच सार्वजनिक होनी चाहिए।"
     },
     {
-      "title": "Total cost compare करें",
-      "description": "Quota, renewal, family plan, file limits, cancellation और export deadline की कुल लागत जोड़ें। इस चरण में 'Total cost compare करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "title": "कुल लागत compare करें",
+      "description": "Monthly price के साथ storage quota, family sharing, version history, maximum file size, renewal और cancellation rules जोड़ें। यह भी देखें कि plan बंद करने पर files कितने समय तक download की जा सकती हैं।"
     },
     {
-      "title": "Local drive और independent copy रखें",
-      "description": "Capacity/interface के अनुसार SSD/HDD लें; एक copy offline/disconnected रखें। इस चरण में 'Local drive और independent copy रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "title": "Local drive और अलग copy रखें",
+      "description": "बड़ी video या offline files के लिए क्षमता और interface के अनुसार SSD/HDD चुनें। Backup drive को हर समय computer से जुड़ा न रखें; malware या accidental deletion से बचाने के लिए अलग offline copy रखें।"
     },
     {
       "title": "Restore और export test करें",
-      "description": "Sample file restore/download करके खोलें; provider बदलने से पहले data ownership/permissions verify करें। इस चरण में 'Restore और export test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "description": "Cloud या external drive से एक छोटी sample file वापस निकालकर खोलें। Folder structure, file names और तारीखें जाँचें। Provider बदलने से पहले export archive और shared files की ownership भी verify करें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "नहीं। Drive भी fail/lose हो सकती है। Multiple copies, अलग media/location और restore test अपनाएँ।"
     }
   ],
-  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Data की जरूरत और आकार लिखें। इसके बाद Sync बनाम Backup तय करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
+  "conclusion": "महत्वपूर्ण files के लिए केवल एक cloud account या एक external drive पर निर्भर न रहें। Cloud sync को version history और अलग offline copy के साथ इस्तेमाल करें। किसी नए backup पर भरोसा करने से पहले एक sample file restore करके खोलें—backup तभी उपयोगी है जब जरूरत पड़ने पर data वापस मिल सके।",
   "sources": [
     {
       "publisher": "Google Account Help",
