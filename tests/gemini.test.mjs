@@ -57,7 +57,7 @@ test('quality feedback and strict category relevance are included in the retry p
     assert.match(prompt, /श्रेणी-संगति की अनिवार्य जाँच/);
     assert.match(prompt, /6 अलग, विषय-विशेष sections अनिवार्य हैं/);
     assert.match(prompt, /हर paragraph कम-से-कम 220 अक्षरों का हो/);
-    assert.match(prompt, /लंबाई एक ही बात दोहराकर पूरी न करें/);
+    assert.match(prompt, /लंबाई एक ही बात दोहराकर या generic filler जोड़कर पूरी न करें/);
   } finally {
     globalThis.fetch = originalFetch;
   }
