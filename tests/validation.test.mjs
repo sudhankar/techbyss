@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { indiaDate, makeSlug, normalizeTitle, normalizeKnownBrandNames, validateGeneratedArticle } from '../scripts/lib/validation.mjs';
 import { extractPublishedDate, stripHtml } from '../scripts/lib/source-reader.mjs';
-import { validateEditorialCoherence } from '../scripts/lib/editorial-quality.mjs';
+import { validateEditorialCoherence, validateCrossBlockDistinctness, getArticleContentForDisplay } from '../scripts/lib/editorial-quality.mjs';
 
 
 test('editorial gate rejects a heading whose section discusses a different topic', () => {
@@ -14,6 +14,60 @@ test('editorial gate rejects a sentence repeated between intro and main section'
   const repeated = 'यह वाक्य उदाहरण के रूप में बार-बार दोहराया गया है और पाठक को नई जानकारी नहीं देता।';
   const article = { intro: repeated, sections: [{ heading: 'विषय की जाँच करें', paragraphs: [repeated, 'यह अलग जानकारी वाला दूसरा पैराग्राफ है।'] }] };
   assert.ok(validateEditorialCoherence(article).some((message) => message.includes('दोहराया')));
+});
+
+
+test('editorial gate rejects the same takeaway repeated in key points, steps and section body', () => {
+  const repeated = 'Android फोन में Battery usage स्क्रीन खोलकर सबसे अधिक खपत करने वाले app का समय और background activity जाँचें।';
+  const article = {
+    keyPoints: [repeated],
+    steps: [{ title: 'Battery usage जाँचें', description: repeated }],
+    sections: [{ heading: 'Battery usage का अर्थ समझें', paragraphs: [repeated, 'यह अलग जानकारी वाला दूसरा paragraph है जिसमें battery health और charging pattern का अंतर समझाया गया है।'] }],
+  };
+  const errors = validateCrossBlockDistinctness(article);
+  assert.ok(errors.some((message) => message.includes('मुख्य बातें')));
+  assert.ok(errors.some((message) => message.includes('Step')));
+});
+
+
+test('editorial gate rejects repeated information between intro, sections, FAQ and conclusion', () => {
+  const repeated = 'Android Settings में Battery usage स्क्रीन खोलकर app का समय और background activity अलग-अलग देखें।';
+  const article = {
+    intro: `फोन की battery जल्दी घटने का कारण समझना जरूरी है। ${repeated}`,
+    sections: [
+      { heading: 'खपत कहाँ देखें', paragraphs: [repeated, 'यहाँ अलग जानकारी है जिसमें screen-on time और कमजोर mobile signal का असर समझाया गया है।'] },
+      { heading: 'रिपोर्ट का अर्थ', paragraphs: ['कुल प्रतिशत को अकेले निर्णय का आधार न बनाएँ; चुनी गई अवधि और app के वास्तविक उपयोग का संदर्भ देखें।'] },
+    ],
+    faq: [{ question: 'क्या एक app को बंद कर दें?', answer: repeated }],
+    conclusion: repeated,
+  };
+  const errors = validateCrossBlockDistinctness(article);
+  assert.ok(errors.some((message) => message.includes('परिचय')));
+  assert.ok(errors.some((message) => message.includes('FAQ')));
+  assert.ok(errors.some((message) => message.includes('निष्कर्ष')));
+});
+
+test('legacy article presentation removes repeated sentences from later blocks', () => {
+  const repeated = 'Android Settings में Battery usage स्क्रीन खोलकर app का समय और background activity अलग-अलग देखें।';
+  const article = {
+    intro: `फोन की battery जल्दी घटने का कारण समझना जरूरी है। ${repeated}`,
+    steps: [
+      { title: 'पहला अलग कदम', description: 'अपनी battery report की अवधि चुनें और आज तथा कल की समान अवधि की तुलना करें।' },
+      { title: 'दूसरा अलग कदम', description: 'कमजोर mobile signal की जगह बदलकर देखें और परिणाम को उसी अवधि में दर्ज करें।' },
+    ],
+    sections: [
+      { heading: 'खपत कहाँ देखें', paragraphs: [repeated, 'यहाँ अलग जानकारी है जिसमें screen-on time और कमजोर mobile signal का असर समझाया गया है।'] },
+      { heading: 'रिपोर्ट का अर्थ', paragraphs: ['कुल प्रतिशत को अकेले निर्णय का आधार न बनाएँ; चुनी गई अवधि और app के वास्तविक उपयोग का संदर्भ देखें।'] },
+    ],
+    faq: [{ question: 'क्या एक app को बंद कर दें?', answer: `${repeated} पहले उसके वास्तविक उपयोग का कारण समझें।` }],
+    conclusion: `${repeated} बदलाव के बाद वास्तविक काम करके देखें; केवल menu पर निर्भर न रहें। अगली जाँच में एक setting बदलकर उसका असर देखें।`,
+  };
+  const display = getArticleContentForDisplay(article);
+  assert.equal(display.sections[0].paragraphs.some((text) => text.includes(repeated)), false);
+  assert.equal(display.faq[0].answer.includes(repeated), false);
+  assert.equal(display.conclusion.includes(repeated), false);
+  assert.ok(display.conclusion.includes('अगली जाँच'));
+  assert.doesNotMatch(display.conclusion, /केवल menu पर निर्भर न रहें|वास्तविक काम करके देखें/);
 });
 
 test('slug generator produces stable lowercase URL segments', () => {
@@ -72,6 +126,24 @@ test('validation rejects long verbatim phrase copied from a source', () => {
   assert.ok(errors.some((message) => message.includes('12 या अधिक शब्द')));
 });
 
+
+
+test('generated article validation enforces cross-block distinctness before queue approval', () => {
+  const repeated = 'Android Settings में Battery usage स्क्रीन खोलकर app का समय और background activity अलग-अलग देखें।';
+  const article = {
+    publishable: true,
+    title: 'Android फोन की battery खपत को समझने की व्यावहारिक गाइड',
+    description: 'इस लेख में Android फोन की battery रिपोर्ट पढ़ने और app की खपत का कारण समझने के लिए उपयोगी तरीके दिए गए हैं।',
+    intro: `फोन की battery जल्दी घटने का कारण समझना जरूरी है। ${repeated}`,
+    keyPoints: [repeated],
+    steps: [{ title: 'Battery usage जाँचें', description: repeated }],
+    sections: [{ heading: 'Battery usage report समझें', paragraphs: [repeated, 'यह अलग जानकारी वाला paragraph है जिसमें screen-on time और signal quality का असर समझाया गया है।'] }],
+    faq: [], conclusion: '', tags: [], sourceIndexes: [], slug: 'battery-report-guide',
+  };
+  const errors = validateGeneratedArticle(article, { category: { slug: 'mobile-tips' }, sources: [] });
+  assert.ok(errors.some((message) => message.includes('मुख्य बातें')));
+  assert.ok(errors.some((message) => message.includes('परिचय')));
+});
 
 test('known brand spellings are normalized to official English names', () => {
   assert.equal(normalizeKnownBrandNames('टेकबिस और क्लाउडफ्लेयर पर जेमिनी'), 'TechBySS और Cloudflare पर Gemini');

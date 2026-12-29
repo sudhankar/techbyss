@@ -114,6 +114,20 @@ test('daily workflow publishes existing stock before refilling for a future run'
   assert.ok(workflow.indexOf('Publish one article that was already approved before this run') < workflow.indexOf('Refill the approved article queue for a future publishing run'));
 });
 
+
+test('article pages do not print redundant key-point summaries and hide repeated step sequences', async () => {
+  const page = await read('../src/pages/[category]/[slug].astro');
+  const quality = await read('../scripts/lib/editorial-quality.mjs');
+  const toc = await read('../src/components/TableOfContents.astro');
+  assert.match(toc, /section\.anchorId/);
+  assert.doesNotMatch(page, /इस लेख की मुख्य बातें|data\.keyPoints/);
+  assert.match(page, /getArticleContentForDisplay/);
+  assert.match(quality, /getArticleContentForDisplay/);
+  assert.match(quality, /removeRepeatedSentencesForDisplay/);
+  assert.match(page, /section\.bullets\?\.length > 0/);
+  assert.match(quality, /areTextsSubstantiallyRepeated/);
+});
+
 test('article step renderer does not add decorative arrows or a second ordered-list number', async () => {
   const page = await readFile(new URL('../src/pages/[category]/[slug].astro', import.meta.url), 'utf8');
   const styles = await readFile(new URL('../src/styles/global.css', import.meta.url), 'utf8');
