@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-29T00:17:29.739Z",
-  "lastRunDate": "2026-12-29",
-  "categoryCursor": 5,
+  "lastPublishedAt": "2026-12-29T21:55:05.896Z",
+  "lastRunDate": "2026-12-30",
+  "categoryCursor": 6,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -53,28 +53,21 @@
     "mobile-apps-app-guides": 9
   },
   "dailyStats": {
-    "date": "2026-12-29",
-    "publishedCount": 2,
+    "date": "2026-12-30",
+    "publishedCount": 1,
     "publishedCategories": [
-      "technology",
-      "cyber-security"
+      "gadgets"
     ],
     "queuePublished": [
       {
-        "file": "technology-cloud-storage.json",
-        "slug": "technology-cloud-storage",
-        "category": "technology",
-        "publishedAt": "2026-12-28T20:17:53.675Z"
-      },
-      {
-        "file": "cyber-security-home-i-i-security.json",
-        "slug": "cyber-security-home-i-i-security",
-        "category": "cyber-security",
-        "publishedAt": "2026-12-29T00:17:29.739Z"
+        "file": "gadgets-laptop-buying.json",
+        "slug": "gadgets-laptop-buying",
+        "category": "gadgets",
+        "publishedAt": "2026-12-29T21:55:05.896Z"
       }
     ]
   },
-  "queueCategoryCursor": 0,
+  "queueCategoryCursor": 2,
   "queueSourceCursors": {
     "mobile-tips": 1,
     "pc-tips": 1,
