@@ -407,7 +407,6 @@ async function main() {
         readingTime: Math.max(4, Math.ceil(wordCount / 180)),
         tags: generated.tags.slice(0, 8),
         intro: generated.intro.trim(),
-        keyPoints: Array.isArray(generated.keyPoints) ? generated.keyPoints.slice(0, 8) : [],
         ...(Array.isArray(generated.steps) && generated.steps.length >= 2 ? { steps: generated.steps.slice(0, 8).map((step) => ({ title: String(step.title).trim(), description: String(step.description).trim() })) } : {}),
         sections: generated.sections.slice(0, 10).map((section) => ({
           heading: String(section.heading).trim(),

@@ -110,6 +110,7 @@ async function main() {
           draft.appName = appGuideSource.appName;
           draft.appStoreUrl = appGuideSource.appStoreUrl;
         }
+        delete draft.keyPoints; // अलग key-points सूची मुख्य लेख/steps का दोहराव बढ़ाती थी।
         delete draft.sourceIndexes;
         delete draft.publishable;
         delete draft.reason;
