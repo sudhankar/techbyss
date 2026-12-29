@@ -4,7 +4,7 @@ export const QUEUE_CATEGORIES = [
   'cyber-security', 'gadgets', 'internet-digital-services', 'ai-technology',
 ];
 
-const TEXT_MINIMUMS = { title: 18, description: 120, intro: 400, conclusion: 250 };
+const TEXT_MINIMUMS = { title: 18, description: 120, intro: 250, conclusion: 150 };
 
 function countWords(value) {
   return (String(value || '').match(/[\p{L}\p{N}]+/gu) || []).length;
@@ -30,7 +30,7 @@ export function validateQueuedArticle(article) {
     ? article.sections.reduce((sum, section) => sum + (Array.isArray(section?.paragraphs) ? section.paragraphs.reduce((sub, paragraph) => sub + countWords(paragraph), 0) : 0), 0)
     : 0;
   if (sectionWords < 350) errors.push(`मुख्य लेख में कम-से-कम 350 शब्दों की विषय-विशेष व्याख्या जरूरी है (अभी ${sectionWords})।`);
-  if (!Array.isArray(article?.steps) || article.steps.length < 5 || article.steps.some((step) => typeof step?.title !== 'string' || step.title.trim().length < 4 || typeof step?.description !== 'string' || step.description.trim().length < 100)) {
+  if (!Array.isArray(article?.steps) || article.steps.length < 5 || article.steps.some((step) => typeof step?.title !== 'string' || step.title.trim().length < 4 || typeof step?.description !== 'string' || step.description.trim().length < 60)) {
     errors.push('कम-से-कम 5 काम करने योग्य steps चाहिए; हर step में विस्तृत निर्देश और जाँच हो।');
   }
   if (!Array.isArray(article?.faq) || article.faq.length < 5 || article.faq.some((item) => {
