@@ -13,7 +13,7 @@
     "Disk usage",
     "Windows troubleshooting"
   ],
-  "intro": "PC धीमा हो तो अनुमान से cleaner install न करें। Task Manager में CPU, Memory, Disk, Startup और process की वास्तविक स्थिति पढ़ना सीखें। इस लेख में Task Manager खोलें और CPU column sort करें पर क्रम से चर्चा है। इस लेख में Memory usage देखें और Disk activity पहचानें पर क्रम से चर्चा है। इस लेख में Performance और Startup apps देखें और दूसरी वजहें जाँचें पर क्रम से चर्चा है। व्यावहारिक रूप से Task Manager खोलें और CPU column sort करें के चरण अपनाएँ और परिणाम जाँचें।",
+  "intro": "PC धीमा होने पर cleaner app install करना या हर process बंद करना पहला कदम नहीं होना चाहिए। Task Manager से पता लगाया जा सकता है कि परेशानी CPU, RAM, Disk या startup apps में कहाँ है। कुछ मिनट तक usage देखकर बार-बार अधिक संसाधन लेने वाले process पहचानें; इससे अंदाजे के बजाय सही कारण पर काम कर पाएँगे।",
   "keyPoints": [
     "Task Manager खोलें — Ctrl+Shift+Esc दबाएँ और जरूरत हो तो More details चुनें। Processes tab को 1–2 मिनट observe करें।",
     "CPU column sort करें — High CPU process का नाम, publisher और repeat activity नोट करें। Windows core process को force stop न करें।",
@@ -24,27 +24,27 @@
   "steps": [
     {
       "title": "Task Manager खोलें",
-      "description": "Ctrl+Shift+Esc दबाएँ और जरूरत हो तो More details चुनें। Processes tab को 1–2 मिनट observe करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
+      "description": "Ctrl+Shift+Esc दबाएँ। अगर छोटा view खुले तो More details चुनें और Processes tab पर जाएँ। PC को उसी काम में इस्तेमाल करते हुए एक-दो मिनट देखें, जिसमें slowdown महसूस हो रहा है।"
     },
     {
       "title": "CPU column sort करें",
-      "description": "High CPU process का नाम, publisher और repeat activity नोट करें। Windows core process को force stop न करें। इस चरण में 'CPU column sort करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "description": "Processes में CPU heading चुनकर अधिक उपयोग करने वाली entries ऊपर लाएँ। Process का नाम और publisher नोट करें। Browser, video call या update अस्थायी spike दे सकते हैं; किसी अनजान process को सिर्फ एक ऊँची reading देखकर बंद न करें।"
     },
     {
       "title": "Memory usage देखें",
-      "description": "Memory पर sort करें; unused apps/tabs बंद करें और available memory के साथ overall behavior देखें। इस चरण में 'Memory usage देखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "description": "Memory heading पर sort करें और देखें कि कौन-से apps लगातार RAM ले रहे हैं। Unused apps और जरूरत से ज्यादा browser tabs बंद करने के बाद वही काम दोहराएँ। Available memory और PC के व्यवहार को साथ देखकर फर्क समझें।"
     },
     {
       "title": "Disk activity पहचानें",
-      "description": "Disk पर sort करें; update, sync और scan complete होने दें। 100% देखकर तुरंत drive बदलने का निर्णय न लें। इस चरण में 'Disk activity पहचानें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "description": "Disk column पर sort करके देखें कि कौन-सा process drive को व्यस्त रख रहा है। Windows Update, search indexing, cloud sync और antivirus scan के दौरान activity बढ़ सकती है। काम पूरा होने दें और लगातार 100% usage हो तभी आगे जाँचें।"
     },
     {
-      "title": "Startup apps review करें",
-      "description": "Startup tab में nonessential apps का purpose समझें; केवल जरूरत न होने पर disable करें। इस चरण में 'Startup apps review करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "title": "Performance और Startup apps देखें",
+      "description": "Performance tab में CPU, Memory, Disk और Network की live स्थिति देखें। Startup apps में हर app का Startup impact और publisher पढ़ें; केवल उन्हीं entries को disable करें जिनका काम समझते हैं और जिन्हें login पर चलना जरूरी नहीं।"
     },
     {
       "title": "दूसरी वजहें जाँचें",
-      "description": "Storage free space, Windows Update, malware scan और heat देखें; work-managed PC पर IT policy follow करें। इस चरण में 'दूसरी वजहें जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+      "description": "अगर resource usage सामान्य है, तो C: drive में खाली जगह, Windows Update status, malware scan और laptop की गर्मी देखें। समस्या किसी office-managed PC में हो तो security service या policy बदलने से पहले IT admin से पूछें।"
     }
   ],
   "sections": [
@@ -113,7 +113,7 @@
       "answer": "Storage, startup apps, malware, overheating और OS updates जाँचें। Hardware diagnostic/IT support की मदद लें।"
     }
   ],
-  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Task Manager खोलें। इसके बाद CPU column sort करें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
+  "conclusion": "किसी process को बंद करने से पहले उसका नाम, publisher और काम समझें। यदि CPU, Memory और Disk में कोई लगातार bottleneck नहीं दिखता, तो storage की खाली जगह, Windows updates, malware scan और laptop की गर्मी भी जाँचें। एक समय में एक बदलाव करें और फिर वही काम दोहराकर performance की तुलना करें।",
   "sources": [
     {
       "publisher": "Microsoft Support",
