@@ -1,0 +1,130 @@
+{
+  "title": "घर के Wi-Fi Router को सुरक्षित करने की पूरी गाइड",
+  "slug": "cyber-security-home-i-i-security",
+  "description": "घर के router का admin password, Wi-Fi encryption, firmware और guest network ठीक न हो तो अनजान लोग आपके network तक पहुँच सकते हैं।",
+  "category": "cyber-security",
+  "pubDate": "2026-12-29T00:17:29.739Z",
+  "author": "TechBySS Editorial Desk",
+  "readingTime": 6,
+  "tags": [
+    "Wi-Fi security",
+    "router setup",
+    "WPA3",
+    "home network"
+  ],
+  "intro": "घर के router का admin password, Wi-Fi encryption, firmware और guest network ठीक न हो तो अनजान लोग आपके network तक पहुँच सकते हैं। इस लेख में Router model और admin access पहचानें और Admin password बदलें पर क्रम से चर्चा है। इस लेख में Wi-Fi encryption चुनें और Firmware update जाँचें पर क्रम से चर्चा है। इस लेख में Guest network अलग बनाएँ और Router की client list पहचानें पर क्रम से चर्चा है। व्यावहारिक रूप से Router model और admin access पहचानें और Admin password बदलें के चरण अपनाएँ और परिणाम जाँचें।",
+  "keyPoints": [
+    "Router model और admin access पहचानें — Router के label/manual में model और management address देखें; default admin password बदलने की तैयारी करें।",
+    "Admin password बदलें — Wi-Fi password से अलग लंबा, unique admin password रखें और उसे सुरक्षित password manager में दर्ज करें।",
+    "Wi-Fi encryption चुनें — WPA3 उपलब्ध हो तो use करें; compatibility के लिए WPA2-AES विकल्प की सीमा पढ़ें। Open/WEP network से बचें।",
+    "Firmware update जाँचें — Manufacturer/ISP के official panel से update देखें; file install करते समय power/network न काटें।",
+    "Guest network अलग बनाएँ — Visitors और IoT devices के लिए अलग SSID/password रखें; guest access को main LAN से सीमित करें।"
+  ],
+  "steps": [
+    {
+      "title": "Router model और admin access पहचानें",
+      "description": "Router के label/manual में model और management address देखें; default admin password बदलने की तैयारी करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
+    },
+    {
+      "title": "Admin password बदलें",
+      "description": "Wi-Fi password से अलग लंबा, unique admin password रखें और उसे सुरक्षित password manager में दर्ज करें। इस चरण में 'Admin password बदलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Wi-Fi encryption चुनें",
+      "description": "WPA3 उपलब्ध हो तो use करें; compatibility के लिए WPA2-AES विकल्प की सीमा पढ़ें। Open/WEP network से बचें। इस चरण में 'Wi-Fi encryption चुनें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Firmware update जाँचें",
+      "description": "Manufacturer/ISP के official panel से update देखें; file install करते समय power/network न काटें। इस चरण में 'Firmware update जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Guest network अलग बनाएँ",
+      "description": "Visitors और IoT devices के लिए अलग SSID/password रखें; guest access को main LAN से सीमित करें। इस चरण में 'Guest network अलग बनाएँ' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Connected devices review करें",
+      "description": "Device list को household devices से मिलाएँ; unknown access पर password बदलें और ISP/manufacturer support लें। इस चरण में 'Connected devices review करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Router model और admin access पहचानें",
+      "paragraphs": [
+        "घर का Wi-Fi केवल internet जोड़ने का साधन नहीं; इससे phone, laptop, camera, TV और smart devices एक ही local network में जुड़ते हैं।",
+        "Router का admin panel कमजोर password से खुला हो, पुराना firmware हो या guest access गलत configure हो तो दूसरे व्यक्ति आपके network और devices तक पहुँचने की कोशिश कर सकते हैं।"
+      ]
+    },
+    {
+      "heading": "Admin password बदलें",
+      "paragraphs": [
+        "Router की setting बदलने से पहले उसका model, firmware version और ISP द्वारा दिए गए credentials पहचानें। Router के नीचे लिखे default Wi-Fi password को admin password न समझें—दोनों अलग हो सकते हैं।",
+        "Settings बदलने पर internet बंद हो सकता है, इसलिए ISP support number और factory-reset procedure का record रखें; reset से configuration मिट सकती है।"
+      ]
+    },
+    {
+      "heading": "Wi-Fi encryption चुनें",
+      "paragraphs": [
+        "Admin panel में login करके admin password अलग और मजबूत रखें। Wi-Fi network के लिए WPA2-AES या WPA3 जैसी उपलब्ध सुरक्षित mode चुनें; पुराने WEP/WPA या open network से बचें।",
+        "Network name में घर का पता, surname या flat number न लिखें। WPS सुविधा यदि इस्तेमाल नहीं करते तो router manual के अनुसार बंद रखने पर विचार करें।"
+      ]
+    },
+    {
+      "heading": "Firmware update जाँचें",
+      "paragraphs": [
+        "Firmware update का विकल्प manufacturer app या admin panel में मिल सकता है। केवल router manufacturer या ISP की official update लें; unknown website से firmware file न डाउनलोड करें।",
+        "Auto-update उपलब्ध हो तो समझकर चालू करें। Update के दौरान power न काटें। Router में remote administration, UPnP और port forwarding जैसी settings जरूरत से ज्यादा खुली न रखें।"
+      ]
+    },
+    {
+      "heading": "Guest network अलग बनाएँ",
+      "paragraphs": [
+        "Guest network को visitors और smart home devices के लिए अलग रखें, यदि router यह सुविधा देता है। Guest network का password main Wi-Fi से अलग रखें",
+        "और guest-to-LAN access बंद करने का विकल्प हो तो पढ़ें। इससे visitor को internet मिलता है, लेकिन local file sharing/printer access सीमित रह सकती है।"
+      ]
+    },
+    {
+      "heading": "Router की client list पहचानें",
+      "paragraphs": [
+        "अगर unknown device network list में दिखे तो पहले household devices का नाम और MAC/address list मिलाएँ; random MAC feature के कारण नाम अनजान हो सकता है।",
+        "फिर Wi-Fi password बदलें, connected clients दोबारा जोड़ें और router firmware जाँचें। यदि ISP-managed router है तो support से पूछें; reset करने से पहले connection details तैयार रखें।"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "WPA2 और WPA3 में क्या चुनें?",
+      "answer": "Router और devices WPA3 support करते हों तो वह मजबूत विकल्प है। पुराने devices के लिए WPA2-AES की जरूरत हो सकती है; पुराने WEP/TKIP से बचें।"
+    },
+    {
+      "question": "क्या Wi-Fi नाम छिपाना सुरक्षा के लिए काफी है?",
+      "answer": "नहीं। SSID hide करना मजबूत password और encryption का विकल्प नहीं। असली सुरक्षा encryption, unique credentials और updated firmware से आती है।"
+    },
+    {
+      "question": "Guest network क्यों उपयोगी है?",
+      "answer": "यह visitors/IoT devices को main home network से अलग रख सकता है। Isolation option और guest permissions router model पर निर्भर हैं।"
+    },
+    {
+      "question": "Router reset कर दें तो क्या होगा?",
+      "answer": "Factory reset custom Wi-Fi, ISP और firewall settings मिटा सकता है। Reset से पहले ISP credentials और manufacturer instructions रखें।"
+    },
+    {
+      "question": "Unknown device दिखे तो क्या करें?",
+      "answer": "पहले परिवार के phones और random MAC addresses से मिलाएँ। पुष्टि के बाद password update करें, clients reconnect करें और firmware जाँचें।"
+    }
+  ],
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Router model और admin access पहचानें। इसके बाद Admin password बदलें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
+  "sources": [
+    {
+      "publisher": "Wi-Fi Alliance",
+      "title": "Wi-Fi security और WPA3",
+      "url": "https://www.wi-fi.org/discover-wi-fi/security"
+    },
+    {
+      "publisher": "CISA",
+      "title": "ऑनलाइन सुरक्षा के चार बुनियादी तरीके",
+      "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
+    }
+  ],
+  "visual": "security",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है। यह मूल, evergreen मार्गदर्शिका है; इसे किसी एक बाहरी लेख का अनुवाद या पुनर्लेखन बनाकर तैयार नहीं किया गया। विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+}

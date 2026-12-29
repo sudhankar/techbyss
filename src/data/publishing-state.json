@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-28T20:17:53.675Z",
+  "lastPublishedAt": "2026-12-29T00:17:29.739Z",
   "lastRunDate": "2026-12-29",
-  "categoryCursor": 4,
+  "categoryCursor": 5,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -54,9 +54,10 @@
   },
   "dailyStats": {
     "date": "2026-12-29",
-    "publishedCount": 1,
+    "publishedCount": 2,
     "publishedCategories": [
-      "technology"
+      "technology",
+      "cyber-security"
     ],
     "queuePublished": [
       {
@@ -64,15 +65,21 @@
         "slug": "technology-cloud-storage",
         "category": "technology",
         "publishedAt": "2026-12-28T20:17:53.675Z"
+      },
+      {
+        "file": "cyber-security-home-i-i-security.json",
+        "slug": "cyber-security-home-i-i-security",
+        "category": "cyber-security",
+        "publishedAt": "2026-12-29T00:17:29.739Z"
       }
     ]
   },
-  "queueCategoryCursor": 6,
+  "queueCategoryCursor": 0,
   "queueSourceCursors": {
     "mobile-tips": 1,
     "pc-tips": 1,
     "ai-technology": 1,
-    "internet-digital-services": 1
+    "internet-digital-services": 2
   },
   "queueSourceUrls": [
     "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility",
@@ -104,17 +111,19 @@
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "https://huggingface.co/blog/adaptionlabs/autoscientist-automating-model-training",
     "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
-    "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026"
+    "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026",
+    "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
+    "https://blog.cloudflare.com/dos-protection-stun-turn"
   ],
   "queueRefillStats": {
     "date": "2026-12-29",
-    "generatedCount": 1
+    "generatedCount": 2
   },
   "queueRefill": {
     "date": "2026-12-29",
-    "lastGeneratedAt": "2026-12-28T20:20:07.576Z",
+    "lastGeneratedAt": "2026-12-29T00:18:13.667Z",
     "lastCategory": "internet-digital-services",
-    "lastTitle": "एआई-संचालित साइबर हमलों से डिजिटल खातों और क्लाउड सेवाओं को कैसे सुरक्षित रखें",
+    "lastTitle": "क्लाउड सुरक्षा और रियल-टाइम यूडीपी फ्लड सुरक्षा के नए तकनीकी उपाय",
     "attempts": 2
   }
 }
