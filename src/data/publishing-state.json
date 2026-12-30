@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2026-12-29T21:55:05.896Z",
+  "lastPublishedAt": "2026-12-30T11:10:53.657Z",
   "lastRunDate": "2026-12-30",
-  "categoryCursor": 6,
+  "categoryCursor": 7,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -54,9 +54,10 @@
   },
   "dailyStats": {
     "date": "2026-12-30",
-    "publishedCount": 1,
+    "publishedCount": 2,
     "publishedCategories": [
-      "gadgets"
+      "gadgets",
+      "internet-digital-services"
     ],
     "queuePublished": [
       {
@@ -64,10 +65,16 @@
         "slug": "gadgets-laptop-buying",
         "category": "gadgets",
         "publishedAt": "2026-12-29T21:55:05.896Z"
+      },
+      {
+        "file": "internet-digital-services-account-deletion.json",
+        "slug": "internet-digital-services-account-deletion",
+        "category": "internet-digital-services",
+        "publishedAt": "2026-12-30T11:10:53.657Z"
       }
     ]
   },
-  "queueCategoryCursor": 2,
+  "queueCategoryCursor": 4,
   "queueSourceCursors": {
     "mobile-tips": 1,
     "pc-tips": 1,
