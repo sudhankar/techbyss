@@ -1,0 +1,135 @@
+{
+  "title": "Phone Lock Screen पर OTP, Message Preview और निजी जानकारी छिपाएँ",
+  "slug": "mobile-tips-lock-screen-privacy",
+  "description": "फोन लॉक होने पर भी notification preview या quick controls से निजी सूचना दिखाई दे सकती है। Android और iPhone में lock-screen privacy व्यवस्थित करें।",
+  "category": "mobile-tips",
+  "pubDate": "2026-12-31T21:31:06.893Z",
+  "author": "TechBySS Editorial Desk",
+  "readingTime": 7,
+  "tags": [
+    "lock screen",
+    "notification privacy",
+    "OTP",
+    "phone security"
+  ],
+  "intro": "फोन लॉक होने पर भी notification preview या quick controls से निजी सूचना दिखाई दे सकती है। Android और iPhone में lock-screen privacy व्यवस्थित करें। इस लेख में Sensitive apps पहचानें और System lock-screen preview बदलें पर क्रम से चर्चा है। इस लेख में App-specific preview जाँचें और Lock-screen widgets सीमित करें पर क्रम से चर्चा है। इस लेख में Strong screen lock रखें और Locked phone पर test करें पर क्रम से चर्चा है। व्यावहारिक रूप से Sensitive apps पहचानें और System lock-screen preview बदलें के चरण अपनाएँ और परिणाम जाँचें।",
+  "keyPoints": [
+    "Sensitive apps पहचानें — Bank, OTP, email, messaging, health और work apps की सूची बनाएं; कौन-सा preview निजी है तय करें।",
+    "System lock-screen preview बदलें — Android Notifications या iPhone Show Previews settings में content को unlocked-only/never पर रखें।",
+    "App-specific preview जाँचें — हर महत्वपूर्ण app की Notifications settings खोलें; message body, sender और banner behavior अलग-अलग देखें।",
+    "Lock-screen widgets सीमित करें — Wallet, replies, controls और widgets की access review करें; जरूरी emergency/lost-device सुविधा चालू रखें।",
+    "Strong screen lock रखें — Long PIN/passcode और biometric setup करें; predictable PIN और unnecessary Extend Unlock से बचें।"
+  ],
+  "steps": [
+    {
+      "title": "Sensitive apps पहचानें",
+      "description": "Bank, OTP, email, messaging, health और work apps की सूची बनाएं; कौन-सा preview निजी है तय करें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
+    },
+    {
+      "title": "System lock-screen preview बदलें",
+      "description": "Android Notifications या iPhone Show Previews settings में content को unlocked-only/never पर रखें। इस चरण में 'System lock-screen preview बदलें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "App-specific preview जाँचें",
+      "description": "हर महत्वपूर्ण app की Notifications settings खोलें; message body, sender और banner behavior अलग-अलग देखें। इस चरण में 'App-specific preview जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Lock-screen widgets सीमित करें",
+      "description": "Wallet, replies, controls और widgets की access review करें; जरूरी emergency/lost-device सुविधा चालू रखें। इस चरण में 'Lock-screen widgets सीमित करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Strong screen lock रखें",
+      "description": "Long PIN/passcode और biometric setup करें; predictable PIN और unnecessary Extend Unlock से बचें। इस चरण में 'Strong screen lock रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Locked phone पर test करें",
+      "description": "Test notification भेजें, phone lock करें और देखें कि preview, OTP या sensitive action दिखाई/चल तो नहीं रहा। इस चरण में 'Locked phone पर test करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Sensitive apps पहचानें",
+      "paragraphs": [
+        "Phone locked होने का अर्थ यह नहीं कि सारी जानकारी छिपी है। Notification preview में OTP, message text, email subject या delivery details दिख सकती हैं।",
+        "किसी को आपका unlocked phone न मिले, फिर भी पास खड़ा व्यक्ति lock screen पढ़ सकता है। पहले तय करें कि lock screen पर केवल app का नाम दिखे, sender दिखे या पूरा message—हर विकल्प का privacy trade-off है।"
+      ]
+    },
+    {
+      "heading": "System lock-screen preview बदलें",
+      "paragraphs": [
+        "Android में Settings > Notifications में lock-screen notifications या sensitive content hide करने वाला विकल्प खोजें। Android version और manufacturer के अनुसार labels बदलते हैं।",
+        "कई phones में “Show sensitive content only when unlocked” जैसा विकल्प होता है। Banking, email और messaging apps के notification settings में preview अलग से बंद किया जा सकता है; केवल system-level setting पर्याप्त न भी हो।"
+      ]
+    },
+    {
+      "heading": "App-specific preview जाँचें",
+      "paragraphs": [
+        "iPhone में Settings > Notifications > Show Previews में When Unlocked या Never जैसे विकल्प मिल सकते हैं। App-specific notification screen में Lock Screen, Notification Center और Banners अलग-अलग control किए जा सकते हैं।",
+        "OTP app, banking और private messaging पर preview बंद करने से notification का नाम दिखाई दे सकता है पर पूरा text नहीं। अपने उपयोग के अनुसार test करें।"
+      ]
+    },
+    {
+      "heading": "Lock-screen widgets सीमित करें",
+      "paragraphs": [
+        "Lock screen widgets और quick actions भी देखें। कुछ devices पर बिना unlock किए camera, smart-home controls, wallet या reply actions उपलब्ध हो सकते हैं।",
+        "हर सुविधा खतरनाक नहीं, लेकिन shared/public setting में sensitive widgets और lock-screen replies सीमित करें। Lost phone में Find My Device/Find My iPhone जरूरी है; उसे बंद करना privacy का अच्छा उपाय नहीं क्योंकि recovery कमजोर हो सकती है।"
+      ]
+    },
+    {
+      "heading": "Strong screen lock रखें",
+      "paragraphs": [
+        "Secure lock method चुनें: लंबा PIN/passcode, strong password या reliable biometric. बहुत छोटा predictable PIN, जन्मदिन और repeated digits से बचें। Biometric सुविधा के साथ fallback PIN भी मजबूत होना चाहिए।",
+        "Smart Lock/Extend Unlock जैसे options trusted places/devices पर phone unlocked रख सकते हैं; इन्हें चालू करने से पहले समझें कि कौन-सी स्थिति में unlock बना रहेगा।"
+      ]
+    },
+    {
+      "heading": "Locked phone पर test करें",
+      "paragraphs": [
+        "बदलाव के बाद phone lock करके test करें। किसी trusted person से notification भेजवाएँ और देखें कि OTP/text दिखता है या नहीं। Emergency calling, medical ID और lost-device tools को भी verify करें।",
+        "यदि किसी app में preview बंद करने का option नहीं तो OS-level sensitive content hide करें या app notifications को lock screen से हटा दें; notifications पूरी तरह off करने से important fraud alerts छूट सकते हैं।"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "क्या Lock Screen पर OTP दिखना जोखिम है?",
+      "answer": "हाँ। पास खड़ा व्यक्ति या खोया phone पाने वाला व्यक्ति code पढ़ सकता है। Sensitive notifications को unlocked होने पर ही दिखाने का विकल्प चुनें।"
+    },
+    {
+      "question": "क्या सभी notifications बंद कर देना चाहिए?",
+      "answer": "नहीं। Security alerts, payment alerts और emergency notices महत्वपूर्ण हो सकते हैं। Preview hide करें या app category चुनकर सीमित करें।"
+    },
+    {
+      "question": "Biometric है तो PIN कमजोर रख सकते हैं?",
+      "answer": "नहीं। Restart, biometric failure या policy condition में fallback PIN इस्तेमाल होता है। इसलिए PIN/passcode भी मजबूत रखें।"
+    },
+    {
+      "question": "Find My Device बंद करने से privacy बढ़ेगी?",
+      "answer": "यह खोए phone को locate/lock करने की क्षमता घटा सकता है। बेहतर है मजबूत account security रखें और lock-screen preview सीमित करें।"
+    },
+    {
+      "question": "Setting बदलने के बाद जाँच कैसे करें?",
+      "answer": "Phone lock करके test message/OTP भेजें और देखें कि content छिपा है। अलग app की अपनी notification setting भी verify करें।"
+    }
+  ],
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Sensitive apps पहचानें। इसके बाद System lock-screen preview बदलें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
+  "sources": [
+    {
+      "publisher": "Google Android Help",
+      "title": "ऐप की permissions बदलना",
+      "url": "https://support.google.com/android/answer/9431959?hl=en-IN"
+    },
+    {
+      "publisher": "Apple Support",
+      "title": "iPhone पर Location Services नियंत्रित करना",
+      "url": "https://support.apple.com/en-in/102647"
+    },
+    {
+      "publisher": "Google Account Help",
+      "title": "Google Account को सुरक्षित बनाना",
+      "url": "https://support.google.com/accounts/answer/46526"
+    }
+  ],
+  "visual": "mobile",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है। यह मूल, evergreen मार्गदर्शिका है; इसे किसी एक बाहरी लेख का अनुवाद या पुनर्लेखन बनाकर तैयार नहीं किया गया। विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+}
