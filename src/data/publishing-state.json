@@ -74,12 +74,13 @@
       }
     ]
   },
-  "queueCategoryCursor": 2,
+  "queueCategoryCursor": 4,
   "queueSourceCursors": {
     "mobile-tips": 1,
     "pc-tips": 1,
     "ai-technology": 1,
-    "internet-digital-services": 2
+    "internet-digital-services": 2,
+    "cyber-security": 1
   },
   "queueSourceUrls": [
     "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility",
@@ -113,17 +114,20 @@
     "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
     "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026",
     "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
-    "https://blog.cloudflare.com/dos-protection-stun-turn"
+    "https://blog.cloudflare.com/dos-protection-stun-turn",
+    "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends",
+    "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting",
+    "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing"
   ],
   "queueRefillStats": {
-    "date": "2026-12-29",
-    "generatedCount": 2
+    "date": "2026-12-31",
+    "generatedCount": 1
   },
   "queueRefill": {
-    "date": "2026-12-29",
-    "lastGeneratedAt": "2026-12-29T00:18:13.667Z",
-    "lastCategory": "internet-digital-services",
-    "lastTitle": "क्लाउड सुरक्षा और रियल-टाइम यूडीपी फ्लड सुरक्षा के नए तकनीकी उपाय",
+    "date": "2026-12-31",
+    "lastGeneratedAt": "2026-12-31T17:28:58.330Z",
+    "lastCategory": "cyber-security",
+    "lastTitle": "ब्लॉकचेन और एआई के दौर में कैसे बदल रही है साइबर सुरक्षा की तस्वीर",
     "attempts": 2
   }
 }
