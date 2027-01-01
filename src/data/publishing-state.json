@@ -38,9 +38,9 @@
     "इ टरन ट ट र फ क ब ट स और ब न य द ढ च क बदल व वर ष 2026 क एक झलक",
     "lenovo legion pro 5i 2026 ग म ग ल पट प पर म ल रह ह भ र छ ट ज न ए इसक ख स स प स फ क शन स"
   ],
-  "lastPublishedAt": "2027-01-01T11:44:15.604Z",
-  "lastRunDate": "2027-01-01",
-  "categoryCursor": 3,
+  "lastPublishedAt": "2027-01-01T21:48:47.784Z",
+  "lastRunDate": "2027-01-02",
+  "categoryCursor": 4,
   "sourceCursors": {
     "internet-digital-services": 3,
     "ai-technology": 3,
@@ -53,28 +53,21 @@
     "mobile-apps-app-guides": 9
   },
   "dailyStats": {
-    "date": "2027-01-01",
-    "publishedCount": 2,
+    "date": "2027-01-02",
+    "publishedCount": 1,
     "publishedCategories": [
-      "mobile-tips",
-      "pc-tips"
+      "technology"
     ],
     "queuePublished": [
       {
-        "file": "mobile-tips-lock-screen-privacy.json",
-        "slug": "mobile-tips-lock-screen-privacy",
-        "category": "mobile-tips",
-        "publishedAt": "2026-12-31T21:31:06.893Z"
-      },
-      {
-        "file": "pc-tips-backup.json",
-        "slug": "pc-tips-backup",
-        "category": "pc-tips",
-        "publishedAt": "2027-01-01T11:44:15.604Z"
+        "file": "technology-digital-footprint.json",
+        "slug": "technology-digital-footprint",
+        "category": "technology",
+        "publishedAt": "2027-01-01T21:48:47.784Z"
       }
     ]
   },
-  "queueCategoryCursor": 2,
+  "queueCategoryCursor": 5,
   "queueSourceCursors": {
     "mobile-tips": 1,
     "pc-tips": 1,
