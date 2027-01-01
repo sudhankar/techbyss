@@ -1,0 +1,135 @@
+{
+  "title": "Windows File History और Backup से Documents को सुरक्षित रखें",
+  "slug": "pc-tips-backup",
+  "description": "Windows PC खराब होने या गलती से file delete होने पर काम लौटाने के लिए File History, Windows Backup और अलग external copy को सही तरह सेट करें।",
+  "category": "pc-tips",
+  "pubDate": "2027-01-01T11:44:15.604Z",
+  "author": "TechBySS Editorial Desk",
+  "readingTime": 6,
+  "tags": [
+    "Windows Backup",
+    "File History",
+    "restore",
+    "external drive"
+  ],
+  "intro": "Windows PC खराब होने या गलती से file delete होने पर काम लौटाने के लिए File History, Windows Backup और अलग external copy को सही तरह सेट करें। इस लेख में Backup में शामिल folders तय करें और File History drive जोड़ें पर क्रम से चर्चा है। इस लेख में Windows Backup में क्या शामिल होता है और External copy अलग रखें पर क्रम से चर्चा है। इस लेख में एक sample file restore करें और Failure status और drive space जाँचें पर क्रम से चर्चा है।",
+  "keyPoints": [
+    "Backup में शामिल folders तय करें — Documents, Desktop, Pictures और project files की सूची बनाएं; app-specific data अलग पहचानें।",
+    "File History drive जोड़ें — External/network drive चुनें और File History चालू करें; frequency और retention settings समझें।",
+    "Windows Backup की सीमा समझें — OneDrive/account settings और selected folders देखें; इसे full computer image backup न मानें।",
+    "External copy अलग रखें — Backup के बाद drive safely eject/disconnect करें; encryption key और backup credentials सुरक्षित रखें।",
+    "एक sample file restore करें — File History/Cloud से अलग location पर copy restore करें और file खोलकर version verify करें।"
+  ],
+  "steps": [
+    {
+      "title": "Backup में शामिल folders तय करें",
+      "description": "Documents, Desktop, Pictures और project files की सूची बनाएं; app-specific data अलग पहचानें। इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें और बदलाव का परिणाम उसी सुविधा में जाँचें।"
+    },
+    {
+      "title": "File History drive जोड़ें",
+      "description": "External/network drive चुनें और File History चालू करें; frequency और retention settings समझें। इस चरण में 'File History drive जोड़ें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Windows Backup की सीमा समझें",
+      "description": "OneDrive/account settings और selected folders देखें; इसे full computer image backup न मानें। इस चरण में 'Windows Backup की सीमा समझें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "External copy अलग रखें",
+      "description": "Backup के बाद drive safely eject/disconnect करें; encryption key और backup credentials सुरक्षित रखें। इस चरण में 'External copy अलग रखें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "एक sample file restore करें",
+      "description": "File History/Cloud से अलग location पर copy restore करें और file खोलकर version verify करें। इस चरण में 'एक sample file restore करें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    },
+    {
+      "title": "Failure status और drive space जाँचें",
+      "description": "Last successful backup, error, cable, quota और permissions देखें; backup history मिटाने से पहले दूसरी copy रखें। इस चरण में 'Failure status और drive space जाँचें' के लिए उपलब्ध विकल्प की पुष्टि करें, चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें।"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Backup में शामिल folders तय करें",
+      "paragraphs": [
+        "पहले यह तय करें कि क्या backup करना है: Documents, Desktop, Pictures, project folders, browser data, email archives और app-specific files। Windows के system image/restore point और personal files backup अलग चीजें हैं।",
+        "Restore point documents का पूरा backup नहीं। Important data के लिए ऐसा backup चाहिए जिसे original PC unavailable होने पर भी दूसरे device पर खोला जा सके।"
+      ]
+    },
+    {
+      "heading": "File History drive जोड़ें",
+      "paragraphs": [
+        "File History compatible external drive या network location पर चुने हुए libraries/folders के versions रख सकता है। Control Panel में File History खोलकर drive चुनें और Turn on करें;",
+        "Windows version/edition के अनुसार availability बदल सकती है। Advanced settings में backup frequency और retention देखें। Drive disconnected हो तो backup नहीं चलेगा, इसलिए status और last run जाँचते रहें।"
+      ]
+    },
+    {
+      "heading": "Windows Backup में क्या शामिल होता है",
+      "paragraphs": [
+        "Windows Backup app/account settings cloud-synced folders, settings और कुछ app preferences को सुरक्षित कर सकते हैं। यह हर installed program या सभी app data की full image copy नहीं होता।",
+        "Microsoft account, OneDrive quota और selected folders समझें। Cloud sync और backup अलग हैं: deletion sync हो सकती है, इसलिए version history/recycle bin और offline copy की जरूरत बनी रहती है।"
+      ]
+    },
+    {
+      "heading": "External copy अलग रखें",
+      "paragraphs": [
+        "External drive चुनते समय capacity और filesystem compatibility देखें। Backup drive को रोज computer से जुड़ा न रखें; backup के बाद safely eject/disconnect करना ransomware या accidental deletion के जोखिम को घटाता है।",
+        "Shared office PC पर personal data external drive में रखने से पहले organisation policy पढ़ें। Drive encryption/BitLocker की recovery key अलग सुरक्षित रखें।"
+      ]
+    },
+    {
+      "heading": "एक sample file restore करें",
+      "paragraphs": [
+        "Backup schedule तभी उपयोगी है जब restore test किया जाए। File History में Restore personal files खोलकर sample document का older version अलग location पर restore करें।",
+        "Original overwrite करने से पहले restored copy खोलें और contents compare करें। Cloud backup में browser/दूसरे device से sample file खोलें। केवल green check या sync icon पर निर्भर न रहें।"
+      ]
+    },
+    {
+      "heading": "Failure status और drive space जाँचें",
+      "paragraphs": [
+        "Drive भर जाए या backup fail हो तो error message, available space, cable, permissions और last successful time देखें। पुरानी versions हटाने से पहले retention policy समझें।",
+        "नई external drive जोड़ने पर पुराने backup history की continuity और drive mapping verify करें। PC बेचने/repair देने से पहले backup की दूसरी copy और recovery key साथ रखें।"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "File History और Windows Backup में क्या अंतर है?",
+      "answer": "File History selected files के previous versions external/network drive पर रख सकता है; Windows Backup account/cloud-based settings और selected data sync/backup करता है। Full system image अलग विषय है।"
+    },
+    {
+      "question": "क्या OneDrive sync ही पर्याप्त backup है?",
+      "answer": "नहीं। Delete/corrupt changes sync हो सकते हैं। Version history/recycle bin और independent offline copy भी रखें।"
+    },
+    {
+      "question": "Backup drive हमेशा connected रखें?",
+      "answer": "हर समय connected रखने से ransomware/accidental deletion का risk हो सकता है। Backup के बाद safe disconnect और periodic schedule उपयोगी है।"
+    },
+    {
+      "question": "Backup successful दिखे तो भी Restore Test क्यों?",
+      "answer": "File readable है या नहीं, correct folder/version है या नहीं—यह केवल restore test बताता है। Backup status अकेला recovery prove नहीं करता।"
+    },
+    {
+      "question": "BitLocker key खो जाए तो?",
+      "answer": "Encrypted drive/data access मुश्किल हो सकती है। Recovery key को अलग secure location/account में रखें और owner access confirm करें।"
+    }
+  ],
+  "conclusion": "इस विषय पर अगला कदम उठाते समय अपने device, app या सेवा के version के अनुसार परिणाम जाँचें। बदलाव के बाद वास्तविक काम करके देखें; केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं है। अगला व्यावहारिक कदम है: Backup में शामिल folders तय करें। इसके बाद File History drive जोड़ें की स्थिति जाँचें और बदलाव का असर दर्ज करें। यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें, उपलब्ध आधिकारिक सहायता देखें और बिना प्रमाण कोई अतिरिक्त बदलाव न करें।",
+  "sources": [
+    {
+      "publisher": "Microsoft Support",
+      "title": "Windows File History से backup और restore",
+      "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Windows Backup से files और settings सुरक्षित करना",
+      "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/back-up-and-restore-with-windows-backup"
+    },
+    {
+      "publisher": "Microsoft Support",
+      "title": "Windows में Storage settings समझना",
+      "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/storage-settings-in-windows"
+    }
+  ],
+  "visual": "pc",
+  "editorialNote": "यह TechBySS की स्वतंत्र हिंदी मार्गदर्शिका है। स्रोतों का उपयोग तथ्य और आधिकारिक प्रक्रिया जाँचने के लिए किया गया है; लेख का उद्देश्य किसी बाहरी लेख का अनुवाद करना नहीं है। UI और उपलब्ध विकल्प app/device/version के अनुसार बदल सकते हैं। स्वचालित जाँच मानव विशेषज्ञ की अंतिम समीक्षा का विकल्प नहीं है। यह मूल, evergreen मार्गदर्शिका है; इसे किसी एक बाहरी लेख का अनुवाद या पुनर्लेखन बनाकर तैयार नहीं किया गया। विषय-विशेष हिंदी मार्गदर्शिका; source URLs और practical steps जोड़े गए हैं। यह automation मानव तथ्य-जाँच का दावा नहीं करती।"
+}
