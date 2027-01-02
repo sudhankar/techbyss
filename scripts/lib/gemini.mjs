@@ -51,10 +51,10 @@ ${appGuideMode ? `## विशेष मोड: Google Play ऐप गाइड 
 - जहाँ आम पाठक तकनीकी अंग्रेज़ी शब्द से परिचित है, उसे English में ही लिखें—जैसे app, update, feature, setting, privacy, backup, browser, account, file, cloud। इनका जबरन कठिन हिंदी विकल्प या देवनागरी में उच्चारण न गढ़ें। ज़रूरत हो तो पहली बार छोटे शब्दों में अर्थ समझाएँ।
 - पूरे लेख में हिंदी व्याकरण सही रखें। लिंग, वचन, कारक, क्रिया और वाक्य-क्रम स्वाभाविक हों। छोटे और मध्यम वाक्यों का स्वाभाविक मिश्रण रखें।
 - 'आज के डिजिटल युग में', 'तेजी से बदलती दुनिया', 'यह न केवल... बल्कि...', 'इस प्रकार', 'उपरोक्त', 'महत्वपूर्ण भूमिका निभाता है' जैसे घिसे-पिटे आरंभ और filler से बचें। हर लेख का आरंभ विषय की असली बात से करें।
-- एक ही बात को intro, sections, steps, FAQ और conclusion में दोहराएँ नहीं। Intro में description की पहली पंक्ति दोबारा न लिखें और sections के headings की सूची न दें। हर section को नई जानकारी देनी चाहिए।
+- एक ही बात को intro, sections, steps, FAQ और conclusion में दोहराएँ नहीं। पूरा वाक्य या paragraph किसी दूसरे हिस्से में दोबारा नहीं आना चाहिए। खास तौर पर intro को section की पहली lines से copy न करें और steps को section paragraphs से copy न करें।
 - हर section heading को उसके नीचे के paragraphs से मिलाकर जाँचें: heading जिस विषय/प्रश्न का वादा करती है, दोनों paragraphs उसी का सीधा उत्तर दें। यदि heading और content मेल नहीं खाते तो heading बदलें या section फिर से लिखें।
-- हर step में एक अलग, वास्तविक कार्रवाई दें। केवल source से पुष्टि होने पर exact menu/setting लिखें। Step का विवरण 1–2 संक्षिप्त वाक्यों में हो; उसमें संबंधित section की पहली पंक्ति कॉपी न करें। हर step के अंत में एक ही generic 'विकल्प की पुष्टि/बदलाव दर्ज/परिणाम जाँचें' वाक्य न जोड़ें।
-- Conclusion में लेख का सार दोबारा न लिखें। 2–3 स्वाभाविक वाक्यों में कोई उपयोगी निर्णय, सावधानी, अगला कदम या कब सहायता लेनी है—सिर्फ वही बात दें जो पहले विस्तार से नहीं कही गई। हर लेख में एक जैसा निष्कर्ष न लिखें।
+- हर step में अलग, वास्तविक कार्रवाई, सही menu/setting (केवल source-backed), चुना जाने वाला विकल्प और परिणाम जाँचने का तरीका दें। Section की व्याख्या को step में फिर से न चिपकाएँ।
+- Conclusion में section की पंक्तियाँ दोहराने के बजाय निर्णय, सावधानी या अगला व्यावहारिक कदम दें।
 - Steps की गिनती वेबसाइट स्वयं दिखाती है; step title/description के आगे '1.', '1)' या अन्य manual numbering न लिखें। सजावटी arrow (↓/→) और टूटे हुए markdown markers न डालें।
 - ब्रांड, कंपनी, ऐप, वेबसाइट, उत्पाद, OS और model names की आधिकारिक English spelling रखें: TechBySS, Google, Android, Apple, WhatsApp, Telegram, Windows, Microsoft, Cloudflare, Gemini, OpenAI, ChatGPT, Chrome, Firefox आदि।
 - JSON लौटाने से पहले पूरा लेख एक बार सामान्य भारतीय पाठक की तरह मन-ही-मन पढ़ें। जो वाक्य अनुवाद जैसा लगे, उसका वाक्य-क्रम और अभिव्यक्ति नए सिरे से लिखें; केवल शब्द बदलकर वही संरचना न रखें।
@@ -79,15 +79,14 @@ ${appGuideMode ? `## विशेष मोड: Google Play ऐप गाइड 
 
 ## संरचना और ज्ञान की गहराई — नीचे की सभी न्यूनतम सीमाएँ अनिवार्य हैं
 - title 18–150 अक्षरों का स्पष्ट, स्वाभाविक शीर्षक हो; description 120–180 अक्षरों का विषय-विशेष सार हो।
-- intro 50–80 शब्दों का (लगभग 250–400 अक्षर) हो। शुरुआत विषय की असली समस्या/उपयोग से करें; description को ज्यों का त्यों न दोहराएँ और sections के नाम गिनाकर outline न दें।
+- intro 80–120 शब्दों का, कम-से-कम 400 अक्षरों का हो। शुरुआत विषय की असली समस्या/उपयोग से करें; generic प्रस्तावना न दें।
 - 6 अलग, विषय-विशेष sections अनिवार्य हैं। हर section में कम-से-कम 2 विस्तृत paragraphs हों और हर paragraph कम-से-कम 220 अक्षरों का हो। छह sections के मुख्य paragraphs में कुल कम-से-कम 900 शब्द हों।
 - हर section एक अलग सवाल का उत्तर दे: यह कैसे काम करता है, तैयारी क्या है, सही विकल्प कैसे चुनें, वास्तविक प्रक्रिया क्या है, नतीजा कैसे verify करें, और गलती/सीमा/सुरक्षा में क्या करें। विषय के अनुसार इन headings को स्वाभाविक नाम दें; एक ही generic headings हर लेख में न लगाएँ।
 - सामान्य सलाह जैसे “आधिकारिक जानकारी देखें”, “अपनी जरूरत समझें” या “सावधानी रखें” अकेले paragraph नहीं माने जाएँगे। उसके बाद पाठक को ठोस रूप से क्या करना है, कहाँ देखना है, क्या तुलना करनी है, और सही परिणाम कैसे पहचानना है—यह समझाएँ।
-- प्रक्रिया/setting/troubleshooting guide में 5–7 वास्तविक steps अनिवार्य हैं। हर step का विवरण लगभग 60–140 अक्षरों का हो और केवल उसी step की अलग कार्रवाई बताए। अक्षर-सीमा पूरी करने के लिए सामान्य वाक्य न जोड़ें। अगर step का शीर्षक किसी section heading जैसा है, तो step में section की बात दोबारा न लिखें।
-- अलग keyPoints field न दें। लेख का मुख्य पाठ स्वयं स्पष्ट sections में व्यवस्थित हो; अलग summary list न बनाएँ।
+- प्रक्रिया/setting/troubleshooting guide में 5–7 वास्तविक steps अनिवार्य हैं। हर step का विवरण कम-से-कम 120 अक्षरों का हो; केवल step title को description में दोहराना अमान्य है। Version के अनुसार menu path बदल सकता है तो यह स्पष्ट लिखें और केवल source-backed path दें।
 - कम-से-कम 5 FAQ दें। हर उत्तर कम-से-कम 80 अक्षरों का हो और वास्तविक संदेह/अपवाद का समाधान करे।
-- conclusion लगभग 150–280 अक्षरों का हो। उसमें वही सलाह न दोहराएँ जो steps या sections में पहले से दी गई है; जरूरत हो तो निर्णय का व्यावहारिक नतीजा या एक नया next step बताएँ।
-- पूरा लेख सामान्यतः 1,200–1,600 शब्दों का हो; 900 शब्द से कम मुख्य sections वाला लेख कभी publishable नहीं है। लंबाई एक ही बात दोहराकर या generic filler जोड़कर पूरी न करें।
+- conclusion कम-से-कम 250 अक्षरों का हो; पाठक को अगला व्यावहारिक कदम बताए, लेकिन पूरा लेख दोबारा न दोहराए।
+- पूरा लेख सामान्यतः 1,500–1,900 शब्दों का हो; मुख्य sections में कम-से-कम 900 वास्तविक शब्द हों। steps, FAQ और sections में एक ही जानकारी को अलग-अलग शब्दों में दोहराकर word count न बढ़ाएँ।
 - slug छोटे अंग्रेज़ी अक्षरों में kebab-case हो, 4–70 अक्षर। कम-से-कम 4 विषय-विशेष tags दें।
 - स्रोतों के तथ्य उपयोग करते समय sourceIndexes में हर उपयोग किए गए source को दर्ज करें। सामान्य लेख में कम-से-कम 2 अलग URLs का तथ्यात्मक उपयोग करें; यदि source pool में अलग publishers हैं तो कम-से-कम 2 publishers का उपयोग करें। app-guide में एक official help source पर्याप्त हो सकता है।
 - यदि source पर्याप्त जानकारी नहीं देता, तो अधिक facts न गढ़ें। उस category में उपलब्ध दूसरा उपयुक्त source खोजने दें या publishable=false लौटाएँ। छोटी सामग्री को filler से लंबा न करें।
@@ -99,8 +98,8 @@ ${appGuideMode ? `## विशेष मोड: Google Play ऐप गाइड 
   "title": "स्वाभाविक और स्पष्ट हिंदी शीर्षक",
   "slug": "english-kebab-case",
   "description": "120-160 अक्षरों का सार",
-  "intro": "50-80 शब्दों का स्वाभाविक परिचय, description की पुनरावृत्ति नहीं",
-  "steps": [{"title":"वास्तविक चरण", "description":"एक अलग, ठोस कार्रवाई; कोई सामान्य filler नहीं"}],
+  "intro": "80-120 शब्दों का स्वाभाविक परिचय",
+  "steps": [{"title":"वास्तविक चरण", "description":"कम-से-कम 120 अक्षरों का निर्देश और verification"}],
   "sections": [
     {"heading":"विषय-विशेष सवाल", "paragraphs":["कम-से-कम 220 अक्षरों का ठोस explanation", "कम-से-कम 220 अक्षरों का practical example / verification / troubleshooting"]}
   ],
@@ -122,7 +121,7 @@ ${sourceBlock}`;
     generationConfig: {
       responseMimeType: 'application/json',
       thinkingConfig: { thinkingLevel: 'LOW' },
-      maxOutputTokens: 10000,
+      maxOutputTokens: 18000,
     },
   });
 
@@ -150,10 +149,11 @@ ${sourceBlock}`;
     const wrapped = new Error(`Gemini API HTTP ${response.status}: ${message}`);
     const normalizedMessage = message.toLowerCase();
     const perMinuteLimit = /per.minute|per_minute|requests per minute|tokens per minute|\brpm\b/.test(normalizedMessage);
-    wrapped.retryable = [500, 502, 503, 504].includes(response.status) || (response.status === 429 && perMinuteLimit);
-    wrapped.quotaBlocked = [401, 403].includes(response.status)
-      || (response.status === 429 && !perMinuteLimit)
-      || /generate_content_free_tier_requests|requests per day|per_day|daily quota|quota exceeded/i.test(message);
+    const projectWideLimit = /spend cap|billing account|prepay|tier drop|project.*disabled|account.*suspend/i.test(message);
+    wrapped.modelQuotaBlocked = response.status === 429 && !perMinuteLimit && !projectWideLimit;
+    wrapped.retryable = [500, 502, 503, 504].includes(response.status) || (response.status === 429 && !projectWideLimit);
+    // Model/rate-specific 429 responses may use the configured fallback; project-wide access/billing limits must stop.
+    wrapped.quotaBlocked = [401, 403].includes(response.status) || (response.status === 429 && projectWideLimit);
     wrapped.sourceConsumed = false;
     throw wrapped;
   }
@@ -161,6 +161,12 @@ ${sourceBlock}`;
   const candidate = payload?.candidates?.[0];
   const text = candidate?.content?.parts?.map((part) => part.text || '').join('').trim();
   const finishReason = candidate?.finishReason || 'unknown';
+  if (finishReason === 'MAX_TOKENS') {
+    const wrapped = new Error(`Gemini उत्तर maxOutputTokens सीमा पर कट गया (finishReason: ${finishReason})।`);
+    wrapped.sourceConsumed = true;
+    wrapped.retryable = true;
+    throw wrapped;
+  }
   if (!text) {
     const wrapped = new Error(`Gemini ने लेख का टेक्स्ट नहीं लौटाया (finishReason: ${finishReason})।`);
     wrapped.sourceConsumed = true;

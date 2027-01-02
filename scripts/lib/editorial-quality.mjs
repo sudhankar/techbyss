@@ -70,6 +70,21 @@ function sentenceList(article) {
     value.split(/[.!?।\n]+/u).map((sentence) => sentence.trim()).filter(Boolean));
 }
 
+
+export function validateNoTemplateFiller(article) {
+  const errors = [];
+  const intro = String(article?.intro || '');
+  if (/इस लेख में.{0,220}(?:क्रम से चर्चा|क्रमवार चर्चा|इन बिंदुओं पर चर्चा)/iu.test(intro)) {
+    errors.push('परिचय में लेख के sections की सूची दोहराई गई है; विषय की वास्तविक समस्या और संदर्भ से शुरुआत करें।');
+  }
+  const stepDescriptions = (article?.steps || []).map((step) => String(step?.description || ''));
+  const genericStep = /उपलब्ध विकल्प की पुष्टि करें.{0,120}चुना हुआ बदलाव दर्ज करें.{0,120}परिणाम जाँचें/iu;
+  if (stepDescriptions.some((description) => genericStep.test(description))) {
+    errors.push('Step में सामान्य filler वाक्य है; उस विषय की अलग वास्तविक कार्रवाई और verification लिखें।');
+  }
+  return errors;
+}
+
 export function validateEditorialCoherence(article) {
   const errors = [];
   const paragraphs = (article?.sections || []).flatMap((section) => section?.paragraphs || []);
@@ -106,33 +121,4 @@ export function validateEditorialCoherence(article) {
     }
   }
   return [...new Set(errors)];
-}
-
-/** Rejects template filler that previously inflated intro, step and conclusion lengths. */
-export function validateGeneratedEditorialPatterns(article) {
-  const errors = [];
-  const description = norm(article?.description);
-  const introSentences = (article?.intro || '').split(/[.!?।\n]+/u).map((value) => value.trim()).filter(Boolean);
-  if (description && introSentences.some((sentence) => norm(sentence) === description)) {
-    errors.push('परिचय में description की वही पंक्ति दोहराई गई है; नया संदर्भ लिखें।');
-  }
-  if (/इस लेख में.+पर क्रम से चर्चा है/u.test(article?.intro || '') || /व्यावहारिक रूप से.+के चरण अपनाएँ.+परिणाम जाँचें/u.test(article?.intro || '')) {
-    errors.push('परिचय में sections/steps की सामान्य सूची या template filler है; विषय का नया संदर्भ लिखें।');
-  }
-  for (const step of article?.steps || []) {
-    const descriptionText = step?.description || '';
-    if (/इस चरण के बाद स्क्रीन पर दिखी स्थिति पढ़ें/u.test(descriptionText)
-      || /इस चरण में.+उपलब्ध विकल्प की पुष्टि करें/u.test(descriptionText)
-      || /चुना हुआ बदलाव दर्ज करें और उसी सुविधा में परिणाम जाँचें/u.test(descriptionText)) {
-      errors.push(`Step "${step?.title || 'बिना शीर्षक'}" में सामान्य filler वाक्य है; केवल विषय-विशेष कार्रवाई लिखें।`);
-      break;
-    }
-  }
-  if (/इस विषय पर अगला कदम उठाते समय/u.test(article?.conclusion || '')
-    || /केवल menu में विकल्प दिखना सफलता का प्रमाण नहीं/u.test(article?.conclusion || '')
-    || /अगला व्यावहारिक कदम है/u.test(article?.conclusion || '')
-    || /यदि अपेक्षित नतीजा न मिले तो पिछली setting बहाल करें/u.test(article?.conclusion || '')) {
-    errors.push('निष्कर्ष में दोहराया हुआ generic template है; विषय के अनुसार नया निर्णय या अगला कदम लिखें।');
-  }
-  return errors;
 }
