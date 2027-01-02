@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { validateQueuedArticle } from '../scripts/lib/queue-policy.mjs';
 
 const read = (path) => readFile(new URL(path, import.meta.url), 'utf8');
 
@@ -79,6 +80,12 @@ test('queue replenishment is a separate best-effort step and publishes only vali
   const refill = await read('../scripts/replenish-queue.mjs');
   assert.match(workflow, /continue-on-error: true/);
   assert.match(refill, /MAX_GENERATIONS_PER_DAY = 2/);
+  assert.match(refill, /MAX_ATTEMPTS_PER_DAY = 9/);
+  assert.match(refill, /MAX_ATTEMPTS_PER_RUN = 3/);
+  assert.match(refill, /MAX_ATTEMPTS_PER_DAY = 9/);
+  assert.match(refill, /attemptCount: refillBudget\.attemptCount \+ attempts/);
+  assert.match(refill, /modelQuotaBlocked/);
+  assert.match(refill, /QUEUE_DIR, `\$\{draft\.slug\}\.json`/);
   assert.doesNotMatch(refill, /TARGET_STOCK|स्टॉक पर्याप्त है/);
   assert.match(refill, /refillBudgetForDate/);
   assert.match(refill, /validateGeneratedArticle/);
@@ -90,22 +97,25 @@ test('queue replenishment is a separate best-effort step and publishes only vali
   assert.match(refill, /appStoreUrl = appGuideSource.appStoreUrl/);
 });
 
-test('all articles remaining in the live queue are approved, unique, and structurally complete', async () => {
+test('queue keeps weak legacy articles quarantined and only approves articles passing the full-depth gate', async () => {
   const queue = JSON.parse(await read('../src/content/queue/approved-articles.json'));
   assert.ok(Array.isArray(queue));
   const counts = new Map();
   const slugs = new Set();
   const allowedCategories = new Set(['mobile-apps', 'mobile-tips', 'pc-tips', 'technology', 'cyber-security', 'gadgets', 'internet-digital-services', 'ai-technology']);
   for (const article of queue) {
-    assert.equal(article.queueStatus, 'approved');
+    assert.ok(['approved', 'needs-rewrite'].includes(article.queueStatus));
     assert.ok(!slugs.has(article.slug));
     slugs.add(article.slug);
     assert.ok(allowedCategories.has(article.category), `unknown category: ${article.category}`);
     counts.set(article.category, (counts.get(article.category) || 0) + 1);
     assert.ok(Array.isArray(article.sections) && article.sections.length >= 4);
     assert.ok(Array.isArray(article.faq) && article.faq.length >= 3);
+    if (article.queueStatus === 'approved') assert.deepEqual(validateQueuedArticle(article), [], `${article.slug} must pass publisher preflight`);
+    else assert.ok(validateQueuedArticle(article).length > 0 || article.manualQuarantine === true, `${article.slug} needs an explicit quarantine reason`);
   }
   assert.ok(counts.size <= allowedCategories.size);
+  assert.ok(queue.some((article) => article.queueStatus === 'needs-rewrite'));
 });
 
 
@@ -118,6 +128,8 @@ test('article step renderer does not add decorative arrows or a second ordered-l
   const page = await readFile(new URL('../src/pages/[category]/[slug].astro', import.meta.url), 'utf8');
   const styles = await readFile(new URL('../src/styles/global.css', import.meta.url), 'utf8');
   assert.match(page, /class="step-number"/);
+  assert.doesNotMatch(page, /इस लेख की मुख्य बातें/);
+  assert.match(page, /data\.readingTime/);
   assert.doesNotMatch(page, /step-arrow|aria-hidden="true">↓/);
   assert.match(styles, /article-steps ol\{list-style:none/);
   assert.doesNotMatch(styles, /step-arrow/);

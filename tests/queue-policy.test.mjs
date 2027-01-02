@@ -38,19 +38,23 @@ test('an invalid queue item can be skipped while later approved items remain can
 });
 
 test('refill budget is independent of current queue stock and resets on India-date change', () => {
-  const state = { queueRefillStats: { date: '2026-12-25', generatedCount: 1 } };
-  assert.deepEqual(refillBudgetForDate(state, '2026-12-25', 2), { generatedCount: 1, remaining: 1 });
-  assert.deepEqual(refillBudgetForDate(state, '2026-12-26', 2), { generatedCount: 0, remaining: 2 });
-  assert.deepEqual(refillBudgetForDate(state, '2026-12-25', 2), { generatedCount: 1, remaining: 1 });
+  const state = { queueRefillStats: { date: '2026-12-25', generatedCount: 1, attemptCount: 4 } };
+  assert.deepEqual(refillBudgetForDate(state, '2026-12-25', 2, 9), { generatedCount: 1, remaining: 1, attemptCount: 4, remainingAttempts: 5 });
+  assert.deepEqual(refillBudgetForDate(state, '2026-12-26', 2, 9), { generatedCount: 0, remaining: 2, attemptCount: 0, remainingAttempts: 9 });
+  assert.deepEqual(refillBudgetForDate(state, '2026-12-25', 2, 9), { generatedCount: 1, remaining: 1, attemptCount: 4, remainingAttempts: 5 });
 });
 
-test('every article currently remaining in the live queue passes publisher preflight rules', async () => {
+test('only full-depth stock items remain approved; short legacy items are quarantined', async () => {
   const queue = JSON.parse(await readFile(new URL('../src/content/queue/approved-articles.json', import.meta.url), 'utf8'));
   assert.ok(Array.isArray(queue));
   const slugs = queue.map(article => article.slug);
   assert.equal(new Set(slugs).size, slugs.length, 'queue में duplicate slug नहीं होने चाहिए');
-  const failures = queue.flatMap(article => validateQueuedArticle(article).map(error => `${article.slug}: ${error}`));
-  assert.deepEqual(failures, []);
+  const approved = queue.filter((article) => article.queueStatus === 'approved');
+  const quarantined = queue.filter((article) => article.queueStatus === 'needs-rewrite');
+  assert.ok(approved.length < queue.length);
+  assert.equal(approved.filter((article) => validateQueuedArticle(article).length === 0).length, approved.length);
+  assert.ok(quarantined.every((article) => article.queueError && (validateQueuedArticle(article).length > 0 || article.manualQuarantine === true)));
+  assert.ok(queue.every((article) => ['approved', 'needs-rewrite'].includes(article.queueStatus)));
 });
 
 

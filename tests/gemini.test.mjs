@@ -28,13 +28,14 @@ test('HTTP 503 is marked retryable but does not consume a source or block the da
   }
 });
 
-test('a daily free-tier quota response blocks further attempts for that India date', async () => {
+test('a model-specific free-tier 429 is retryable so the fallback model can be attempted', async () => {
   const originalFetch = globalThis.fetch;
   globalThis.fetch = async () => new Response(JSON.stringify({ error: { message: 'Quota exceeded for metric generate_content_free_tier_requests per day.' } }), { status: 429 });
   try {
     await assert.rejects(generateArticle(request), (error) => {
-      assert.equal(error.quotaBlocked, true);
-      assert.equal(error.retryable, false);
+      assert.equal(error.quotaBlocked, false);
+      assert.equal(error.modelQuotaBlocked, true);
+      assert.equal(error.retryable, true);
       assert.equal(error.sourceConsumed, false);
       return true;
     });
@@ -57,12 +58,45 @@ test('quality feedback and strict category relevance are included in the retry p
     assert.match(prompt, /श्रेणी-संगति की अनिवार्य जाँच/);
     assert.match(prompt, /6 अलग, विषय-विशेष sections अनिवार्य हैं/);
     assert.match(prompt, /हर paragraph कम-से-कम 220 अक्षरों का हो/);
-    assert.match(prompt, /लंबाई एक ही बात दोहराकर या generic filler जोड़कर पूरी न करें/);
+    assert.match(prompt, /1,500–1,900 शब्दों का हो/);
+    assert.match(prompt, /1,500–1,900 शब्दों का हो/);
+    assert.doesNotMatch(prompt, /keyPoints/);
+    assert.equal(sentBody.generationConfig.maxOutputTokens, 18000);
   } finally {
     globalThis.fetch = originalFetch;
   }
 });
 
+
+test('project-wide spend-cap 429 stops refill instead of consuming fallback attempts', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => new Response(JSON.stringify({ error: { message: 'Project spend cap exceeded for this billing account.' } }), { status: 429 });
+  try {
+    await assert.rejects(generateArticle(request), (error) => {
+      assert.equal(error.quotaBlocked, true);
+      assert.equal(error.modelQuotaBlocked, false);
+      assert.equal(error.retryable, false);
+      return true;
+    });
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test('project/API key access errors block the refill run rather than being treated as a model quota', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => new Response(JSON.stringify({ error: { message: 'API key not valid' } }), { status: 403 });
+  try {
+    await assert.rejects(generateArticle(request), (error) => {
+      assert.equal(error.quotaBlocked, true);
+      assert.equal(error.modelQuotaBlocked, false);
+      assert.equal(error.retryable, false);
+      return true;
+    });
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
 
 test('malformed Gemini JSON is marked retryable so the fallback model can try', async () => {
   const originalFetch = globalThis.fetch;
