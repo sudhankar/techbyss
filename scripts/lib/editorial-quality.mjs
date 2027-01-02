@@ -122,3 +122,60 @@ export function validateEditorialCoherence(article) {
   }
   return [...new Set(errors)];
 }
+
+/**
+ * Extra editorial checks for newly generated drafts.
+ * Kept separate from validateNoTemplateFiller for compatibility with older
+ * publisher/test code that still imports that function name.
+ */
+function normalizeEditorialText(value) {
+  return String(value || '')
+    .normalize('NFKC')
+    .toLocaleLowerCase('hi-IN')
+    .replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ')
+    .replace(/\s+/gu, ' ')
+    .trim();
+}
+
+function splitEditorialSentences(value) {
+  return String(value || '')
+    .split(/[.!?।\n]+/u)
+    .map(normalizeEditorialText)
+    .filter(Boolean);
+}
+
+export function validateGeneratedEditorialPatterns(article) {
+  const errors = [];
+  const description = normalizeEditorialText(article?.description);
+  const intro = normalizeEditorialText(article?.intro);
+
+  // Do not repeat the SEO/meta description verbatim as the article opening.
+  if (description.length >= 35 && intro.includes(description)) {
+    errors.push('परिचय में description की वही पंक्ति दोहराई गई है; विवरण से अलग वास्तविक संदर्भ लिखें।');
+  } else {
+    const descriptionSentences = splitEditorialSentences(article?.description);
+    const introSentences = new Set(splitEditorialSentences(article?.intro));
+    if (descriptionSentences.some((sentence) => sentence.split(' ').length >= 7 && introSentences.has(sentence))) {
+      errors.push('परिचय में description की वही पंक्ति दोहराई गई है; विवरण से अलग वास्तविक संदर्भ लिखें।');
+    }
+  }
+
+  if (/इस लेख में.{0,240}(?:क्रम से चर्चा|क्रमवार चर्चा|इन बिंदुओं पर चर्चा|इन चरणों पर चर्चा)|यह लेख.{0,240}(?:क्रम से चर्चा|क्रमवार चर्चा)/u.test(intro)) {
+    errors.push('परिचय में template filler है; लेख की सूची सुनाने के बजाय समस्या, संदर्भ और उपयोगिता समझाएँ।');
+  }
+
+  const genericStep = /उपलब्ध विकल्प की पुष्टि करें.{0,120}चुना हुआ बदलाव दर्ज करें.{0,120}परिणाम जाँचें/u;
+  const stepDescriptions = Array.isArray(article?.steps)
+    ? article.steps.map((step) => normalizeEditorialText(step?.description))
+    : [];
+  if (stepDescriptions.some((descriptionText) => genericStep.test(descriptionText))) {
+    errors.push('Step में generic template filler है; उस विषय की वास्तविक कार्रवाई और जाँच का तरीका लिखें।');
+  }
+
+  const conclusion = normalizeEditorialText(article?.conclusion);
+  if (/अगला व्यावहारिक कदम है वही काम (?:फिर|दोबारा) करें/u.test(conclusion)) {
+    errors.push('निष्कर्ष में generic template वाक्य है; विषय के अनुसार ठोस अगला कदम बताएँ।');
+  }
+
+  return [...new Set(errors)];
+}
