@@ -67,7 +67,7 @@
       }
     ]
   },
-  "queueCategoryCursor": 5,
+  "queueCategoryCursor": 0,
   "queueSourceCursors": {
     "mobile-tips": 1,
     "pc-tips": 1,
@@ -113,8 +113,9 @@
     "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing"
   ],
   "queueRefillStats": {
-    "date": "2026-12-31",
-    "generatedCount": 1
+    "date": "2027-01-02",
+    "generatedCount": 0,
+    "attemptCount": 3
   },
   "queueRefill": {
     "date": "2026-12-31",
