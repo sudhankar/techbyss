@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { QUEUE_CATEGORIES, orderedQueueCandidates, validateQueuedArticle } from './lib/queue-policy.mjs';
+import { countVisibleArticleWords, readingTimeForArticle } from './lib/article-metrics.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const QUEUE_FILE = path.join(ROOT, 'src/content/queue/approved-articles.json');
@@ -46,6 +47,7 @@ async function main() {
       queue[index].queueError = errors.join(' ');
       queue[index].queueRejectedAt = now.toISOString();
       console.warn(`[queue-skip-invalid] ${article.slug || `item-${index + 1}`}: ${errors.join(' | ')}`);
+      await writeJson(path.join(path.dirname(QUEUE_FILE), `${article.slug}.json`), queue[index]);
       continue;
     }
     if (await exists(destination)) {
@@ -53,6 +55,7 @@ async function main() {
       queue[index].queueError = 'इसी slug की पोस्ट पहले से प्रकाशित है।';
       queue[index].queueRejectedAt = now.toISOString();
       console.warn(`[queue-skip-duplicate] ${article.category}/${article.slug} पहले से मौजूद है।`);
+      await writeJson(path.join(path.dirname(QUEUE_FILE), `${article.slug}.json`), queue[index]);
       continue;
     }
     chosen = { ...candidate, destination };
@@ -70,13 +73,15 @@ async function main() {
   const { queueStatus, editorialReview, queueError, queueRejectedAt, ...record } = article;
   record.pubDate = now.toISOString();
   record.author ||= 'TechBySS Editorial Desk';
-  record.readingTime ||= 5;
+  record.wordCount = countVisibleArticleWords(record);
+  record.readingTime = readingTimeForArticle(record);
   record.tags ||= [];
   record.sources ||= [];
   record.editorialNote = `${record.editorialNote || ''} यह मूल, evergreen मार्गदर्शिका है; इसे किसी एक बाहरी लेख का अनुवाद या पुनर्लेखन बनाकर तैयार नहीं किया गया। ${editorialReview?.note || ''}`.trim();
   await writeJson(destination, record);
   queue.splice(index, 1);
   await writeJson(QUEUE_FILE, queue);
+  await writeJson(path.join(path.dirname(QUEUE_FILE), `${article.slug}.json`), { ...article, queueStatus: 'published', publishedAt: now.toISOString() });
 
   stats.publishedCount = (stats.publishedCount || 0) + 1;
   stats.publishedCategories ||= [];
